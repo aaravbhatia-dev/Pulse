@@ -18,6 +18,21 @@ export type ExamKind = 'official' | 'mock';
 export type TaskKind = 'learn' | 'review' | 'drill' | 'sim' | 'recap';
 export type SessionSource = 'timer' | 'manual';
 
+/** What a session runs besides the timer: a question set or a flashcard review. */
+export type SessionContent =
+  | {
+      kind: 'questions';
+      setId: string;
+      /** e.g. "Quick quiz" or "Topic practice". */
+      label?: string;
+    }
+  | {
+      kind: 'flashcards';
+      deckKey: string;
+      mode: 'flip' | 'write';
+      label?: string;
+    };
+
 export interface Profile {
   id: string;
   displayName: string;
@@ -29,6 +44,16 @@ export interface Profile {
   theme: ThemeMode;
   onboarded: boolean;
   createdAt: string;
+  /** Interface state kept with the account (onboarding tour, feature spotlights). */
+  uiState?: UiState;
+}
+
+/** Small, harmless interface state saved with the profile so it follows the student across devices. */
+export interface UiState {
+  /** When the spotlight tour was finished or skipped. */
+  tourSeenAt?: string;
+  /** One-stop feature spotlights already shown, e.g. "training". */
+  spotlights?: string[];
 }
 
 export interface StudySession {
@@ -134,6 +159,7 @@ export interface ActiveSession {
   distractionCount: number;
   /** Total time spent outside the app while locked. */
   awayMs: number;
+  content?: SessionContent;
 }
 
 /** A finished timer waiting for its post-session debrief. */
@@ -150,6 +176,7 @@ export interface DebriefDraft {
   source: SessionSource;
   focusLock: boolean;
   distractionCount: number;
+  content?: SessionContent;
 }
 
 export interface DebriefInput {
@@ -157,6 +184,8 @@ export interface DebriefInput {
   paperScore: number | null;
   markLossTags: MarkLossTag[];
   completed: boolean;
+  /** Mastery updates for the topics of a mixed question set (Warm-Up, Match Sim), from the marks. */
+  topicReviews?: { topicId: string; rag: Rag }[];
 }
 
 export interface DebriefOutcome {
@@ -175,6 +204,8 @@ export interface StudyFitData {
   tasks: CycleTestTask[];
   exams: ExamPaper[];
   wellness: Record<ISODate, WellnessLog>;
+  /** Practice XP per day (question bank; later flashcards and quiz), already capped by the server. */
+  bonusXp?: Record<ISODate, number>;
 }
 
 // ── Derived metrics ─────────────────────────────────────────────────────────
@@ -202,6 +233,8 @@ export interface DayStats {
   /** Focus Lock sessions completed without leaving the app (each earns the bonus). */
   unbrokenFocusLocks: number;
   rawXp: number;
+  /** Practice XP included in xp (added after the balance multiplier, inside the anti-burnout cap). */
+  bonusXp: number;
   xp: number;
   capped: boolean;
   multiplied: boolean;

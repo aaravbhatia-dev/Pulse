@@ -1,4 +1,4 @@
-import { MODES, STORAGE_KEYS } from '../constants';
+import { MAX_SQUADS, MODES, STORAGE_KEYS } from '../constants';
 import { readJSON, writeJSON } from '../data/repository';
 import { diffDays, startOfWeek, toISODate } from '../dates';
 import { createRng, hashString, inviteCode, uuid } from '../id';
@@ -121,6 +121,8 @@ function seedState(meId: string, now: Date): DemoState {
   start(liam, 'match', '0625', 37);
   return { version: 1, meId, seededOn: today, squads: [squad], feed, presence };
 }
+
+const DEMO_PRIMARY_KEY = 'studyfit_demo_primary_squad_v1';
 
 export function createDemoSquadService(meId: string): SquadService {
   let state: DemoState | null = null;
@@ -253,6 +255,7 @@ export function createDemoSquadService(meId: string): SquadService {
       const s = load();
       const trimmed = name.trim();
       if (trimmed.length < 2) throw new Error('Squad name must be at least 2 characters.');
+      if (s.squads.length >= MAX_SQUADS) throw new Error(`You're already in ${MAX_SQUADS} squads. Leave one to start another.`);
       const squad: DemoSquad = {
         id: `demo-squad-${uuid()}`,
         name: trimmed.slice(0, 40),
@@ -273,6 +276,7 @@ export function createDemoSquadService(meId: string): SquadService {
       const clean = code.trim().toUpperCase();
       if (!/^[A-Z0-9]{6}$/.test(clean)) throw new Error('Invite codes are 6 letters or numbers.');
       if (s.squads.some((squad) => squad.inviteCode === clean)) throw new Error('You are already in this squad.');
+      if (s.squads.length >= MAX_SQUADS) throw new Error(`You're already in ${MAX_SQUADS} squads. Leave one to join another.`);
       const rng = createRng(hashString(clean));
       const week = startOfWeek(toISODate(new Date()));
       const offset = 4 + Math.floor(rng() * 3);
@@ -328,6 +332,23 @@ export function createDemoSquadService(meId: string): SquadService {
       s.squads = s.squads.filter((squad) => squad.id !== squadId);
       save();
       handlers?.onSquadsChanged?.();
+    },
+
+    async getPrimarySquad() {
+      try {
+        return window.localStorage.getItem(DEMO_PRIMARY_KEY);
+      } catch {
+        return null;
+      }
+    },
+
+    async setPrimarySquad(squadId) {
+      try {
+        if (squadId) window.localStorage.setItem(DEMO_PRIMARY_KEY, squadId);
+        else window.localStorage.removeItem(DEMO_PRIMARY_KEY);
+      } catch {
+        // not remembered
+      }
     },
 
     async leaderboard(squadId, me, weekStart, today) {

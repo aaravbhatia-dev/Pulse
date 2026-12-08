@@ -1,0 +1,27 @@
+name: Lighthouse
+
+# Phase 8B performance budget: Lighthouse PWA/performance checks on every push to main.
+# Move this file to .github/workflows/ (remote tools can't write there).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Lighthouse (mobile, simulated 4G)
+        run: npx --yes @lhci/cli@0.14.x autorun --config=./lighthouserc.json

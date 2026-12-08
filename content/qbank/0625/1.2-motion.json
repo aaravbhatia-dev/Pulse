@@ -1,0 +1,801 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.2",
+  "questions": [
+    {
+      "id": "0625-1.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cyclist travels {{s}} m in {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "s",
+            "min": 120,
+            "max": 600,
+            "step": 20
+          },
+          {
+            "name": "t",
+            "min": 20,
+            "max": 80,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "v",
+            "expr": "s / t"
+          },
+          {
+            "name": "vi",
+            "expr": "t / s"
+          },
+          {
+            "name": "vm",
+            "expr": "s * t"
+          },
+          {
+            "name": "vk",
+            "expr": "3.6 * s / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the average speed of the cyclist?",
+          "options": [
+            "{{v}} m/s",
+            "{{vi}} m/s",
+            "{{vm}} m/s",
+            "{{vk}} m/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Average speed = total distance ÷ total time = {{s}} ÷ {{t}} = {{v}} m/s."
+    },
+    {
+      "id": "0625-1.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Speed and velocity are related quantities.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Velocity is speed in a given direction.",
+            "Speed is velocity in a given direction.",
+            "Velocity is the distance travelled per unit time.",
+            "Speed is a vector quantity."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Speed is distance per unit time. Velocity is speed in a given direction, so it is a vector."
+    },
+    {
+      "id": "0625-1.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows how the distance travelled by a runner changes with time.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "distance / m",
+          "min": 0,
+          "max": 200,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                100
+              ],
+              [
+                40,
+                100
+              ],
+              [
+                50,
+                200
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "During which time interval is the runner at rest?",
+          "options": [
+            "0 s to 20 s",
+            "20 s to 40 s",
+            "40 s to 50 s",
+            "The runner is never at rest."
+          ],
+          "key": 1,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "A horizontal section of a distance–time graph means the distance is not changing, so the runner is at rest from 20 s to 40 s."
+    },
+    {
+      "id": "0625-1.2-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Calculate"
+      ],
+      "stem": "The graph shows the distance travelled by a runner during a training run.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "distance / m",
+          "min": 0,
+          "max": 200,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                100
+              ],
+              [
+                40,
+                100
+              ],
+              [
+                50,
+                200
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the runner is doing between 20 s and 40 s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Standing still (at rest)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the speed of the runner between 0 s and 20 s.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "C1",
+              "text": "speed = gradient = distance ÷ time"
+            },
+            {
+              "code": "A1",
+              "text": "5.0 m/s"
+            }
+          ],
+          "working": "speed = 100 m ÷ 20 s = 5.0 m/s",
+          "unit": "m/s",
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the average speed of the runner for the whole 50 s.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "C1",
+              "text": "average speed = total distance ÷ total time"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 m/s"
+            }
+          ],
+          "working": "average speed = 200 m ÷ 50 s = 4.0 m/s",
+          "unit": "m/s",
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the graph shows that the runner is fastest between 40 s and 50 s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "That section of the graph is steepest (largest gradient)."
+            }
+          ],
+          "label": "d"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.2-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Calculate"
+      ],
+      "stem": "The speed–time graph shows a car moving between two sets of traffic lights.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 20,
+          "step": 2
+        },
+        "y": {
+          "label": "speed / m/s",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                16,
+                12
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the motion of the car between 6 s and 16 s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It moves at a constant speed of 12 m/s."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the total distance travelled by the car.",
+          "answer": 180,
+          "points": [
+            {
+              "code": "C1",
+              "text": "distance = area under the speed–time graph"
+            },
+            {
+              "code": "C1",
+              "text": "½ × 6 × 12 + 10 × 12 + ½ × 4 × 12"
+            },
+            {
+              "code": "A1",
+              "text": "180 m"
+            }
+          ],
+          "working": "distance = 36 m + 120 m + 24 m = 180 m",
+          "unit": "m",
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.2-006",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Describe"
+      ],
+      "stem": "The speed–time graph shows a car moving between two sets of traffic lights.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 20,
+          "step": 2
+        },
+        "y": {
+          "label": "speed / m/s",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                16,
+                12
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the acceleration of the car in the first 6 s.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "C1",
+              "text": "a = Δv ÷ Δt (gradient)"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 m/s²"
+            }
+          ],
+          "working": "a = (12 − 0) ÷ 6 = 2.0 m/s²",
+          "unit": "m/s²",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the acceleration of the car between 16 s and 20 s.",
+          "answer": -3,
+          "points": [
+            {
+              "code": "C1",
+              "text": "a = (0 − 12) ÷ 4"
+            },
+            {
+              "code": "A1",
+              "text": "−3.0 m/s² (a deceleration of 3.0 m/s²)"
+            }
+          ],
+          "working": "a = (0 − 12) ÷ (20 − 16) = −3.0 m/s²",
+          "unit": "m/s²",
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the graph would look if the car’s acceleration was not constant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The line would be curved (its gradient would change)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.2-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car accelerates uniformly from {{u}} m/s to {{v}} m/s in {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "u",
+            "min": 0,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "name": "v",
+            "min": 15,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "a",
+            "expr": "(v - u) / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the acceleration of the car.",
+          "answer": "a",
+          "points": [
+            {
+              "code": "C1",
+              "text": "a = (v − u) ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "{{a}} m/s²"
+            }
+          ],
+          "working": "a = ({{v}} − {{u}}) ÷ {{t}} = {{a}} m/s²",
+          "unit": "m/s²"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.2-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car travelling at {{u}} m/s brakes and stops in {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "u",
+            "min": 12,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 3,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "a",
+            "expr": "u / t"
+          },
+          {
+            "name": "ax",
+            "expr": "u * t"
+          },
+          {
+            "name": "ai",
+            "expr": "t / u"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the acceleration of the car while it brakes?",
+          "options": [
+            "−{{a}} m/s²",
+            "{{a}} m/s²",
+            "−{{ax}} m/s²",
+            "−{{ai}} m/s²"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "a = (final speed − initial speed) ÷ time = (0 − {{u}}) ÷ {{t}} = −{{a}} m/s². The negative sign shows a deceleration."
+    },
+    {
+      "id": "0625-1.2-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A skydiver jumps from a plane. Before her parachute opens, she reaches terminal velocity.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about the forces on her at terminal velocity is correct?",
+          "options": [
+            "Air resistance equals her weight, so the resultant force is zero.",
+            "Air resistance is zero, so only her weight acts.",
+            "Her weight is greater than the air resistance.",
+            "Air resistance is greater than her weight."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "At terminal velocity the upward air resistance balances her weight. With no resultant force she moves at constant velocity."
+    },
+    {
+      "id": "0625-1.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Objects fall towards the Earth when dropped.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the approximate acceleration of free fall near the Earth’s surface?",
+          "options": [
+            "1.6 m/s²",
+            "9.8 m/s",
+            "9.8 m/s²",
+            "98 m/s²"
+          ],
+          "key": 2,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "Near the Earth’s surface, g is approximately constant at 9.8 m/s². (1.6 m/s² is the value on the Moon; 9.8 m/s is a speed, not an acceleration.)"
+    },
+    {
+      "id": "0625-1.2-011",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A skydiver jumps from a hot-air balloon and falls for some time before opening her parachute.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the motion of an object falling near the Earth’s surface when there is no air resistance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It accelerates (speeds up) at a constant rate."
+            },
+            {
+              "code": "B1",
+              "text": "The acceleration is g, about 9.8 m/s²."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why the acceleration of the skydiver decreases as she falls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air resistance increases as her speed increases."
+            },
+            {
+              "code": "B1",
+              "text": "So the resultant force (weight − air resistance) decreases."
+            },
+            {
+              "code": "B1",
+              "text": "A smaller resultant force gives a smaller acceleration."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the resultant force on her at terminal velocity and describe her motion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The resultant force is zero."
+            },
+            {
+              "code": "B1",
+              "text": "She falls at a constant velocity (terminal velocity)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.2-012",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Record",
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student measures the average speed of a trolley rolling down a ramp. She measures the distance between two marks on the ramp with a metre rule and times the trolley three times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "attempt",
+          "t / s"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.34"
+          ],
+          [
+            "2",
+            "2.41"
+          ],
+          [
+            "3",
+            "2.38"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the distance between the marks shown on the metre rule.",
+          "answer": 76.4,
+          "points": [
+            {
+              "text": "76.4 cm"
+            }
+          ],
+          "working": "Each small division is 0.1 cm (1 mm): 76.4 cm.",
+          "unit": "cm",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "metre rule",
+            "unit": "cm",
+            "min": 70,
+            "max": 80,
+            "major": 1,
+            "minor": 0.1,
+            "value": 76.4
+          },
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the average time.",
+          "answer": 2.38,
+          "points": [
+            {
+              "text": "2.38 s"
+            }
+          ],
+          "working": "(2.34 + 2.41 + 2.38) ÷ 3 = 2.38 s",
+          "unit": "s",
+          "tolerance": {
+            "abs": 0.005
+          },
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the average speed of the trolley in m/s.",
+          "answer": 0.321,
+          "points": [
+            {
+              "code": "C1",
+              "text": "speed = 0.764 m ÷ 2.38 s"
+            },
+            {
+              "code": "A1",
+              "text": "0.321 m/s (allow your own values carried through)"
+            }
+          ],
+          "working": "v = 0.764 ÷ 2.38 = 0.321 m/s",
+          "unit": "m/s",
+          "tolerance": {
+            "rel": 0.02
+          },
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest one source of inaccuracy in the timing and how it could be reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reaction time when starting and stopping the stopwatch."
+            },
+            {
+              "code": "B1",
+              "text": "Use light gates and a data logger (or repeat more times and average)."
+            }
+          ],
+          "label": "d"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

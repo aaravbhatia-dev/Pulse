@@ -64,6 +64,18 @@ export function createCloudSquadService(supabase: SupabaseClient, userId: string
       }
     },
 
+    async getPrimarySquad() {
+      const { data, error } = await supabase.from('profiles').select('primary_squad_id').eq('id', userId).maybeSingle();
+      if (error) return null;
+      const id = (data as Row | null)?.primary_squad_id;
+      return id ? String(id) : null;
+    },
+
+    async setPrimarySquad(squadId) {
+      const { error } = await supabase.rpc('set_primary_squad', { p_squad_id: squadId });
+      if (error) throw new Error(errorMessage(error, 'Could not change your main squad.'));
+    },
+
     async leaderboard(squadId, me, weekStart, today) {
       const { data, error } = await supabase.rpc('get_squad_leaderboard', {
         p_squad_id: squadId,
@@ -119,8 +131,13 @@ export function createCloudSquadService(supabase: SupabaseClient, userId: string
       if (result.error && result.error.code !== '23505') throw new Error(result.error.message);
     },
 
-    async postActivity(kind, meta) {
-      const { error } = await supabase.from('activity_feed').insert({ user_id: userId, kind, meta });
+    async postActivity(kind, _meta, ref) {
+      // The server builds the post from saved data, so nothing here can be inflated.
+      const { error } = await supabase.rpc('post_activity', {
+        p_kind: kind,
+        p_ref: ref?.id ?? null,
+        p_date: ref?.date ?? null,
+      });
       if (error) throw new Error(error.message);
     },
 

@@ -1,0 +1,145 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.1",
+  "questions": [
+    {
+      "id": "0625-4.3.1-101",
+      "tier": "core",
+      "type": "data",
+      "style": "practical",
+      "difficulty": 3,
+      "commandWords": [
+        "Record",
+        "Describe",
+        "Suggest",
+        "Estimate"
+      ],
+      "stem": "A student investigates how the resistance of a thermistor changes with temperature. The thermistor and a thermometer are placed in a beaker of water, which is heated slowly. The table shows her results.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "θ / °C",
+          "R / Ω"
+        ],
+        "rows": [
+          [
+            "20",
+            "1250"
+          ],
+          [
+            "30",
+            "810"
+          ],
+          [
+            "40",
+            "540"
+          ],
+          [
+            "50",
+            "370"
+          ],
+          [
+            "60",
+            "260"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the temperature shown on the thermometer for another reading.",
+          "answer": 34,
+          "unit": "°C",
+          "points": [
+            {
+              "code": "B1",
+              "text": "34 °C"
+            }
+          ],
+          "working": "Each small division is 1 °C: 34 °C.",
+          "tolerance": {
+            "abs": 0.5
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "thermometer",
+            "unit": "°C",
+            "min": 20,
+            "max": 40,
+            "major": 5,
+            "minor": 1,
+            "value": 34
+          }
+        },
+        {
+          "label": "b",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the relationship between the temperature and the resistance of the thermistor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As the temperature increases, the resistance decreases."
+            },
+            {
+              "code": "B1",
+              "text": "The resistance falls by less for each 10 °C rise at higher temperatures (not proportional)."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the water is stirred before each reading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So all the water, the thermistor and the thermometer are at the same temperature."
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why the thermometer reading might not equal the temperature of the thermistor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The thermistor takes time to reach the temperature of the water."
+            },
+            {
+              "code": "B1",
+              "text": "They are in different places in water that is not evenly heated."
+            },
+            {
+              "code": "B1",
+              "text": "Readings were taken while the water was still being heated."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Use the table to estimate the resistance of the thermistor at 45 °C.",
+          "answer": 455,
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 450 Ω (accept 430–480 Ω)"
+            }
+          ],
+          "working": "Halfway between 540 Ω and 370 Ω is about 455 Ω.",
+          "tolerance": {
+            "abs": 25
+          }
+        }
+      ]
+    }
+  ]
+}

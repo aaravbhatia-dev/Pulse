@@ -25,6 +25,9 @@ interface SquadContextValue {
   squads: Squad[];
   activeSquad: Squad | null;
   selectSquad(id: string): void;
+  /** The student's main squad (Today, notifications). */
+  primarySquadId: string | null;
+  setPrimarySquad(id: string): Promise<void>;
   leaderboard: LeaderboardRow[];
   feed: ActivityItem[];
   presence: PresenceInfo[];
@@ -67,6 +70,7 @@ export function SquadProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(false);
   const [squads, setSquads] = useState<Squad[]>([]);
   const [activeId, setActiveId] = useState<string | null>(null);
+  const [primaryId, setPrimaryId] = useState<string | null>(null);
   const [leaderboard, setLeaderboard] = useState<LeaderboardRow[]>([]);
   const [feed, setFeed] = useState<ActivityItem[]>([]);
   const [presenceBySquad, setPresenceBySquad] = useState<Record<string, PresenceInfo[]>>({});
@@ -87,14 +91,15 @@ export function SquadProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!service) return;
     let cancelled = false;
-    service
-      .listSquads()
-      .then((list) => {
+    Promise.all([service.listSquads(), service.getPrimarySquad().catch(() => null)])
+      .then(([list, primary]) => {
         if (cancelled) return;
         setSquads(list);
+        const validPrimary = list.find((s) => s.id === primary)?.id ?? list[0]?.id ?? null;
+        setPrimaryId(validPrimary);
         setActiveId((current) => {
-          const stored = current ?? readActiveSquadId();
-          const next = list.find((s) => s.id === stored)?.id ?? list[0]?.id ?? null;
+          const stored = current ?? readActiveSquadId() ?? validPrimary;
+          const next = list.find((s) => s.id === stored)?.id ?? validPrimary;
           writeActiveSquadId(next);
           return next;
         });
@@ -219,11 +224,31 @@ export function SquadProvider({ children }: { children: ReactNode }) {
     setActiveId(id);
   }, []);
 
+  const setPrimarySquad = useCallback(
+    async (id: string) => {
+      if (!service) return;
+      const previous = primaryId;
+      setPrimaryId(id);
+      try {
+        await service.setPrimarySquad(id);
+      } catch (error) {
+        setPrimaryId(previous);
+        throw error;
+      }
+    },
+    [service, primaryId],
+  );
+
   const createSquad = useCallback(
     async (name: string) => {
       if (!service) throw new Error('Squads are not ready yet.');
       const squad = await service.createSquad(name);
       setSquads((current) => [...current.filter((s) => s.id !== squad.id), squad]);
+      setPrimaryId((current) => {
+        if (current) return current;
+        void service.setPrimarySquad(squad.id).catch(() => undefined);
+        return squad.id;
+      });
       selectSquad(squad.id);
       return squad;
     },
@@ -235,6 +260,11 @@ export function SquadProvider({ children }: { children: ReactNode }) {
       if (!service) throw new Error('Squads are not ready yet.');
       const squad = await service.joinSquad(code);
       setSquads((current) => [...current.filter((s) => s.id !== squad.id), squad]);
+      setPrimaryId((current) => {
+        if (current) return current;
+        void service.setPrimarySquad(squad.id).catch(() => undefined);
+        return squad.id;
+      });
       selectSquad(squad.id);
       return squad;
     },
@@ -250,6 +280,7 @@ export function SquadProvider({ children }: { children: ReactNode }) {
         const fallback = next[0]?.id ?? null;
         writeActiveSquadId(fallback);
         setActiveId(fallback);
+        setPrimaryId((p) => (p === id ? fallback : p));
         return next;
       });
     },
@@ -304,6 +335,8 @@ export function SquadProvider({ children }: { children: ReactNode }) {
       squads,
       activeSquad,
       selectSquad,
+      primarySquadId: primaryId,
+      setPrimarySquad,
       leaderboard,
       feed,
       presence,
@@ -314,7 +347,7 @@ export function SquadProvider({ children }: { children: ReactNode }) {
       toggleKudos,
       refresh,
     }),
-    [ready, loading, squads, activeSquad, selectSquad, leaderboard, feed, presence, studyingCount, createSquad, joinSquad, leaveSquad, toggleKudos, refresh],
+    [ready, loading, squads, activeSquad, selectSquad, primaryId, setPrimarySquad, leaderboard, feed, presence, studyingCount, createSquad, joinSquad, leaveSquad, toggleKudos, refresh],
   );
 
   return <SquadContext.Provider value={value}>{children}</SquadContext.Provider>;

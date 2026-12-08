@@ -21,16 +21,29 @@ export interface SquadRealtimeHandlers {
   onSquadsChanged?(): void;
 }
 
+/** What a feed post refers to, so the server can verify it: a session or cycle test id, or a day. */
+export interface ActivityRef {
+  id?: string | null;
+  date?: ISODate | null;
+}
+
 export interface SquadService {
   mode: DataMode;
   listSquads(): Promise<Squad[]>;
   createSquad(name: string): Promise<Squad>;
   joinSquad(code: string): Promise<Squad>;
   leaveSquad(squadId: string): Promise<void>;
+  /** The squad shown first (Today's studying-now bar, notifications). */
+  getPrimarySquad(): Promise<string | null>;
+  setPrimarySquad(squadId: string | null): Promise<void>;
   leaderboard(squadId: string, me: MyStanding, weekStart: ISODate, today: ISODate): Promise<LeaderboardRow[]>;
   feed(squadId: string, memberIds: string[]): Promise<ActivityItem[]>;
   setKudos(activityId: string, on: boolean): Promise<void>;
-  postActivity(kind: ActivityKind, meta: ActivityMeta): Promise<void>;
+  /**
+   * Shares a milestone with the squad. In cloud mode the server re-derives the post from
+   * saved data (`ref`) and rejects claims it can't verify; `meta` is used by demo mode.
+   */
+  postActivity(kind: ActivityKind, meta: ActivityMeta, ref?: ActivityRef): Promise<void>;
   /** Opens realtime feed/kudos + presence subscriptions. Returns a cleanup function. */
   connect(squadIds: string[], handlers: SquadRealtimeHandlers): () => void;
   /** Broadcasts (or clears) "studying now" to every connected squad. */

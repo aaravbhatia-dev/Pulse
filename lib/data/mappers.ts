@@ -16,6 +16,7 @@ import type {
   SubjectCode,
   TaskKind,
   TopicMastery,
+  UiState,
   WellnessLog,
 } from '../types';
 
@@ -45,7 +46,18 @@ export function profileFromRow(row: Row): Profile {
     theme: row.theme === 'light' ? 'light' : 'dark',
     onboarded: Boolean(row.onboarded),
     createdAt: str(row.created_at, new Date().toISOString()),
+    uiState: uiStateFromJson(row.ui_state),
   };
+}
+
+/** profiles.ui_state (Phase 2B). Unknown keys are dropped; a missing column reads as empty. */
+export function uiStateFromJson(value: unknown): UiState {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
+  const raw = value as Record<string, unknown>;
+  const state: UiState = {};
+  if (typeof raw.tourSeenAt === 'string') state.tourSeenAt = raw.tourSeenAt;
+  if (Array.isArray(raw.spotlights)) state.spotlights = raw.spotlights.filter((id): id is string => typeof id === 'string').slice(0, 40);
+  return state;
 }
 
 export function profileToRow(profile: Profile): Row {
@@ -107,6 +119,28 @@ export function sessionToRow(session: StudySession, userId: string): Row {
     source: session.source,
     focus_lock: Boolean(session.focusLock),
     distraction_count: Math.min(999, Math.max(0, Math.round(session.distractionCount ?? 0))),
+  };
+}
+
+/** Arguments for public.log_study_session(). The server re-validates every field and has the final say. */
+export function sessionToRpcArgs(session: StudySession): Row {
+  return {
+    p_id: session.id,
+    p_subject: session.subject,
+    p_topic_id: session.topicId,
+    p_intensity: session.intensity,
+    p_planned_minutes: Math.min(240, Math.max(1, Math.round(session.plannedMinutes))),
+    p_actual_minutes: Math.max(0, Math.round(session.actualMinutes)),
+    p_started_at: session.startedAt,
+    p_ended_at: session.endedAt,
+    p_source: session.source,
+    p_task_id: session.taskId,
+    p_focus_lock: Boolean(session.focusLock),
+    p_distraction_count: Math.min(999, Math.max(0, Math.round(session.distractionCount ?? 0))),
+    p_debrief_completed: session.debriefCompleted,
+    p_confidence: session.confidence,
+    p_paper_score: session.paperScore,
+    p_mark_loss_tags: session.markLossTags,
   };
 }
 

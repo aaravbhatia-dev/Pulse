@@ -4,8 +4,8 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-heading), var(--font-body), ui-sans-serif, system-ui, sans-serif;
 
   /* Studio Focus surfaces */
   --color-canvas: var(--canvas);
@@ -59,17 +59,18 @@
 }
 
 :root {
+  /* StudyFit ground-truth dark palette (Design System spec). */
   --canvas: #09090b;
-  --surface: #121215;
-  --elevated: #18181c;
+  --surface: #111114;
+  --elevated: #18181b;
   --ink: #fafafa;
   --muted: #a1a1aa;
   --faint: #71717a;
-  --hairline: rgba(255, 255, 255, 0.08);
+  --hairline: rgba(255, 255, 255, 0.07);
   --hairline-strong: rgba(255, 255, 255, 0.14);
   --track: rgba(255, 255, 255, 0.06);
   --fill: rgba(255, 255, 255, 0.04);
-  --dock: rgba(18, 18, 21, 0.72);
+  --dock: rgba(9, 9, 11, 0.74);
   --heat-0: rgba(255, 255, 255, 0.06);
   --heat-1: #065f46;
   --heat-2: #047857;
@@ -91,12 +92,12 @@ select optgroup {
 }
 
 :root.light {
-  --canvas: #fafafa;
+  --canvas: #f4f4f5;
   --surface: #ffffff;
   --elevated: #ffffff;
   --ink: #09090b;
-  --muted: #71717a;
-  --faint: #a1a1aa;
+  --muted: #52525b;
+  --faint: #71717a;
   --hairline: rgba(0, 0, 0, 0.06);
   --hairline-strong: rgba(0, 0, 0, 0.12);
   --track: rgba(0, 0, 0, 0.06);
@@ -133,7 +134,8 @@ select optgroup {
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    font-variation-settings: "wdth" 88;
+    letter-spacing: -0.01em;
   }
 
   button,
@@ -244,5 +246,190 @@ select optgroup {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Printing (worksheets): white paper and dark ink in either theme. */
+@media print {
+  html {
+    --canvas: #ffffff !important;
+    --surface: #ffffff !important;
+    --elevated: #ffffff !important;
+    --fill: #f4f4f5 !important;
+    --ink: #111111 !important;
+    --muted: #3f3f46 !important;
+    --faint: #52525b !important;
+    --hairline: rgba(0, 0, 0, 0.14) !important;
+    --hairline-strong: rgba(0, 0, 0, 0.32) !important;
+    background: #ffffff !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  @page {
+    margin: 14mm;
+  }
+}
+
+/* The athletic voice: Plus Jakarta Sans for titles, scores and clocks. */
+@layer components {
+  .type-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .type-score {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+    line-height: 1;
+  }
+  .type-label {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+}
+
+/* ── Phase 8C motifs: gym + study texture, used sparingly (2-3 per surface max) ── */
+@layer components {
+  /* Aurora glow: layered off-centre radial glow in ring colours, for hero/celebration surfaces. */
+  .motif-aurora {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .motif-aurora::before,
+  .motif-aurora::after {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border-radius: 999px;
+    filter: blur(10px);
+  }
+  .motif-aurora::before {
+    top: -140px;
+    left: -120px;
+    background: radial-gradient(circle, color-mix(in oklab, var(--color-focus) 30%, transparent) 0%, transparent 70%);
+  }
+  .motif-aurora::after {
+    bottom: -160px;
+    right: -100px;
+    background: radial-gradient(circle, color-mix(in oklab, var(--color-mastery) 24%, transparent) 0%, transparent 70%);
+  }
+  .motif-aurora-brand {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 999px;
+    filter: blur(10px);
+    background: radial-gradient(circle, color-mix(in oklab, var(--color-brand) 22%, transparent) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Track lanes: a faint running-track lane marking, atmosphere only. */
+  .motif-track-lanes {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.18;
+  }
+  .motif-track-lanes::before,
+  .motif-track-lanes::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 160%;
+    background: rgba(255, 255, 255, 0.18);
+    top: -30%;
+    transform: rotate(18deg);
+  }
+  .motif-track-lanes::before {
+    right: 18%;
+  }
+  .motif-track-lanes::after {
+    right: 24%;
+  }
+
+  /* Graph-paper grid: near-invisible dot grid, study texture. */
+  .motif-graph-paper {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+    background-size: 18px 18px;
+    opacity: 0.05;
+  }
+
+  /* Light theme: the same textures in ink instead of chalk. */
+  :root.light .motif-track-lanes::before,
+  :root.light .motif-track-lanes::after {
+    background: rgba(9, 9, 11, 0.22);
+  }
+  :root.light .motif-graph-paper {
+    background-image: radial-gradient(circle, rgba(9, 9, 11, 0.6) 1px, transparent 1px);
+    opacity: 0.06;
+  }
+
+  /* Highlighter stroke: a translucent brand bar behind one short line of text. */
+  .motif-highlighter {
+    position: relative;
+    display: inline-block;
+  }
+  .motif-highlighter::before {
+    content: "";
+    position: absolute;
+    left: -0.15em;
+    right: -0.15em;
+    bottom: 0.08em;
+    height: 0.4em;
+    background: color-mix(in oklab, var(--color-brand) 40%, transparent);
+    transform: rotate(-1.5deg);
+    z-index: -1;
+    border-radius: 2px;
+  }
+
+  /* Finish-line ribbon (milestones only): a diagonal checkered band. */
+  .motif-finish-line {
+    position: absolute;
+    top: 9%;
+    left: -10%;
+    right: -10%;
+    height: 18px;
+    transform: rotate(-6deg);
+    pointer-events: none;
+    opacity: 0.22;
+    background-image:
+      linear-gradient(45deg, var(--ink) 25%, transparent 25%, transparent 75%, var(--ink) 75%),
+      linear-gradient(45deg, var(--ink) 25%, transparent 25%, transparent 75%, var(--ink) 75%);
+    background-size: 18px 18px;
+    background-position: 0 0, 9px 9px;
+  }
+
+  /* Scoreboard chip: raised tile with a solid top bar in the stat's ring colour. */
+  .motif-scoreboard-chip {
+    position: relative;
+    border-radius: 16px;
+    background: var(--elevated);
+    overflow: hidden;
+    padding-top: 4px;
+  }
+  .motif-scoreboard-chip::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--chip-color, var(--color-brand));
   }
 }

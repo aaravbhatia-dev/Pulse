@@ -20,7 +20,8 @@ export type ButtonProps = Omit<HTMLMotionProps<'button'>, 'children'> & {
 const VARIANTS: Record<Variant, string> = {
   primary: 'bg-ink text-canvas hover:bg-ink/90',
   brand:
-    'bg-brand text-white shadow-[0_10px_30px_-10px_rgba(255,90,54,0.7)] hover:brightness-110 active:brightness-95',
+    // Dark text on brand orange: white on #FF5A36 is ~3:1 and fails WCAG AA for button text.
+    'bg-brand text-[#09090B] shadow-[0_10px_30px_-10px_rgba(255,90,54,0.7)] hover:brightness-110 active:brightness-95',
   secondary: 'border border-hairline bg-fill text-ink hover:bg-ink/[0.07]',
   ghost: 'text-muted hover:bg-ink/[0.06] hover:text-ink',
   danger: 'border border-red-500/25 text-red-500 hover:bg-red-500/10 dark:text-red-400',

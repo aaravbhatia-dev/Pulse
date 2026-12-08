@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Activity, CalendarDays, Flame, HeartPulse, Moon, Settings, Sun, Timer, Users, type LucideIcon } from 'lucide-react';
+import { Activity, CalendarDays, Dumbbell, Flame, Moon, Settings, Sun, TrendingUp, Users, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { MiniRings } from '@/components/rings/ActivityRings';
@@ -11,11 +11,12 @@ import { useStudyFit, useMetrics } from '@/lib/state/studyfit-store';
 import { useSquads } from '@/lib/state/squad-store';
 import { useShell } from './ShellContext';
 
+/** Five tabs, one question each: do now · train · what's coming · how I'm doing · friends. */
 export const TABS: { href: string; label: string; icon: LucideIcon }[] = [
   { href: '/today', label: 'Today', icon: Activity },
-  { href: '/train', label: 'Train', icon: Timer },
+  { href: '/training', label: 'Training', icon: Dumbbell },
   { href: '/plan', label: 'Plan', icon: CalendarDays },
-  { href: '/wellness', label: 'Wellness', icon: HeartPulse },
+  { href: '/progress', label: 'Progress', icon: TrendingUp },
   { href: '/squads', label: 'Squads', icon: Users },
 ];
 
@@ -42,6 +43,7 @@ export function Dock({ hidden }: { hidden: boolean }) {
               key={tab.href}
               href={tab.href}
               aria-current={active ? 'page' : undefined}
+              data-tour={`nav-${tab.label.toLowerCase()}`}
               className="relative flex flex-1 flex-col items-center gap-0.5 rounded-[20px] py-2 outline-none"
             >
               {active ? <motion.span layoutId="dock-pill" className="absolute inset-0 rounded-[20px] bg-ink/[0.09]" transition={spring} /> : null}
@@ -94,6 +96,7 @@ export function Sidebar({ hidden }: { hidden: boolean }) {
               key={tab.href}
               href={tab.href}
               aria-current={active ? 'page' : undefined}
+              data-tour={`nav-${tab.label.toLowerCase()}`}
               className={cn('relative flex h-11 items-center gap-3 rounded-xl px-3 text-[14px] font-medium transition-colors', active ? 'text-ink' : 'text-muted hover:text-ink')}
             >
               {active ? <motion.span layoutId="sidebar-pill" className="absolute inset-0 rounded-xl border border-hairline bg-surface" transition={spring} /> : null}

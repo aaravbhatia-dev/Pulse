@@ -7,7 +7,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/tests/**/*.test.js\"",
+    "qbank:import": "tsc -p tsconfig.test.json && node .test-dist/scripts/qbank/import.js",
+    "qbank:analyse": "tsc -p tsconfig.test.json && node .test-dist/scripts/qbank/analyse.js"
   },
   "dependencies": {
     "@supabase/ssr": "^0.5.2",

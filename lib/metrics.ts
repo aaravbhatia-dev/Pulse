@@ -91,6 +91,8 @@ export function computeDayStats(
   daySessions: StudySession[],
   log: WellnessLog | null | undefined,
   dailyGoal: number,
+  /** Practice XP earned that day (server-capped). Mirrors get_squad_leaderboard. */
+  bonusXp = 0,
 ): DayStats {
   const focusMinutes = daySessions.reduce((sum, s) => sum + s.actualMinutes, 0);
   const debriefs = daySessions.filter((s) => s.debriefCompleted).length;
@@ -108,7 +110,8 @@ export function computeDayStats(
   const rawXp = focusMinutes * XP_PER_MINUTE + debriefs * XP_PER_DEBRIEF + unbrokenFocusLocks * XP_FOCUS_LOCK_BONUS;
   const capped =
     wellness.total < WELLNESS_GOAL_POINTS / 2 || (log?.sleepHours != null && log.sleepHours < RECOVERY_SLEEP_THRESHOLD);
-  let xp = Math.round(rawXp * (allClosed ? BALANCE_MULTIPLIER : 1));
+  const practiceXp = Math.max(0, Math.round(bonusXp));
+  let xp = Math.round(rawXp * (allClosed ? BALANCE_MULTIPLIER : 1)) + practiceXp;
   if (capped) xp = Math.min(ANTI_BURNOUT_CAP, xp);
 
   return {
@@ -125,6 +128,7 @@ export function computeDayStats(
     allClosed,
     unbrokenFocusLocks,
     rawXp,
+    bonusXp: practiceXp,
     xp,
     capped,
     multiplied: allClosed,
@@ -142,6 +146,7 @@ export function buildStatsIndex(
   sessions: StudySession[],
   wellness: Record<ISODate, WellnessLog>,
   dailyGoal: number,
+  bonusXp: Record<ISODate, number> = {},
 ): StatsIndex {
   const byDate = new Map<ISODate, StudySession[]>();
   let earliest: ISODate | null = null;
@@ -157,7 +162,7 @@ export function buildStatsIndex(
     get(date) {
       let stats = cache.get(date);
       if (!stats) {
-        stats = computeDayStats(date, byDate.get(date) ?? [], wellness[date], dailyGoal);
+        stats = computeDayStats(date, byDate.get(date) ?? [], wellness[date], dailyGoal, bonusXp[date] ?? 0);
         cache.set(date, stats);
       }
       return stats;

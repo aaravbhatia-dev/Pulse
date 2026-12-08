@@ -7,6 +7,7 @@ import { Card } from '@/components/ui/Card';
 import { Chip, RagPill } from '@/components/ui/Chip';
 import { RagBar } from '@/components/ui/Progress';
 import { EmptyState } from '@/components/ui/EmptyState';
+import { TopicSummarySheet } from '@/components/progress/TopicSummarySheet';
 import { MARK_LOSS_TAGS } from '@/lib/constants';
 import { cn } from '@/lib/cn';
 import { diffDays, formatDayMonth, formatWeekday } from '@/lib/dates';
@@ -50,7 +51,7 @@ function errorSummary(m: TopicMastery | undefined): string {
     .join(', ');
 }
 
-function ChapterAccordion({ chapter, filter, defaultOpen }: { chapter: Chapter; filter: Filter; defaultOpen: boolean }) {
+function ChapterAccordion({ chapter, filter, defaultOpen, onOpenTopic }: { chapter: Chapter; filter: Filter; defaultOpen: boolean; onOpenTopic: (topicId: string) => void }) {
   const { data, metrics, actions } = useStudyFitData();
   const [open, setOpen] = useState(defaultOpen);
   const c = counts(chapter, data.mastery);
@@ -98,15 +99,15 @@ function ChapterAccordion({ chapter, filter, defaultOpen }: { chapter: Chapter; 
               return (
                 <li key={topic.id} className="flex items-center gap-3 border-b border-hairline py-2.5 last:border-b-0">
                   <span className="w-11 shrink-0 text-[12px] tabular-nums text-faint">{topic.number}</span>
-                  <div className="min-w-0 flex-1">
-                    <p className="line-clamp-2 text-[13px] leading-snug text-ink">{topic.title}</p>
+                  <button type="button" onClick={() => onOpenTopic(topic.id)} className="min-w-0 flex-1 rounded-lg text-left outline-none focus-visible:ring-4 focus-visible:ring-focus/20" aria-label={`Open summary: ${topic.title}`}>
+                    <p className="line-clamp-2 text-[13px] leading-snug text-ink underline-offset-2 hover:underline">{topic.title}</p>
                     {m ? (
                       <p className={cn('text-[11px] tabular-nums', m.nextReviewOn && m.nextReviewOn < metrics.today ? 'text-wellness' : 'text-faint')}>
                         {m.reviewCount} review{m.reviewCount === 1 ? '' : 's'}
                         {m.nextReviewOn ? ` · ${reviewLabel(m.nextReviewOn, metrics.today)}` : ''}
                       </p>
                     ) : null}
-                  </div>
+                  </button>
                   {m && m.errorCount > 0 ? (
                     <span
                       className="inline-flex shrink-0 items-center gap-1 rounded-full bg-red-500/10 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-red-500 dark:text-red-400"
@@ -132,6 +133,7 @@ export function SyllabusTracker() {
   const subjects = data.profile.subjects;
   const [subject, setSubject] = useState<SubjectCode>(subjects[0] ?? '0580');
   const [filter, setFilter] = useState<Filter>('all');
+  const [summaryTopic, setSummaryTopic] = useState<string | null>(null);
 
   const totals = useMemo(() => {
     const result = { green: 0, amber: 0, red: 0, unrated: 0 };
@@ -184,7 +186,7 @@ export function SyllabusTracker() {
           <Chip selected={filter === 'red'} color="#EF4444" onClick={() => setFilter('red')}>Red · Needs Work</Chip>
           <Chip selected={filter === 'ready'} color="#10B981" onClick={() => setFilter('ready')}>Exam Ready</Chip>
         </div>
-        <p className="mt-3 text-[12px] text-faint">Tap a rating pill to re-rate a topic. Debriefs update ratings automatically and schedule the next spaced review.</p>
+        <p className="mt-3 text-[12px] text-faint">Tap a topic for its summary, or a rating pill to re-rate it. Debriefs update ratings automatically and schedule the next spaced review.</p>
       </Card>
 
       {visibleChapters.length === 0 ? (
@@ -197,10 +199,11 @@ export function SyllabusTracker() {
       ) : (
         <div className="space-y-2.5">
           {visibleChapters.map((chapter, index) => (
-            <ChapterAccordion key={`${chapter.id}-${filter}`} chapter={chapter} filter={filter} defaultOpen={filter !== 'all' || index === 0} />
+            <ChapterAccordion key={`${chapter.id}-${filter}`} chapter={chapter} filter={filter} defaultOpen={filter !== 'all' || index === 0} onOpenTopic={setSummaryTopic} />
           ))}
         </div>
       )}
+      <TopicSummarySheet topicId={summaryTopic} onClose={() => setSummaryTopic(null)} />
     </div>
   );
 }

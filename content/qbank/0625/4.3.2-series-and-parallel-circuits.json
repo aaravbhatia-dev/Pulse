@@ -1,0 +1,568 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.2",
+  "questions": [
+    {
+      "id": "0625-4.3.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Three identical lamps are connected in series with a battery. The current in the first lamp is 0.20 A.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the current in the third lamp?",
+          "options": [
+            "0.067 A",
+            "0.20 A",
+            "0.40 A",
+            "0.60 A"
+          ],
+          "key": 1,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "In a series circuit the current is the same at every point, so every lamp carries 0.20 A."
+    },
+    {
+      "id": "0625-4.3.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Two resistors are connected in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does their combined resistance compare with the resistance of each resistor?",
+          "options": [
+            "It is less than the resistance of either resistor.",
+            "It is greater than the resistance of either resistor.",
+            "It is equal to the larger resistance.",
+            "It is equal to the sum of the two resistances."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Adding a parallel branch gives the current another path, so the combined resistance is less than either resistor alone."
+    },
+    {
+      "id": "0625-4.3.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The lamps in a house lighting circuit are connected in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an advantage of connecting them in parallel?",
+          "options": [
+            "Each lamp can be switched on and off independently, and if one fails the others stay lit.",
+            "The current in each lamp is larger than the current from the supply.",
+            "The total resistance of the circuit is larger.",
+            "Fewer wires are needed than in a series circuit."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Each parallel branch has its own switch and the full supply p.d.; a broken lamp only breaks its own branch."
+    },
+    {
+      "id": "0625-4.3.2-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The circuit shows two resistors connected in series with a {{V}} V battery and an ammeter.",
+      "template": {
+        "vars": [
+          {
+            "name": "R1",
+            "min": 2,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "R2",
+            "min": 2,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "V",
+            "min": 3,
+            "max": 12,
+            "step": 1.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "R",
+            "expr": "R1 + R2"
+          },
+          {
+            "name": "I",
+            "expr": "V / R"
+          }
+        ]
+      },
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "{{R1}} Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₂",
+            "value": "{{R2}} Ω"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "{{V}} V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the combined resistance of the two resistors.",
+          "answer": "R",
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "B1",
+              "text": "R = R₁ + R₂ = {{R}} Ω"
+            }
+          ],
+          "working": "R = {{R1}} + {{R2}} = {{R}} Ω"
+        },
+        {
+          "label": "b",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the reading on the ammeter.",
+          "answer": "I",
+          "unit": "A",
+          "points": [
+            {
+              "code": "C1",
+              "text": "I = V / R"
+            },
+            {
+              "code": "A1",
+              "text": "{{I}} A"
+            }
+          ],
+          "working": "I = V ÷ R = {{V}} ÷ {{R}} = {{I}} A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A {{V}} V battery is connected to two lamps in series. The potential difference across one lamp is {{V1}} V.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 6,
+            "max": 12,
+            "step": 1.5
+          },
+          {
+            "name": "V1",
+            "min": 1,
+            "max": 5,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "V2",
+            "expr": "V - V1"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the potential difference across the other lamp.",
+          "answer": "V2",
+          "unit": "V",
+          "points": [
+            {
+              "code": "B1",
+              "text": "{{V2}} V (the p.d.s in a series circuit add up to the battery's p.d.)"
+            }
+          ],
+          "working": "V₂ = {{V}} − {{V1}} = {{V2}} V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A battery is connected to two lamps in parallel. The current in one lamp is {{I1}} A and the current in the other lamp is {{I2}} A.",
+      "template": {
+        "vars": [
+          {
+            "name": "I1",
+            "min": 0.1,
+            "max": 1.0,
+            "step": 0.1
+          },
+          {
+            "name": "I2",
+            "min": 0.1,
+            "max": 1.0,
+            "step": 0.1
+          }
+        ],
+        "derived": [
+          {
+            "name": "I",
+            "expr": "I1 + I2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the current from the battery.",
+          "answer": "I",
+          "unit": "A",
+          "points": [
+            {
+              "code": "B1",
+              "text": "{{I}} A (the branch currents add up)"
+            }
+          ],
+          "working": "I = {{I1}} + {{I2}} = {{I}} A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A {{R1}} Ω resistor and a {{R2}} Ω resistor are connected in parallel to a cell.",
+      "template": {
+        "vars": [
+          {
+            "name": "R1",
+            "min": 2,
+            "max": 30,
+            "step": 2
+          },
+          {
+            "name": "R2",
+            "min": 3,
+            "max": 30,
+            "step": 3
+          }
+        ],
+        "derived": [
+          {
+            "name": "R",
+            "expr": "R1 * R2 / (R1 + R2)"
+          }
+        ]
+      },
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "value": "{{R1}} Ω"
+              },
+              {
+                "el": "resistor",
+                "value": "{{R2}} Ω"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the combined resistance of the two resistors.",
+          "answer": "R",
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "C1",
+              "text": "1/R = 1/R₁ + 1/R₂"
+            },
+            {
+              "code": "A1",
+              "text": "{{R}} Ω"
+            }
+          ],
+          "working": "1/R = 1/{{R1}} + 1/{{R2}}\nR = {{R}} Ω"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 4,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The circuit shows a {{V}} V battery connected to two resistors in parallel.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 6,
+            "max": 12,
+            "step": 1.5
+          },
+          {
+            "name": "R1",
+            "min": 4,
+            "max": 24,
+            "step": 4
+          },
+          {
+            "name": "R2",
+            "min": 6,
+            "max": 30,
+            "step": 6
+          }
+        ],
+        "derived": [
+          {
+            "name": "I1",
+            "expr": "V / R1"
+          },
+          {
+            "name": "I2",
+            "expr": "V / R2"
+          },
+          {
+            "name": "I",
+            "expr": "I1 + I2"
+          }
+        ]
+      },
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "{{R1}} Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "{{R2}} Ω"
+              }
+            ]
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "{{V}} V"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the current in R₁.",
+          "answer": "I1",
+          "unit": "A",
+          "points": [
+            {
+              "code": "C1",
+              "text": "I = V / R (each branch has the full {{V}} V across it)"
+            },
+            {
+              "code": "A1",
+              "text": "{{I1}} A"
+            }
+          ],
+          "working": "I₁ = {{V}} ÷ {{R1}} = {{I1}} A"
+        },
+        {
+          "label": "b",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the reading on the ammeter.",
+          "answer": "I",
+          "unit": "A",
+          "points": [
+            {
+              "code": "C1",
+              "text": "I₂ = {{V}} ÷ {{R2}} = {{I2}} A"
+            },
+            {
+              "code": "A1",
+              "text": "I = I₁ + I₂ = {{I}} A"
+            }
+          ],
+          "working": "I₂ = {{V}} ÷ {{R2}} = {{I2}} A\nI = {{I1}} + {{I2}} = {{I}} A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "{{n}} cells, each of e.m.f. 1.5 V, are connected in series, all facing the same way.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "E",
+            "expr": "1.5 * n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the combined e.m.f. of the cells.",
+          "answer": "E",
+          "unit": "V",
+          "points": [
+            {
+              "code": "B1",
+              "text": "{{E}} V (the e.m.f.s add)"
+            }
+          ],
+          "working": "E = {{n}} × 1.5 = {{E}} V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "At a junction in a circuit, one wire divides into two branches.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of charge, why the current in the wire is equal to the sum of the currents in the two branches.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Charge is conserved: it is not created or destroyed at the junction."
+            },
+            {
+              "code": "B1",
+              "text": "So the charge flowing into the junction each second equals the charge flowing out each second."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-011",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A house lighting circuit has several lamps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two advantages of connecting the lamps in parallel rather than in series.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each lamp can be switched on and off independently."
+            },
+            {
+              "code": "B1",
+              "text": "If one lamp fails, the others stay lit."
+            },
+            {
+              "code": "B1",
+              "text": "Each lamp has the full supply p.d. across it, so each is fully bright."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

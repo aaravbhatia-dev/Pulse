@@ -1,0 +1,546 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.4",
+  "questions": [
+    {
+      "id": "0625-4.2.4-101",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 4,
+      "commandWords": [
+        "Calculate",
+        "Determine",
+        "Explain"
+      ],
+      "stem": "A student connects a length of resistance wire to a power supply. The potential difference across the wire is {{V}} V and the current in it is {{I}} A.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 1.5,
+            "max": 6,
+            "step": 0.5
+          },
+          {
+            "name": "I",
+            "min": 0.1,
+            "max": 0.6,
+            "step": 0.05
+          }
+        ],
+        "derived": [
+          {
+            "name": "R",
+            "expr": "V / I"
+          },
+          {
+            "name": "R2",
+            "expr": "R / 2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the resistance of the wire.",
+          "answer": "R",
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "C1",
+              "text": "R = V / I"
+            },
+            {
+              "code": "A1",
+              "text": "{{R}} Ω"
+            }
+          ],
+          "working": "R = V ÷ I = {{V}} ÷ {{I}} = {{R}} Ω"
+        },
+        {
+          "label": "b",
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "The wire is replaced by a wire of the same metal that is twice as long and has twice the diameter. Determine the resistance of the new wire.",
+          "answer": "R2",
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "C1",
+              "text": "Doubling the diameter makes the cross-sectional area four times larger"
+            },
+            {
+              "code": "C1",
+              "text": "R ∝ length ÷ area, so R is multiplied by 2 ÷ 4 = ½"
+            },
+            {
+              "code": "A1",
+              "text": "{{R2}} Ω"
+            }
+          ],
+          "working": "Area × 4 (area ∝ diameter²), length × 2\nR₂ = {{R}} × 2 ÷ 4 = {{R2}} Ω"
+        },
+        {
+          "label": "c",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "The wire becomes hot during the experiment. State and explain what happens to the current if the potential difference stays the same.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The current decreases."
+            },
+            {
+              "code": "B1",
+              "text": "The resistance of the metal increases as its temperature rises (ions vibrate more, so more collisions with electrons)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-102",
+      "tier": "core",
+      "type": "data",
+      "style": "practical",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Plot",
+        "State",
+        "Suggest",
+        "Record"
+      ],
+      "stem": "A student investigates how the resistance R of a wire depends on its length l. She connects different lengths of the wire into a circuit with an ammeter and a voltmeter, and records her readings in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "l / cm",
+          "V / V",
+          "I / A",
+          "R / Ω"
+        ],
+        "rows": [
+          [
+            "20.0",
+            "0.40",
+            "0.50",
+            "0.80"
+          ],
+          [
+            "40.0",
+            "0.78",
+            "0.49",
+            ""
+          ],
+          [
+            "60.0",
+            "1.16",
+            "0.48",
+            "2.4"
+          ],
+          [
+            "80.0",
+            "1.52",
+            "0.47",
+            "3.2"
+          ],
+          [
+            "100.0",
+            "1.86",
+            "0.46",
+            "4.0"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate R for l = 40.0 cm.",
+          "answer": 1.59,
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.6 Ω (0.78 ÷ 0.49)"
+            }
+          ],
+          "working": "R = V ÷ I = 0.78 ÷ 0.49 = 1.6 Ω (2 significant figures, like the readings).",
+          "tolerance": {
+            "abs": 0.01
+          }
+        },
+        {
+          "label": "b",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why R should be given to 2 significant figures in this table.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The V and I readings it is calculated from are given to 2 significant figures (use the same number as the least precise data)."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plot a graph of R (y-axis) against l (x-axis) on graph paper. Draw the line of best fit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with quantities and units (R / Ω, l / cm)."
+            },
+            {
+              "code": "B1",
+              "text": "Sensible scales (1, 2 or 5 units per 2 cm) so the plotted points fill more than half of the grid."
+            },
+            {
+              "code": "B1",
+              "text": "All five points plotted correctly to within half a small square, marked with + or ×."
+            },
+            {
+              "code": "B1",
+              "text": "A single, thin, straight best-fit line with points balanced on either side."
+            }
+          ],
+          "lines": 2
+        },
+        {
+          "label": "d",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether your graph shows that R is directly proportional to l. Justify your answer by reference to the graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yes, R is (approximately) directly proportional to l."
+            },
+            {
+              "code": "B1",
+              "text": "The graph is a straight line that passes through (or very close to) the origin."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one variable that should be kept constant in this investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The thickness (diameter / cross-sectional area) of the wire."
+            },
+            {
+              "code": "B1",
+              "text": "The material of the wire."
+            },
+            {
+              "code": "B1",
+              "text": "The temperature of the wire."
+            }
+          ]
+        },
+        {
+          "label": "f",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the student switches off the current between readings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To stop the wire heating up, because its resistance changes with temperature."
+            }
+          ]
+        },
+        {
+          "label": "g",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "The scale shows the position of the sliding contact on the metre rule for another reading. Record this length.",
+          "answer": 64.3,
+          "unit": "cm",
+          "points": [
+            {
+              "code": "B1",
+              "text": "64.3 cm"
+            }
+          ],
+          "working": "Each small division is 0.1 cm. The pointer is three divisions past 64 cm: 64.3 cm.",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "metre rule",
+            "unit": "cm",
+            "min": 60,
+            "max": 70,
+            "major": 1,
+            "minor": 0.1,
+            "value": 64.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-103",
+      "tier": "core",
+      "type": "data",
+      "style": "practical",
+      "difficulty": 3,
+      "commandWords": [
+        "Record",
+        "Calculate",
+        "Explain",
+        "Suggest",
+        "State"
+      ],
+      "stem": "A student sets up a circuit to investigate how the current I in a filament lamp varies with the potential difference V across it.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "variable-resistor"
+          },
+          {
+            "el": "ammeter"
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch",
+            "open": false
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the current shown on the ammeter.",
+          "answer": 0.36,
+          "unit": "A",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.36 A"
+            }
+          ],
+          "working": "Each small division is 0.02 A: 0.36 A.",
+          "tolerance": {
+            "abs": 0.01
+          },
+          "diagram": {
+            "kind": "meter",
+            "label": "A",
+            "unit": "A",
+            "min": 0,
+            "max": 1,
+            "major": 0.2,
+            "minor": 0.02,
+            "value": 0.36
+          }
+        },
+        {
+          "label": "b",
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the potential difference shown on the voltmeter.",
+          "answer": 2.4,
+          "unit": "V",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.4 V"
+            }
+          ],
+          "working": "Each small division is 0.1 V: 2.4 V.",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "diagram": {
+            "kind": "meter",
+            "label": "V",
+            "unit": "V",
+            "min": 0,
+            "max": 5,
+            "major": 1,
+            "minor": 0.1,
+            "value": 2.4
+          }
+        },
+        {
+          "label": "c",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the resistance of the lamp using your readings from (a) and (b).",
+          "answer": 6.67,
+          "unit": "Ω",
+          "points": [
+            {
+              "code": "C1",
+              "text": "R = V / I"
+            },
+            {
+              "code": "A1",
+              "text": "6.7 Ω (allow your own readings carried through)"
+            }
+          ],
+          "working": "R = V ÷ I = 2.4 ÷ 0.36 = 6.67 Ω",
+          "tolerance": {
+            "rel": 0.03
+          }
+        },
+        {
+          "label": "d",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the student changes the potential difference across the lamp.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "By adjusting the variable resistor (changing its resistance)."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "The student plans to take readings of V from 0 V to 6.0 V. Suggest a suitable set of values and explain why several readings are needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "At least five evenly spaced values, e.g. 1.0, 2.0, 3.0, 4.0, 5.0 and 6.0 V."
+            },
+            {
+              "code": "B1",
+              "text": "So the shape (trend) of the I–V graph can be seen reliably."
+            }
+          ]
+        },
+        {
+          "label": "f",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one precaution to make the meter readings reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Read the meters with the eye directly in line with the needle (avoid parallax)."
+            },
+            {
+              "code": "B1",
+              "text": "Check that the meters read zero before starting (no zero error)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-104",
+      "tier": "core",
+      "type": "structured",
+      "style": "practical",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Plan an experiment to investigate how the resistance of a metal wire depends on its cross-sectional area. You are given wires of the same metal with different diameters, a power supply, an ammeter, a voltmeter, a micrometer screw gauge and connecting leads.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 7,
+          "prompt": "Write your plan. Include the measurements you will take, how you will make it a fair test, and how you will use your results to reach a conclusion. You may draw a diagram.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent variable: cross-sectional area (diameter); dependent variable: resistance."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the diameter d of each wire with the micrometer, in several places, and take the average."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate the cross-sectional area A = πd² ÷ 4."
+            },
+            {
+              "code": "B1",
+              "text": "Use the same length of each wire (e.g. 50.0 cm), the same metal and the same temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Ammeter in series with the wire; voltmeter in parallel across the wire."
+            },
+            {
+              "code": "B1",
+              "text": "Record V and I for each wire and calculate R = V ÷ I."
+            },
+            {
+              "code": "B1",
+              "text": "Use at least five different diameters and repeat each reading, taking averages."
+            },
+            {
+              "code": "B1",
+              "text": "Table with columns d / mm, A / mm², V / V, I / A, R / Ω; plot R against 1/A (or A) and describe the relationship."
+            },
+            {
+              "code": "B1",
+              "text": "Switch off between readings so the wire does not heat up."
+            }
+          ],
+          "lines": 10
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-105",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Determine"
+      ],
+      "stem": "A wire has a resistance of 4.0 Ω. A second wire of the same metal is twice as long and has half the cross-sectional area.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the resistance of the second wire?",
+          "options": [
+            "2.0 Ω",
+            "4.0 Ω",
+            "8.0 Ω",
+            "16 Ω"
+          ],
+          "key": 3,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "Doubling the length doubles R; halving the area doubles it again: 4.0 × 2 × 2 = 16 Ω. 8.0 Ω only allows for the length."
+    }
+  ]
+}

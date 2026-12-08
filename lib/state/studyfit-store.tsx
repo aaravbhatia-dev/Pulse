@@ -13,12 +13,13 @@ import {
 import { useToast } from '@/components/ui/Toast';
 import { primeAudio } from '@/hooks/useAmbientSound';
 import { useNow } from '@/hooks/useNow';
-import { BALANCE_MULTIPLIER, STORAGE_KEYS, STREAK_MILESTONES, XP_FOCUS_LOCK_BONUS } from '../constants';
+import { BALANCE_MULTIPLIER, FOCUS_LOCK_GRACE_MS, STORAGE_KEYS, STREAK_MILESTONES, XP_FOCUS_LOCK_BONUS } from '../constants';
 import {
   createCloudRepository,
   createDemoRepository,
   readCloudCache,
   readJSON,
+  SyncRejectedError,
   writeJSON,
   type StudyFitRepository,
 } from '../data/repository';
@@ -50,9 +51,10 @@ import { buildTrainingQueue, type TrainingQueue } from '../queue';
 import { applyReview, generateCycleTestPlan, newMastery, rebalancePlan, setRating, type SchedulePlan } from '../scheduler';
 import { blankProfile, emptyData, generateDemoData } from '../seed';
 import { resetDemoSquads } from '../squads/demo';
-import { getSquadService, resetSquadService } from '../squads/service';
+import { getSquadService, resetSquadService, type ActivityRef } from '../squads/service';
 import { getSupabaseBrowserClient } from '../supabase/client';
 import { getTopic } from '../syllabus';
+import { trackEvent } from '../track';
 import type {
   ActiveSession,
   ActivityKind,
@@ -62,6 +64,7 @@ import type {
   DataMode,
   DayStats,
   DebriefDraft,
+  SessionContent,
   DebriefInput,
   DebriefOutcome,
   ExamPaper,
@@ -76,6 +79,7 @@ import type {
   StudySession,
   SubjectCode,
   TaperInfo,
+  UiState,
   WellnessBreakdown,
   WellnessLog,
 } from '../types';
@@ -109,6 +113,8 @@ export interface StartSessionInput {
   title?: string;
   /** Engage Focus Lock (fullscreen, leave detection, hold-to-unlock). Defaults to off. */
   focusLock?: boolean;
+  /** Content the session runs, e.g. a question set. */
+  content?: SessionContent;
 }
 
 export interface ManualSessionInput {
@@ -166,6 +172,16 @@ export interface StudyFitActions {
   enterDemoMode(): void;
   previewCelebration(): void;
   dismissCelebration(): void;
+  /** Practice XP the server (or demo marking) awarded for a day. */
+  addBonusXp(date: ISODate, xp: number): void;
+  /** Continues the unfinished session saved on this device. Call from a tap (Focus Lock needs it). */
+  resumePending(): void;
+  /** Ends the saved session now and opens its debrief with the minutes already done. */
+  finishPending(): void;
+  /** Throws the saved session away. */
+  discardPending(): void;
+  /** Saves interface state (tour, spotlights) with the profile. */
+  saveUiState(patch: Partial<UiState>): void;
 }
 
 interface StudyFitContextValue {
@@ -175,6 +191,11 @@ interface StudyFitContextValue {
   email: string | null;
   data: StudyFitData | null;
   active: ActiveSession | null;
+  /**
+   * An unfinished session saved on this device (the app was closed or reloaded mid-session).
+   * It never resumes by itself: the student taps Resume, Finish or Discard.
+   */
+  pendingResume: ActiveSession | null;
   debrief: DebriefDraft | null;
   recovery: RecoveryRoutine | null;
   celebration: Celebration | null;
@@ -219,6 +240,73 @@ function normaliseDraft(draft: DebriefDraft | null): DebriefDraft | null {
   return { ...draft, focusLock: Boolean(draft.focusLock), distractionCount: Math.max(0, draft.distractionCount ?? 0) };
 }
 
+/**
+ * Saved on the device with the account it belongs to and when the app last saw it running,
+ * so a reload never hands one account's session to another, and time while the app was
+ * closed isn't counted as study.
+ */
+interface SavedSession {
+  v: 2;
+  ownerId: string;
+  savedAt: number;
+  session: ActiveSession;
+}
+
+interface SavedDraft {
+  v: 2;
+  ownerId: string;
+  draft: DebriefDraft;
+}
+
+function isEnvelope(value: unknown): value is { v: 2; ownerId?: unknown } {
+  return Boolean(value && typeof value === 'object' && (value as { v?: unknown }).v === 2);
+}
+
+/**
+ * A running session restored from storage is paused at the moment the app last saw it.
+ * Closing the app under Focus Lock is leaving StudyFit, so it counts as one break.
+ */
+function freezeSession(session: ActiveSession, seenAt: number): ActiveSession {
+  if (session.status !== 'running' || session.lastResumedAt == null) return session;
+  const now = Date.now();
+  const seen = Math.min(seenAt, now);
+  const ran = Math.max(0, seen - session.lastResumedAt);
+  const away = now - seen;
+  const broke = session.focusLock && away >= FOCUS_LOCK_GRACE_MS;
+  return {
+    ...session,
+    status: 'paused',
+    accumulatedMs: Math.min(session.accumulatedMs + ran, session.plannedMinutes * 60_000),
+    lastResumedAt: null,
+    distractionCount: session.distractionCount + (broke ? 1 : 0),
+    awayMs: session.awayMs + (broke ? away : 0),
+  };
+}
+
+function readSavedSession(ownerId: string): ActiveSession | null {
+  const raw = readJSON<unknown>(STORAGE_KEYS.activeSession);
+  if (!raw || typeof raw !== 'object') return null;
+  if (isEnvelope(raw)) {
+    const saved = raw as Partial<SavedSession>;
+    if (saved.ownerId !== ownerId || !saved.session) return null;
+    const session = normaliseActive(saved.session);
+    return session ? freezeSession(session, typeof saved.savedAt === 'number' ? saved.savedAt : Date.now()) : null;
+  }
+  // Saved before StudyFit 1.4 (no owner or heartbeat): keep it, paused now.
+  const legacy = normaliseActive(raw as ActiveSession);
+  return legacy ? freezeSession(legacy, Date.now()) : null;
+}
+
+function readSavedDraft(ownerId: string): DebriefDraft | null {
+  const raw = readJSON<unknown>(STORAGE_KEYS.debriefDraft);
+  if (!raw || typeof raw !== 'object') return null;
+  if (isEnvelope(raw)) {
+    const saved = raw as Partial<SavedDraft>;
+    return saved.ownerId === ownerId && saved.draft ? normaliseDraft(saved.draft) : null;
+  }
+  return normaliseDraft(raw as DebriefDraft);
+}
+
 function recipientOf(data: StudyFitData, email: string | null): NotificationRecipient {
   return { userId: data.profile.id, email, displayName: data.profile.displayName || 'Student' };
 }
@@ -245,7 +333,7 @@ function sessionsOn(data: StudyFitData, date: ISODate): StudySession[] {
 }
 
 function dayStatsFor(data: StudyFitData, date: ISODate): DayStats {
-  return computeDayStats(date, sessionsOn(data, date), data.wellness[date], data.profile.dailyFocusGoal);
+  return computeDayStats(date, sessionsOn(data, date), data.wellness[date], data.profile.dailyFocusGoal, data.bonusXp?.[date] ?? 0);
 }
 
 export function StudyFitProvider({ children }: { children: ReactNode }) {
@@ -256,6 +344,7 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
   const [email, setEmail] = useState<string | null>(null);
   const [data, setData] = useState<StudyFitData | null>(null);
   const [active, setActive] = useState<ActiveSession | null>(null);
+  const [pendingResume, setPendingResume] = useState<ActiveSession | null>(null);
   const [debrief, setDebrief] = useState<DebriefDraft | null>(null);
   const [recovery, setRecovery] = useState<RecoveryRoutine | null>(null);
   const [celebration, setCelebration] = useState<Celebration | null>(null);
@@ -263,6 +352,8 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
   const repoRef = useRef<StudyFitRepository | null>(null);
   const dataRef = useRef<StudyFitData | null>(null);
   const activeRef = useRef<ActiveSession | null>(null);
+  const pendingRef = useRef<ActiveSession | null>(null);
+  const ownerRef = useRef<string | null>(null);
   const debriefRef = useRef<DebriefDraft | null>(null);
   const modeRef = useRef<DataMode>('demo');
   const emailRef = useRef<string | null>(null);
@@ -273,12 +364,17 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     const supabase = getSupabaseBrowserClient();
 
-    const restoreTimers = () => {
-      const restoredActive = normaliseActive(readJSON<ActiveSession>(STORAGE_KEYS.activeSession));
-      const restoredDebrief = normaliseDraft(readJSON<DebriefDraft>(STORAGE_KEYS.debriefDraft));
-      activeRef.current = restoredActive;
+    // An unfinished session never takes over the screen on launch or sign-in: it waits as a
+    // "Resume your session?" card until the student chooses.
+    const restoreTimers = (ownerId: string) => {
+      ownerRef.current = ownerId;
+      const restoredPending = readSavedSession(ownerId);
+      const restoredDebrief = readSavedDraft(ownerId);
+      activeRef.current = null;
+      pendingRef.current = restoredPending;
       debriefRef.current = restoredDebrief;
-      setActive(restoredActive);
+      setActive(null);
+      setPendingResume(restoredPending);
       setDebrief(restoredDebrief);
     };
 
@@ -290,8 +386,9 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       setUserId(id);
       setEmail(mail);
       emailRef.current = mail;
-      restoreTimers();
+      restoreTimers(id);
       setStatus('ready');
+      if (nextMode === 'cloud') trackEvent('app_open', { oncePerVisit: true });
     };
 
     const boot = async () => {
@@ -351,12 +448,35 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     return () => window.clearTimeout(id);
   }, [data]);
 
+  // The running (or waiting) session is saved with its owner and a heartbeat, so a closed app
+  // resumes from where it was last seen rather than counting the time it was shut.
   useEffect(() => {
-    if (status === 'ready') writeJSON(STORAGE_KEYS.activeSession, active);
-  }, [active, status]);
+    if (status !== 'ready') return;
+    const save = () => {
+      const session = activeRef.current ?? pendingRef.current;
+      const ownerId = ownerRef.current;
+      const envelope: SavedSession | null = session && ownerId ? { v: 2, ownerId, savedAt: Date.now(), session } : null;
+      writeJSON(STORAGE_KEYS.activeSession, envelope);
+    };
+    save();
+    if (active?.status !== 'running') return;
+    const heartbeat = window.setInterval(save, 30_000);
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') save();
+    };
+    document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('pagehide', save);
+    return () => {
+      window.clearInterval(heartbeat);
+      document.removeEventListener('visibilitychange', onHide);
+      window.removeEventListener('pagehide', save);
+    };
+  }, [active, pendingResume, status]);
 
   useEffect(() => {
-    if (status === 'ready') writeJSON(STORAGE_KEYS.debriefDraft, debrief);
+    if (status !== 'ready') return;
+    const ownerId = ownerRef.current;
+    writeJSON(STORAGE_KEYS.debriefDraft, debrief && ownerId ? ({ v: 2, ownerId, draft: debrief } satisfies SavedDraft) : null);
   }, [debrief, status]);
 
   // Theme follows the profile.
@@ -368,7 +488,7 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     root.classList.toggle('light', theme === 'light');
     root.style.colorScheme = theme;
     writeFlag(STORAGE_KEYS.theme, theme);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#09090B' : '#FAFAFA');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#09090B' : '#F4F4F5');
   }, [theme]);
 
   // ── Helpers ───────────────────────────────────────────────────────────────
@@ -391,8 +511,12 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     [toast],
   );
 
+  /**
+   * Shares a squad milestone once the data it depends on (`after`) is saved. The server
+   * verifies every claim, so a post it can't prove is skipped quietly instead of nagging.
+   */
   const post = useCallback(
-    (kind: ActivityKind, meta: ActivityMeta) => {
+    (kind: ActivityKind, meta: ActivityMeta, ref?: ActivityRef, after?: Promise<unknown>) => {
       const current = dataRef.current;
       if (!current) return;
       const service = getSquadService({
@@ -400,9 +524,13 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
         userId: current.profile.id,
         supabase: getSupabaseBrowserClient(),
       });
-      sync(service.postActivity(kind, meta), 'squad activity');
+      (after ?? Promise.resolve())
+        .then(() => service.postActivity(kind, meta, ref))
+        .catch((error: unknown) => {
+          console.warn(`Squad post skipped (${kind}):`, error instanceof Error ? error.message : error);
+        });
     },
-    [sync],
+    [],
   );
 
   /**
@@ -410,14 +538,14 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
    * opens the celebration. Tracked per calendar date so refreshes never repeat it.
    */
   const detectRings = useCallback(
-    (previous: StudyFitData, next: StudyFitData, date: ISODate) => {
+    (previous: StudyFitData, next: StudyFitData, date: ISODate, persisted?: () => Promise<unknown>) => {
       const before = dayStatsFor(previous, date).allClosed;
       const afterStats = dayStatsFor(next, date);
       if (!before && afterStats.allClosed && readFlag(RINGS_POSTED_KEY) !== date) {
         writeFlag(RINGS_POSTED_KEY, date);
-        post('rings_closed', {});
+        post('rings_closed', {}, { date }, persisted?.());
         const goal = next.profile.dailyFocusGoal;
-        const index = buildStatsIndex(next.sessions, next.wellness, goal);
+        const index = buildStatsIndex(next.sessions, next.wellness, goal, next.bonusXp);
         const today = todayISO();
         onAllRingsClosed(
           {
@@ -461,6 +589,23 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     [sync],
   );
 
+  /** Saves a pending (debounced) wellness edit right away and returns that save. */
+  const flushWellnessSync = useCallback(
+    (date: ISODate): Promise<void> => {
+      const timers = wellnessTimers.current;
+      const pending = timers.get(date);
+      if (pending == null) return Promise.resolve();
+      window.clearTimeout(pending);
+      timers.delete(date);
+      const log = dataRef.current?.wellness[date];
+      const task = log ? repoRef.current?.upsertWellness(log) : undefined;
+      if (!task) return Promise.resolve();
+      sync(task, 'wellness');
+      return task;
+    },
+    [sync],
+  );
+
   const upsertWellnessLocal = useCallback(
     (date: ISODate, patch: (log: WellnessLog) => WellnessLog) => {
       let previous = null as StudyFitData | null;
@@ -479,19 +624,20 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
         return { ...current, wellness: { ...current.wellness, [date]: patch(base) } };
       });
       scheduleWellnessSync(date);
-      if (previous && next) detectRings(previous, next, date);
+      // If this edit closes the last ring, save it now so the server can verify the feed post.
+      if (previous && next) detectRings(previous, next, date, () => flushWellnessSync(date));
       return next;
     },
-    [commit, detectRings, scheduleWellnessSync],
+    [commit, detectRings, flushWellnessSync, scheduleWellnessSync],
   );
 
   const markCycleDoneIfComplete = useCallback(
-    (previous: StudyFitData, next: StudyFitData, cycleTestId: string) => {
+    (previous: StudyFitData, next: StudyFitData, cycleTestId: string, persisted?: Promise<unknown>) => {
       const wasDone = previous.tasks.filter((t) => t.cycleTestId === cycleTestId).every((t) => t.completed);
       const tasks = next.tasks.filter((t) => t.cycleTestId === cycleTestId);
       if (!wasDone && tasks.length > 0 && tasks.every((t) => t.completed)) {
         const test = next.cycleTests.find((t) => t.id === cycleTestId);
-        post('cycle_test_ready', { testName: test ? test.name.split(':')[0].trim() : 'Cycle Test' });
+        post('cycle_test_ready', { testName: test ? test.name.split(':')[0].trim() : 'Cycle Test' }, { id: cycleTestId }, persisted);
         toast('Plan complete. Every task done before test day.', 'success');
       }
     },
@@ -549,9 +695,15 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     setDebrief(draft);
   }, []);
 
+  const setPending = useCallback((session: ActiveSession | null) => {
+    pendingRef.current = session;
+    setPendingResume(session);
+  }, []);
+
   const startSession = useCallback(
     (input: StartSessionInput) => {
       primeAudio(); // runs inside the click handler, so iOS unlocks audio for the completion chime
+      setPending(null); // a new session replaces one that was waiting to be resumed
       const focusLock = Boolean(input.focusLock);
       if (focusLock) enterFocusFullscreen(); // also needs the click's user activation
       const topic = getTopic(input.topicId);
@@ -569,9 +721,10 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
         focusLock,
         distractionCount: 0,
         awayMs: 0,
+        content: input.content,
       });
     },
-    [setActiveSession],
+    [setActiveSession, setPending],
   );
 
   const pauseSession = useCallback(() => {
@@ -640,11 +793,35 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       taskId: current.taskId,
       title: current.title,
       source: 'timer',
-      // The bonus needs the lock held to the planned end; finishing early via unlock already cleared it.
-      focusLock: current.focusLock && elapsed >= current.plannedMinutes * 60_000 - 1000,
+      // The bonus needs the lock held to the planned end (for a question set, to its last answer);
+      // finishing early via unlock already cleared it.
+      focusLock: current.content
+        ? current.focusLock && current.distractionCount === 0
+        : current.focusLock && elapsed >= current.plannedMinutes * 60_000 - 1000,
       distractionCount: current.distractionCount,
+      content: current.content,
     });
   }, [setActiveSession, setDebriefDraft, toast]);
+
+  const resumePending = useCallback(() => {
+    const pending = pendingRef.current;
+    if (!pending) return;
+    primeAudio();
+    if (pending.focusLock) enterFocusFullscreen(); // the Resume tap is the user activation fullscreen needs
+    setPending(null);
+    setActiveSession({ ...pending, status: 'running', lastResumedAt: Date.now() });
+  }, [setActiveSession, setPending]);
+
+  const finishPending = useCallback(() => {
+    const pending = pendingRef.current;
+    if (!pending) return;
+    setPending(null);
+    // Finishing early forfeits the unbroken-lock bonus, as it would mid-session.
+    activeRef.current = { ...pending, focusLock: false };
+    finishSession();
+  }, [finishSession, setPending]);
+
+  const discardPending = useCallback(() => setPending(null), [setPending]);
 
   const logManualSession = useCallback(
     (input: ManualSessionInput) => {
@@ -666,6 +843,52 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       });
     },
     [setDebriefDraft],
+  );
+
+  /**
+   * Saves a session through the server, which has the final say on minutes, XP and date.
+   * Adopts the stored version, or removes the session again if the server rejected it.
+   */
+  const saveSession = useCallback(
+    (session: StudySession): Promise<StudySession> => {
+      const repo = repoRef.current;
+      if (!repo) return Promise.resolve(session);
+      const saved = repo.insertSession(session);
+      saved.then(
+        (stored) => {
+          const same =
+            stored.actualMinutes === session.actualMinutes &&
+            stored.xpEarned === session.xpEarned &&
+            stored.date === session.date &&
+            stored.focusLock === session.focusLock &&
+            stored.debriefCompleted === session.debriefCompleted;
+          if (modeRef.current === 'cloud') trackEvent('session_saved');
+          if (same) return;
+          commit((current) => ({
+            ...current,
+            sessions: current.sessions.map((s) => (s.id === stored.id ? stored : s)),
+          }));
+          if (stored.actualMinutes < session.actualMinutes) {
+            const reason =
+              session.source === 'manual' && session.actualMinutes > 180 && stored.actualMinutes === 180
+                ? 'Manual logs count up to 3 hours'
+                : "That's what fits in today's 12-hour limit";
+            toast(`Saved as ${stored.actualMinutes} min. ${reason}.`, 'default');
+          }
+        },
+        (error: unknown) => {
+          const message = error instanceof Error ? error.message : String(error);
+          if (error instanceof SyncRejectedError) {
+            commit((current) => ({ ...current, sessions: current.sessions.filter((s) => s.id !== session.id) }));
+            toast(`Session not saved. ${message}.`, 'error');
+          } else {
+            toast(`Couldn't sync session. ${message}`, 'error');
+          }
+        },
+      );
+      return saved;
+    },
+    [commit, toast],
   );
 
   const submitDebrief = useCallback(
@@ -702,10 +925,19 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       const focusBonusXp = isUnbrokenFocusLock(session) ? XP_FOCUS_LOCK_BONUS : 0;
 
       const previousBest = bestScore(previous.sessions, draft.subject);
-      let masteryRow = null as StudyFitData['mastery'][string] | null;
+      const masteryRows: StudyFitData['mastery'][string][] = [];
       if (completed && draft.topicId && input.confidence) {
         const base = previous.mastery[draft.topicId] ?? newMastery(draft.topicId, draft.subject);
-        masteryRow = applyReview(base, input.confidence, input.markLossTags, date, nowIso);
+        masteryRows.push(applyReview(base, input.confidence, input.markLossTags, date, nowIso));
+      }
+      // A mixed question set (Warm-Up, Match Sim) reviews each topic it tested well enough, from the marks.
+      if (completed) {
+        for (const review of input.topicReviews ?? []) {
+          const topic = getTopic(review.topicId);
+          if (!topic || topic.subject !== draft.subject || review.topicId === draft.topicId) continue;
+          const base = previous.mastery[review.topicId] ?? newMastery(review.topicId, draft.subject);
+          masteryRows.push(applyReview(base, review.rag, [], date, nowIso));
+        }
       }
       let taskRow: CycleTestTask | null = null;
       if (draft.taskId) {
@@ -716,16 +948,17 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       const next = commit((current) => ({
         ...current,
         sessions: [...current.sessions, session],
-        mastery: masteryRow ? { ...current.mastery, [masteryRow.topicId]: masteryRow } : current.mastery,
+        mastery: masteryRows.length > 0 ? { ...current.mastery, ...Object.fromEntries(masteryRows.map((row) => [row.topicId, row])) } : current.mastery,
         tasks: taskRow ? current.tasks.map((t) => (t.id === taskRow!.id ? taskRow! : t)) : current.tasks,
       }));
       setDebriefDraft(null);
       if (!next) return null;
 
       const repo = repoRef.current;
-      sync(repo?.insertSession(session), 'session');
-      if (masteryRow) sync(repo?.upsertMastery([masteryRow]), 'topic mastery');
-      if (taskRow) sync(repo?.updateTask(taskRow), 'plan task');
+      const saved = saveSession(session);
+      if (masteryRows.length > 0) sync(repo?.upsertMastery(masteryRows), 'topic mastery');
+      const taskSaved = taskRow ? repo?.updateTask(taskRow) : undefined;
+      if (taskSaved) sync(taskSaved, 'plan task');
 
       // Milestones → squad feed.
       const score = session.paperScore;
@@ -733,24 +966,24 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
         score != null && (previousBest == null || score > previousBest)
           ? { subject: draft.subject, score, previous: previousBest }
           : null;
-      if (newPr && newPr.previous != null) post('pr', { subject: draft.subject, score: newPr.score });
+      if (newPr && newPr.previous != null) post('pr', { subject: draft.subject, score: newPr.score }, { id: session.id }, saved);
       if (draft.intensity === 'match' && draft.actualMinutes >= 60) {
-        post('match_sim', { subject: draft.subject, minutes: draft.actualMinutes });
+        post('match_sim', { subject: draft.subject, minutes: draft.actualMinutes }, { id: session.id }, saved);
       }
-      const ringsJustClosed = detectRings(previous, next, date);
+      const ringsJustClosed = detectRings(previous, next, date, () => Promise.all([saved, flushWellnessSync(date)]));
       const today = todayISO();
       const goal = next.profile.dailyFocusGoal;
       const streakBefore = computeStreak(buildStatsIndex(previous.sessions, previous.wellness, goal), today);
       const streakAfter = computeStreak(buildStatsIndex(next.sessions, next.wellness, goal), today);
       if (streakAfter > streakBefore && STREAK_MILESTONES.includes(streakAfter)) {
-        post('streak', { streak: streakAfter });
+        post('streak', { streak: streakAfter }, undefined, saved);
         toast(`${streakAfter}-day streak. Consistency compounds.`, 'xp');
       }
-      if (taskRow) markCycleDoneIfComplete(previous, next, taskRow.cycleTestId);
+      if (taskRow) markCycleDoneIfComplete(previous, next, taskRow.cycleTestId, Promise.all([saved, taskSaved]));
 
       return { xpEarned, focusBonusXp, newPr, ringsJustClosed };
     },
-    [commit, detectRings, markCycleDoneIfComplete, post, setDebriefDraft, sync, toast],
+    [commit, detectRings, flushWellnessSync, markCycleDoneIfComplete, post, saveSession, setDebriefDraft, sync, toast],
   );
 
   const checkIn = useCallback(
@@ -767,6 +1000,7 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
         checkedInAt: new Date().toISOString(),
       }));
       if (!next) return;
+      if (modeRef.current === 'cloud') trackEvent('checkin');
       const log = next.wellness[date];
       if (isRecoveryDay(log) && !wasRecovery) {
         const goal = effectiveFocusGoal(next.profile.dailyFocusGoal, log);
@@ -904,8 +1138,9 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       });
       const updated = changed;
       if (updated) {
-        sync(repoRef.current?.updateTask(updated), 'plan task');
-        if (updated.completed && previousData && next) markCycleDoneIfComplete(previousData, next, updated.cycleTestId);
+        const saved = repoRef.current?.updateTask(updated);
+        sync(saved, 'plan task');
+        if (updated.completed && previousData && next) markCycleDoneIfComplete(previousData, next, updated.cycleTestId, saved);
       }
     },
     [commit, markCycleDoneIfComplete, sync],
@@ -948,6 +1183,16 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
     [commit, sync],
   );
 
+  const saveUiState = useCallback(
+    (patch: Partial<UiState>) => {
+      const next = commit((current) => ({ ...current, profile: { ...current.profile, uiState: { ...current.profile.uiState, ...patch } } }));
+      const state = next?.profile.uiState;
+      // Best effort and quiet: the device remembers it either way.
+      if (state) repoRef.current?.saveUiState(state).catch(() => undefined);
+    },
+    [commit],
+  );
+
   const resetDemo = useCallback(() => {
     writeJSON(STORAGE_KEYS.demoData, null);
     writeJSON(STORAGE_KEYS.activeSession, null);
@@ -980,6 +1225,17 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
 
   const previewCelebration = useCallback(() => setCelebration({ date: todayISO(), preview: true }), []);
   const dismissCelebration = useCallback(() => setCelebration(null), []);
+
+  const addBonusXp = useCallback(
+    (date: ISODate, xp: number) => {
+      if (!(xp > 0)) return;
+      commit((previous) => ({
+        ...previous,
+        bonusXp: { ...(previous.bonusXp ?? {}), [date]: (previous.bonusXp?.[date] ?? 0) + Math.round(xp) },
+      }));
+    },
+    [commit],
+  );
 
   // Cycle Test reminder hook: once per test per day while the test is 1–2 days away.
   useEffect(() => {
@@ -1041,6 +1297,11 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       enterDemoMode,
       previewCelebration,
       dismissCelebration,
+      addBonusXp,
+      resumePending,
+      finishPending,
+      discardPending,
+      saveUiState,
     }),
     [
       completeOnboarding,
@@ -1072,12 +1333,17 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
       enterDemoMode,
       previewCelebration,
       dismissCelebration,
+      addBonusXp,
+      resumePending,
+      finishPending,
+      discardPending,
+      saveUiState,
     ],
   );
 
   const value = useMemo<StudyFitContextValue>(
-    () => ({ status, mode, userId, email, data, active, debrief, recovery, celebration, actions }),
-    [status, mode, userId, email, data, active, debrief, recovery, celebration, actions],
+    () => ({ status, mode, userId, email, data, active, pendingResume, debrief, recovery, celebration, actions }),
+    [status, mode, userId, email, data, active, pendingResume, debrief, recovery, celebration, actions],
   );
 
   return (
@@ -1090,7 +1356,7 @@ export function StudyFitProvider({ children }: { children: ReactNode }) {
 function computeMetrics(data: StudyFitData, now: Date): StudyFitMetrics {
   const today = toISODate(now);
   const { profile } = data;
-  const index = buildStatsIndex(data.sessions, data.wellness, profile.dailyFocusGoal);
+  const index = buildStatsIndex(data.sessions, data.wellness, profile.dailyFocusGoal, data.bonusXp);
   const todayStats = index.get(today);
   const weekly = weeklySummary(index, today);
   const streak = computeStreak(index, today);

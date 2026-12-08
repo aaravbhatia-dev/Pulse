@@ -1,41 +1,49 @@
 'use client';
 
-import { BookOpen, CalendarDays, NotebookPen } from 'lucide-react';
+import { CalendarDays, CalendarRange, NotebookPen } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { PageHeader } from '@/components/shell/PageHeader';
 import { Segmented } from '@/components/ui/Segmented';
 import { CycleTestPlanner } from './CycleTestPlanner';
 import { ExamScheduleManager } from './ExamScheduleManager';
-import { SyllabusTracker } from './SyllabusTracker';
+import { RevisionCalendar } from './RevisionCalendar';
 
-type PlanTab = 'cycle' | 'exams' | 'syllabus';
+type PlanTab = 'calendar' | 'cycle' | 'exams';
 
+/** Plan: "What's coming up?" The revision calendar, cycle tests and exam dates. The syllabus map lives in Progress. */
 export function PlanView() {
-  const [tab, setTab] = useState<PlanTab>('cycle');
+  const [tab, setTab] = useState<PlanTab>('calendar');
 
   useEffect(() => {
     const value = new URLSearchParams(window.location.search).get('tab');
-    if (value === 'cycle' || value === 'exams' || value === 'syllabus') setTab(value);
+    if (value === 'syllabus') {
+      window.location.replace('/progress?view=syllabus');
+      return;
+    }
+    if (value === 'calendar' || value === 'cycle' || value === 'exams') setTab(value);
   }, []);
+
+  const change = (next: PlanTab) => {
+    setTab(next);
+    window.history.replaceState(null, '', `/plan?tab=${next}`);
+  };
 
   return (
     <>
-      <PageHeader eyebrow="Cycle tests, exams & syllabus" title="Plan" />
+      <PageHeader eyebrow="What’s coming up" title="Plan" />
       <div className="mx-auto max-w-3xl">
         <Segmented
           className="mb-5"
           ariaLabel="Planner"
           value={tab}
-          onChange={setTab}
+          onChange={change}
           options={[
-            { value: 'cycle', label: 'Cycle Tests', icon: NotebookPen },
+            { value: 'calendar', label: 'Calendar', icon: CalendarRange },
+            { value: 'cycle', label: 'Cycle tests', icon: NotebookPen },
             { value: 'exams', label: 'Exams', icon: CalendarDays },
-            { value: 'syllabus', label: 'Syllabus', icon: BookOpen },
           ]}
         />
-        {tab === 'cycle' ? <CycleTestPlanner /> : null}
-        {tab === 'exams' ? <ExamScheduleManager /> : null}
-        {tab === 'syllabus' ? <SyllabusTracker /> : null}
+        {tab === 'calendar' ? <RevisionCalendar /> : tab === 'cycle' ? <CycleTestPlanner /> : <ExamScheduleManager />}
       </div>
     </>
   );

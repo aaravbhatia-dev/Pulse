@@ -17,9 +17,10 @@ const KIND_META = {
   official: { label: 'Cambridge', icon: GraduationCap, color: '#10B981' },
 } as const;
 
-export function CountdownStrip() {
+/** Upcoming tests and papers. Today shows only the nearest (`limit={1}`). */
+export function CountdownStrip({ limit }: { limit?: number } = {}) {
   const { metrics } = useStudyFitData();
-  const targets = metrics.countdowns;
+  const targets = limit ? metrics.countdowns.slice(0, limit) : metrics.countdowns;
 
   return (
     <Card className="flex flex-col">

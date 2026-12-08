@@ -1,0 +1,174 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.3",
+  "questions": [
+    {
+      "id": "0625-4.3.3-101",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 4,
+      "commandWords": [
+        "Calculate",
+        "Explain",
+        "Suggest"
+      ],
+      "stem": "A thermistor T and a fixed resistor of {{R}} kΩ form a potential divider across a {{V}} V battery. A voltmeter is connected across the fixed resistor.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 6,
+            "max": 12,
+            "step": 1.5
+          },
+          {
+            "name": "R",
+            "min": 1,
+            "max": 5,
+            "step": 0.5
+          },
+          {
+            "name": "RT",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "Vout",
+            "expr": "V * R / (R + RT)"
+          }
+        ]
+      },
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "thermistor",
+            "label": "T"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "value": "{{R}} kΩ"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "{{V}} V"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "At room temperature the resistance of T is {{RT}} kΩ. Calculate the reading on the voltmeter.",
+          "answer": "Vout",
+          "unit": "V",
+          "points": [
+            {
+              "code": "C1",
+              "text": "Total resistance = {{R}} + {{RT}} kΩ"
+            },
+            {
+              "code": "C1",
+              "text": "V_out = V × R ÷ (R + R_T) (or V₁ / V₂ = R₁ / R₂)"
+            },
+            {
+              "code": "A1",
+              "text": "{{Vout}} V"
+            }
+          ],
+          "working": "V_out = {{V}} × {{R}} ÷ ({{R}} + {{RT}}) = {{Vout}} V"
+        },
+        {
+          "label": "b",
+          "kind": "self",
+          "marks": 3,
+          "prompt": "The temperature of T rises. Explain what happens to the reading on the voltmeter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The resistance of the (NTC) thermistor decreases."
+            },
+            {
+              "code": "B1",
+              "text": "The thermistor takes a smaller share of the battery's p.d. (the current increases)."
+            },
+            {
+              "code": "B1",
+              "text": "So the p.d. across the fixed resistor, the voltmeter reading, increases."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how this circuit could be used to switch on a fire alarm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The output p.d. rises as the temperature rises; when it passes a set value it switches on the alarm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-102",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 9.0 V battery is connected across a 1.0 kΩ resistor and a 2.0 kΩ resistor in series.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the potential difference across the 2.0 kΩ resistor?",
+          "options": [
+            "3.0 V",
+            "4.5 V",
+            "6.0 V",
+            "9.0 V"
+          ],
+          "key": 2,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "The p.d. divides in the ratio of the resistances, 1 : 2, so the 2.0 kΩ resistor has 2/3 × 9.0 = 6.0 V. 3.0 V is across the 1.0 kΩ resistor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "value": "1.0 kΩ"
+          },
+          {
+            "el": "resistor",
+            "value": "2.0 kΩ"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ]
+      }
+    }
+  ]
+}

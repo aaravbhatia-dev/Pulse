@@ -1,0 +1,444 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.1",
+  "questions": [
+    {
+      "id": "0625-1.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student reads the volume of water in a measuring cylinder.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How should she read the scale?",
+          "options": [
+            "with her eye level with the bottom of the meniscus",
+            "with her eye level with the top of the meniscus",
+            "looking down at the water surface from above",
+            "looking up at the meniscus from below"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Read a measuring cylinder with your eye level with the bottom of the meniscus, so there is no parallax error."
+    },
+    {
+      "id": "0625-1.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student times 20 complete oscillations of a pendulum. The total time is {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "t",
+            "min": 24.0,
+            "max": 36.0,
+            "step": 0.2
+          }
+        ],
+        "derived": [
+          {
+            "name": "T",
+            "expr": "t / 20"
+          },
+          {
+            "name": "T10",
+            "expr": "t / 10"
+          },
+          {
+            "name": "T40",
+            "expr": "t / 40"
+          },
+          {
+            "name": "f",
+            "expr": "20 / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the period of the pendulum?",
+          "options": [
+            "{{T}} s",
+            "{{T10}} s",
+            "{{T40}} s",
+            "{{f}} s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The period is the time for one oscillation: {{t}} ÷ 20 = {{T}} s."
+    },
+    {
+      "id": "0625-1.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student measures the period of a pendulum by timing 20 oscillations instead of one.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does this give a more accurate value for the period?",
+          "options": [
+            "The error from starting and stopping the stopwatch is shared over 20 oscillations.",
+            "The pendulum swings faster after the first few oscillations.",
+            "The period of a pendulum gets longer the more times it swings.",
+            "Timing more oscillations removes the need to repeat the experiment."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The reaction-time error is about the same whether you time 1 or 20 oscillations, so dividing a long time by 20 makes its effect 20 times smaller."
+    },
+    {
+      "id": "0625-1.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A stack of 200 identical sheets of paper is 2.0 cm thick.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the thickness of one sheet?",
+          "options": [
+            "0.010 mm",
+            "0.10 mm",
+            "1.0 mm",
+            "10 mm"
+          ],
+          "key": 1,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "One sheet is 2.0 cm ÷ 200 = 0.010 cm = 0.10 mm. Measuring many sheets and dividing makes a tiny length measurable."
+    },
+    {
+      "id": "0625-1.1-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some physical quantities are vectors and some are scalars.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which list contains only vector quantities?",
+          "options": [
+            "force, velocity, acceleration",
+            "speed, mass, time",
+            "distance, velocity, energy",
+            "weight, temperature, momentum"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Vectors have a direction as well as a size: force, weight, velocity, acceleration, momentum and field strengths. Speed, distance, mass, time, energy and temperature are scalars."
+    },
+    {
+      "id": "0625-1.1-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A scalar quantity has size (magnitude) only.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which quantity is a scalar?",
+          "options": [
+            "energy",
+            "momentum",
+            "weight",
+            "acceleration"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Energy has no direction, so it is a scalar. Momentum, weight and acceleration are vectors."
+    },
+    {
+      "id": "0625-1.1-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Determine"
+      ],
+      "stem": "Two forces act on a box: {{F1}} N to the east and {{F2}} N to the north.",
+      "template": {
+        "vars": [
+          {
+            "name": "F1",
+            "min": 3,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "F2",
+            "min": 4,
+            "max": 15,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "R",
+            "expr": "sqrt(F1^2 + F2^2)"
+          },
+          {
+            "name": "ang",
+            "expr": "atan(F2 / F1)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the size of the resultant force.",
+          "answer": "R",
+          "points": [
+            {
+              "code": "C1",
+              "text": "R² = F₁² + F₂² (Pythagoras)"
+            },
+            {
+              "code": "A1",
+              "text": "{{R}} N"
+            }
+          ],
+          "working": "R = √({{F1}}² + {{F2}}²) = {{R}} N",
+          "unit": "N",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the angle between the resultant force and the east direction.",
+          "answer": "ang",
+          "points": [
+            {
+              "code": "C1",
+              "text": "tan θ = F₂ ÷ F₁"
+            },
+            {
+              "code": "A1",
+              "text": "{{ang}}°"
+            }
+          ],
+          "working": "tan θ = {{F2}} ÷ {{F1}}, so θ = {{ang}}° (north of east)",
+          "unit": "°",
+          "label": "b"
+        }
+      ],
+      "explanation": "Forces at right angles combine like the sides of a right-angled triangle: the resultant is the hypotenuse."
+    },
+    {
+      "id": "0625-1.1-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A boat heads straight across a river at {{vb}} m/s relative to the water. The river flows at {{vc}} m/s at right angles to the boat’s heading.",
+      "template": {
+        "vars": [
+          {
+            "name": "vb",
+            "min": 2.0,
+            "max": 4.0,
+            "step": 0.5
+          },
+          {
+            "name": "vc",
+            "min": 0.5,
+            "max": 1.5,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "v",
+            "expr": "sqrt(vb^2 + vc^2)"
+          },
+          {
+            "name": "vs",
+            "expr": "vb + vc"
+          },
+          {
+            "name": "vd",
+            "expr": "vb - vc"
+          },
+          {
+            "name": "vq",
+            "expr": "vb^2 + vc^2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the speed of the boat relative to the river bank?",
+          "options": [
+            "{{v}} m/s",
+            "{{vs}} m/s",
+            "{{vd}} m/s",
+            "{{vq}} m/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The two velocities are at right angles: v = √({{vb}}² + {{vc}}²) = {{v}} m/s."
+    },
+    {
+      "id": "0625-1.1-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain",
+        "Suggest"
+      ],
+      "stem": "A student investigates how the period T of a pendulum depends on its length l. For each length she times 10 oscillations and records the time t.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "l / cm",
+          "t / s",
+          "T / s"
+        ],
+        "rows": [
+          [
+            "30.0",
+            "11.0",
+            "1.10"
+          ],
+          [
+            "50.0",
+            "14.2",
+            "1.42"
+          ],
+          [
+            "70.0",
+            "16.8",
+            "1.68"
+          ],
+          [
+            "90.0",
+            "19.0",
+            ""
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate T for l = 90.0 cm. Give your answer to the same number of significant figures as the other values of T.",
+          "answer": 1.9,
+          "points": [
+            {
+              "text": "1.90 s"
+            }
+          ],
+          "working": "T = t ÷ 10 = 19.0 ÷ 10 = 1.90 s",
+          "unit": "s",
+          "tolerance": {
+            "abs": 0.005
+          },
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why she times 10 oscillations rather than one.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The reaction-time error in starting and stopping the stopwatch is spread over 10 oscillations, so the period is more accurate."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how she can make sure she starts and stops timing at the same point in the swing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a fiducial marker (pointer) at the centre of the swing and start and stop as the bob passes it."
+            }
+          ],
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one variable she should keep constant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The mass of the bob."
+            },
+            {
+              "code": "B1",
+              "text": "The amplitude (keep it small)."
+            },
+            {
+              "code": "B1",
+              "text": "The same pendulum bob and string."
+            }
+          ],
+          "label": "d"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "She says that T is directly proportional to l. Use the results to explain whether she is correct.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No."
+            },
+            {
+              "code": "B1",
+              "text": "When l triples from 30.0 cm to 90.0 cm, T does not triple (1.10 s to 1.90 s), so T/l is not constant."
+            }
+          ],
+          "label": "e"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

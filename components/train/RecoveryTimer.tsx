@@ -165,7 +165,7 @@ export function RecoveryTimer() {
                 </motion.div>
               ) : (
                 <motion.div key={stepIndex} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}>
-                  <p className="text-[44px] font-semibold leading-none tabular-nums text-ink">{formatTimer(stepTotal - stepElapsed)}</p>
+                  <p className="type-score text-[56px] text-ink">{formatTimer(stepTotal - stepElapsed)}</p>
                   <p className="mt-2 text-[12px] tabular-nums text-muted">
                     Step {stepIndex + 1} of {routine.steps.length}
                   </p>

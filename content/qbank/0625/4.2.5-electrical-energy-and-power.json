@@ -1,0 +1,75 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.5",
+  "questions": [
+    {
+      "id": "0625-4.2.5-001", "tier": "core", "type": "mcq", "difficulty": 1, "commandWords": ["State"],
+      "stem": "An appliance is connected to a supply.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which equation gives the electrical power P of the appliance?", "options": ["P = IV", "P = V / I", "P = I / V", "P = I + V"], "key": 0 }],
+      "explanation": "Power = current × potential difference: P = IV."
+    },
+    {
+      "id": "0625-4.2.5-002", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["Define"],
+      "stem": "Electricity companies charge customers for the energy they use, measured in kilowatt-hours (kWh).",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "What is one kilowatt-hour?", "options": ["the energy transferred by a 1 kW appliance in 1 hour", "the power of an appliance that is used for 1 hour", "the energy transferred by a 1 W appliance in 1 hour", "the charge that flows through a 1 kW appliance in 1 hour"], "key": 0 }],
+      "explanation": "The kilowatt-hour is a unit of energy: 1 kW for 1 h, which is 3 600 000 J."
+    },
+    {
+      "id": "0625-4.2.5-003", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["Describe"],
+      "stem": "An electric kettle is switched on and heats some water.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which statement describes the energy transfer?", "options": ["Energy is transferred electrically from the supply to the internal (thermal) energy store of the water.", "Energy is transferred from the chemical store of the supply to the kinetic store of the kettle.", "Energy is transferred from the internal (thermal) store of the water to the supply.", "Energy is transferred electrically from the supply to the gravitational store of the water."], "key": 0 }],
+      "explanation": "The current transfers energy electrically to the heating element, which heats the water: its internal (thermal) store increases."
+    },
+    {
+      "id": "0625-4.2.5-004", "tier": "core", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "An electric heater is connected to the 230 V mains supply. The current in the heater is {{I}} A.",
+      "template": { "vars": [{ "name": "I", "min": 0.5, "max": 10, "step": 0.5 }], "derived": [{ "name": "P", "expr": "230 * I" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the power of the heater.", "answer": "P", "unit": "W", "sf": 4,
+        "points": [{ "code": "C1", "text": "P = IV" }, { "code": "A1", "text": "{{P:4}} W" }], "working": "P = I × V = {{I}} × 230 = {{P:4}} W" }]
+    },
+    {
+      "id": "0625-4.2.5-005", "tier": "core", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "A motor runs from a {{V}} V supply. The current in the motor is {{I}} A and it runs for {{tmin}} minutes.",
+      "template": { "vars": [{ "name": "V", "min": 3, "max": 12, "step": 1.5 }, { "name": "I", "min": 0.1, "max": 2.0, "step": 0.1 }, { "name": "tmin", "min": 2, "max": 20, "step": 1 }], "derived": [{ "name": "ts", "expr": "tmin * 60" }, { "name": "E", "expr": "I * V * ts" }] },
+      "parts": [{ "kind": "numeric", "marks": 3, "prompt": "Calculate the energy transferred by the motor.", "answer": "E", "unit": "J",
+        "points": [{ "code": "C1", "text": "E = IVt" }, { "code": "C1", "text": "t = {{tmin}} × 60 = {{ts}} s" }, { "code": "A1", "text": "{{E}} J" }],
+        "working": "t = {{tmin}} × 60 = {{ts}} s\nE = I × V × t = {{I}} × {{V}} × {{ts}} = {{E}} J" }]
+    },
+    {
+      "id": "0625-4.2.5-006", "tier": "core", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "An air cooler has a power of {{P}} kW. It is used for {{h}} hours. Electricity costs ₹{{c}} per kWh.",
+      "template": { "vars": [{ "name": "P", "min": 0.5, "max": 3.0, "step": 0.5 }, { "name": "h", "min": 0.5, "max": 6.0, "step": 0.5 }, { "name": "c", "min": 6, "max": 12, "step": 0.5 }], "derived": [{ "name": "E", "expr": "P * h" }, { "name": "C", "expr": "E * c" }] },
+      "parts": [
+        { "label": "a", "kind": "numeric", "marks": 2, "prompt": "Calculate the energy transferred, in kWh.", "answer": "E", "unit": "kWh",
+          "points": [{ "code": "C1", "text": "E = Pt (in kW × h)" }, { "code": "A1", "text": "{{E}} kWh" }], "working": "E = P × t = {{P}} kW × {{h}} h = {{E}} kWh" },
+        { "label": "b", "kind": "numeric", "marks": 2, "prompt": "Calculate the cost of using the air cooler for this time.", "answer": "C", "unit": "rupees",
+          "points": [{ "code": "C1", "text": "cost = energy in kWh × cost per kWh" }, { "code": "A1", "text": "₹{{C}}" }], "working": "cost = {{E}} × {{c}} = ₹{{C}}" }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-007", "tier": "core", "type": "calc", "difficulty": 3, "commandWords": ["Calculate"],
+      "stem": "An electric iron has a power rating of {{P}} W. It is used on the 230 V mains supply.",
+      "template": { "vars": [{ "name": "P", "min": 500, "max": 3000, "step": 100 }], "derived": [{ "name": "I", "expr": "P / 230" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the current in the iron.", "answer": "I", "unit": "A",
+        "points": [{ "code": "C1", "text": "I = P / V" }, { "code": "A1", "text": "{{I}} A" }], "working": "I = P ÷ V = {{P}} ÷ 230 = {{I}} A" }]
+    },
+    {
+      "id": "0625-4.2.5-008", "tier": "core", "type": "data", "difficulty": 3, "commandWords": ["Calculate"],
+      "stem": "The table shows three appliances in a home and how long each is used every day.",
+      "diagram": { "kind": "table", "headers": ["Appliance", "Power / kW", "Time used each day / h"], "rows": [["Air conditioner", "1.5", "6"], ["Refrigerator", "0.20", "24"], ["Television", "0.10", "4"]] },
+      "parts": [
+        { "label": "a", "kind": "numeric", "marks": 2, "prompt": "Calculate the energy, in kWh, used by the air conditioner in one day.", "answer": 9, "unit": "kWh",
+          "points": [{ "code": "C1", "text": "E = Pt = 1.5 × 6" }, { "code": "A1", "text": "9.0 kWh" }], "working": "E = 1.5 kW × 6 h = 9.0 kWh" },
+        { "label": "b", "kind": "numeric", "marks": 3, "prompt": "Electricity costs ₹8 per kWh. Calculate the total cost of running all three appliances for one day.", "answer": 113.6, "unit": "rupees",
+          "points": [{ "code": "C1", "text": "Refrigerator: 0.20 × 24 = 4.8 kWh; television: 0.10 × 4 = 0.40 kWh" }, { "code": "C1", "text": "Total energy = 9.0 + 4.8 + 0.40 = 14.2 kWh" }, { "code": "A1", "text": "Cost = 14.2 × 8 = ₹113.60" }],
+          "working": "Total energy = 9.0 + 4.8 + 0.40 = 14.2 kWh\nCost = 14.2 × ₹8 = ₹113.60" }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-009", "tier": "core", "type": "structured", "difficulty": 2, "commandWords": ["Describe"],
+      "stem": "A torch contains a battery and a lamp. The torch is switched on.",
+      "parts": [{ "kind": "self", "marks": 3, "prompt": "Describe the energy transfers that take place.",
+        "points": [{ "code": "B1", "text": "Energy from the chemical store of the battery…" }, { "code": "B1", "text": "…is transferred electrically (by the current) to the lamp…" }, { "code": "B1", "text": "…and then to the surroundings by light (radiation) and by heating." }] }]
+    }
+  ]
+}

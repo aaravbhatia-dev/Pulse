@@ -45,19 +45,19 @@ export const MODES: Record<Intensity, { label: string; minutes: number; blurb: s
   warmup: {
     label: 'Warm-Up',
     minutes: 25,
-    blurb: 'Concept review & active recall',
+    blurb: 'Redo list and a quick quiz',
     detail: 'Blurt the topic from memory, check your notes, then close the gaps.',
   },
   drill: {
-    label: 'Drill Set',
+    label: 'Drill',
     minutes: 45,
-    blurb: 'Topical past-paper questions',
+    blurb: 'One topic, exam-style questions',
     detail: 'Solve topical past-paper questions under light time pressure, then mark them against the mark scheme.',
   },
   match: {
     label: 'Match Sim',
     minutes: 90,
-    blurb: 'Full past paper, timed',
+    blurb: 'A full paper, real timing',
     detail: 'Exam conditions: solve a full past paper in one sitting, no notes, strict timing. Mark it straight after.',
   },
 };
@@ -135,3 +135,6 @@ export const LEGACY_STORAGE_KEYS: [legacy: string, current: string][] = [
   ['pulse:rings-posted-on', STORAGE_KEYS.ringsPostedOn],
 ];
 export const LEGACY_CLOUD_CACHE_PREFIX = 'pulse:cloud-cache:v1:';
+
+/** Phase 8D: a student can be in at most this many squads (also enforced server-side). */
+export const MAX_SQUADS = 5;

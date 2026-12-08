@@ -1,0 +1,64 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.2",
+  "questions": [
+    {
+      "id": "0625-4.2.2-001", "tier": "core", "type": "mcq", "difficulty": 1, "commandWords": ["State"],
+      "stem": "A metal wire is connected to a cell.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "What is the electric current in the wire?", "options": ["a flow of free electrons", "a flow of protons", "a flow of positive ions", "a flow of whole atoms"], "key": 0 }],
+      "explanation": "Metals conduct because they contain free (delocalised) electrons that drift through the wire."
+    },
+    {
+      "id": "0625-4.2.2-002", "tier": "core", "type": "mcq", "difficulty": 1, "commandWords": ["State"],
+      "stem": "A student wants to measure the current in a lamp.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "How should the ammeter be connected?", "options": ["in series with the lamp", "in parallel with the lamp", "across the terminals of the cell only", "in parallel with the switch"], "key": 0 }],
+      "explanation": "An ammeter measures the current through itself, so it must be in series with the lamp."
+    },
+    {
+      "id": "0625-4.2.2-003", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "Cells and the mains supply provide different types of current.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which statement about direct current (d.c.) and alternating current (a.c.) is correct?", "options": ["d.c. flows in one direction only; a.c. repeatedly changes direction.", "a.c. flows in one direction only; d.c. repeatedly changes direction.", "Both a.c. and d.c. flow in one direction only.", "Both a.c. and d.c. repeatedly change direction."], "key": 0 }],
+      "explanation": "A cell gives direct current, which flows one way. The mains gives alternating current, which reverses direction many times a second."
+    },
+    {
+      "id": "0625-4.2.2-004", "tier": "extended", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "In a circuit, conventional current flows from the positive terminal of the cell, around the circuit, to the negative terminal.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "In which direction do the free electrons flow in the wires?", "options": ["from the negative terminal, around the circuit, to the positive terminal", "from the positive terminal, around the circuit, to the negative terminal", "backwards and forwards about fixed positions", "from both terminals towards the middle of the circuit"], "key": 0 }],
+      "explanation": "Electrons are negative, so they flow the opposite way to conventional current: from the negative terminal to the positive terminal."
+    },
+    {
+      "id": "0625-4.2.2-005", "tier": "extended", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "A charge of {{Q}} C passes a point in a circuit in {{t}} s.",
+      "template": { "vars": [{ "name": "Q", "min": 4, "max": 60, "step": 2 }, { "name": "t", "min": 2, "max": 40, "step": 1 }], "derived": [{ "name": "I", "expr": "Q / t" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the current.", "answer": "I", "unit": "A",
+        "points": [{ "code": "C1", "text": "I = Q / t" }, { "code": "A1", "text": "{{I}} A" }],
+        "working": "I = Q ÷ t = {{Q}} ÷ {{t}} = {{I}} A" }]
+    },
+    {
+      "id": "0625-4.2.2-006", "tier": "extended", "type": "calc", "difficulty": 3, "commandWords": ["Calculate"],
+      "stem": "A current of {{I}} A flows through a lamp for {{tmin}} minutes.",
+      "template": { "vars": [{ "name": "I", "min": 0.2, "max": 3.0, "step": 0.1 }, { "name": "tmin", "min": 1, "max": 10, "step": 1 }], "derived": [{ "name": "ts", "expr": "tmin * 60" }, { "name": "Q", "expr": "I * ts" }] },
+      "parts": [{ "kind": "numeric", "marks": 3, "prompt": "Calculate the charge that flows through the lamp.", "answer": "Q", "unit": "C",
+        "points": [{ "code": "C1", "text": "Q = It" }, { "code": "C1", "text": "t = {{tmin}} × 60 = {{ts}} s" }, { "code": "A1", "text": "{{Q}} C" }],
+        "working": "t = {{tmin}} × 60 = {{ts}} s\nQ = I × t = {{I}} × {{ts}} = {{Q}} C" }]
+    },
+    {
+      "id": "0625-4.2.2-007", "tier": "extended", "type": "calc", "difficulty": 3, "commandWords": ["Calculate"],
+      "stem": "A current of {{I}} A flows through a heater.",
+      "template": { "vars": [{ "name": "Q", "min": 120, "max": 960, "step": 60 }, { "name": "I", "min": 0.5, "max": 4.0, "step": 0.5 }], "derived": [{ "name": "t", "expr": "Q / I" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the time taken for {{Q}} C of charge to pass through the heater.", "answer": "t", "unit": "s",
+        "points": [{ "code": "C1", "text": "t = Q / I" }, { "code": "A1", "text": "{{t}} s" }],
+        "working": "t = Q ÷ I = {{Q}} ÷ {{I}} = {{t}} s" }]
+    },
+    {
+      "id": "0625-4.2.2-008", "tier": "core", "type": "structured", "difficulty": 2, "commandWords": ["Describe", "State", "Explain"],
+      "stem": "This question is about electric current in circuits.",
+      "parts": [
+        { "label": "a", "kind": "self", "marks": 2, "prompt": "Describe how electric current is conducted in a metal wire.",
+          "points": [{ "code": "B1", "text": "Metals contain free (delocalised) electrons." }, { "code": "B1", "text": "The free electrons drift through the wire when a potential difference is applied (from negative towards positive)." }] },
+        { "label": "b", "kind": "self", "marks": 2, "prompt": "An analogue ammeter has two ranges, 0–1 A and 0–5 A. A current of about 0.3 A is expected. State which range should be used and explain why.",
+          "points": [{ "code": "B1", "text": "The 0–1 A range." }, { "code": "B1", "text": "It gives a larger deflection, so the reading is more precise (smaller divisions)." }] }
+      ]
+    }
+  ]
+}

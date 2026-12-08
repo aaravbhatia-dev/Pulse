@@ -12,6 +12,7 @@ import type {
   StudyFitData,
   StudySession,
   TopicMastery,
+  UiState,
   WellnessLog,
 } from '../types';
 import {
@@ -24,7 +25,7 @@ import {
   profileFromRow,
   profileToRow,
   sessionFromRow,
-  sessionToRow,
+  sessionToRpcArgs,
   taskFromRow,
   taskToRow,
   wellnessFromRow,
@@ -42,7 +43,14 @@ export interface StudyFitRepository {
   /** Snapshot persistence (demo + offline cache). */
   persist(data: StudyFitData): void;
   saveProfile(profile: Profile): Promise<void>;
-  insertSession(session: StudySession): Promise<void>;
+  /** Interface state (tour, spotlights). Best effort: failures never block the app. */
+  saveUiState(state: UiState): Promise<void>;
+  /**
+   * Saves a finished session. Resolves with the stored version: in cloud mode the server
+   * decides the final minutes, XP and date. Throws SyncRejectedError when the server
+   * refuses the session (overlap, daily limit, invalid times); retrying won't help.
+   */
+  insertSession(session: StudySession): Promise<StudySession>;
   upsertMastery(rows: TopicMastery[]): Promise<void>;
   insertCycleTest(test: CycleTest, tasks: CycleTestTask[]): Promise<void>;
   deleteCycleTest(id: string): Promise<void>;
@@ -113,7 +121,8 @@ export function createDemoRepository(): StudyFitRepository {
       writeJSON(STORAGE_KEYS.demoData, data);
     },
     saveProfile: noop,
-    insertSession: noop,
+    saveUiState: noop,
+    insertSession: async (session) => session,
     upsertMastery: noop,
     insertCycleTest: noop,
     deleteCycleTest: noop,
@@ -150,6 +159,42 @@ function check(result: { error: { message: string } | null }) {
   if (result.error) throw new Error(result.error.message);
 }
 
+/** The server refused a write on purpose (validation, limits, permissions). Retrying won't help. */
+export class SyncRejectedError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'SyncRejectedError';
+  }
+}
+
+// Postgres error classes that mean "rejected by design" rather than "try again later":
+// raised exceptions (P0001), bad input (22), constraint violations (23), auth (28), privileges (42501).
+const REJECTION_CODES = /^(P0001|22|23|28|42501)/;
+
+function toSyncError(error: { message: string; code?: string }): Error {
+  return error.code && REJECTION_CODES.test(error.code) ? new SyncRejectedError(error.message) : new Error(error.message);
+}
+
+/** Keeps profiles.timezone in step with this device, so the server's "today" matches the app's. */
+function syncTimezone(supabase: SupabaseClient, userId: string, row: Record<string, unknown>): void {
+  if (!('timezone' in row)) return; // database predates the time zone column
+  let zone = '';
+  try {
+    zone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? '';
+  } catch {
+    return;
+  }
+  if (!zone || row.timezone === zone) return;
+  supabase
+    .from('profiles')
+    .update({ timezone: zone })
+    .eq('id', userId)
+    .then(
+      () => undefined,
+      () => undefined, // best effort: the server falls back to the stored zone
+    );
+}
+
 export function cloudCacheKey(userId: string): string {
   return `${CLOUD_CACHE_PREFIX}${userId}`;
 }
@@ -171,6 +216,7 @@ export function createCloudRepository(supabase: SupabaseClient, userId: string):
         check(inserted);
         profileRow = inserted.data as Record<string, unknown>;
       }
+      syncTimezone(supabase, userId, profileRow);
 
       const [sessions, mastery, tests, tasks, exams, wellness] = await Promise.all([
         fetchAll((from, to) =>
@@ -204,6 +250,11 @@ export function createCloudRepository(supabase: SupabaseClient, userId: string):
         wellnessMap[log.date] = log;
       }
 
+      // Practice XP per day (best effort: the app still loads if this fails).
+      const bonusXp: Record<ISODate, number> = {};
+      const bonus = await supabase.rpc('get_bonus_xp', { p_since: since });
+      if (!bonus.error) for (const row of (bonus.data ?? []) as { day: string; xp: number }[]) bonusXp[row.day] = Number(row.xp) || 0;
+
       return {
         profile: profileFromRow(profileRow),
         sessions: sessions.map(sessionFromRow),
@@ -212,6 +263,7 @@ export function createCloudRepository(supabase: SupabaseClient, userId: string):
         tasks: tasks.map(taskFromRow),
         exams: exams.map(examFromRow),
         wellness: wellnessMap,
+        bonusXp,
       };
     },
 
@@ -224,8 +276,16 @@ export function createCloudRepository(supabase: SupabaseClient, userId: string):
       check(await supabase.from('profiles').update(row).eq('id', id as string));
     },
 
+    async saveUiState(state) {
+      check(await supabase.from('profiles').update({ ui_state: state }).eq('id', userId));
+    },
+
     async insertSession(session) {
-      check(await supabase.from('study_sessions').insert(sessionToRow(session, userId)));
+      const { data, error } = await supabase.rpc('log_study_session', sessionToRpcArgs(session));
+      if (error) throw toSyncError(error);
+      const row = (Array.isArray(data) ? data[0] : data) as Record<string, unknown> | null;
+      if (!row) throw new Error('The server did not return the saved session.');
+      return sessionFromRow(row);
     },
 
     async upsertMastery(rows) {

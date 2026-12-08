@@ -4,7 +4,7 @@ import type { SubjectCode } from './types';
 // Cambridge IGCSE syllabus trees (chapters → sub-topics), following the
 // current Cambridge syllabus numbering:
 //   0580 Mathematics (2025–2027)          0607 International Mathematics (2025–2027)
-//   0625 Physics (2023–2025 onward)       0620 Chemistry (2023–2025 onward)
+//   0625 Physics (2026–2028; 2029 same)   0620 Chemistry (2023–2025 onward)
 //   0610 Biology (2023–2025 onward)       0417 ICT (2026–2028)
 //   0450 Business Studies (2026)          0500 First Language English (2024+)
 //   0520 French (2025–2027)               0530 Spanish (2025–2027)

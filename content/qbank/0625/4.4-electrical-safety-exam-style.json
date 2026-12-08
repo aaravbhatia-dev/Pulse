@@ -1,0 +1,111 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.4",
+  "questions": [
+    {
+      "id": "0625-4.4-101",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 4,
+      "commandWords": [
+        "Calculate",
+        "State",
+        "Explain"
+      ],
+      "stem": "A hair dryer with a metal body is rated at {{P}} W for use on the 230 V mains. The plug can be fitted with a 3 A, 5 A or 13 A fuse.",
+      "template": {
+        "vars": [
+          {
+            "name": "P",
+            "min": 500,
+            "max": 2900,
+            "step": 100
+          }
+        ],
+        "derived": [
+          {
+            "name": "I",
+            "expr": "P / 230"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the normal working current in the hair dryer.",
+          "answer": "I",
+          "unit": "A",
+          "points": [
+            {
+              "code": "C1",
+              "text": "I = P / V"
+            },
+            {
+              "code": "A1",
+              "text": "{{I}} A"
+            }
+          ],
+          "working": "I = {{P}} ÷ 230 = {{I}} A"
+        },
+        {
+          "label": "b",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which fuse should be fitted, and explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The fuse with the smallest rating that is above {{I}} A."
+            },
+            {
+              "code": "B1",
+              "text": "It lets the normal current flow but melts quickly if a fault makes the current too large."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "kind": "self",
+          "marks": 3,
+          "prompt": "A fault connects the live wire to the metal body. Explain how the earth wire and fuse protect someone using the hair dryer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A large current flows from live through the body to earth (low-resistance path)."
+            },
+            {
+              "code": "B1",
+              "text": "This current is greater than the fuse rating, so the fuse melts."
+            },
+            {
+              "code": "B1",
+              "text": "The supply is cut off, so the metal body does not stay at a high voltage."
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Some hair dryers are double insulated and have no earth wire. Explain why they are still safe.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The outer case is made of an insulator (plastic)."
+            },
+            {
+              "code": "B1",
+              "text": "So the case cannot become live even if a live wire comes loose inside."
+            },
+            {
+              "code": "B1",
+              "text": "A fuse still protects the cable and circuit from too large a current."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

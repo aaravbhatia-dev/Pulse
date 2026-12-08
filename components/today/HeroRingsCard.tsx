@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, ChevronDown, Flame, Moon, Share2, ShieldCheck, Sparkles, Zap } from 'lucide-react';
+import Link from 'next/link';
 import { useState } from 'react';
 import { ActivityRings, RING_STYLES, type RingId } from '@/components/rings/ActivityRings';
 import { useShell } from '@/components/shell/ShellContext';
@@ -16,7 +17,7 @@ import { useStudyFitData } from '@/lib/state/studyfit-store';
 import { topicLabel } from '@/lib/syllabus';
 
 export function HeroRingsCard() {
-  const { data, metrics, actions } = useStudyFitData();
+  const { data, metrics } = useStudyFitData();
   const { openCheckIn, openShare } = useShell();
   const desktop = useIsDesktop();
   const [selected, setSelected] = useState<RingId | null>(null);
@@ -49,7 +50,7 @@ export function HeroRingsCard() {
         >
           <div className="text-center" aria-label={`${metrics.streak}-day streak`}>
             <Flame className="mx-auto size-[18px] text-brand" strokeWidth={2.4} aria-hidden />
-            <div className="mt-0.5 text-[24px] font-semibold leading-none tabular-nums text-ink">{metrics.streak}</div>
+            <div className="type-score mt-0.5 text-[30px] text-ink">{metrics.streak}</div>
             <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">{metrics.streak === 1 ? 'day' : 'days'}</div>
           </div>
         </ActivityRings>
@@ -180,7 +181,7 @@ export function HeroRingsCard() {
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-faint">Weekly XP</p>
           <p className="mt-1 flex items-baseline gap-2">
-            <span className="text-[32px] font-semibold leading-none tabular-nums text-ink">{metrics.weekly.xp.toLocaleString()}</span>
+            <span className="type-score text-[40px] text-ink">{metrics.weekly.xp.toLocaleString()}</span>
             <span className="text-sm font-medium tabular-nums text-mastery">+{stats.xp} today</span>
           </p>
         </div>
@@ -218,9 +219,9 @@ export function HeroRingsCard() {
         </button>
       ) : null}
       {selected === null && data.sessions.length === 0 ? (
-        <Button variant="brand" className="mt-4 w-full" onClick={() => actions.startSession({ subject: data.profile.subjects[0] ?? '0580', topicId: null, intensity: 'warmup', minutes: MODES.warmup.minutes, title: 'First Warm-Up' })}>
+        <Link href="/training?mode=warmup" className="mt-4 inline-flex h-11 w-full items-center justify-center rounded-2xl bg-brand text-[15px] font-semibold text-white transition active:scale-[0.98]">
           Start your first Warm-Up
-        </Button>
+        </Link>
       ) : null}
     </Card>
   );

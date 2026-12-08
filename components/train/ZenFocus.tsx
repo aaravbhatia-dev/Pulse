@@ -16,6 +16,8 @@ import { elapsedMs, remainingMs } from '@/lib/state/session-math';
 import { useStudyFit } from '@/lib/state/studyfit-store';
 import type { Intensity } from '@/lib/types';
 import { useAmbient } from './AmbientProvider';
+import { FlashcardPlayer } from '@/components/flashcards/FlashcardPlayer';
+import { QuestionPlayer } from '@/components/questions/QuestionPlayer';
 import { HoldToUnlock } from './HoldToUnlock';
 import { SoundToggles, VolumeControl } from './Soundboard';
 
@@ -40,6 +42,7 @@ export function ZenFocus() {
 
   const running = active?.status === 'running';
   const locked = Boolean(active?.focusLock);
+  const questionMode = active?.content?.kind === 'questions' || active?.content?.kind === 'flashcards';
   useWakeLock(Boolean(running));
 
   // Focus Lock leave detection. Declared before auto-complete so a break that happened
@@ -114,14 +117,15 @@ export function ZenFocus() {
       finishing.current = false;
       return;
     }
-    if (running && remaining <= 0 && !finishing.current) {
+    // Question sets don't end mid-question: the timer stops counting and the student finishes the set.
+    if (running && remaining <= 0 && !finishing.current && !questionMode) {
       finishing.current = true;
       playChime();
       ambient.stop();
       if ('vibrate' in navigator) navigator.vibrate?.([120, 60, 120]);
       actions.finishSession();
     }
-  }, [active, running, remaining, actions, ambient]);
+  }, [active, running, remaining, actions, ambient, questionMode]);
 
   // Live countdown in the tab title.
   useEffect(() => {
@@ -215,6 +219,44 @@ export function ZenFocus() {
             )}
           </header>
 
+          {questionMode && active.content ? (
+            <main className="relative flex min-h-0 flex-1 flex-col">
+              <div className="mx-auto flex w-full max-w-3xl items-center gap-3 px-5 pt-3 sm:px-8">
+                <span className="text-[22px] font-semibold tabular-nums tracking-[-0.02em] text-ink">{formatTimer(Math.max(0, remaining))}</span>
+                <span className="min-w-0 flex-1 truncate text-[12px] text-faint">
+                  {remaining > 0 ? `${active.content.label ?? 'Questions'} · ${active.plannedMinutes} min` : 'Time’s up. Finish the set when you’re ready.'}
+                </span>
+                {running ? (
+                  <Button variant="secondary" size="sm" icon={Pause} onClick={actions.pauseSession}>
+                    Pause
+                  </Button>
+                ) : (
+                  <Button variant="brand" size="sm" icon={Play} onClick={actions.resumeSession}>
+                    Resume
+                  </Button>
+                )}
+              </div>
+              <div className="mx-auto mt-2 w-full max-w-3xl px-5 sm:px-8" aria-hidden>
+                <div className="h-1 overflow-hidden rounded-full bg-brand/15">
+                  <div className="h-1 rounded-full bg-brand transition-[width] duration-300" style={{ width: `${progress * 100}%` }} />
+                </div>
+              </div>
+              <div className="min-h-0 flex-1 overflow-y-auto px-5 pt-5 sm:px-8">
+                <div className="mx-auto w-full max-w-3xl">
+                  {active.content.kind === 'questions' ? (
+                    <QuestionPlayer setId={active.content.setId} onFinish={finishEarly} />
+                  ) : (
+                    <FlashcardPlayer deckKey={active.content.deckKey} mode={active.content.mode} onFinish={finishEarly} />
+                  )}
+                </div>
+              </div>
+              {locked ? (
+                <div className="flex justify-center pb-[max(env(safe-area-inset-bottom),0.75rem)] pt-2">
+                  <HoldToUnlock onUnlock={actions.unlockFocusLock} />
+                </div>
+              ) : null}
+            </main>
+          ) : (
           <main className="relative flex flex-1 flex-col items-center justify-center px-6">
             <div className="relative grid place-items-center" style={{ width: size, height: size }}>
               <div
@@ -248,7 +290,7 @@ export function ZenFocus() {
                 animate={running ? { scale: [1, 1.015, 1] } : { scale: 1 }}
                 transition={running ? { duration: 8, repeat: Infinity, ease: 'easeInOut' } : { duration: 0.3 }}
               >
-                <p className="text-[64px] font-semibold leading-none tracking-[-0.03em] tabular-nums text-ink sm:text-[80px]" aria-live="off">
+                <p className="type-score text-[84px] text-ink sm:text-[112px]" aria-live="off">
                   {formatTimer(remaining)}
                 </p>
                 <p className="mt-3 max-w-[15rem] truncate text-sm font-medium text-muted">{active.title}</p>
@@ -291,13 +333,16 @@ export function ZenFocus() {
               </>
             )}
           </main>
+          )}
 
+          {questionMode ? null : (
           <footer className="relative mx-auto w-full max-w-md px-5 pb-[max(env(safe-area-inset-bottom),1.25rem)]">
             <SoundToggles compact />
             <div className="mt-3">
               <VolumeControl />
             </div>
           </footer>
+          )}
 
           <AnimatePresence>
             {broken ? (

@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { CircleCheck, Dumbbell, Flame, ListChecks, Moon, Play, Swords, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
+import { useQuestionsEnabled, useTraining } from '@/components/training/useTraining';
 import { Button } from '@/components/ui/Button';
 import { Card, CardHeader } from '@/components/ui/Card';
 import { SubjectBadge } from '@/components/ui/SubjectBadge';
@@ -60,20 +61,23 @@ function QueueRow({ item, onStart }: { item: QueueItem; onStart: () => void }) {
 }
 
 export function TrainingQueue() {
-  const { metrics, actions } = useStudyFitData();
+  const { metrics } = useStudyFitData();
+  const { startTopic } = useTraining();
+  const questions = useQuestionsEnabled();
   const { queue } = metrics;
   const open = queue.items.filter((i) => !i.completed && !i.optional);
   const optional = queue.items.filter((i) => !i.completed && i.optional);
   const done = queue.items.filter((i) => i.completed);
 
   const start = (item: QueueItem) =>
-    actions.startSession({
+    void startTopic({
       subject: item.subject,
       topicId: item.topicId,
       intensity: item.intensity,
       minutes: item.minutes,
       taskId: item.taskId,
       title: item.title.replace(/^[^:]+:\s*/, ''),
+      questions,
     });
 
   return (

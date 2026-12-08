@@ -1,0 +1,514 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.4",
+  "questions": [
+    {
+      "id": "0625-1.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A block has a mass of {{m}} g and a volume of {{V}} cm³.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 150,
+            "max": 600,
+            "step": 10
+          },
+          {
+            "name": "V",
+            "min": 20,
+            "max": 80,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "d",
+            "expr": "m / V"
+          },
+          {
+            "name": "di",
+            "expr": "V / m"
+          },
+          {
+            "name": "dm",
+            "expr": "m * V"
+          },
+          {
+            "name": "dk",
+            "expr": "m / V * 1000"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the density of the block?",
+          "options": [
+            "{{d}} g/cm³",
+            "{{di}} g/cm³",
+            "{{dm}} g/cm³",
+            "{{dk}} g/cm³"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Density = mass ÷ volume = {{m}} ÷ {{V}} = {{d}} g/cm³."
+    },
+    {
+      "id": "0625-1.4-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A rectangular block measures {{l}} cm × {{w}} cm × {{h}} cm. Its mass is {{m}} g.",
+      "template": {
+        "vars": [
+          {
+            "name": "l",
+            "min": 4.0,
+            "max": 6.0,
+            "step": 0.5
+          },
+          {
+            "name": "w",
+            "min": 3.0,
+            "max": 4.0,
+            "step": 0.5
+          },
+          {
+            "name": "h",
+            "min": 2.0,
+            "max": 3.0,
+            "step": 0.5
+          },
+          {
+            "name": "m",
+            "min": 60,
+            "max": 200,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "V",
+            "expr": "l * w * h"
+          },
+          {
+            "name": "d",
+            "expr": "m / (l * w * h)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the volume of the block.",
+          "answer": "V",
+          "points": [
+            {
+              "text": "{{V}} cm³"
+            }
+          ],
+          "working": "V = {{l}} × {{w}} × {{h}} = {{V}} cm³",
+          "unit": "cm³",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the density of the block.",
+          "answer": "d",
+          "points": [
+            {
+              "code": "C1",
+              "text": "ρ = m ÷ V"
+            },
+            {
+              "code": "A1",
+              "text": "{{d}} g/cm³"
+            }
+          ],
+          "working": "ρ = {{m}} ÷ {{V}} = {{d}} g/cm³",
+          "unit": "g/cm³",
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.4-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Record",
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student finds the density of a small stone. She measures its mass on a balance, then lowers it on a thread into a measuring cylinder of water.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the volume of water before the stone is added.",
+          "answer": 46,
+          "points": [
+            {
+              "text": "46 cm³"
+            }
+          ],
+          "working": "Each small division is 1 cm³: 46 cm³.",
+          "unit": "cm³",
+          "tolerance": {
+            "abs": 0.5
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "measuring cylinder (before)",
+            "unit": "cm³",
+            "min": 40,
+            "max": 60,
+            "major": 5,
+            "minor": 1,
+            "value": 46
+          },
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the volume after the stone is added.",
+          "answer": 71,
+          "points": [
+            {
+              "text": "71 cm³"
+            }
+          ],
+          "working": "Each small division is 1 cm³: 71 cm³.",
+          "unit": "cm³",
+          "tolerance": {
+            "abs": 0.5
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "measuring cylinder (after)",
+            "unit": "cm³",
+            "min": 60,
+            "max": 80,
+            "major": 5,
+            "minor": 1,
+            "value": 71
+          },
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the volume of the stone.",
+          "answer": 25,
+          "points": [
+            {
+              "text": "25 cm³ (allow your own readings)"
+            }
+          ],
+          "working": "71 − 46 = 25 cm³",
+          "unit": "cm³",
+          "tolerance": {
+            "abs": 0.5
+          },
+          "label": "c"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "The mass of the stone is 67.5 g. Calculate its density.",
+          "answer": 2.7,
+          "points": [
+            {
+              "code": "C1",
+              "text": "ρ = m ÷ V"
+            },
+            {
+              "code": "A1",
+              "text": "2.7 g/cm³ (allow your own volume carried through)"
+            }
+          ],
+          "working": "ρ = 67.5 ÷ 25 = 2.7 g/cm³",
+          "unit": "g/cm³",
+          "tolerance": {
+            "rel": 0.03
+          },
+          "label": "d"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one precaution she should take when reading the measuring cylinder.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Read with her eye level with the bottom of the meniscus."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the cylinder on a flat, level surface."
+            }
+          ],
+          "label": "e"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why she lowers the stone on a thread instead of dropping it in.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So that no water splashes out (which would make the volume too small)."
+            },
+            {
+              "code": "B1",
+              "text": "So the cylinder does not crack."
+            }
+          ],
+          "label": "f"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table gives the mass and volume of four objects. The density of water is 1.0 g/cm³.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "object",
+          "mass / g",
+          "volume / cm³"
+        ],
+        "rows": [
+          [
+            "A",
+            "40",
+            "50"
+          ],
+          [
+            "B",
+            "60",
+            "50"
+          ],
+          [
+            "C",
+            "90",
+            "60"
+          ],
+          [
+            "D",
+            "120",
+            "100"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which object floats in water?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "key": 0,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "An object floats if its density is less than the liquid’s. A: 40 ÷ 50 = 0.80 g/cm³, less than 1.0 g/cm³. B, C and D are all denser than water."
+    },
+    {
+      "id": "0625-1.4-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "Three liquids that do not mix are poured into a tall glass tube. Liquid X has a density of 0.80 g/cm³, liquid Y 1.26 g/cm³ and liquid Z 1.00 g/cm³.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In what order are the liquids, from top to bottom?",
+          "options": [
+            "X, Z, Y",
+            "Y, Z, X",
+            "Z, X, Y",
+            "X, Y, Z"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The least dense liquid floats on top and the densest sinks to the bottom: X (0.80), then Z (1.00), then Y (1.26)."
+    },
+    {
+      "id": "0625-1.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student wants to find the density of a liquid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two quantities must she find?",
+          "options": [
+            "the mass of the liquid and its volume",
+            "the weight of the liquid and its temperature",
+            "the volume of the liquid and the depth of the container",
+            "the mass of the container and the volume of the liquid"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Density = mass ÷ volume. Find the mass of the liquid (container full − container empty) and its volume (measuring cylinder)."
+    },
+    {
+      "id": "0625-1.4-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An empty beaker has a mass of {{m1}} g. When {{V}} cm³ of a liquid is poured in, the mass of the beaker and liquid is {{m2:5}} g.",
+      "template": {
+        "vars": [
+          {
+            "name": "m1",
+            "min": 80,
+            "max": 120,
+            "step": 1
+          },
+          {
+            "name": "V",
+            "min": 40,
+            "max": 100,
+            "step": 20
+          },
+          {
+            "name": "rho",
+            "min": 0.7,
+            "max": 1.4,
+            "step": 0.05
+          }
+        ],
+        "derived": [
+          {
+            "name": "m2",
+            "expr": "m1 + rho * V"
+          },
+          {
+            "name": "ml",
+            "expr": "rho * V"
+          },
+          {
+            "name": "d",
+            "expr": "rho"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the mass of the liquid.",
+          "answer": "ml",
+          "points": [
+            {
+              "text": "{{ml}} g"
+            }
+          ],
+          "working": "{{m2:5}} − {{m1}} = {{ml}} g",
+          "unit": "g",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the density of the liquid.",
+          "answer": "d",
+          "points": [
+            {
+              "code": "C1",
+              "text": "ρ = m ÷ V"
+            },
+            {
+              "code": "A1",
+              "text": "{{d}} g/cm³"
+            }
+          ],
+          "working": "ρ = {{ml}} ÷ {{V}} = {{d}} g/cm³",
+          "unit": "g/cm³",
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.4-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student has an irregularly shaped piece of rock that sinks in water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how she can find the density of the rock. Include the equipment and the measurements she makes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the mass of the rock on a balance."
+            },
+            {
+              "code": "B1",
+              "text": "Partly fill a measuring cylinder with water and record the volume."
+            },
+            {
+              "code": "B1",
+              "text": "Lower the rock into the water (on a thread) and record the new volume."
+            },
+            {
+              "code": "B1",
+              "text": "Volume of rock = difference in readings."
+            },
+            {
+              "code": "B1",
+              "text": "Density = mass ÷ volume."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

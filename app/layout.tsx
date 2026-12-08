@@ -1,17 +1,15 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import Script from 'next/script';
 import type { ReactNode } from 'react';
 import { ServiceWorkerRegister } from '@/components/shell/ServiceWorkerRegister';
 import { buildBootScript } from '@/lib/bootScript';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  variable: '--font-jakarta',
-  display: 'swap',
-  weight: ['500', '600', '700', '800'],
-});
+// Two families: Inter for body copy, Plus Jakarta Sans (bold weights) for titles,
+// scores and timers (the Design System's display voice).
+const inter = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' });
+const plusJakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-heading', display: 'swap', weight: ['600', '700', '800'] });
 
 const DESCRIPTION = 'Study like an athlete. Peak on exam day.';
 
@@ -55,13 +53,17 @@ const bootScript = buildBootScript();
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`dark ${inter.variable} ${jakarta.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`dark ${inter.variable} ${plusJakarta.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>
       <body>
         {children}
         <ServiceWorkerRegister />
+        {process.env.NODE_ENV === 'production' ? (
+          // Vercel Web Analytics: cookieless page views. Does nothing until enabled in the Vercel dashboard.
+          <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+        ) : null}
       </body>
     </html>
   );

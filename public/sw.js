@@ -4,10 +4,10 @@
  * - Other same-origin GETs: stale-while-revalidate.
  * - Cross-origin requests (Supabase, fonts CDN) are never intercepted.
  */
-const VERSION = 'studyfit-v1.1.0';
+const VERSION = 'studyfit-v2.0.0';
 const SHELL_CACHE = `${VERSION}-shell`;
 const ASSET_CACHE = `${VERSION}-assets`;
-const SHELL_ROUTES = ['/today', '/train', '/plan', '/wellness', '/squads', '/login'];
+const SHELL_ROUTES = ['/today', '/training', '/plan', '/progress', '/squads', '/login', '/privacy'];
 const SHELL_FILES = ['/manifest.json', '/icons/icon.svg', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -99,4 +99,40 @@ self.addEventListener('fetch', (event) => {
 
 self.addEventListener('message', (event) => {
   if (event.data === 'SKIP_WAITING') self.skipWaiting();
+});
+
+// ── Web Push: show StudyFit notifications and open the right screen when tapped ──
+self.addEventListener('push', (event) => {
+  let payload = {};
+  try {
+    payload = event.data ? event.data.json() : {};
+  } catch {
+    payload = { title: 'StudyFit', body: event.data ? event.data.text() : '' };
+  }
+  const title = payload.title || 'StudyFit';
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body: payload.body || '',
+      icon: '/icons/icon-192.png',
+      badge: '/icons/icon-192.png',
+      tag: payload.tag || undefined,
+      data: { link: typeof payload.link === 'string' && payload.link.startsWith('/') && !payload.link.startsWith('//') ? payload.link : '/today' },
+    }),
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const link = (event.notification.data && event.notification.data.link) || '/today';
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+      for (const client of clients) {
+        if ('focus' in client) {
+          client.navigate(link);
+          return client.focus();
+        }
+      }
+      return self.clients.openWindow(link);
+    }),
+  );
 });

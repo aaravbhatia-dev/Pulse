@@ -1,0 +1,65 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.4",
+  "questions": [
+    {
+      "id": "0625-4.4-001", "tier": "core", "type": "mcq", "difficulty": 1, "commandWords": ["State"],
+      "stem": "A mains circuit has a live wire, a neutral wire and an earth wire.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "In which wire should the switch for an appliance be connected?", "options": ["the live wire", "the neutral wire", "the earth wire", "either the neutral or the earth wire"], "key": 0 }],
+      "explanation": "The switch goes in the live wire so that switching off disconnects the appliance from the high voltage."
+    },
+    {
+      "id": "0625-4.4-002", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["Explain"],
+      "stem": "The switch for a lamp is connected in the live wire.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Why is this safer than connecting it in the neutral wire?", "options": ["When the switch is off, the lamp is disconnected from the high-voltage live wire.", "The current in the lamp is larger when the switch is on.", "The fuse melts more quickly when the switch is off.", "The earth wire carries the current when the switch is off."], "key": 0 }],
+      "explanation": "With the switch in the neutral wire, the lamp would still be connected to the live wire when off, so touching it could give a shock."
+    },
+    {
+      "id": "0625-4.4-003", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "An electric kettle has a metal case.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "To which wire must the metal case be connected?", "options": ["the earth wire", "the live wire", "the neutral wire", "both the live and neutral wires"], "key": 0 }],
+      "explanation": "Earthing the case gives a fault current a low-resistance path to earth, so the fuse blows instead of the case becoming live."
+    },
+    {
+      "id": "0625-4.4-004", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["Identify"],
+      "stem": "Mains electricity can be dangerous if it is not used carefully.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which situation is the greatest electrical hazard?", "options": ["using a hairdryer with damaged insulation in a damp bathroom", "using a double-insulated lamp fitted with the correct fuse", "charging one phone from a socket in a dry room", "switching an appliance off at the wall socket before cleaning it"], "key": 0 }],
+      "explanation": "Damaged insulation can expose live parts, and water lowers the resistance of a path through the body."
+    },
+    {
+      "id": "0625-4.4-005", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "Some circuits are protected by a trip switch (circuit breaker) instead of a fuse.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "What is an advantage of a trip switch over a fuse?", "options": ["It can be reset after it has operated.", "It lets a larger current flow safely.", "It does not need to be connected in the live wire.", "It increases the power of the appliance."], "key": 0 }],
+      "explanation": "A trip switch opens the circuit and can simply be reset; a fuse melts and must be replaced. Trip switches also act faster."
+    },
+    {
+      "id": "0625-4.4-006", "tier": "core", "type": "calc", "difficulty": 3, "commandWords": ["Calculate", "State", "Explain"],
+      "stem": "An appliance has a power of {{P}} W and is used on the 230 V mains supply. Fuses rated at 3 A, 5 A and 13 A are available.",
+      "template": { "vars": [{ "name": "P", "min": 100, "max": 2900, "step": 100 }], "derived": [{ "name": "I", "expr": "P / 230" }] },
+      "parts": [
+        { "label": "a", "kind": "numeric", "marks": 2, "prompt": "Calculate the current in the appliance.", "answer": "I", "unit": "A",
+          "points": [{ "code": "C1", "text": "I = P / V" }, { "code": "A1", "text": "{{I}} A" }], "working": "I = P ÷ V = {{P}} ÷ 230 = {{I}} A" },
+        { "label": "b", "kind": "self", "marks": 2, "prompt": "State which fuse should be used and explain your choice.",
+          "points": [{ "code": "B1", "text": "The fuse with the smallest rating above {{I}} A." }, { "code": "B1", "text": "It carries the normal current without melting, but melts quickly if the current becomes too large." }] }
+      ]
+    },
+    {
+      "id": "0625-4.4-007", "tier": "core", "type": "structured", "difficulty": 3, "commandWords": ["Explain"],
+      "stem": "Many appliances are protected by a fuse in the plug.",
+      "parts": [{ "kind": "self", "marks": 3, "prompt": "Explain how a fuse protects an appliance and its cable.",
+        "points": [{ "code": "B1", "text": "If the current becomes larger than the fuse rating…" }, { "code": "B1", "text": "…the fuse wire heats up and melts…" }, { "code": "B1", "text": "…which breaks the circuit (disconnects the live wire), stopping the current." }] }]
+    },
+    {
+      "id": "0625-4.4-008", "tier": "core", "type": "structured", "difficulty": 3, "commandWords": ["Explain"],
+      "stem": "A fault in a metal kettle makes the live wire touch the metal case. The case is earthed and the plug contains a fuse.",
+      "parts": [{ "kind": "self", "marks": 3, "prompt": "Explain how the earth wire and the fuse protect a person who touches the kettle.",
+        "points": [{ "code": "B1", "text": "A current flows from the live wire, through the case, to earth (a low-resistance path)." }, { "code": "B1", "text": "This current is large, larger than the fuse rating." }, { "code": "B1", "text": "The fuse melts and disconnects the supply, so the case is no longer live." }] }]
+    },
+    {
+      "id": "0625-4.4-009", "tier": "core", "type": "structured", "difficulty": 2, "commandWords": ["State"],
+      "stem": "Mains electricity is used in every home.",
+      "parts": [{ "kind": "self", "marks": 2, "prompt": "State two hazards of using a mains supply.",
+        "points": [{ "code": "B1", "text": "Damaged insulation." }, { "code": "B1", "text": "Overheating of cables (from too much current)." }, { "code": "B1", "text": "Damp or wet conditions." }, { "code": "B1", "text": "Overloading plugs, extension leads or sockets." }] }]
+    }
+  ]
+}

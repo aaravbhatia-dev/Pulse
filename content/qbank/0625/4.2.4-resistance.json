@@ -1,0 +1,100 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.4",
+  "questions": [
+    {
+      "id": "0625-4.2.4-001", "tier": "core", "type": "mcq", "difficulty": 1, "commandWords": ["State"],
+      "stem": "A student investigates how the current in a resistor depends on the potential difference across it.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which equation links potential difference V, current I and resistance R?", "options": ["R = V / I", "R = I / V", "R = V × I", "R = V + I"], "key": 0 }],
+      "explanation": "Resistance is potential difference divided by current: R = V / I."
+    },
+    {
+      "id": "0625-4.2.4-002", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "A metal wire is replaced by a wire of the same metal and the same length, but with a larger cross-sectional area.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "What happens to the resistance?", "options": ["It decreases.", "It increases.", "It stays the same.", "It increases, then decreases."], "key": 0 }],
+      "explanation": "A thicker wire gives the electrons more paths through the metal, so its resistance is smaller."
+    },
+    {
+      "id": "0625-4.2.4-003", "tier": "core", "type": "mcq", "difficulty": 2, "commandWords": ["State"],
+      "stem": "A student wants to find the resistance of a resistor using meters.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "How should the meters be connected?", "options": ["ammeter in series with the resistor; voltmeter in parallel with it", "ammeter in parallel with the resistor; voltmeter in series with it", "both meters in series with the resistor", "both meters in parallel with the resistor"], "key": 0 }],
+      "explanation": "The ammeter must carry the same current as the resistor (series); the voltmeter measures the p.d. across it (parallel)."
+    },
+    {
+      "id": "0625-4.2.4-004", "tier": "extended", "type": "mcq", "difficulty": 3, "commandWords": ["Determine"],
+      "stem": "A metal wire has resistance R. A second wire, made of the same metal, is twice as long and has twice the cross-sectional area.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "What is the resistance of the second wire?", "options": ["R / 4", "R / 2", "R", "2R"], "key": 2, "fixedOrder": true }],
+      "explanation": "Resistance is proportional to length (doubles it) and inversely proportional to cross-sectional area (halves it), so it is unchanged."
+    },
+    {
+      "id": "0625-4.2.4-005", "tier": "extended", "type": "mcq", "difficulty": 3, "commandWords": ["Describe"],
+      "stem": "A filament lamp is connected to a variable power supply.",
+      "parts": [{ "kind": "mcq", "marks": 1, "prompt": "Which describes the current–voltage graph for the lamp?", "options": ["a curve whose gradient decreases as the voltage increases, because the filament's resistance increases as it gets hotter", "a straight line through the origin, because the resistance is constant", "a curve whose gradient increases as the voltage increases, because the filament's resistance decreases as it gets hotter", "no current until about 0.7 V, then a steep rise"], "key": 0 }],
+      "explanation": "As the current rises, the filament heats up and its resistance increases, so each extra volt adds less current: the graph curves and flattens."
+    },
+    {
+      "id": "0625-4.2.4-006", "tier": "core", "type": "calc", "difficulty": 1, "commandWords": ["Calculate"],
+      "stem": "The potential difference across a resistor is {{V}} V and the current in it is {{I}} A.",
+      "template": { "vars": [{ "name": "V", "min": 1.5, "max": 12, "step": 0.5 }, { "name": "I", "min": 0.1, "max": 2.0, "step": 0.1 }], "derived": [{ "name": "R", "expr": "V / I" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the resistance of the resistor.", "answer": "R", "unit": "Ω",
+        "points": [{ "code": "C1", "text": "R = V / I" }, { "code": "A1", "text": "{{R}} Ω" }], "working": "R = V ÷ I = {{V}} ÷ {{I}} = {{R}} Ω" }]
+    },
+    {
+      "id": "0625-4.2.4-007", "tier": "core", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "The circuit shows a resistor connected to a battery. The ammeter reads {{I}} A and the resistance of the resistor is {{R}} Ω.",
+      "template": { "vars": [{ "name": "I", "min": 0.2, "max": 1.5, "step": 0.1 }, { "name": "R", "min": 2, "max": 50, "step": 1 }], "derived": [{ "name": "V", "expr": "I * R" }] },
+      "diagram": { "kind": "circuit", "top": [{ "el": "ammeter" }, { "parallel": [{ "el": "resistor", "label": "R", "value": "{{R}} Ω" }, { "el": "voltmeter" }] }], "bottom": [{ "el": "battery" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the reading on the voltmeter.", "answer": "V", "unit": "V",
+        "points": [{ "code": "C1", "text": "V = IR" }, { "code": "A1", "text": "{{V}} V" }], "working": "V = I × R = {{I}} × {{R}} = {{V}} V" }]
+    },
+    {
+      "id": "0625-4.2.4-008", "tier": "core", "type": "calc", "difficulty": 2, "commandWords": ["Calculate"],
+      "stem": "A heater of resistance {{R}} Ω is connected to a {{V}} V supply.",
+      "template": { "vars": [{ "name": "V", "min": 3, "max": 24, "step": 1.5 }, { "name": "R", "min": 5, "max": 60, "step": 5 }], "derived": [{ "name": "I", "expr": "V / R" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the current in the heater.", "answer": "I", "unit": "A",
+        "points": [{ "code": "C1", "text": "I = V / R" }, { "code": "A1", "text": "{{I}} A" }], "working": "I = V ÷ R = {{V}} ÷ {{R}} = {{I}} A" }]
+    },
+    {
+      "id": "0625-4.2.4-009", "tier": "core", "type": "data", "difficulty": 2, "commandWords": ["Determine", "Calculate"],
+      "stem": "The graph shows how the current in a resistor changes with the potential difference across it.",
+      "diagram": { "kind": "graph", "x": { "label": "Potential difference / V", "min": 0, "max": 6, "step": 1 }, "y": { "label": "Current / A", "min": 0, "max": 0.35, "step": 0.05 }, "series": [{ "points": [[0, 0], [6, 0.3]], "style": "line" }] },
+      "parts": [
+        { "label": "a", "kind": "numeric", "marks": 1, "prompt": "Use the graph to find the current when the potential difference is 4.0 V.", "answer": 0.2, "unit": "A", "tolerance": { "abs": 0.005 },
+          "points": [{ "code": "B1", "text": "0.20 A" }], "working": "Go up from 4.0 V to the line, then across: 0.20 A." },
+        { "label": "b", "kind": "numeric", "marks": 2, "prompt": "Calculate the resistance of the resistor.", "answer": 20, "unit": "Ω", "tolerance": { "rel": 0.03 },
+          "points": [{ "code": "C1", "text": "R = V / I (e.g. 4.0 ÷ 0.20)" }, { "code": "A1", "text": "20 Ω" }], "working": "R = V ÷ I = 4.0 ÷ 0.20 = 20 Ω (any point on the line gives the same value)." }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-010", "tier": "extended", "type": "data", "difficulty": 3, "commandWords": ["Determine", "Explain"],
+      "stem": "The graph shows the current–voltage characteristic of a filament lamp.",
+      "diagram": { "kind": "graph", "x": { "label": "Potential difference / V", "min": 0, "max": 6, "step": 1 }, "y": { "label": "Current / A", "min": 0, "max": 0.5, "step": 0.1 }, "series": [{ "points": [[0, 0], [1, 0.16], [2, 0.26], [3, 0.33], [4, 0.38], [5, 0.42], [6, 0.45]], "style": "curve" }] },
+      "parts": [
+        { "label": "a", "kind": "numeric", "marks": 2, "prompt": "Use the graph to find the resistance of the lamp when the potential difference across it is 4.0 V.", "answer": 10.5, "unit": "Ω", "tolerance": { "rel": 0.04 },
+          "points": [{ "code": "C1", "text": "Current read from the graph = 0.38 A (allow 0.37–0.39 A)" }, { "code": "A1", "text": "R = 4.0 ÷ 0.38 = 10.5 Ω (allow 10.3–10.8 Ω)" }],
+          "working": "At 4.0 V the current is 0.38 A.\nR = V ÷ I = 4.0 ÷ 0.38 = 10.5 Ω" },
+        { "label": "b", "kind": "self", "marks": 2, "prompt": "Explain why the resistance of the lamp increases as the potential difference increases.",
+          "points": [{ "code": "B1", "text": "A larger current heats the filament, so its temperature rises." }, { "code": "B1", "text": "The resistance of the metal filament increases with temperature (the ions vibrate more, so electrons collide with them more often)." }] }
+      ]
+    },
+    {
+      "id": "0625-4.2.4-011", "tier": "core", "type": "structured", "difficulty": 3, "commandWords": ["Describe"],
+      "stem": "A student is given a resistor, a battery, an ammeter, a voltmeter, a variable resistor and connecting wires.",
+      "parts": [{ "kind": "self", "marks": 4, "lines": 6, "prompt": "Describe how the student can use this apparatus to determine the resistance of the resistor.",
+        "points": [
+          { "code": "B1", "text": "Connect the ammeter in series with the resistor (with the battery and variable resistor)." },
+          { "code": "B1", "text": "Connect the voltmeter in parallel with (across) the resistor." },
+          { "code": "B1", "text": "Record the voltmeter and ammeter readings; adjust the variable resistor to take several pairs of readings." },
+          { "code": "B1", "text": "Calculate R = V / I for each pair and find the average (or use the gradient of a graph of V against I)." }
+        ] }]
+    },
+    {
+      "id": "0625-4.2.4-012", "tier": "extended", "type": "calc", "difficulty": 3, "commandWords": ["Calculate"],
+      "stem": "A wire of length {{L1}} m has a resistance of {{R1}} Ω. A second wire is made of the same metal and has the same cross-sectional area, but its length is {{L2}} m.",
+      "template": { "vars": [{ "name": "L1", "min": 0.5, "max": 2.0, "step": 0.5 }, { "name": "R1", "min": 2, "max": 12, "step": 1 }, { "name": "L2", "min": 0.5, "max": 4.0, "step": 0.5 }], "derived": [{ "name": "R2", "expr": "R1 * L2 / L1" }] },
+      "parts": [{ "kind": "numeric", "marks": 2, "prompt": "Calculate the resistance of the second wire.", "answer": "R2", "unit": "Ω",
+        "points": [{ "code": "C1", "text": "Resistance is proportional to length: R₂ = R₁ × L₂ / L₁" }, { "code": "A1", "text": "{{R2}} Ω" }],
+        "working": "R₂ = {{R1}} × {{L2}} ÷ {{L1}} = {{R2}} Ω" }]
+    }
+  ]
+}

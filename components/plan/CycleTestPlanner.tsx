@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Check, ChevronDown, Coffee, NotebookPen, Play, Plus, RefreshCw, Trash2 } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { INTENSITY_COLOR, INTENSITY_ICON } from '@/components/today/TrainingQueue';
+import { useQuestionsEnabled, useTraining } from '@/components/training/useTraining';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
@@ -21,6 +22,8 @@ import { CycleTestBuilder } from './CycleTestBuilder';
 
 function TaskRow({ task, isToday }: { task: CycleTestTask; isToday: boolean }) {
   const { actions } = useStudyFitData();
+  const { startTopic } = useTraining();
+  const questions = useQuestionsEnabled();
   const Icon = INTENSITY_ICON[task.intensity];
   return (
     <li className="flex items-center gap-3 py-2">
@@ -53,13 +56,14 @@ function TaskRow({ task, isToday }: { task: CycleTestTask; isToday: boolean }) {
           icon={Play}
           aria-label={`Start ${task.title}`}
           onClick={() =>
-            actions.startSession({
+            void startTopic({
               subject: task.subject,
               topicId: task.topicId,
               intensity: task.intensity,
               minutes: task.minutes,
               taskId: task.id,
               title: task.title.replace(/^[^:]+:\s*/, ''),
+              questions,
             })
           }
         >

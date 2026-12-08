@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import { Activity, Eye, GlassWater, HeartPulse, Minus, Move, Plus, Sparkles, Timer } from 'lucide-react';
 import { useEffect } from 'react';
 import { ActivityRings, RING_STYLES } from '@/components/rings/ActivityRings';
-import { PageHeader } from '@/components/shell/PageHeader';
 import { useShell } from '@/components/shell/ShellContext';
 import { RecoveryBanner } from '@/components/today/Banners';
 import { Button } from '@/components/ui/Button';
@@ -21,7 +20,8 @@ const TOOLS: { routine: RecoveryRoutine; title: string; detail: string; minutes:
   { routine: 'guided', title: 'Eye & stretch reset', detail: 'Guided 8-step routine', minutes: '5:00', icon: Sparkles, color: '#F59E0B' },
 ];
 
-export function WellnessView() {
+/** Today's recovery breakdown, hydration, recovery tools and sleep trend. Lives in Progress → Wellness. */
+export function WellnessPanel() {
   const { metrics, actions } = useStudyFitData();
   const { openCheckIn } = useShell();
   const log = metrics.wellnessToday;
@@ -43,7 +43,6 @@ export function WellnessView() {
 
   return (
     <>
-      <PageHeader eyebrow="Recovery is training" title="Wellness" />
       <div className="space-y-4">
         <RecoveryBanner />
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">

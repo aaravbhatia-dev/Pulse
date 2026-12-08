@@ -1,0 +1,32 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.3",
+  "questions": [
+    {
+      "id": "0625-4.2.3-101",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A charge of 5.0 C passes through a lamp. 60 J of energy is transferred to the lamp.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the potential difference across the lamp?",
+          "options": [
+            "0.083 V",
+            "12 V",
+            "55 V",
+            "300 V"
+          ],
+          "key": 1,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "V = W ÷ Q = 60 ÷ 5.0 = 12 V. 0.083 V divides the wrong way round."
+    }
+  ]
+}

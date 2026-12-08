@@ -4,7 +4,8 @@ import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
 
 function safeNext(value: string | null): string {
-  if (!value || !value.startsWith('/') || value.startsWith('//')) return '/today';
+  // Same-site paths only: browsers treat both "//host" and "/\host" as another site.
+  if (!value || !value.startsWith('/') || value.startsWith('//') || value.startsWith('/\\')) return '/today';
   return value;
 }
 

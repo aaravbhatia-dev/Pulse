@@ -161,6 +161,8 @@ export function RingsClosedCelebration({ onShare }: { onShare: () => void }) {
             if (event.target === event.currentTarget) actions.dismissCelebration();
           }}
         >
+          {/* Phase 8C finish-line ribbon: reserved for milestones like this one. */}
+          <div className="motif-finish-line" aria-hidden />
           <div
             aria-hidden
             className="pointer-events-none absolute inset-0"

@@ -1,0 +1,541 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.5.1",
+  "questions": [
+    {
+      "id": "0625-1.5.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Determine"
+      ],
+      "stem": "Two horizontal forces act on a box: {{F1}} N to the right and {{F2}} N to the left.",
+      "template": {
+        "vars": [
+          {
+            "name": "F1",
+            "min": 20,
+            "max": 60,
+            "step": 2
+          },
+          {
+            "name": "F2",
+            "min": 2,
+            "max": 18,
+            "step": 2
+          }
+        ],
+        "derived": [
+          {
+            "name": "R",
+            "expr": "F1 - F2"
+          },
+          {
+            "name": "S",
+            "expr": "F1 + F2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the resultant force on the box?",
+          "options": [
+            "{{R}} N to the right",
+            "{{S}} N to the right",
+            "{{R}} N to the left",
+            "{{S}} N to the left"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Forces in opposite directions subtract: {{F1}} − {{F2}} = {{R}} N, in the direction of the larger force (to the right)."
+    },
+    {
+      "id": "0625-1.5.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A car moves along a straight, level road at a constant speed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the resultant force on the car?",
+          "options": [
+            "zero",
+            "equal to the weight of the car",
+            "in the direction the car is moving",
+            "opposite to the direction the car is moving"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "An object moving in a straight line at constant speed has no resultant force on it: the driving force balances friction and air resistance."
+    },
+    {
+      "id": "0625-1.5.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Friction acts between two solid surfaces.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about friction between solid surfaces is correct?",
+          "options": [
+            "It opposes motion and causes heating.",
+            "It only acts on objects moving through air.",
+            "It acts in the direction of motion.",
+            "It makes moving objects speed up."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Friction impedes (opposes) motion between surfaces and transfers energy to the internal (thermal) store, so the surfaces warm up."
+    },
+    {
+      "id": "0625-1.5.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A cyclist rides along a flat road.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about the air resistance on the cyclist is correct?",
+          "options": [
+            "It is a frictional force that increases as the cyclist goes faster.",
+            "It only acts when the cyclist is slowing down.",
+            "It acts in the same direction as the cyclist is moving.",
+            "It stays the same whatever the cyclist’s speed."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Air resistance is friction (drag) from the air. It opposes the motion and grows as speed increases."
+    },
+    {
+      "id": "0625-1.5.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A resultant force acts on a moving object.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What can the resultant force change?",
+          "options": [
+            "the speed or the direction of the object",
+            "the mass of the object",
+            "the weight of the object",
+            "nothing, because the object is already moving"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "A resultant force changes velocity: it can speed an object up, slow it down or change its direction."
+    },
+    {
+      "id": "0625-1.5.1-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A resultant force of {{F}} N acts on a trolley of mass {{m}} kg that is initially at rest.",
+      "template": {
+        "vars": [
+          {
+            "name": "F",
+            "min": 2.0,
+            "max": 12.0,
+            "step": 0.5
+          },
+          {
+            "name": "m",
+            "min": 0.5,
+            "max": 4.0,
+            "step": 0.5
+          },
+          {
+            "name": "t",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "a",
+            "expr": "F / m"
+          },
+          {
+            "name": "v",
+            "expr": "F / m * t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the acceleration of the trolley.",
+          "answer": "a",
+          "points": [
+            {
+              "code": "C1",
+              "text": "a = F ÷ m"
+            },
+            {
+              "code": "A1",
+              "text": "{{a}} m/s²"
+            }
+          ],
+          "working": "a = {{F}} ÷ {{m}} = {{a}} m/s²",
+          "unit": "m/s²",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the speed of the trolley after {{t}} s.",
+          "answer": "v",
+          "points": [
+            {
+              "code": "C1",
+              "text": "v = a × t (starts from rest)"
+            },
+            {
+              "code": "A1",
+              "text": "{{v}} m/s"
+            }
+          ],
+          "working": "v = {{a}} × {{t}} = {{v}} m/s",
+          "unit": "m/s",
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.1-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A load of {{F}} N stretches a spring by {{x}} cm. The spring obeys F = kx.",
+      "template": {
+        "vars": [
+          {
+            "name": "F",
+            "min": 2.0,
+            "max": 8.0,
+            "step": 0.5
+          },
+          {
+            "name": "x",
+            "min": 2.0,
+            "max": 10.0,
+            "step": 0.5
+          },
+          {
+            "name": "F2",
+            "min": 1.0,
+            "max": 6.0,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "k",
+            "expr": "F / (x / 100)"
+          },
+          {
+            "name": "x2",
+            "expr": "F2 / F * x"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the spring constant k in N/m.",
+          "answer": "k",
+          "points": [
+            {
+              "code": "C1",
+              "text": "k = F ÷ x, with x in metres"
+            },
+            {
+              "code": "A1",
+              "text": "{{k}} N/m"
+            }
+          ],
+          "working": "k = {{F}} ÷ ({{x}} ÷ 100) = {{k}} N/m",
+          "unit": "N/m",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the extension in cm produced by a load of {{F2}} N. Assume the spring is within its limit of proportionality.",
+          "answer": "x2",
+          "points": [
+            {
+              "code": "C1",
+              "text": "x = F ÷ k (or extension ∝ load)"
+            },
+            {
+              "code": "A1",
+              "text": "{{x2}} cm"
+            }
+          ],
+          "working": "x = {{F2}} ÷ {{F}} × {{x}} = {{x2}} cm",
+          "unit": "cm",
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.1-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Plot",
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student hangs loads on a spring and measures its length each time. The table shows her results.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "load / N",
+          "length / cm",
+          "extension / cm"
+        ],
+        "rows": [
+          [
+            "0",
+            "12.0",
+            "0"
+          ],
+          [
+            "1.0",
+            "14.1",
+            "2.1"
+          ],
+          [
+            "2.0",
+            "16.0",
+            "4.0"
+          ],
+          [
+            "3.0",
+            "18.1",
+            "6.1"
+          ],
+          [
+            "4.0",
+            "20.0",
+            "8.0"
+          ],
+          [
+            "5.0",
+            "23.5",
+            ""
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the extension for a load of 5.0 N.",
+          "answer": 11.5,
+          "points": [
+            {
+              "text": "11.5 cm"
+            }
+          ],
+          "working": "extension = 23.5 − 12.0 = 11.5 cm",
+          "unit": "cm",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plot a graph of extension (y-axis) against load (x-axis) and draw the best-fit line through the first five points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with quantity and unit (extension / cm, load / N)."
+            },
+            {
+              "code": "B1",
+              "text": "Scales chosen so the points fill more than half the grid."
+            },
+            {
+              "code": "B1",
+              "text": "All six points plotted to within half a small square."
+            },
+            {
+              "code": "B1",
+              "text": "A single thin straight line through the first five points (and the origin)."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship between load and extension shown by the first five points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The extension is directly proportional to the load (straight line through the origin)."
+            }
+          ],
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the point for 5.0 N does not fit the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The spring has been stretched beyond its limit of proportionality (stretched too far)."
+            }
+          ],
+          "label": "d"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she should read the length of the spring to make her readings accurate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "With her eye level with the bottom of the spring (avoid parallax), using a set square or pointer against a vertical ruler."
+            }
+          ],
+          "label": "e"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.5.1-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Explain",
+        "State",
+        "Describe"
+      ],
+      "stem": "A car travels around a circular track at a constant speed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the car is accelerating even though its speed is constant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Its direction of motion keeps changing, so its velocity changes."
+            },
+            {
+              "code": "B1",
+              "text": "Acceleration is a change in velocity (velocity is a vector)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the direction of the resultant force on the car.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Towards the centre of the circle (perpendicular to its motion)."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "The car goes round again. Describe how the resultant force needed changes when (i) its speed increases, (ii) it follows a circle of larger radius at the same speed, (iii) it carries a heavier load at the same speed and radius.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(i) A larger force is needed."
+            },
+            {
+              "code": "B1",
+              "text": "(ii) A smaller force is needed."
+            },
+            {
+              "code": "B1",
+              "text": "(iii) A larger force is needed."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.1-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A load–extension graph is drawn for a metal spring.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the limit of proportionality?",
+          "options": [
+            "the point beyond which extension is no longer proportional to load",
+            "the largest load the spring can support before it breaks",
+            "the point where the spring has zero extension",
+            "the load at which the spring constant doubles"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Up to the limit of proportionality the graph is a straight line through the origin. Beyond it, the graph curves."
+    }
+  ]
+}

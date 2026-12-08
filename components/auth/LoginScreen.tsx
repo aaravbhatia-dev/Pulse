@@ -25,6 +25,24 @@ function enterDemo() {
   window.location.assign('/today');
 }
 
+function schoolDomainsText(): string {
+  return ALLOWED_EMAIL_DOMAINS.length > 0 ? ALLOWED_EMAIL_DOMAINS.map((d) => `@${d}`).join(' or ') : 'school';
+}
+
+/** Plain-language versions of the Supabase Auth errors students actually hit. */
+function signInErrorMessage(message: string, usedAccessCode: boolean): string {
+  if (/database error/i.test(message)) {
+    // The sign-up gate (school domain or access code) rejected the new account.
+    return usedAccessCode
+      ? "That access code isn't valid or has run out. Check it with your teacher, or use your school email."
+      : `StudyFit is only for ${schoolDomainsText()} emails. Have an access code from your teacher? Enter it below.`;
+  }
+  if (/rate limit|too many/i.test(message)) {
+    return 'Too many sign-in emails were sent just now. Wait a minute, then try again.';
+  }
+  return message;
+}
+
 export function LoginScreen() {
   const router = useRouter();
   const [phase, setPhase] = useState<Phase>('email');
@@ -63,7 +81,7 @@ export function LoginScreen() {
     }
     if (!isAllowedEmail(clean) && !accessCode.trim()) {
       setShowAccess(true);
-      setError(`Use your school email (${ALLOWED_EMAIL_DOMAINS.map((d) => `@${d}`).join(', ')}) or enter an access code from your teacher.`);
+      setError(`StudyFit is only for ${schoolDomainsText()} emails. Have an access code from your teacher? Enter it below.`);
       return;
     }
     setBusy(true);
@@ -78,11 +96,8 @@ export function LoginScreen() {
     });
     setBusy(false);
     if (authError) {
-      setError(
-        /database error/i.test(authError.message)
-          ? 'Sign-ups are limited to school email domains or a valid access code.'
-          : authError.message,
-      );
+      if (/database error/i.test(authError.message)) setShowAccess(true);
+      setError(signInErrorMessage(authError.message, Boolean(accessCode.trim())));
       return;
     }
     setEmail(clean);
@@ -209,6 +224,9 @@ export function LoginScreen() {
             <Sparkles className="size-4 text-brand" aria-hidden /> Explore the demo without an account
           </button>
         ) : null}
+        <a href="/privacy" className="mx-auto mt-4 block w-fit text-[12px] text-faint underline-offset-4 transition hover:text-muted hover:underline">
+          Privacy: what StudyFit stores and how to delete it
+        </a>
       </motion.div>
     </main>
   );

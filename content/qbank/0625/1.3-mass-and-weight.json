@@ -1,0 +1,337 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.3",
+  "questions": [
+    {
+      "id": "0625-1.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Mass and weight are different quantities.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is weight?",
+          "options": [
+            "the gravitational force acting on an object",
+            "the quantity of matter in an object",
+            "the mass per unit volume of an object",
+            "the turning effect of gravity about a pivot"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Weight is a force: the gravitational force on an object’s mass, measured in newtons. Mass is the quantity of matter, measured in kilograms."
+    },
+    {
+      "id": "0625-1.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Predict"
+      ],
+      "stem": "An astronaut travels from the Earth to the Moon. The gravitational field strength on the Moon is smaller than on the Earth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do her mass and her weight on the Moon compare with their values on the Earth?",
+          "options": [
+            "Her mass is the same and her weight is smaller.",
+            "Her mass and her weight are both smaller.",
+            "Her mass is smaller and her weight is the same.",
+            "Her mass and her weight are both the same."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Mass is the quantity of matter, so it does not change. Weight = mass × g, and g is smaller on the Moon, so her weight is smaller."
+    },
+    {
+      "id": "0625-1.3-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bag of sugar has a mass of {{mg}} g. The gravitational field strength is 9.8 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "mg",
+            "min": 100,
+            "max": 900,
+            "step": 50
+          }
+        ],
+        "derived": [
+          {
+            "name": "m",
+            "expr": "mg / 1000"
+          },
+          {
+            "name": "W",
+            "expr": "mg / 1000 * 9.8"
+          },
+          {
+            "name": "Wg",
+            "expr": "mg * 9.8"
+          },
+          {
+            "name": "Wm",
+            "expr": "mg / 1000"
+          },
+          {
+            "name": "Wd",
+            "expr": "mg / 1000 / 9.8"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the weight of the bag?",
+          "options": [
+            "{{W}} N",
+            "{{Wg}} N",
+            "{{Wm}} N",
+            "{{Wd}} N"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Convert to kilograms first: {{mg}} g = {{m}} kg. W = mg = {{m}} × 9.8 = {{W}} N."
+    },
+    {
+      "id": "0625-1.3-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "State",
+        "Explain"
+      ],
+      "stem": "A rover has a mass of {{m}} kg. The gravitational field strength on Mars is 3.7 N/kg and on the Earth it is 9.8 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 150,
+            "max": 1000,
+            "step": 25
+          }
+        ],
+        "derived": [
+          {
+            "name": "Wmars",
+            "expr": "m * 3.7"
+          },
+          {
+            "name": "Wearth",
+            "expr": "m * 9.8"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the weight of the rover on Mars.",
+          "answer": "Wmars",
+          "points": [
+            {
+              "code": "C1",
+              "text": "W = mg"
+            },
+            {
+              "code": "A1",
+              "text": "{{Wmars}} N"
+            }
+          ],
+          "working": "W = {{m}} × 3.7 = {{Wmars}} N",
+          "unit": "N",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "State the mass of the rover on Mars.",
+          "answer": "m",
+          "points": [
+            {
+              "text": "{{m}} kg (mass does not change)"
+            }
+          ],
+          "working": "Mass stays {{m}} kg wherever the rover is.",
+          "unit": "kg",
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the rover weighs less on Mars than on the Earth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The gravitational field strength on Mars is smaller, so the gravitational force on the same mass is smaller."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A beam balance compares the mass of an object with standard masses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A beam balance gives the same result on the Moon as on the Earth. Why?",
+          "options": [
+            "Both sides of the balance are pulled down by the same smaller gravitational field.",
+            "The object has no weight on the Moon.",
+            "The standard masses become heavier on the Moon.",
+            "A beam balance measures the volume of an object."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Weights on both sides change by the same factor, so a balance that balances on the Earth also balances on the Moon."
+    },
+    {
+      "id": "0625-1.3-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Weight can be described in terms of a gravitational field.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement describes weight?",
+          "options": [
+            "It is the effect of a gravitational field on a mass.",
+            "It is a measure of how much matter an object contains.",
+            "It is a scalar quantity measured in kilograms.",
+            "It is the same everywhere in the Universe."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "A gravitational field exerts a force on any mass in it. That force is the object’s weight."
+    },
+    {
+      "id": "0625-1.3-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "The gravitational field strength at a place is given the symbol g.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is gravitational field strength defined?",
+          "options": [
+            "force per unit mass",
+            "mass per unit force",
+            "force × mass",
+            "weight per unit volume"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "g = W ÷ m, so it is the force per unit mass, in N/kg. It is numerically equal to the acceleration of free fall."
+    },
+    {
+      "id": "0625-1.3-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An object weighs {{W}} N on the Earth, where g = 9.8 N/kg. The gravitational field strength on the Moon is 1.6 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "W",
+            "min": 4.9,
+            "max": 98.0,
+            "step": 4.9
+          }
+        ],
+        "derived": [
+          {
+            "name": "m",
+            "expr": "W / 9.8"
+          },
+          {
+            "name": "Wm",
+            "expr": "W / 9.8 * 1.6"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the mass of the object.",
+          "answer": "m",
+          "points": [
+            {
+              "code": "C1",
+              "text": "m = W ÷ g"
+            },
+            {
+              "code": "A1",
+              "text": "{{m}} kg"
+            }
+          ],
+          "working": "m = {{W}} ÷ 9.8 = {{m}} kg",
+          "unit": "kg",
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the weight of the object on the Moon.",
+          "answer": "Wm",
+          "points": [
+            {
+              "code": "C1",
+              "text": "W = mg with g = 1.6 N/kg"
+            },
+            {
+              "code": "A1",
+              "text": "{{Wm}} N"
+            }
+          ],
+          "working": "W = {{m}} × 1.6 = {{Wm}} N",
+          "unit": "N",
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+name: Weekly database backup
+
+# The Supabase free plan has no automatic backups. This takes a weekly data-only
+# dump (the schema itself lives in supabase/schema.sql), encrypts it, and keeps it
+# as a workflow artifact for 30 days.
+#
+# Setup (once): GitHub repo → Settings → Secrets and variables → Actions → Secrets:
+#   SUPABASE_DB_URL     Supabase → Connect → "Session pooler" connection string
+#                       (GitHub runners need the IPv4 pooler, not the direct host)
+#   BACKUP_PASSPHRASE   a long random passphrase; keep a copy somewhere safe
+#
+# Restore: download the artifact, then
+#   gpg --decrypt studyfit-backup-<date>.tar.gz.gpg | tar xz
+#   psql "<connection string>" -f public-private.sql   (and auth-users.sql if needed)
+
+on:
+  schedule:
+    - cron: '41 21 * * 0'
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check secrets
+        id: check
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          if [ -z "$DB_URL" ] || [ -z "$PASSPHRASE" ]; then
+            echo "::warning::Add the SUPABASE_DB_URL and BACKUP_PASSPHRASE repository secrets to enable backups."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install the PostgreSQL 17 client
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl -fsSLo /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc
+          echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" \
+            | sudo tee /etc/apt/sources.list.d/pgdg.list > /dev/null
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq postgresql-client-17
+
+      - name: Dump and encrypt
+        if: steps.check.outputs.ready == 'true'
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          PG_DUMP=/usr/lib/postgresql/17/bin/pg_dump
+          stamp=$(date -u +%Y-%m-%d)
+          mkdir -p dump
+          "$PG_DUMP" "$DB_URL" --data-only --no-owner --no-privileges --schema=public --schema=private --file=dump/public-private.sql
+          "$PG_DUMP" "$DB_URL" --data-only --no-owner --no-privileges --table=auth.users --table=auth.identities --file=dump/auth-users.sql
+          tar czf - -C dump . \
+            | gpg --batch --yes --pinentry-mode loopback --passphrase "$PASSPHRASE" \
+                  --symmetric --cipher-algo AES256 -o "studyfit-backup-$stamp.tar.gz.gpg"
+          rm -rf dump
+          ls -lh studyfit-backup-*.gpg
+
+      - name: Keep the encrypted backup
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: studyfit-backup
+          path: studyfit-backup-*.tar.gz.gpg
+          retention-days: 30
+          if-no-files-found: error

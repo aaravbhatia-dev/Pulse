@@ -27,3 +27,9 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# compiled unit tests (npm test)
+/.test-dist/
+build-check.log
+
+.vercel

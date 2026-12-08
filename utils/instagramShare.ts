@@ -47,11 +47,11 @@ function fontStacks(): { body: string; display: string } {
   const fallback = 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
   if (typeof window === 'undefined') return { body: fallback, display: fallback };
   const root = getComputedStyle(document.documentElement);
-  const inter = root.getPropertyValue('--font-inter').trim();
-  const jakarta = root.getPropertyValue('--font-jakarta').trim();
+  const body = root.getPropertyValue('--font-body').trim();
+  const heading = root.getPropertyValue('--font-heading').trim();
   return {
-    body: inter ? `${inter}, ${fallback}` : fallback,
-    display: jakarta ? `${jakarta}, ${inter || fallback}, ${fallback}` : inter ? `${inter}, ${fallback}` : fallback,
+    body: body ? `${body}, ${fallback}` : fallback,
+    display: heading ? `${heading}, ${fallback}` : fallback,
   };
 }
 
@@ -191,12 +191,13 @@ export async function renderRingsStory(stats: StoryStats, target?: HTMLCanvasEle
   const values: Record<RingId, number> = { focus: stats.focus, syllabus: stats.syllabus, wellness: stats.wellness };
   const closed = RING_ORDER.filter((id) => values[id] >= 1).length;
 
-  // Background: obsidian with soft ring-colour light.
+  // Background: aurora glow — layered off-centre radial light in the ring colours
+  // (Phase 8C motif), not a full gradient wash. Canvas stays obsidian underneath.
   ctx.fillStyle = BG;
   ctx.fillRect(0, 0, W, STORY_HEIGHT);
-  glow(ctx, 160, 560, 760, RING_STYLES.focus.color, 0.2);
-  glow(ctx, 960, 1180, 700, RING_STYLES.wellness.color, 0.12);
-  glow(ctx, 540, 820, 520, RING_STYLES.syllabus.color, 0.08);
+  glow(ctx, 120, 480, 620, RING_STYLES.focus.color, 0.28);
+  glow(ctx, 980, 1220, 640, RING_STYLES.wellness.color, 0.22);
+  glow(ctx, 560, 900, 560, RING_STYLES.syllabus.color, 0.18);
 
   // Brand mark + date.
   ctx.textBaseline = 'alphabetic';
@@ -268,6 +269,13 @@ export async function renderRingsStory(stats: StoryStats, target?: HTMLCanvasEle
     ctx.strokeStyle = CARD_STROKE;
     ctx.lineWidth = 2;
     ctx.stroke();
+    // Scoreboard chip (Phase 8C motif): a solid top bar in the stat's ring colour.
+    ctx.save();
+    roundRect(ctx, x, y, cardW, cardH, 40);
+    ctx.clip();
+    ctx.fillStyle = card.color;
+    ctx.fillRect(x, y, cardW, 6);
+    ctx.restore();
     drawIcon(ctx, card.icon, x + 36, y + 32, 40, card.color);
     ctx.textAlign = 'left';
     ctx.fillStyle = MUTED;

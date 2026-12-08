@@ -1,0 +1,429 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.5.2",
+  "questions": [
+    {
+      "id": "0625-1.5.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A force of {{F}} N acts at right angles to a spanner, {{d}} cm from the centre of the nut.",
+      "template": {
+        "vars": [
+          {
+            "name": "F",
+            "min": 10,
+            "max": 60,
+            "step": 5
+          },
+          {
+            "name": "d",
+            "min": 15,
+            "max": 90,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "dm",
+            "expr": "d / 100"
+          },
+          {
+            "name": "M",
+            "expr": "F * d / 100"
+          },
+          {
+            "name": "Mc",
+            "expr": "F * d"
+          },
+          {
+            "name": "Mi",
+            "expr": "F / (d / 100)"
+          },
+          {
+            "name": "Mj",
+            "expr": "d / 100 / F"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the moment of the force about the nut?",
+          "options": [
+            "{{M}} N m",
+            "{{Mc}} N m",
+            "{{Mi}} N m",
+            "{{Mj}} N m"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Moment = force × perpendicular distance from the pivot = {{F}} × {{dm}} m = {{M}} N m. Convert cm to m first."
+    },
+    {
+      "id": "0625-1.5.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A mechanic finds a nut too tight to undo with a short spanner, but undoes it easily with a long one.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the long spanner easier to use?",
+          "options": [
+            "The same force has a larger moment about the nut.",
+            "The mechanic’s force is larger.",
+            "The pivot moves closer to the force.",
+            "The friction on the nut is smaller."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Moment = force × perpendicular distance. A longer spanner increases the distance, so the same force gives a larger turning effect."
+    },
+    {
+      "id": "0625-1.5.2-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A uniform beam is balanced at its centre. A weight of {{W1}} N hangs {{d1}} cm to the left of the pivot. A weight of {{W2}} N is moved along the right-hand side until the beam balances.",
+      "template": {
+        "vars": [
+          {
+            "name": "W1",
+            "min": 2,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "name": "k",
+            "min": 1,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "d1",
+            "min": 10,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "W2",
+            "expr": "W1 + k"
+          },
+          {
+            "name": "d2",
+            "expr": "W1 * d1 / (W1 + k)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the distance of the {{W2}} N weight from the pivot.",
+          "answer": "d2",
+          "points": [
+            {
+              "code": "C1",
+              "text": "principle of moments: clockwise moment = anticlockwise moment"
+            },
+            {
+              "code": "C1",
+              "text": "{{W1}} × {{d1}} = {{W2}} × d"
+            },
+            {
+              "code": "A1",
+              "text": "{{d2}} cm"
+            }
+          ],
+          "working": "d = {{W1}} × {{d1}} ÷ {{W2}} = {{d2}} cm",
+          "unit": "cm"
+        }
+      ],
+      "explanation": "For balance, the moments on each side of the pivot are equal."
+    },
+    {
+      "id": "0625-1.5.2-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A uniform beam is pivoted at its centre. On the left, a {{A}} N weight hangs {{a}} cm from the pivot and a {{B}} N weight hangs {{b}} cm from the pivot. An upward force... is not used: instead, a single weight hangs {{c}} cm to the right of the pivot.",
+      "template": {
+        "vars": [
+          {
+            "name": "A",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "a",
+            "min": 10,
+            "max": 20,
+            "step": 5
+          },
+          {
+            "name": "B",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 25,
+            "max": 40,
+            "step": 5
+          },
+          {
+            "name": "c",
+            "min": 30,
+            "max": 45,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "F",
+            "expr": "(A * a + B * b) / c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the weight that balances the beam.",
+          "answer": "F",
+          "points": [
+            {
+              "code": "C1",
+              "text": "total anticlockwise moment = {{A}} × {{a}} + {{B}} × {{b}}"
+            },
+            {
+              "code": "C1",
+              "text": "equals clockwise moment F × {{c}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{F}} N"
+            }
+          ],
+          "working": "F = ({{A}} × {{a}} + {{B}} × {{b}}) ÷ {{c}} = {{F}} N",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "An object is in equilibrium.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement must be correct?",
+          "options": [
+            "There is no resultant force and no resultant moment on it.",
+            "There is no resultant force, but there can be a resultant moment.",
+            "The object must be at rest.",
+            "All the forces on it are the same size."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Equilibrium needs both: no resultant force and no resultant moment. An object in equilibrium can still move at constant velocity."
+    },
+    {
+      "id": "0625-1.5.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Record",
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student balances a metre rule at its 50.0 cm mark on a pivot. She hangs a 2.0 N load at the 20.0 cm mark and moves a load of unknown weight W along the other side until the rule balances.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Record the position of the unknown load shown on the metre rule.",
+          "answer": 72.4,
+          "points": [
+            {
+              "text": "72.4 cm"
+            }
+          ],
+          "working": "Each small division is 0.1 cm: 72.4 cm.",
+          "unit": "cm",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "diagram": {
+            "kind": "scale",
+            "label": "metre rule",
+            "unit": "cm",
+            "min": 70,
+            "max": 80,
+            "major": 1,
+            "minor": 0.1,
+            "value": 72.4
+          },
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the distance of the unknown load from the pivot.",
+          "answer": 22.4,
+          "points": [
+            {
+              "text": "22.4 cm"
+            }
+          ],
+          "working": "72.4 − 50.0 = 22.4 cm",
+          "unit": "cm",
+          "tolerance": {
+            "abs": 0.05
+          },
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate W.",
+          "answer": 2.68,
+          "points": [
+            {
+              "code": "C1",
+              "text": "2.0 × 30.0 = W × 22.4"
+            },
+            {
+              "code": "A1",
+              "text": "2.7 N (allow your own distance carried through)"
+            }
+          ],
+          "working": "W = 2.0 × 30.0 ÷ 22.4 = 2.68 N",
+          "unit": "N",
+          "tolerance": {
+            "rel": 0.03
+          },
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the metre rule is pivoted at its centre.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the weight of the rule acts through the pivot and has no moment."
+            }
+          ],
+          "label": "d"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one difficulty in this experiment and how to reduce it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is hard to tell exactly when the rule balances: make small adjustments and check it stays level, or repeat with different positions and average."
+            }
+          ],
+          "label": "e"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.5.2-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that there is no resultant moment on an object in equilibrium.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe an experiment she could do. Include the measurements and how she uses them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Balance a metre rule on a pivot at its centre."
+            },
+            {
+              "code": "B1",
+              "text": "Hang different loads at different distances on both sides until it balances."
+            },
+            {
+              "code": "B1",
+              "text": "Record each force and its distance from the pivot."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate the total clockwise and anticlockwise moments."
+            },
+            {
+              "code": "B1",
+              "text": "They are equal (within experimental error), so there is no resultant moment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Forces can have a turning effect about a pivot.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the moment of a force about a pivot?",
+          "options": [
+            "force × perpendicular distance from the pivot to the line of the force",
+            "force ÷ distance from the pivot",
+            "force × time for which the force acts",
+            "force × area over which it acts"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Moment = force × perpendicular distance from the pivot. Its unit is N m."
+    }
+  ]
+}
