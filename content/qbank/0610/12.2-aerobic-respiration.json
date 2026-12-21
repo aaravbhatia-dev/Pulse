@@ -1,0 +1,155 @@
+{
+  "subject": "0610",
+  "topicId": "0610-12.2",
+  "questions": [
+    {
+      "id": "0610-12.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Aerobic respiration uses oxygen.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the word equation for aerobic respiration?",
+          "options": [
+            "glucose + oxygen → carbon dioxide + water",
+            "carbon dioxide + water → glucose + oxygen",
+            "glucose → lactic acid",
+            "glucose → alcohol + carbon dioxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.2-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Aerobic respiration releases a lot of energy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the balanced chemical equation for aerobic respiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+            },
+            {
+              "code": "B1",
+              "text": "correct formulae and balancing"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0610-12.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Respiration happens inside a cell structure.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which structure does most aerobic respiration take place?",
+          "options": [
+            "mitochondria",
+            "ribosomes",
+            "nucleus",
+            "chloroplasts"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.2-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Yeast is kept at different temperatures and the volume of gas it produces in 10 minutes is measured.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "volume of gas / cm³"
+        ],
+        "rows": [
+          [
+            "10",
+            "2"
+          ],
+          [
+            "20",
+            "6"
+          ],
+          [
+            "35",
+            "14"
+          ],
+          [
+            "45",
+            "8"
+          ],
+          [
+            "60",
+            "1"
+          ]
+        ],
+        "caption": "Yeast results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of temperature on gas production.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gas production increases from 10 °C to a maximum at 35 °C …"
+            },
+            {
+              "code": "B1",
+              "text": "… then decreases at higher temperatures."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the decrease above 35 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzymes in respiration are denatured."
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

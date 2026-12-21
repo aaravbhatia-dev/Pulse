@@ -1,0 +1,135 @@
+{
+  "subject": "0620",
+  "topicId": "0620-2.2",
+  "questions": [
+    {
+      "id": "0620-2.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "An atom contains protons, neutrons and electrons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which particle has a relative mass of about 1/1840 and a charge of −1?",
+          "options": [
+            "electron",
+            "proton",
+            "neutron",
+            "nucleus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Magnesium has proton number 12.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the electronic configuration of a magnesium atom?",
+          "options": [
+            "2,8,2",
+            "2,8,1",
+            "2,10",
+            "2,2,8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "An element has the electronic configuration 2,8,7.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which group and period of the Periodic Table is it?",
+          "options": [
+            "Group VII, Period 3",
+            "Group III, Period 7",
+            "Group VII, Period 2",
+            "Group I, Period 3"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The number of outer electrons (7) gives the group; the number of occupied shells (3) gives the period. This is chlorine."
+    },
+    {
+      "id": "0620-2.2-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "An atom of potassium is written ³⁹₁₉K.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State the numbers of protons, neutrons and electrons in this atom.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "19 protons"
+            },
+            {
+              "code": "B1",
+              "text": "20 neutrons"
+            },
+            {
+              "code": "B1",
+              "text": "19 electrons"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-2.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The noble gases are very unreactive.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Their atoms have full outer shells of electrons.",
+            "Their atoms have no electrons.",
+            "Their atoms have only one electron in the outer shell.",
+            "They are all gases at room temperature."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

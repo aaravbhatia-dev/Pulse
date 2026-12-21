@@ -34,13 +34,14 @@ export function HeroRingsCard() {
   const toggle = (id: RingId) => setSelected((current) => (current === id ? null : id));
 
   return (
-    <Card className="overflow-hidden">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-24 -top-24 size-72 rounded-full opacity-[0.07] blur-3xl"
-        style={{ background: 'radial-gradient(circle, #3B82F6, transparent 70%)' }}
-      />
-      <div className="flex flex-col items-center gap-6 sm:flex-row sm:items-center sm:gap-8">
+    <Card className="isolate overflow-hidden">
+      {/* Phase 8C: aurora + graph paper behind the day's main moment, kept soft.
+          -z-10 inside the isolated card keeps it behind every child, positioned or not. */}
+      <div className="pointer-events-none absolute inset-0 -z-10 opacity-60" aria-hidden>
+        <div className="motif-aurora" />
+        <div className="motif-graph-paper" />
+      </div>
+      <div className="relative flex flex-col items-center gap-6 sm:flex-row sm:items-center sm:gap-8">
         <ActivityRings
           size={desktop ? 228 : 212}
           stroke={desktop ? 22 : 20}

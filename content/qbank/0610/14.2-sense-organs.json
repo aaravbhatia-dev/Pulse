@@ -1,0 +1,110 @@
+{
+  "subject": "0610",
+  "topicId": "0610-14.2",
+  "questions": [
+    {
+      "id": "0610-14.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The eye contains many parts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the function of the iris?",
+          "options": [
+            "to control how much light enters the eye",
+            "to focus light on the retina",
+            "to carry impulses to the brain",
+            "to detect light"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A person walks from a dark room into bright sunlight.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the pupil?",
+          "options": [
+            "It becomes smaller as the circular muscles of the iris contract.",
+            "It becomes larger as the radial muscles contract.",
+            "It becomes smaller as the radial muscles contract.",
+            "It stays the same."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.2-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The eye focuses on a near object.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the changes in the eye that allow this (accommodation).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ciliary muscles contract."
+            },
+            {
+              "code": "B1",
+              "text": "Suspensory ligaments slacken."
+            },
+            {
+              "code": "B1",
+              "text": "The lens becomes fatter (more convex), refracting light more."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-14.2-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The retina contains rods and cones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Cones detect colour and work in bright light; rods work in dim light.",
+            "Rods detect colour.",
+            "Cones work best in dim light.",
+            "Rods are concentrated in the fovea."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

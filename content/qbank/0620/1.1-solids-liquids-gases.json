@@ -1,0 +1,162 @@
+{
+  "subject": "0620",
+  "topicId": "0620-1.1",
+  "questions": [
+    {
+      "id": "0620-1.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A substance has a melting point of −7 °C and a boiling point of 59 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its state at 25 °C?",
+          "options": [
+            "liquid",
+            "solid",
+            "gas",
+            "it is changing from liquid to gas"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "25 °C is above the melting point and below the boiling point, so the substance is a liquid."
+    },
+    {
+      "id": "0620-1.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Changes of state have names.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the change from a gas directly into a liquid called?",
+          "options": [
+            "condensation",
+            "evaporation",
+            "sublimation",
+            "freezing"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-1.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The kinetic particle theory describes the three states of matter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the particles in a gas?",
+          "options": [
+            "far apart, moving randomly and quickly",
+            "close together, vibrating about fixed positions",
+            "close together, sliding past each other",
+            "far apart, in a regular arrangement"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-1.1-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A sample of a pure solid is heated steadily. Its temperature stays constant while it melts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain, in terms of particles, why the temperature does not change while the solid melts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The energy supplied is used to overcome the forces of attraction between the particles."
+            },
+            {
+              "code": "B1",
+              "text": "So the kinetic energy of the particles does not increase …"
+            },
+            {
+              "code": "B1",
+              "text": "… and the temperature stays the same until all the solid has melted."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-1.1-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A sealed syringe contains a fixed mass of gas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change makes the volume of the gas increase?",
+          "options": [
+            "increasing the temperature at constant pressure",
+            "increasing the pressure at constant temperature",
+            "decreasing the temperature at constant pressure",
+            "cooling the gas and increasing the pressure"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-1.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ice cubes are left on a plate in a warm room.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the arrangement and movement of the water particles as the ice melts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They change from a regular arrangement to a random one."
+            },
+            {
+              "code": "B1",
+              "text": "They change from vibrating about fixed positions to moving around each other."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

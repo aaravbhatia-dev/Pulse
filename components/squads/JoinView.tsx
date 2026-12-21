@@ -1,10 +1,10 @@
 'use client';
 
-import { Users } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { useToast } from '@/components/ui/Toast';
+import { InviteHero } from './InviteHero';
 import { clearPendingJoin } from '@/lib/invites';
 import { useStudyFit } from '@/lib/state/studyfit-store';
 import { useSquads } from '@/lib/state/squad-store';
@@ -50,28 +50,29 @@ export function JoinView({ code }: { code: string }) {
   }, [squads.ready, mode]);
 
   return (
-    <div className="mx-auto flex min-h-[70dvh] max-w-md flex-col items-center justify-center px-6 text-center">
-      <span className="grid size-16 place-items-center rounded-full bg-mastery/15 text-mastery">
-        <Users className="size-8" aria-hidden />
-      </span>
-      <h1 className="type-title mt-6 text-[40px] text-ink">Squad invite</h1>
-      <p className="mt-3 text-[15px] leading-relaxed text-muted">
-        StudyFit squads see who’s studying live, trade kudos and race a weekly leaderboard. Code <span className="font-semibold tracking-[0.15em] text-ink">{code}</span>
-      </p>
-      {mode === 'demo' ? (
-        <p className="mt-6 rounded-2xl border border-hairline bg-surface p-4 text-[14px] text-muted">You’re exploring the demo. Sign in with your school email to join real squads.</p>
-      ) : state === 'error' ? (
+    <InviteHero
+      chip="Squad invite"
+      title="Join my StudyFit squad"
+      body={
         <>
-          <p className="mt-6 text-[14px] text-rag-red">{message}</p>
-          <Button variant="secondary" className="mt-4" onClick={() => router.replace('/squads')}>
+          See who’s studying live, trade kudos and race a weekly leaderboard. Code <span className="font-semibold tracking-[0.15em] text-ink">{code}</span>
+        </>
+      }
+    >
+      {mode === 'demo' ? (
+        <p className="rounded-2xl border border-hairline bg-surface p-4 text-[14px] text-muted">You’re exploring the demo. Sign in with your school email to join real squads.</p>
+      ) : state === 'error' ? (
+        <div className="flex flex-col items-center gap-3 sm:items-start">
+          <p className="text-[14px] text-rag-red">{message}</p>
+          <Button variant="secondary" onClick={() => router.replace('/squads')}>
             Go to Squads
           </Button>
-        </>
+        </div>
       ) : (
-        <Button variant="brand" size="lg" className="mt-8 w-full" disabled={state === 'joining' || !squads.ready} onClick={() => void join()}>
+        <Button variant="brand" size="lg" className="w-full rounded-full sm:w-auto" disabled={state === 'joining' || !squads.ready} onClick={() => void join()}>
           {state === 'joining' || !squads.ready ? 'Joining…' : 'Join squad'}
         </Button>
       )}
-    </div>
+    </InviteHero>
   );
 }

@@ -1,0 +1,305 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.2.2",
+  "questions": [
+    {
+      "id": "0625-2.2.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A block of metal is heated and its temperature rises.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the internal energy of the block?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It becomes zero."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "A rise in temperature means the particles have more kinetic energy, so the internal energy increases."
+    },
+    {
+      "id": "0625-2.2.2-002",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Water has a specific heat capacity of 4200 J/(kg °C). {{m}} kg of water is heated from 20 °C to {{t2}} °C.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 0.5,
+            "max": 3.0,
+            "step": 0.5
+          },
+          {
+            "name": "t2",
+            "min": 40,
+            "max": 90,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "E",
+            "expr": "4200 * m * (t2 - 20)"
+          },
+          {
+            "name": "a",
+            "expr": "4200 * m * t2"
+          },
+          {
+            "name": "b",
+            "expr": "m * (t2 - 20)"
+          },
+          {
+            "name": "c",
+            "expr": "4200 * m * (t2 + 20)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy is needed?",
+          "options": [
+            "{{E}} J",
+            "{{a}} J",
+            "{{b}} J",
+            "{{c}} J"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "ΔE = mcΔθ = {{m}} × 4200 × ({{t2}} − 20) = {{E}} J. Use the temperature change, not the final temperature."
+    },
+    {
+      "id": "0625-2.2.2-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A {{P}} W electric heater warms a {{m}} kg block of aluminium for {{t}} s. The temperature of the block rises by {{dT}} °C. Assume no energy is lost to the surroundings.",
+      "template": {
+        "vars": [
+          {
+            "name": "P",
+            "min": 40,
+            "max": 60,
+            "step": 10
+          },
+          {
+            "name": "m",
+            "min": 1.0,
+            "max": 2.0,
+            "step": 0.5
+          },
+          {
+            "name": "t",
+            "min": 300,
+            "max": 600,
+            "step": 60
+          },
+          {
+            "name": "dT",
+            "min": 10,
+            "max": 20,
+            "step": 2
+          }
+        ],
+        "derived": [
+          {
+            "name": "E",
+            "expr": "P * t"
+          },
+          {
+            "name": "c",
+            "expr": "P * t / (m * dT)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy supplied by the heater.",
+          "answer": "E",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "E = Pt"
+            },
+            {
+              "code": "A1",
+              "text": "{{E}} J"
+            }
+          ],
+          "working": "E = {{P}} × {{t}} = {{E}} J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 3,
+          "prompt": "Calculate the specific heat capacity of aluminium given by these results.",
+          "answer": "c",
+          "unit": "J/(kg °C)",
+          "points": [
+            {
+              "code": "C1",
+              "text": "c = ΔE ÷ (mΔθ)"
+            },
+            {
+              "code": "M1",
+              "text": "= {{E}} ÷ ({{m}} × {{dT}})"
+            },
+            {
+              "code": "A1",
+              "text": "{{c}} J/(kg °C)"
+            }
+          ],
+          "working": "c = {{E}} ÷ ({{m}} × {{dT}}) = {{c}} J/(kg °C)"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.2-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Suggest",
+        "Explain"
+      ],
+      "stem": "A student uses an electric heater to find the specific heat capacity of a metal block. Her value is higher than the accepted value.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest one reason for this, and explain how it makes her value too high.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is lost to the surroundings (the block is not insulated)."
+            },
+            {
+              "code": "B1",
+              "text": "So the temperature rise is smaller than it should be for the energy supplied."
+            },
+            {
+              "code": "B1",
+              "text": "c = ΔE ÷ (mΔθ), so a smaller Δθ gives a larger value of c."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement to the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wrap the block in insulation / put oil in the thermometer hole for good thermal contact / use a lid or mat."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.2.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The same amount of energy is supplied to 1 kg of water and to 1 kg of copper.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The copper becomes much hotter. Why?",
+          "options": [
+            "Copper needs less energy than water to raise the temperature of 1 kg by 1 °C.",
+            "Copper needs more energy than water to raise the temperature of 1 kg by 1 °C.",
+            "The water loses all its energy by evaporation.",
+            "Copper is denser than water."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.2-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A {{m}} kg piece of iron cools from {{t1}} °C to 20 °C. The specific heat capacity of iron is 450 J/(kg °C).",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 0.2,
+            "max": 1.0,
+            "step": 0.1
+          },
+          {
+            "name": "t1",
+            "min": 80,
+            "max": 200,
+            "step": 20
+          }
+        ],
+        "derived": [
+          {
+            "name": "E",
+            "expr": "m * 450 * (t1 - 20)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred from the iron to the surroundings.",
+          "answer": "E",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "ΔE = mcΔθ"
+            },
+            {
+              "code": "A1",
+              "text": "{{E}} J"
+            }
+          ],
+          "working": "ΔE = {{m}} × 450 × ({{t1}} − 20) = {{E}} J"
+        }
+      ]
+    }
+  ]
+}

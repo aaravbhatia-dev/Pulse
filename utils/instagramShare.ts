@@ -91,6 +91,47 @@ function glow(ctx: CanvasRenderingContext2D, x: number, y: number, radius: numbe
   ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
 }
 
+/** Graph-paper grid (study motif): faint dots every 54px. */
+function drawGraphPaper(ctx: CanvasRenderingContext2D, w: number, h: number): void {
+  ctx.save();
+  ctx.fillStyle = 'rgba(255,255,255,0.05)';
+  for (let y = 27; y < h; y += 54) {
+    for (let x = 27; x < w; x += 54) {
+      ctx.beginPath();
+      ctx.arc(x, y, 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+  ctx.restore();
+}
+
+/** Track lanes (gym motif): two diagonal lane lines with distance ticks, top-left. */
+function drawTrackLanes(ctx: CanvasRenderingContext2D): void {
+  ctx.save();
+  ctx.translate(-150, 300);
+  ctx.rotate((-20 * Math.PI) / 180);
+  ctx.lineCap = 'round';
+  ctx.lineWidth = 5;
+  ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(620, 0);
+  ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,0.13)';
+  ctx.beginPath();
+  ctx.moveTo(0, 100);
+  ctx.lineTo(620, 100);
+  ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+  for (const x of [330, 450, 570]) {
+    ctx.beginPath();
+    ctx.moveTo(x, -18);
+    ctx.lineTo(x, 18);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
 function hexToRgba(hex: string, alpha: number): string {
   const value = hex.replace('#', '');
   const n = parseInt(value.length === 3 ? value.replace(/(.)/g, '$1$1') : value, 16);
@@ -195,9 +236,11 @@ export async function renderRingsStory(stats: StoryStats, target?: HTMLCanvasEle
   // (Phase 8C motif), not a full gradient wash. Canvas stays obsidian underneath.
   ctx.fillStyle = BG;
   ctx.fillRect(0, 0, W, STORY_HEIGHT);
-  glow(ctx, 120, 480, 620, RING_STYLES.focus.color, 0.28);
-  glow(ctx, 980, 1220, 640, RING_STYLES.wellness.color, 0.22);
-  glow(ctx, 560, 900, 560, RING_STYLES.syllabus.color, 0.18);
+  glow(ctx, 120, 420, 640, RING_STYLES.syllabus.color, 0.26);
+  glow(ctx, 1000, 1700, 640, BRAND, 0.22);
+  glow(ctx, 540, 820, 540, RING_STYLES.focus.color, 0.2);
+  drawGraphPaper(ctx, W, STORY_HEIGHT);
+  drawTrackLanes(ctx);
 
   // Brand mark + date.
   ctx.textBaseline = 'alphabetic';
@@ -220,6 +263,14 @@ export async function renderRingsStory(stats: StoryStats, target?: HTMLCanvasEle
   ctx.fillStyle = MUTED;
   ctx.font = `500 36px ${fonts.body}`;
   ctx.fillText(closed === 3 ? '1.5× Balance Multiplier active' : `${firstName === 'My' ? 'My' : `${firstName}’s`} daily rings`, W / 2, 432);
+  // Ring-colour bar under the headline (Phase 8C).
+  const bar = ctx.createLinearGradient(W / 2 - 86, 0, W / 2 + 86, 0);
+  bar.addColorStop(0, RING_STYLES.focus.color);
+  bar.addColorStop(0.5, RING_STYLES.syllabus.color);
+  bar.addColorStop(1, RING_STYLES.wellness.color);
+  ctx.fillStyle = bar;
+  roundRect(ctx, W / 2 - 86, 462, 172, 12, 6);
+  ctx.fill();
 
   // Rings.
   const cx = W / 2;
@@ -290,11 +341,19 @@ export async function renderRingsStory(stats: StoryStats, target?: HTMLCanvasEle
     ctx.fillText(card.unit, x + 36 + valueWidth + 14, y + 146);
   });
 
-  // Footer.
+  // Footer: one brand-orange pill (dark text for contrast), then the tagline.
   ctx.textAlign = 'center';
+  const pillText = stats.streak > 0 ? 'Keep the streak going' : 'Study like an athlete';
+  ctx.font = `700 34px ${fonts.body}`;
+  const pillW = ctx.measureText(pillText).width + 112;
+  roundRect(ctx, (W - pillW) / 2, 1746, pillW, 92, 46);
+  ctx.fillStyle = BRAND;
+  ctx.fill();
+  ctx.fillStyle = BG;
+  ctx.fillText(pillText, W / 2, 1804);
   ctx.fillStyle = FAINT;
-  ctx.font = `500 30px ${fonts.body}`;
-  ctx.fillText('Study like an athlete. Peak on exam day.', W / 2, 1790);
+  ctx.font = `500 28px ${fonts.body}`;
+  ctx.fillText('StudyFit · Peak on exam day', W / 2, 1888);
 
   return canvas;
 }

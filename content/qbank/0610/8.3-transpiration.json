@@ -1,0 +1,135 @@
+{
+  "subject": "0610",
+  "topicId": "0610-8.3",
+  "questions": [
+    {
+      "id": "0610-8.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Plants lose water from their leaves.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is transpiration?",
+          "options": [
+            "loss of water vapour from leaves",
+            "movement of sucrose through phloem",
+            "absorption of water by root hairs",
+            "release of oxygen from leaves"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The rate of transpiration varies with conditions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three conditions that increase the rate of transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "higher temperature"
+            },
+            {
+              "code": "B1",
+              "text": "lower humidity"
+            },
+            {
+              "code": "B1",
+              "text": "greater wind speed (or higher light intensity)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A potometer measures water uptake by a leafy shoot. An air bubble moves along a capillary tube.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "The bubble moves 36 mm in 4 minutes. Calculate the rate of movement in mm per minute.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "C1",
+              "text": "36 ÷ 4"
+            },
+            {
+              "code": "A1",
+              "text": "9 mm/min"
+            }
+          ],
+          "working": "36 ÷ 4 = 9 mm/min",
+          "unit": "mm/min"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "A fan is switched on near the shoot. Predict and explain the change in the rate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate increases."
+            },
+            {
+              "code": "B1",
+              "text": "Moving air removes water vapour near the leaf, increasing the concentration gradient for diffusion of water vapour out of the stomata."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants in hot, dry places often have adaptations that reduce water loss.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which adaptation reduces transpiration?",
+          "options": [
+            "a thick waxy cuticle and sunken stomata",
+            "large, thin leaves",
+            "many stomata on the upper surface",
+            "shallow roots only"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

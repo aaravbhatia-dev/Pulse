@@ -1,0 +1,84 @@
+{
+  "subject": "0620",
+  "topicId": "0620-10.2",
+  "questions": [
+    {
+      "id": "0620-10.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "NPK fertilisers help plants grow.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which three elements do they provide?",
+          "options": [
+            "nitrogen, phosphorus and potassium",
+            "nitrogen, potassium and sodium",
+            "neon, phosphorus and potassium",
+            "nitrogen, phosphorus and copper"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-10.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ammonium salts and nitrates are used as fertilisers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which compound is a fertiliser that supplies nitrogen?",
+          "options": [
+            "ammonium nitrate",
+            "sodium chloride",
+            "calcium carbonate",
+            "copper(II) sulfate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-10.2-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: N = 14, H = 1, S = 32, O = 16.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage by mass of nitrogen in ammonium sulfate, (NH₄)₂SO₄.",
+          "answer": 21.2,
+          "points": [
+            {
+              "code": "C1",
+              "text": "Mr = 132; mass of N = 28"
+            },
+            {
+              "code": "A1",
+              "text": "28 ÷ 132 × 100 = 21.2%"
+            }
+          ],
+          "working": "28 ÷ 132 × 100 = 21.2%",
+          "unit": "%"
+        }
+      ]
+    }
+  ]
+}

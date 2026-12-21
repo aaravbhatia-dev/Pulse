@@ -7,6 +7,7 @@ import { RING_STYLES, type RingId } from '@/components/rings/ActivityRings';
 import { Button } from '@/components/ui/Button';
 import { BALANCE_MULTIPLIER } from '@/lib/constants';
 import { useStudyFit } from '@/lib/state/studyfit-store';
+import { RingBar } from '@/components/ui/Motifs';
 
 const RING_ORDER: RingId[] = ['focus', 'syllabus', 'wellness'];
 const PARTICLE_COLORS = [RING_STYLES.focus.color, RING_STYLES.syllabus.color, RING_STYLES.wellness.color];
@@ -202,9 +203,11 @@ export function RingsClosedCelebration({ onShare }: { onShare: () => void }) {
             {celebration.preview ? (
               <span className="mb-2 inline-block rounded-full bg-ink/[0.07] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted">Preview</span>
             ) : null}
-            <h2 id="celebration-title" className="text-[21px] font-semibold leading-snug text-ink">
-              All 3 Rings Closed — {BALANCE_MULTIPLIER}x Balance Multiplier Active
+            <h2 id="celebration-title" className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.01em] text-ink">
+              All 3 rings closed
             </h2>
+            <RingBar className="mx-auto mt-3" />
+            <p className="motif-highlighter mt-3 text-[14px] font-bold text-ink">{BALANCE_MULTIPLIER}× Balance Multiplier active</p>
             <p className="mt-2 text-[13px] leading-relaxed text-muted">
               Focus, Syllabus and Wellness all hit 100% today. Every XP point you earned today counts {BALANCE_MULTIPLIER}× on the squad leaderboard.
             </p>

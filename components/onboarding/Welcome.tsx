@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { ActivityRings, RING_STYLES } from '@/components/rings/ActivityRings';
+import { Sparkles, TrackLanes } from '@/components/ui/Motifs';
 import { Button } from '@/components/ui/Button';
 import { DURATION, EASE_STANDARD, SPRING } from '@/lib/motion';
 
@@ -23,7 +24,10 @@ export function WelcomeIntro({ onStart, onSignIn }: { onStart: () => void; onSig
 
   return (
     <main className="relative grid min-h-dvh place-items-center overflow-hidden bg-canvas px-6 py-12">
-      <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(45% 35% at 50% 18%, rgba(59,130,246,0.14), transparent 70%)' }} />
+      <div className="motif-aurora" aria-hidden />
+      <div className="motif-graph-paper" aria-hidden />
+      <TrackLanes className="-left-16 top-16 w-[340px]" />
+      <Sparkles />
       <div className="relative flex w-full max-w-sm flex-col items-center text-center">
         <motion.div
           initial={reduce ? false : { scale: 0.92, opacity: 0 }}
@@ -45,7 +49,9 @@ export function WelcomeIntro({ onStart, onSignIn }: { onStart: () => void; onSig
           transition={{ duration: DURATION.slow, ease: EASE_STANDARD, delay: reduce ? 0 : 1.1 }}
           className="mt-10 w-full"
         >
-          <h1 className="font-display text-[34px] font-semibold leading-tight tracking-tight text-ink">Study like an athlete.</h1>
+          <h1 className="font-display text-[34px] font-extrabold leading-tight tracking-tight text-ink">
+            Study like an <span className="motif-highlighter">athlete.</span>
+          </h1>
           <p className="mt-3 text-[15px] leading-relaxed text-muted">Close three rings a day: focus, syllabus and wellness. Peak on exam day.</p>
           <Button variant="primary" size="lg" className="mt-10 w-full" iconRight={ArrowRight} onClick={onStart}>
             Get started

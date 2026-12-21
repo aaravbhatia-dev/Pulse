@@ -1,0 +1,373 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.4",
+  "questions": [
+    {
+      "id": "0625-5.2.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Radioactive isotopes have a half-life.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life?",
+          "options": [
+            "the time for half the nuclei in a sample to decay",
+            "half the time for all the nuclei to decay",
+            "the time for the mass of the sample to halve because it evaporates",
+            "the time for the activity to fall to zero"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A source has an activity of {{A0}} counts/min. Its half-life is {{h}} hours.",
+      "template": {
+        "vars": [
+          {
+            "name": "A0",
+            "min": 800,
+            "max": 3200,
+            "step": 800
+          },
+          {
+            "name": "h",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "t",
+            "expr": "3 * h"
+          },
+          {
+            "name": "A3",
+            "expr": "A0 / 8"
+          },
+          {
+            "name": "A2",
+            "expr": "A0 / 4"
+          },
+          {
+            "name": "A1",
+            "expr": "A0 / 2"
+          },
+          {
+            "name": "z",
+            "expr": "A0 / 6"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What will its activity be after {{t}} hours?",
+          "options": [
+            "{{A3}} counts/min",
+            "{{A2}} counts/min",
+            "{{A1}} counts/min",
+            "{{z}} counts/min"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "{{t}} hours is three half-lives: {{A0}} → ½ → ¼ → ⅛, giving {{A3}} counts/min."
+    },
+    {
+      "id": "0625-5.2.4-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Determine"
+      ],
+      "stem": "The graph shows how the activity of a radioactive sample changes with time.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / days",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "activity / counts per min",
+          "min": 0,
+          "max": 800,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                800
+              ],
+              [
+                2,
+                566
+              ],
+              [
+                4,
+                400
+              ],
+              [
+                6,
+                283
+              ],
+              [
+                8,
+                200
+              ],
+              [
+                10,
+                141
+              ],
+              [
+                12,
+                100
+              ],
+              [
+                14,
+                71
+              ],
+              [
+                16,
+                50
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Decay curve"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Use the graph to determine the half-life of the sample.",
+          "answer": 4,
+          "unit": "days",
+          "points": [
+            {
+              "code": "C1",
+              "text": "time for activity to fall from 800 to 400 (or 400 to 200)"
+            },
+            {
+              "code": "A1",
+              "text": "4 days"
+            }
+          ],
+          "working": "activity halves from 800 to 400 counts/min in 4 days",
+          "tolerance": {
+            "abs": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample contains {{N}} mg of a radioactive isotope with a half-life of {{h}} days.",
+      "template": {
+        "vars": [
+          {
+            "name": "N",
+            "min": 40,
+            "max": 200,
+            "step": 20
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 9,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "t",
+            "expr": "2 * h"
+          },
+          {
+            "name": "m2",
+            "expr": "N / 2"
+          },
+          {
+            "name": "m",
+            "expr": "N / 4"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the mass of the isotope left after {{t}} days.",
+          "answer": "m",
+          "unit": "mg",
+          "points": [
+            {
+              "code": "C1",
+              "text": "{{t}} days = 2 half-lives"
+            },
+            {
+              "code": "A1",
+              "text": "{{m}} mg"
+            }
+          ],
+          "working": "{{N}} → {{m2}} → {{m}} mg"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A radioactive tracer is injected into a patient to help diagnose a problem with the kidneys.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why the tracer should emit gamma radiation and have a half-life of a few hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gamma passes out of the body, so it can be detected outside."
+            },
+            {
+              "code": "B1",
+              "text": "Gamma is weakly ionising, so it does less damage to cells."
+            },
+            {
+              "code": "B1",
+              "text": "A few hours is long enough to do the test but short enough that the patient is not exposed for long."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A source gives a measured count rate of {{m}} counts/min. The background count rate is {{b}} counts/min. The half-life of the source is {{h}} minutes.",
+      "template": {
+        "vars": [
+          {
+            "name": "c0",
+            "min": 400,
+            "max": 1200,
+            "step": 80
+          },
+          {
+            "name": "b",
+            "min": 20,
+            "max": 40,
+            "step": 4
+          },
+          {
+            "name": "h",
+            "min": 5,
+            "max": 30,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "m",
+            "expr": "c0 + b"
+          },
+          {
+            "name": "t",
+            "expr": "2 * h"
+          },
+          {
+            "name": "after",
+            "expr": "c0 / 4 + b"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the measured count rate after {{t}} minutes.",
+          "answer": "after",
+          "unit": "counts/min",
+          "points": [
+            {
+              "code": "C1",
+              "text": "corrected rate = {{m}} − {{b}}"
+            },
+            {
+              "code": "M1",
+              "text": "after two half-lives the corrected rate is a quarter"
+            },
+            {
+              "code": "A1",
+              "text": "measured = quarter + background = {{after}} counts/min"
+            }
+          ],
+          "working": "({{m}} − {{b}}) ÷ 4 + {{b}} = {{after}} counts/min"
+        }
+      ],
+      "explanation": "Only the source decays: subtract the background first, halve twice, then add the background back."
+    },
+    {
+      "id": "0625-5.2.4-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A factory checks the thickness of paper by passing it between a radioactive source and a detector.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which source is most suitable?",
+          "options": [
+            "beta, with a long half-life",
+            "alpha, with a short half-life",
+            "gamma, with a short half-life",
+            "alpha, with a long half-life"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Beta is partly absorbed by paper, so the count rate changes with thickness. A long half-life keeps the activity steady."
+    }
+  ]
+}

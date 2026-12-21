@@ -279,6 +279,17 @@ select optgroup {
     letter-spacing: -0.02em;
     line-height: 1;
   }
+  /* The sporty voice (as on the pitch deck cover): heaviest weight, tight tracking and a
+     slight forward lean. For page titles and the wordmark only, never body text. */
+  .type-sport {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    display: inline-block;
+    transform: skewX(-4deg);
+    transform-origin: bottom left;
+  }
   .type-score {
     font-family: var(--font-display);
     font-weight: 800;
@@ -302,6 +313,8 @@ select optgroup {
     overflow: hidden;
     pointer-events: none;
     z-index: 0;
+    /* Centre: green. Corners (pseudo-elements): blue top-left, brand orange bottom-right. */
+    background: radial-gradient(380px circle at 50% 50%, color-mix(in oklab, var(--color-mastery) 18%, transparent) 0%, transparent 70%);
   }
   .motif-aurora::before,
   .motif-aurora::after {
@@ -310,17 +323,21 @@ select optgroup {
     width: 480px;
     height: 480px;
     border-radius: 999px;
-    filter: blur(10px);
   }
   .motif-aurora::before {
-    top: -140px;
-    left: -120px;
+    top: -80px;
+    left: -100px;
     background: radial-gradient(circle, color-mix(in oklab, var(--color-focus) 30%, transparent) 0%, transparent 70%);
   }
   .motif-aurora::after {
-    bottom: -160px;
+    bottom: -100px;
     right: -100px;
-    background: radial-gradient(circle, color-mix(in oklab, var(--color-mastery) 24%, transparent) 0%, transparent 70%);
+    width: 460px;
+    height: 460px;
+    background: radial-gradient(circle, color-mix(in oklab, var(--color-brand) 26%, transparent) 0%, transparent 70%);
+  }
+  :root.light .motif-aurora {
+    opacity: 0.6;
   }
   .motif-aurora-brand {
     position: absolute;
@@ -384,6 +401,7 @@ select optgroup {
   .motif-highlighter {
     position: relative;
     display: inline-block;
+    isolation: isolate;
   }
   .motif-highlighter::before {
     content: "";

@@ -56,15 +56,15 @@ export function OnboardingWizard() {
 
   return (
     <div className="min-h-dvh bg-canvas">
-      <div
-        aria-hidden
-        className="pointer-events-none fixed inset-0"
-        style={{ background: 'radial-gradient(50% 40% at 50% 0%, rgba(59,130,246,0.14), transparent 70%)' }}
-      />
+      {/* Phase 8C: same backdrop as Welcome, lighter (aurora + graph paper, no lanes) behind the form. */}
+      <div className="pointer-events-none fixed inset-0 opacity-70" aria-hidden>
+        <div className="motif-aurora" />
+        <div className="motif-graph-paper" />
+      </div>
       <div className="relative mx-auto flex min-h-dvh max-w-xl flex-col px-5 pb-[max(env(safe-area-inset-bottom),1.25rem)] pt-[max(env(safe-area-inset-top),1.5rem)]">
         <header className="flex items-center gap-3">
           <MiniRings focus={0.82} syllabus={0.7} wellness={0.9} size={30} />
-          <span className="font-display text-lg font-bold text-ink">StudyFit</span>
+          <span className="type-sport text-lg text-ink">StudyFit</span>
           <span className="ml-auto text-[12px] tabular-nums text-muted">
             Step {step + 1} of {STEPS.length}
           </span>

@@ -1,0 +1,143 @@
+{
+  "subject": "0620",
+  "topicId": "0620-9.6",
+  "questions": [
+    {
+      "id": "0620-9.6-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some metals are extracted by heating their oxides with carbon.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which metal cannot be extracted this way?",
+          "options": [
+            "aluminium",
+            "iron",
+            "zinc",
+            "copper"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Aluminium is more reactive than carbon, so it is extracted by electrolysis."
+    },
+    {
+      "id": "0620-9.6-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Iron is extracted from haematite in a blast furnace.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe the main reactions in the blast furnace.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Coke (carbon) burns in hot air to form carbon dioxide (giving heat)."
+            },
+            {
+              "code": "B1",
+              "text": "Carbon dioxide reacts with more coke to form carbon monoxide."
+            },
+            {
+              "code": "B1",
+              "text": "Carbon monoxide reduces iron(III) oxide to iron."
+            },
+            {
+              "code": "B1",
+              "text": "Limestone decomposes; calcium oxide reacts with silica (impurities) to form slag."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Construct"
+      ],
+      "stem": "In the blast furnace, carbon monoxide reduces iron(III) oxide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write a balanced symbol equation for this reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+            },
+            {
+              "code": "B1",
+              "text": "correct balancing"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Aluminium oxide is dissolved in molten cryolite before electrolysis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "It lowers the operating temperature, saving energy.",
+            "It makes the aluminium purer.",
+            "It stops the electrodes burning.",
+            "It is the source of the aluminium."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "During the extraction of aluminium, the carbon anodes have to be replaced regularly.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Oxygen produced at the anode reacts with the carbon to form carbon dioxide.",
+            "Aluminium dissolves the anodes.",
+            "The anodes melt at the high temperature.",
+            "Cryolite reacts with the carbon."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

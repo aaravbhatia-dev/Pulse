@@ -16,7 +16,9 @@ export function PageHeader({ eyebrow, title, actions }: { eyebrow: ReactNode; ti
     <header className="flex items-end justify-between gap-4 pb-5 pt-3 lg:pb-7 lg:pt-9">
       <div className="min-w-0">
         <p className="truncate text-[13px] font-medium text-muted">{eyebrow}</p>
-        <h1 className="type-title mt-1.5 text-[40px] text-ink lg:text-[48px]">{title}</h1>
+        <h1 className="mt-1.5 text-[40px] text-ink lg:text-[52px]">
+          <span className="type-sport">{title}</span>
+        </h1>
       </div>
       <div className="flex shrink-0 items-center gap-2">
         {actions}

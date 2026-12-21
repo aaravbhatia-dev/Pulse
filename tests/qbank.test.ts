@@ -177,7 +177,9 @@ test('set builders mix types, respect tiers and wait for coverage before mocks',
   assert.ok(pickTopicSet(bank, { tier: 'core', count: 50 }).every((q) => q.tier === 'core'));
   assert.ok(pickQuickQuiz(bank, { count: 10 }).every((q) => q.parts.every((p) => p.kind !== 'self')));
   const weights = { '0625-4.2.4': 3, '0625-1.2': 5, '0625-3.1': 5, '0625-2.1.1': 5 };
-  assert.equal(planMock(bank, { code: '0625/22', name: 'P2', minutes: 45, tier: 'extended', format: 'mcq', questions: 40 }, weights).questions, null);
+  // The coverage gate: a bank covering only one topic can't build a whole-syllabus mock.
+  const oneTopic = bank.filter((q) => q.topicId === '0625-4.2.4');
+  assert.equal(planMock(oneTopic, { code: '0625/22', name: 'P2', minutes: 45, tier: 'extended', format: 'mcq', questions: 40 }, weights).questions, null);
   const slots = allocate({ a: 1, b: 2, c: 3 }, 40);
   assert.equal(Object.values(slots).reduce((s, n) => s + n, 0), 40);
 });
@@ -198,8 +200,10 @@ test('Training drills: Warm-Up starts with Redo, Drill stays on topic, Match Sim
   const reference = subjectReference('0625');
   assert.ok(reference);
   const paper = (code: string) => reference!.papers.find((p) => p.code === code)!;
-  assert.equal(buildMatchSim(bank, paper('0625/42'), reference!.topicWeights, { kind: 'syllabus' }).reason, 'coverage');
   const electricity = ['0625-4.2.1', '0625-4.2.2', '0625-4.2.3', '0625-4.2.4', '0625-4.2.5', '0625-4.3.1', '0625-4.3.2', '0625-4.3.3', '0625-4.4'];
+  // The coverage gate: whole-syllabus papers wait until enough of the syllabus has questions.
+  const electricityOnly = bank.filter((q) => electricity.includes(q.topicId));
+  assert.equal(buildMatchSim(electricityOnly, paper('0625/42'), reference!.topicWeights, { kind: 'syllabus' }).reason, 'coverage');
   const p6 = buildMatchSim(bank, paper('0625/62'), reference!.topicWeights, { kind: 'topics', topicIds: electricity });
   assert.ok(p6.questions && p6.questions.every((q) => styleOf(q) === 'practical'));
   assert.ok(p6.marks >= 37 && p6.marks <= 43 && !p6.short && p6.minutes === 60, `Paper 6: ${p6.marks} marks`);

@@ -1,0 +1,93 @@
+{
+  "subject": "0610",
+  "topicId": "0610-20.3",
+  "questions": [
+    {
+      "id": "0610-20.3-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Fertiliser runs off fields into a lake.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how this can cause fish in the lake to die (eutrophication).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nitrates cause algae to grow quickly (algal bloom)."
+            },
+            {
+              "code": "B1",
+              "text": "Algae block light, so plants below die."
+            },
+            {
+              "code": "B1",
+              "text": "Decomposers break down dead plants and algae and respire aerobically."
+            },
+            {
+              "code": "B1",
+              "text": "Oxygen in the water decreases, so fish die."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some gases cause the enhanced greenhouse effect.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pair of gases are greenhouse gases?",
+          "options": [
+            "carbon dioxide and methane",
+            "oxygen and nitrogen",
+            "nitrogen and argon",
+            "oxygen and hydrogen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Plastics are a major source of pollution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two effects of non-biodegradable plastics on the environment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Animals become trapped in plastic / eat it and die."
+            },
+            {
+              "code": "B1",
+              "text": "Plastics persist for a long time, filling land and oceans (microplastics enter food chains)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

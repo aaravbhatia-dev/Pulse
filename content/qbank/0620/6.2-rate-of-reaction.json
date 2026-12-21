@@ -1,0 +1,271 @@
+{
+  "subject": "0620",
+  "topicId": "0620-6.2",
+  "questions": [
+    {
+      "id": "0620-6.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Marble chips react with dilute hydrochloric acid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change makes the reaction slower?",
+          "options": [
+            "using larger marble chips",
+            "using powdered marble",
+            "heating the acid",
+            "using more concentrated acid"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Larger chips have a smaller surface area for the same mass, so there are fewer collisions per second."
+    },
+    {
+      "id": "0620-6.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Catalysts are used in many industrial reactions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a catalyst?",
+          "options": [
+            "a substance that speeds up a reaction and is unchanged at the end",
+            "a reactant that is used up quickly",
+            "a substance that slows down a reaction",
+            "a product of the reaction"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-6.2-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Increasing the temperature makes a reaction faster.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why, using collision theory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Particles move faster / have more kinetic energy."
+            },
+            {
+              "code": "B1",
+              "text": "They collide more often (higher collision frequency)."
+            },
+            {
+              "code": "B1",
+              "text": "A greater proportion of collisions have energy greater than the activation energy, so more collisions are successful."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-6.2-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Determine"
+      ],
+      "stem": "Magnesium reacts with excess dilute hydrochloric acid. The volume of hydrogen is measured every 10 s.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 80,
+          "step": 10
+        },
+        "y": {
+          "label": "volume of hydrogen / cm³",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                25
+              ],
+              [
+                20,
+                40
+              ],
+              [
+                30,
+                50
+              ],
+              [
+                40,
+                56
+              ],
+              [
+                50,
+                59
+              ],
+              [
+                60,
+                60
+              ],
+              [
+                70,
+                60
+              ],
+              [
+                80,
+                60
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Volume of gas against time"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Use the graph to determine the total volume of hydrogen produced.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "A1",
+              "text": "60 cm³"
+            }
+          ],
+          "working": "the line levels off at 60 cm³",
+          "unit": "cm³"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the rate of reaction changes during the experiment. Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate is fastest at the start (steepest gradient) and decreases until it stops."
+            },
+            {
+              "code": "B1",
+              "text": "The concentration of acid/amount of magnesium decreases, so there are fewer collisions; it stops when the magnesium is used up."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-6.2-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to investigate how the concentration of hydrochloric acid affects the rate of its reaction with calcium carbonate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe a method. Include the measurements and how to keep it a fair test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a fixed mass of calcium carbonate (same size chips) to a fixed volume of acid in a conical flask."
+            },
+            {
+              "code": "B1",
+              "text": "Collect the gas in a gas syringe (or measure mass loss on a balance) and record the volume at regular time intervals."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat with different concentrations, keeping the temperature, volume and chip size the same."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-6.2-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A catalyst increases the rate of a reaction.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How?",
+          "options": [
+            "It provides a pathway with a lower activation energy.",
+            "It increases the temperature of the reactants.",
+            "It increases the concentration of the reactants.",
+            "It gives the particles more kinetic energy."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-6.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Flour dust in a mill can explode if it is ignited.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is flour dust so dangerous?",
+          "options": [
+            "The tiny particles have a very large surface area, so they burn very fast.",
+            "Flour is a catalyst.",
+            "Flour dust is at a high temperature.",
+            "Flour contains explosive gases."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

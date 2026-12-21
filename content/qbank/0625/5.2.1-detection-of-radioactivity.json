@@ -1,0 +1,138 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.1",
+  "questions": [
+    {
+      "id": "0625-5.2.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Background radiation is all around us.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a natural source of background radiation?",
+          "options": [
+            "radon gas from rocks",
+            "microwave ovens",
+            "mobile phones",
+            "electric cables"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Background radiation comes from several sources.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name three sources of background radiation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "radon gas (from rocks and buildings)"
+            },
+            {
+              "code": "B1",
+              "text": "cosmic rays from space"
+            },
+            {
+              "code": "B1",
+              "text": "food and drink / medical sources / rocks and soil"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A Geiger–Müller tube measures a count rate of {{m}} counts/min near a radioactive source. The background count rate is {{b}} counts/min.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 120,
+            "max": 600,
+            "step": 20
+          },
+          {
+            "name": "b",
+            "min": 15,
+            "max": 30,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "c",
+            "expr": "m - b"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the corrected count rate due to the source.",
+          "answer": "c",
+          "unit": "counts/min",
+          "points": [
+            {
+              "code": "C1",
+              "text": "corrected = measured − background"
+            },
+            {
+              "code": "A1",
+              "text": "{{c}} counts/min"
+            }
+          ],
+          "working": "corrected = {{m}} − {{b}} = {{c}} counts/min"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A detector is used to measure ionising radiation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which instrument detects ionising radiation?",
+          "options": [
+            "a Geiger–Müller tube with a counter",
+            "a voltmeter",
+            "a thermistor",
+            "a light-dependent resistor"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

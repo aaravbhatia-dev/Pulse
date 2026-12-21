@@ -1,0 +1,166 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.1.2",
+  "questions": [
+    {
+      "id": "0625-5.1.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A nuclide has nucleon number {{A}} and proton number {{Z}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "Z",
+            "min": 6,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "name": "x",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "2 * Z + x"
+          },
+          {
+            "name": "N",
+            "expr": "Z + x"
+          },
+          {
+            "name": "s",
+            "expr": "3 * Z + x"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many neutrons are in its nucleus?",
+          "options": [
+            "{{N}}",
+            "{{A}}",
+            "{{Z}}",
+            "{{s}}"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Neutrons = nucleon number − proton number = {{A}} − {{Z}} = {{N}}."
+    },
+    {
+      "id": "0625-5.1.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Carbon-12 and carbon-14 are isotopes of carbon.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are isotopes?",
+          "options": [
+            "atoms of the same element with different numbers of neutrons",
+            "atoms of different elements with the same number of neutrons",
+            "atoms of the same element with different numbers of protons",
+            "atoms that have gained or lost electrons"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A nuclide of uranium is written ²³⁵₉₂U.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State the number of protons, neutrons and electrons in a neutral atom of this nuclide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "92 protons"
+            },
+            {
+              "code": "B1",
+              "text": "143 neutrons"
+            },
+            {
+              "code": "B1",
+              "text": "92 electrons"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Nuclear fission and nuclear fusion both release energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes nuclear fission?",
+          "options": [
+            "a large nucleus splits into two smaller nuclei and neutrons",
+            "two small nuclei join to make a larger nucleus",
+            "a nucleus emits an electron",
+            "an electron joins a nucleus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Protons, neutrons and electrons have different charges.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are their relative charges?",
+          "options": [
+            "+1, 0, −1",
+            "+1, −1, 0",
+            "0, +1, −1",
+            "−1, 0, +1"
+          ],
+          "key": 0,
+          "fixedOrder": true
+        }
+      ]
+    }
+  ]
+}

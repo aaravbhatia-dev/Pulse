@@ -1,0 +1,178 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.1.2",
+  "questions": [
+    {
+      "id": "0625-2.1.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The particle model describes solids, liquids and gases.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the particles in a liquid?",
+          "options": [
+            "close together, in a random arrangement, moving around each other",
+            "close together, in a regular pattern, vibrating about fixed positions",
+            "far apart, in a random arrangement, moving quickly in all directions",
+            "far apart, in a regular pattern, vibrating about fixed positions"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The temperature of a gas is increased.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the particles of the gas?",
+          "options": [
+            "Their average kinetic energy increases.",
+            "They get larger.",
+            "They get heavier.",
+            "Their number increases."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Temperature is linked to the average kinetic energy of the particles; the particles themselves do not change size or mass."
+    },
+    {
+      "id": "0625-2.1.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Scientists talk about the lowest possible temperature, absolute zero.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about absolute zero is correct?",
+          "options": [
+            "The particles have the least possible kinetic energy.",
+            "All substances are gases.",
+            "It is equal to 0 °C.",
+            "The particles move at their greatest speed."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Absolute zero is −273 °C (0 K). At absolute zero the particles have the least possible kinetic energy."
+    },
+    {
+      "id": "0625-2.1.2-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Smoke particles in air are viewed through a microscope. They are seen to move about in small, random, jerky movements.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name this motion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Brownian motion"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what causes the motion of the smoke particles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The smoke particles are hit by air molecules."
+            },
+            {
+              "code": "B1",
+              "text": "The air molecules are moving randomly and quickly (and are much smaller and faster than the smoke particles)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A gas is held in a sealed container.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain, in terms of particles, how the gas exerts a pressure on the walls of the container.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gas particles collide with the walls."
+            },
+            {
+              "code": "B1",
+              "text": "Each collision changes the momentum of the particle, so there is a force on the wall."
+            },
+            {
+              "code": "B1",
+              "text": "Pressure is the total force of the collisions per unit area of wall."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In Brownian motion, small visible particles are pushed around by gas molecules.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why can much smaller gas molecules move the visible particles?",
+          "options": [
+            "The gas molecules are light but moving very fast.",
+            "The gas molecules are heavier than the visible particles.",
+            "The visible particles are attracted to the gas molecules.",
+            "The gas molecules are stationary and the particles hit them."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.1",
+  "questions": [
+    {
+      "id": "0625-1.7.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student stretches a spring and holds it still.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which energy store is the energy of the stretched spring?",
+          "options": [
+            "elastic (strain)",
+            "gravitational potential",
+            "kinetic",
+            "chemical"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "A stretched or squashed object stores energy in its elastic (strain) store."
+    },
+    {
+      "id": "0625-1.7.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A battery-powered torch is switched on.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the main useful energy transfer?",
+          "options": [
+            "chemical store of the battery → by electrical work → light waves to the surroundings",
+            "kinetic store of the battery → by heating → light waves to the surroundings",
+            "chemical store of the battery → by heating → elastic store of the bulb",
+            "light from the surroundings → by electrical work → chemical store of the battery"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The battery’s chemical store is depleted; the circuit transfers energy by electrical work and the lamp emits light."
+    },
+    {
+      "id": "0625-1.7.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A ball is dropped and bounces several times before coming to rest.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "The total energy is conserved; it ends up in the internal (thermal) store of the ball, floor and air.",
+            "Energy is destroyed each time the ball hits the floor.",
+            "The ball’s gravitational potential energy is converted entirely into sound.",
+            "Energy is conserved only while the ball is in the air."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Energy cannot be created or destroyed. It is dissipated, mostly to the internal stores of the surroundings."
+    },
+    {
+      "id": "0625-1.7.1-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cyclist and bicycle have a total mass of {{m}} kg and travel at {{u}} m/s.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 60,
+            "max": 95,
+            "step": 5
+          },
+          {
+            "name": "u",
+            "min": 5,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "k",
+            "expr": "0.5 * m * u^2"
+          },
+          {
+            "name": "a",
+            "expr": "m * u^2"
+          },
+          {
+            "name": "b",
+            "expr": "0.5 * m * u"
+          },
+          {
+            "name": "c",
+            "expr": "m * u"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is their kinetic energy?",
+          "options": [
+            "{{k}} J",
+            "{{a}} J",
+            "{{b}} J",
+            "{{c}} J"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Eₖ = ½mv² = 0.5 × {{m}} × {{u}}² = {{k}} J. Forgetting to square the speed, or the ½, gives the other answers."
+    },
+    {
+      "id": "0625-1.7.1-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A diver of mass {{m}} kg steps off a board {{h}} m above the water. Air resistance is negligible. g = 9.8 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 45,
+            "max": 75,
+            "step": 5
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "Ep",
+            "expr": "m * 9.8 * h"
+          },
+          {
+            "name": "sp",
+            "expr": "sqrt(2 * 9.8 * h)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the decrease in the diver’s gravitational potential energy as she falls to the water.",
+          "answer": "Ep",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "ΔEₚ = mgΔh"
+            },
+            {
+              "code": "A1",
+              "text": "{{Ep}} J"
+            }
+          ],
+          "working": "ΔEₚ = {{m}} × 9.8 × {{h}} = {{Ep}} J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 3,
+          "prompt": "Calculate her speed as she reaches the water.",
+          "answer": "sp",
+          "unit": "m/s",
+          "points": [
+            {
+              "code": "C1",
+              "text": "½mv² = ΔEₚ"
+            },
+            {
+              "code": "M1",
+              "text": "v = √(2ΔEₚ ÷ m)"
+            },
+            {
+              "code": "A1",
+              "text": "{{sp}} m/s"
+            }
+          ],
+          "working": "v = √(2 × {{Ep}} ÷ {{m}}) = {{sp}} m/s"
+        }
+      ],
+      "explanation": "All the gravitational potential energy lost becomes kinetic energy, so the mass cancels: v = √(2gh)."
+    },
+    {
+      "id": "0625-1.7.1-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ball is thrown vertically upwards at {{u}} m/s. Air resistance is negligible. g = 9.8 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "u",
+            "min": 4,
+            "max": 14,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "h",
+            "expr": "u^2 / (2 * 9.8)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the maximum height the ball reaches above the point where it was released.",
+          "answer": "h",
+          "unit": "m",
+          "points": [
+            {
+              "code": "C1",
+              "text": "½mv² = mgh"
+            },
+            {
+              "code": "M1",
+              "text": "h = v² ÷ 2g"
+            },
+            {
+              "code": "A1",
+              "text": "{{h}} m"
+            }
+          ],
+          "working": "h = {{u}}² ÷ (2 × 9.8) = {{h}} m"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric motor is supplied with {{E}} J of energy. {{U}} J is transferred to the kinetic store of the load. The rest is transferred to the surroundings by heating and sound.",
+      "template": {
+        "vars": [
+          {
+            "name": "E",
+            "min": 500,
+            "max": 1000,
+            "step": 100
+          },
+          {
+            "name": "U",
+            "min": 100,
+            "max": 400,
+            "step": 50
+          }
+        ],
+        "derived": [
+          {
+            "name": "W",
+            "expr": "E - U"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the energy wasted by the motor.",
+          "answer": "W",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "wasted = input − useful"
+            },
+            {
+              "code": "A1",
+              "text": "{{W}} J"
+            }
+          ],
+          "working": "wasted = {{E}} − {{U}} = {{W}} J"
+        }
+      ],
+      "explanation": "Conservation of energy: in a Sankey diagram the useful and wasted arrows together are as wide as the input arrow."
+    },
+    {
+      "id": "0625-1.7.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A pendulum bob is pulled to one side and released. It swings for a while and then stops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the energy changes in the bob as it swings from its highest point down to its lowest point.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is transferred from the gravitational potential store …"
+            },
+            {
+              "code": "B1",
+              "text": "… to the kinetic store (it is fastest at the lowest point)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the bob eventually stops.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work is done against air resistance / friction at the pivot."
+            },
+            {
+              "code": "B1",
+              "text": "Energy is dissipated to the internal (thermal) store of the surroundings."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student drops a ball from different heights and measures how high it bounces.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "drop height / m",
+          "bounce height / m"
+        ],
+        "rows": [
+          [
+            0.4,
+            0.28
+          ],
+          [
+            0.8,
+            0.56
+          ],
+          [
+            1.2,
+            0.84
+          ],
+          [
+            1.6,
+            1.12
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "For a drop height of 1.20 m, the ball bounces to 0.84 m. Calculate the bounce height as a percentage of the drop height.",
+          "answer": 70,
+          "unit": "%",
+          "points": [
+            {
+              "code": "C1",
+              "text": "0.84 ÷ 1.20 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "70%"
+            }
+          ],
+          "working": "0.84 ÷ 1.20 × 100 = 70%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the bounce height is always less than the drop height.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some energy is transferred to the internal (thermal) store / as sound when the ball hits the floor (or work done against air resistance)."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to make the bounce-height readings more reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat each drop and take an average / view the ruler at eye level (to avoid parallax) / film the bounce and replay it."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

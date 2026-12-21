@@ -1,0 +1,280 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.1.3",
+  "questions": [
+    {
+      "id": "0625-2.1.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The temperature of a room is {{c}} °C.",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 12,
+            "max": 35,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "k",
+            "expr": "c + 273"
+          },
+          {
+            "name": "a",
+            "expr": "273 - c"
+          },
+          {
+            "name": "b",
+            "expr": "c + 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this temperature on the kelvin scale?",
+          "options": [
+            "{{k}} K",
+            "{{a}} K",
+            "{{b}} K",
+            "{{c}} K"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "T (in K) = θ (in °C) + 273 = {{c}} + 273 = {{k}} K."
+    },
+    {
+      "id": "0625-2.1.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A gas is at a temperature of {{k}} K.",
+      "template": {
+        "vars": [
+          {
+            "name": "k",
+            "min": 300,
+            "max": 400,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "c",
+            "expr": "k - 273"
+          },
+          {
+            "name": "a",
+            "expr": "k + 273"
+          },
+          {
+            "name": "b",
+            "expr": "k - 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this temperature in °C?",
+          "options": [
+            "{{c}} °C",
+            "{{a}} °C",
+            "{{k}} °C",
+            "{{b}} °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.3-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A fixed mass of gas is kept in a sealed container of fixed volume. The gas is heated.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the pressure of the gas?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It falls to zero."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The particles move faster, so they hit the walls more often and harder: the pressure increases."
+    },
+    {
+      "id": "0625-2.1.3-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bicycle pump is sealed at the end. The handle is pushed in slowly, so the temperature of the air stays the same.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of particles, why the pressure of the air increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same particles are in a smaller volume."
+            },
+            {
+              "code": "B1",
+              "text": "They hit the walls more often (more collisions per second per unit area)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.3-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A gas has a volume of {{V1}} cm³ at a pressure of {{p1}} kPa. It is compressed at constant temperature until its pressure is {{p2}} kPa.",
+      "template": {
+        "vars": [
+          {
+            "name": "V1",
+            "min": 200,
+            "max": 600,
+            "step": 50
+          },
+          {
+            "name": "p1",
+            "min": 100,
+            "max": 120,
+            "step": 5
+          },
+          {
+            "name": "p2",
+            "min": 150,
+            "max": 300,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "V2",
+            "expr": "p1 * V1 / p2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the new volume of the gas.",
+          "answer": "V2",
+          "unit": "cm³",
+          "points": [
+            {
+              "code": "C1",
+              "text": "pV = constant / p₁V₁ = p₂V₂"
+            },
+            {
+              "code": "M1",
+              "text": "V₂ = p₁V₁ ÷ p₂"
+            },
+            {
+              "code": "A1",
+              "text": "{{V2}} cm³"
+            }
+          ],
+          "working": "V₂ = {{p1}} × {{V1}} ÷ {{p2}} = {{V2}} cm³"
+        }
+      ],
+      "explanation": "For a fixed mass of gas at constant temperature, pressure × volume is constant."
+    },
+    {
+      "id": "0625-2.1.3-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A syringe contains {{V1}} cm³ of air at {{p1}} kPa. The end is sealed and the plunger is pulled out slowly until the volume is {{V2}} cm³. The temperature does not change.",
+      "template": {
+        "vars": [
+          {
+            "name": "V1",
+            "min": 10,
+            "max": 30,
+            "step": 2
+          },
+          {
+            "name": "p1",
+            "min": 100,
+            "max": 110,
+            "step": 2
+          },
+          {
+            "name": "V2",
+            "min": 40,
+            "max": 60,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "p2",
+            "expr": "p1 * V1 / V2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the new pressure of the air.",
+          "answer": "p2",
+          "unit": "kPa",
+          "points": [
+            {
+              "code": "C1",
+              "text": "p₁V₁ = p₂V₂"
+            },
+            {
+              "code": "M1",
+              "text": "p₂ = p₁V₁ ÷ V₂"
+            },
+            {
+              "code": "A1",
+              "text": "{{p2}} kPa"
+            }
+          ],
+          "working": "p₂ = {{p1}} × {{V1}} ÷ {{V2}} = {{p2}} kPa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "subject": "0625",
+  "topicId": "0625-6.2.3",
+  "questions": [
+    {
+      "id": "0625-6.2.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The Milky Way is one of many galaxies.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the approximate diameter of the Milky Way?",
+          "options": [
+            "100 000 light-years",
+            "100 light-years",
+            "1 light-year",
+            "100 billion light-years"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-002",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Light from distant galaxies is observed to have a longer wavelength than expected.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this effect called, and what does it show?",
+          "options": [
+            "redshift; the galaxies are moving away from us",
+            "redshift; the galaxies are moving towards us",
+            "blueshift; the galaxies are moving away from us",
+            "dispersion; the galaxies are very hot"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Big Bang theory says the Universe began from a single point and has been expanding ever since.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two pieces of evidence for the Big Bang theory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light from distant galaxies is redshifted: galaxies are moving away from us."
+            },
+            {
+              "code": "B1",
+              "text": "The further away a galaxy is, the greater its redshift / the faster it is receding."
+            },
+            {
+              "code": "B1",
+              "text": "Cosmic microwave background radiation (CMBR) is detected from every direction."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A galaxy is {{dist}} × 10²⁴ m away and is moving away from us at {{sp}} × 10⁶ m/s.",
+      "template": {
+        "vars": [
+          {
+            "name": "dist",
+            "min": 1.0,
+            "max": 4.0,
+            "step": 0.5
+          },
+          {
+            "name": "h",
+            "min": 2.0,
+            "max": 2.4,
+            "step": 0.1
+          }
+        ],
+        "derived": [
+          {
+            "name": "sp",
+            "expr": "h * dist"
+          },
+          {
+            "name": "H",
+            "expr": "h"
+          },
+          {
+            "name": "age",
+            "expr": "10 / h"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the Hubble constant from these data, in units of 10⁻¹⁸ per second.",
+          "answer": "H",
+          "unit": "× 10⁻¹⁸ /s",
+          "points": [
+            {
+              "code": "C1",
+              "text": "H₀ = v ÷ d"
+            },
+            {
+              "code": "A1",
+              "text": "{{H}} × 10⁻¹⁸ per second"
+            }
+          ],
+          "working": "H₀ = {{sp}} × 10⁶ ÷ ({{dist}} × 10²⁴) = {{H}} × 10⁻¹⁸ /s"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Estimate the age of the Universe as 1 ÷ H₀, in units of 10¹⁷ s.",
+          "answer": "age",
+          "unit": "× 10¹⁷ s",
+          "points": [
+            {
+              "code": "C1",
+              "text": "age = 1 ÷ H₀ = d ÷ v"
+            },
+            {
+              "code": "A1",
+              "text": "{{age}} × 10¹⁷ s"
+            }
+          ],
+          "working": "age = 1 ÷ ({{H}} × 10⁻¹⁸) = {{age}} × 10¹⁷ s"
+        }
+      ],
+      "explanation": "The Hubble constant is about 2.2 × 10⁻¹⁸ per second, giving an age of roughly 4.5 × 10¹⁷ s (about 14 billion years)."
+    },
+    {
+      "id": "0625-6.2.3-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Cosmic microwave background radiation (CMBR) is detected from all directions in space.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is thought to be its origin?",
+          "options": [
+            "radiation from shortly after the Big Bang, stretched to microwave wavelengths as the Universe expanded",
+            "microwaves from mobile phones on Earth",
+            "radiation from the Sun reflected by planets",
+            "radiation from black holes"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

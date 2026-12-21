@@ -1,0 +1,163 @@
+{
+  "subject": "0610",
+  "topicId": "0610-2.2",
+  "questions": [
+    {
+      "id": "0610-2.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A drawing of a cell is {{img}} mm long. The magnification is ×{{mag}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "img",
+            "min": 40,
+            "max": 90,
+            "step": 5
+          },
+          {
+            "name": "mag",
+            "min": 200,
+            "max": 800,
+            "step": 100
+          }
+        ],
+        "derived": [
+          {
+            "name": "act",
+            "expr": "img / mag"
+          },
+          {
+            "name": "a",
+            "expr": "img * mag"
+          },
+          {
+            "name": "b",
+            "expr": "mag / img"
+          },
+          {
+            "name": "c",
+            "expr": "img / mag * 10"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the actual length of the cell?",
+          "options": [
+            "{{act}} mm",
+            "{{a}} mm",
+            "{{b}} mm",
+            "{{c}} mm"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "actual size = image size ÷ magnification = {{img}} ÷ {{mag}} = {{act}} mm."
+    },
+    {
+      "id": "0610-2.2-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A photograph of a pollen grain shows it {{img}} mm wide. The actual width is {{act}} mm.",
+      "template": {
+        "vars": [
+          {
+            "name": "img",
+            "min": 20,
+            "max": 60,
+            "step": 5
+          },
+          {
+            "name": "act",
+            "min": 0.02,
+            "max": 0.08,
+            "step": 0.01
+          }
+        ],
+        "derived": [
+          {
+            "name": "mag",
+            "expr": "img / act"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the magnification of the photograph.",
+          "answer": "mag",
+          "points": [
+            {
+              "code": "C1",
+              "text": "magnification = image size ÷ actual size"
+            },
+            {
+              "code": "A1",
+              "text": "×{{mag}}"
+            }
+          ],
+          "working": "{{img}} ÷ {{act}} = ×{{mag}}",
+          "unit": "×"
+        }
+      ]
+    },
+    {
+      "id": "0610-2.2-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cell is {{um}} μm long. (1 mm = 1000 μm)",
+      "template": {
+        "vars": [
+          {
+            "name": "um",
+            "min": 20,
+            "max": 120,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "mm",
+            "expr": "um / 1000"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Convert this length into millimetres.",
+          "answer": "mm",
+          "points": [
+            {
+              "code": "C1",
+              "text": "divide by 1000"
+            },
+            {
+              "code": "A1",
+              "text": "{{mm}} mm"
+            }
+          ],
+          "working": "{{um}} ÷ 1000 = {{mm}} mm",
+          "unit": "mm"
+        }
+      ]
+    }
+  ]
+}

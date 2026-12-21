@@ -1,0 +1,363 @@
+{
+  "subject": "0620",
+  "topicId": "0620-3.3",
+  "questions": [
+    {
+      "id": "0620-3.3-001",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: Na = 23, O = 16, H = 1. A student has {{m}} g of sodium hydroxide, NaOH.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 4,
+            "max": 36,
+            "step": 4
+          }
+        ],
+        "derived": [
+          {
+            "name": "n",
+            "expr": "m / 40"
+          },
+          {
+            "name": "a",
+            "expr": "m * 40"
+          },
+          {
+            "name": "b",
+            "expr": "m / 23"
+          },
+          {
+            "name": "c",
+            "expr": "m / 80"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many moles is this?",
+          "options": [
+            "{{n}} mol",
+            "{{a}} mol",
+            "{{b}} mol",
+            "{{c}} mol"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "n = mass ÷ Mr = {{m}} ÷ 40 = {{n}} mol."
+    },
+    {
+      "id": "0620-3.3-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: C = 12, O = 16. A sample of carbon dioxide gas contains {{n}} mol at room temperature and pressure.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 0.1,
+            "max": 2.0,
+            "step": 0.1
+          }
+        ],
+        "derived": [
+          {
+            "name": "m",
+            "expr": "n * 44"
+          },
+          {
+            "name": "V",
+            "expr": "n * 24"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the mass of the carbon dioxide.",
+          "answer": "m",
+          "points": [
+            {
+              "code": "C1",
+              "text": "mass = moles × Mr (44)"
+            },
+            {
+              "code": "A1",
+              "text": "{{m}} g"
+            }
+          ],
+          "working": "m = {{n}} × 44 = {{m}} g",
+          "unit": "g"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate its volume at r.t.p. (1 mol of gas occupies 24 dm³ at r.t.p.)",
+          "answer": "V",
+          "points": [
+            {
+              "code": "C1",
+              "text": "V = n × 24"
+            },
+            {
+              "code": "A1",
+              "text": "{{V}} dm³"
+            }
+          ],
+          "working": "V = {{n}} × 24 = {{V}} dm³",
+          "unit": "dm³"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.3-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "{{m}} g of sodium hydroxide (Mr = 40) is dissolved in water to make {{vol}} cm³ of solution.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 2,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "name": "vol",
+            "min": 250,
+            "max": 1000,
+            "step": 250
+          }
+        ],
+        "derived": [
+          {
+            "name": "c",
+            "expr": "m / 40 / (vol / 1000)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the concentration of the solution in mol/dm³.",
+          "answer": "c",
+          "points": [
+            {
+              "code": "C1",
+              "text": "n = {{m}} ÷ 40"
+            },
+            {
+              "code": "M1",
+              "text": "volume in dm³ = {{vol}} ÷ 1000"
+            },
+            {
+              "code": "A1",
+              "text": "{{c}} mol/dm³"
+            }
+          ],
+          "working": "c = ({{m}} ÷ 40) ÷ ({{vol}} ÷ 1000) = {{c}} mol/dm³",
+          "unit": "mol/dm³"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.3-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Calcium carbonate decomposes when heated: CaCO₃ → CaO + CO₂. Use Ar: Ca = 40, C = 12, O = 16.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 10,
+            "max": 50,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "n",
+            "expr": "m / 100"
+          },
+          {
+            "name": "mo",
+            "expr": "m / 100 * 56"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the mass of calcium oxide formed when {{m}} g of calcium carbonate is heated completely.",
+          "answer": "mo",
+          "points": [
+            {
+              "code": "C1",
+              "text": "moles of CaCO₃ = {{m}} ÷ 100"
+            },
+            {
+              "code": "M1",
+              "text": "1 : 1 ratio, so the same moles of CaO"
+            },
+            {
+              "code": "A1",
+              "text": "mass = moles × 56 = {{mo}} g"
+            }
+          ],
+          "working": "n = {{m}} ÷ 100 = {{n}} mol; m(CaO) = {{n}} × 56 = {{mo}} g",
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.3-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Deduce"
+      ],
+      "stem": "A hydrocarbon contains 80% carbon and 20% hydrogen by mass. (Ar: C = 12, H = 1)",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the ratio of moles of hydrogen atoms to moles of carbon atoms (H ÷ C).",
+          "answer": 3,
+          "points": [
+            {
+              "code": "C1",
+              "text": "C: 80 ÷ 12 = 6.67; H: 20 ÷ 1 = 20"
+            },
+            {
+              "code": "A1",
+              "text": "20 ÷ 6.67 = 3"
+            }
+          ],
+          "working": "H ÷ C = 20 ÷ 6.67 = 3"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give the empirical formula of the compound.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "CH₃"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0620-3.3-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a reaction the theoretical yield of a product is {{th}} g. The student obtains {{act}} g.",
+      "template": {
+        "vars": [
+          {
+            "name": "th",
+            "min": 20,
+            "max": 50,
+            "step": 5
+          },
+          {
+            "name": "f",
+            "min": 0.55,
+            "max": 0.95,
+            "step": 0.05
+          }
+        ],
+        "derived": [
+          {
+            "name": "act",
+            "expr": "th * f"
+          },
+          {
+            "name": "py",
+            "expr": "f * 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage yield.",
+          "answer": "py",
+          "points": [
+            {
+              "code": "C1",
+              "text": "percentage yield = actual ÷ theoretical × 100"
+            },
+            {
+              "code": "A1",
+              "text": "{{py}}%"
+            }
+          ],
+          "working": "{{act}} ÷ {{th}} × 100 = {{py}}%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.3-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Avogadro constant is 6.02 × 10²³ per mole.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many molecules are in 0.50 mol of water?",
+          "options": [
+            "3.01 × 10²³",
+            "6.02 × 10²³",
+            "1.20 × 10²⁴",
+            "9.0 × 10²³"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

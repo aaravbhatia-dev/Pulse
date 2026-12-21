@@ -28,6 +28,7 @@ import { SettingsSheet } from './SettingsSheet';
 import { ShellContext, type ShellApi, type SpotlightSpec } from './ShellContext';
 import { DemoBanner, InstallPrimer, NotificationsSheet, WhatsNewSheet } from './ShellSheets';
 import { Splash } from './Splash';
+import { TabBackdrop } from './TabBackdrop';
 
 function ShellFrame({ children }: { children: ReactNode }) {
   const { status, data, active, debrief, actions, mode, userId } = useStudyFit();
@@ -164,7 +165,8 @@ function ShellFrame({ children }: { children: ReactNode }) {
       <div className="print:hidden">
         <Sidebar hidden={zen} />
       </div>
-      <main className="min-h-dvh lg:pl-64 print:pl-0" aria-hidden={zen ? true : undefined}>
+      <main className="relative isolate min-h-dvh lg:pl-64 print:pl-0" aria-hidden={zen ? true : undefined}>
+        <TabBackdrop />
         <motion.div
           key={pathname}
           initial={{ opacity: 0, x: 6 }}

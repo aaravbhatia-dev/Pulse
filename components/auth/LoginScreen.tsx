@@ -5,6 +5,7 @@ import { ArrowRight, KeyRound, LoaderCircle, Mail, MailCheck, RotateCcw, Sparkle
 import { useRouter } from 'next/navigation';
 import { useEffect, useState, type FormEvent } from 'react';
 import { ActivityRings, RING_STYLES } from '@/components/rings/ActivityRings';
+import { Sparkles as SparkleDots, TrackLanes } from '@/components/ui/Motifs';
 import { Button } from '@/components/ui/Button';
 import { Field, Input } from '@/components/ui/Field';
 import { STORAGE_KEYS } from '@/lib/constants';
@@ -107,7 +108,11 @@ export function LoginScreen() {
 
   return (
     <main className="relative grid min-h-dvh place-items-center overflow-hidden bg-canvas px-5 py-10">
-      <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(45% 35% at 50% 10%, rgba(59,130,246,0.16), transparent 70%)' }} />
+      {/* Phase 8C: the loading screen's backdrop (aurora, graph paper, track lanes, sparkles). */}
+      <div className="motif-aurora" aria-hidden />
+      <div className="motif-graph-paper" aria-hidden />
+      <TrackLanes className="-left-16 top-16 w-[340px]" />
+      <SparkleDots />
       <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }} className="relative w-full max-w-sm">
         <div className="flex flex-col items-center text-center">
           <ActivityRings
@@ -118,8 +123,11 @@ export function LoginScreen() {
               { id: 'wellness', value: 0.9, ...RING_STYLES.wellness },
             ]}
           />
-          <h1 className="mt-6 text-[28px] font-semibold text-ink">StudyFit</h1>
-          <p className="mt-1 text-[15px] text-muted">Study like an athlete. Peak on exam day.</p>
+          <h1 className="type-sport mt-6 text-[40px] leading-none text-ink">
+            StudyFit
+          </h1>
+          <p className="motif-highlighter mt-4 text-[15px] font-bold text-ink">Study like an athlete</p>
+          <p className="mt-2 text-[13px] text-muted">Peak on exam day.</p>
         </div>
 
         <div className="mt-8 rounded-[1.75rem] border border-hairline bg-surface p-5 sm:p-6">

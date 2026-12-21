@@ -1,3 +1,5 @@
+import reference0610 from '../../data/reference/0610.json';
+import reference0620 from '../../data/reference/0620.json';
 import reference0625 from '../../data/reference/0625.json';
 import type { SubjectCode } from '../types';
 import type { PaperSpec } from './sets';
@@ -22,6 +24,8 @@ export interface SubjectReference {
 }
 
 const REFERENCES: Partial<Record<SubjectCode, SubjectReference>> = {
+  '0610': reference0610 as unknown as SubjectReference,
+  '0620': reference0620 as unknown as SubjectReference,
   '0625': reference0625 as unknown as SubjectReference,
 };
 

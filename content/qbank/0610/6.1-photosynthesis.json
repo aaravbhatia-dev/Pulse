@@ -1,0 +1,244 @@
+{
+  "subject": "0610",
+  "topicId": "0610-6.1",
+  "questions": [
+    {
+      "id": "0610-6.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Photosynthesis takes place in green plants.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the word equation for photosynthesis?",
+          "options": [
+            "carbon dioxide + water → glucose + oxygen",
+            "glucose + oxygen → carbon dioxide + water",
+            "carbon dioxide + oxygen → glucose + water",
+            "glucose + water → carbon dioxide + oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-6.1-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Photosynthesis needs light energy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the balanced chemical equation for photosynthesis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+            },
+            {
+              "code": "B1",
+              "text": "correct balancing (light and chlorophyll may be shown)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0610-6.1-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student tests a leaf for starch.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe the steps of the test and the result if starch is present.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boil the leaf in water (to kill it / break membranes)."
+            },
+            {
+              "code": "B1",
+              "text": "Put it in hot ethanol (in a water bath) to remove chlorophyll."
+            },
+            {
+              "code": "B1",
+              "text": "Rinse in water to soften it."
+            },
+            {
+              "code": "B1",
+              "text": "Add iodine solution: blue-black shows starch."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-6.1-004",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The graph shows how the rate of photosynthesis changes with light intensity.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "light intensity / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 1
+        },
+        "y": {
+          "label": "rate of photosynthesis / arbitrary units",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                2,
+                24
+              ],
+              [
+                3,
+                35
+              ],
+              [
+                4,
+                43
+              ],
+              [
+                5,
+                48
+              ],
+              [
+                6,
+                50
+              ],
+              [
+                8,
+                50
+              ],
+              [
+                10,
+                50
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Rate against light intensity"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the shape of the graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate increases as light intensity increases …"
+            },
+            {
+              "code": "B1",
+              "text": "… then levels off at high light intensity."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a limiting factor at high light intensity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "carbon dioxide concentration (or temperature)"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0610-6.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pondweed is used to investigate photosynthesis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which measurement shows the rate of photosynthesis?",
+          "options": [
+            "the number of bubbles of gas produced per minute",
+            "the temperature of the water",
+            "the length of the pondweed",
+            "the volume of water in the tube"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-6.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Plants need mineral ions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do plants need magnesium ions?",
+          "options": [
+            "to make chlorophyll",
+            "to make amino acids",
+            "to make cell walls",
+            "to absorb water"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

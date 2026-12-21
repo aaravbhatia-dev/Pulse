@@ -1,0 +1,198 @@
+{
+  "subject": "0620",
+  "topicId": "0620-5.1",
+  "questions": [
+    {
+      "id": "0620-5.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Some reactions transfer thermal energy to the surroundings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an exothermic reaction?",
+          "options": [
+            "one that transfers thermal energy to the surroundings, so the temperature rises",
+            "one that takes in thermal energy, so the temperature falls",
+            "one that needs light to happen",
+            "one that only happens when heated"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Reactions can be exothermic or endothermic.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process is endothermic?",
+          "options": [
+            "thermal decomposition of calcium carbonate",
+            "burning methane",
+            "neutralising an acid with an alkali",
+            "magnesium reacting with acid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A reaction pathway diagram is drawn for an exothermic reaction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what the diagram shows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The products are at a lower energy level than the reactants."
+            },
+            {
+              "code": "B1",
+              "text": "The energy difference (ΔH) is negative / energy is given out."
+            },
+            {
+              "code": "B1",
+              "text": "A hump shows the activation energy needed to start the reaction."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Hydrogen burns in chlorine: H–H + Cl–Cl → 2 H–Cl. Bond energies: H–H = 436 kJ/mol, Cl–Cl = 242 kJ/mol, H–Cl = {{hc}} kJ/mol.",
+      "template": {
+        "vars": [
+          {
+            "name": "hc",
+            "min": 420,
+            "max": 440,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "made",
+            "expr": "2 * hc"
+          },
+          {
+            "name": "dH",
+            "expr": "678 - 2 * hc"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the energy change for the reaction, ΔH, in kJ/mol.",
+          "answer": "dH",
+          "points": [
+            {
+              "code": "C1",
+              "text": "bonds broken = 436 + 242 = 678"
+            },
+            {
+              "code": "M1",
+              "text": "bonds made = 2 × {{hc}}"
+            },
+            {
+              "code": "A1",
+              "text": "ΔH = 678 − 2 × {{hc}} = {{dH}} kJ/mol"
+            }
+          ],
+          "working": "ΔH = 678 − {{made}} = {{dH}} kJ/mol",
+          "unit": "kJ/mol"
+        }
+      ],
+      "explanation": "ΔH = energy to break bonds − energy released making bonds. A negative answer means the reaction is exothermic."
+    },
+    {
+      "id": "0620-5.1-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Reaction pathway diagrams often show activation energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is activation energy?",
+          "options": [
+            "the minimum energy that colliding particles need to react",
+            "the energy given out by the reaction",
+            "the energy stored in the products",
+            "the energy needed to melt the reactants"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to find out whether dissolving ammonium nitrate in water is exothermic or endothermic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could do this, and state the result that would show it is endothermic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the starting temperature of the water with a thermometer (in an insulated cup)."
+            },
+            {
+              "code": "B1",
+              "text": "Add the ammonium nitrate, stir, and record the lowest temperature reached."
+            },
+            {
+              "code": "B1",
+              "text": "A fall in temperature shows the process is endothermic."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

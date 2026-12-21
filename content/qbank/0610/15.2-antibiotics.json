@@ -1,0 +1,137 @@
+{
+  "subject": "0610",
+  "topicId": "0610-15.2",
+  "questions": [
+    {
+      "id": "0610-15.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Antibiotics are used to treat infections.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do antibiotics not work against viruses?",
+          "options": [
+            "viruses do not have the structures that antibiotics target, such as cell walls",
+            "viruses are too large",
+            "viruses are killed by the immune system first",
+            "antibiotics only work on fungi"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.2-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some bacteria, such as MRSA, are resistant to antibiotics.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain how antibiotic resistance develops, and give one way to reduce it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A random mutation gives some bacteria resistance."
+            },
+            {
+              "code": "B1",
+              "text": "When the antibiotic is used, non-resistant bacteria are killed; resistant ones survive."
+            },
+            {
+              "code": "B1",
+              "text": "Resistant bacteria reproduce and pass on the resistance allele (natural selection)."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce by using antibiotics only when necessary / completing the course."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-15.2-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare",
+        "Explain"
+      ],
+      "stem": "Paper discs soaked in different antibiotics are placed on agar covered with bacteria. A clear zone forms around each disc.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "antibiotic",
+          "diameter of clear zone / mm"
+        ],
+        "rows": [
+          [
+            "A",
+            "8"
+          ],
+          [
+            "B",
+            "16"
+          ],
+          [
+            "C",
+            "26"
+          ],
+          [
+            "D",
+            "0"
+          ]
+        ],
+        "caption": "Clear zones"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the radius of the clear zone around antibiotic B.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8 mm"
+            }
+          ],
+          "working": "16 ÷ 2 = 8 mm",
+          "unit": "mm"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify which antibiotic is most effective and explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C"
+            },
+            {
+              "code": "B1",
+              "text": "It has the largest clear zone, so it killed / stopped the growth of most bacteria (it diffused furthest at an effective concentration)."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

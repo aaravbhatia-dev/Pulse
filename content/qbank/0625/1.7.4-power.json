@@ -1,0 +1,381 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.4",
+  "questions": [
+    {
+      "id": "0625-1.7.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A heater transfers {{E}} J of energy in {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "E",
+            "min": 600,
+            "max": 6000,
+            "step": 100
+          },
+          {
+            "name": "t",
+            "min": 10,
+            "max": 60,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "P",
+            "expr": "E / t"
+          },
+          {
+            "name": "a",
+            "expr": "E * t"
+          },
+          {
+            "name": "b",
+            "expr": "t / E"
+          },
+          {
+            "name": "c",
+            "expr": "E / (2 * t)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the power of the heater?",
+          "options": [
+            "{{P}} W",
+            "{{a}} W",
+            "{{b}} W",
+            "{{c}} W"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Power = energy transferred ÷ time taken = {{E}} ÷ {{t}} = {{P}} W."
+    },
+    {
+      "id": "0625-1.7.4-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Power is measured in watts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is equal to one watt?",
+          "options": [
+            "1 J/s",
+            "1 J s",
+            "1 N/s",
+            "1 N m"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Power is energy transferred per unit time: 1 W = 1 J/s."
+    },
+    {
+      "id": "0625-1.7.4-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A kettle has a power of {{P}} kW. It is switched on for {{t}} s.",
+      "template": {
+        "vars": [
+          {
+            "name": "P",
+            "min": 1.5,
+            "max": 3.0,
+            "step": 0.5
+          },
+          {
+            "name": "t",
+            "min": 60,
+            "max": 240,
+            "step": 30
+          }
+        ],
+        "derived": [
+          {
+            "name": "E",
+            "expr": "P * t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred by the kettle.",
+          "answer": "E",
+          "unit": "kJ",
+          "points": [
+            {
+              "code": "C1",
+              "text": "E = Pt"
+            },
+            {
+              "code": "A1",
+              "text": "{{E}} kJ"
+            }
+          ],
+          "working": "E = {{P}} kW × {{t}} s = {{E}} kJ"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A motor lifts a load of mass {{m}} kg through a height of {{h}} m in {{t}} s. g = 9.8 N/kg.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 20,
+            "max": 80,
+            "step": 5
+          },
+          {
+            "name": "h",
+            "min": 2,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 4,
+            "max": 20,
+            "step": 2
+          }
+        ],
+        "derived": [
+          {
+            "name": "W",
+            "expr": "m * 9.8 * h"
+          },
+          {
+            "name": "P",
+            "expr": "m * 9.8 * h / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the work done on the load.",
+          "answer": "W",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "W = mgh"
+            },
+            {
+              "code": "A1",
+              "text": "{{W}} J"
+            }
+          ],
+          "working": "W = {{m}} × 9.8 × {{h}} = {{W}} J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the useful output power of the motor.",
+          "answer": "P",
+          "unit": "W",
+          "points": [
+            {
+              "code": "C1",
+              "text": "P = W ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "{{P}} W"
+            }
+          ],
+          "working": "P = {{W}} ÷ {{t}} = {{P}} W"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Two students of equal mass run up the same flight of stairs. Student A takes 5 s and student B takes 8 s.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain which student develops the greater power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both do the same work (same weight, same height)."
+            },
+            {
+              "code": "B1",
+              "text": "Student A does it in less time, so A’s power is greater (P = W ÷ t)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric motor has an input power of {{Pin}} W. Its efficiency is {{e}}%.",
+      "template": {
+        "vars": [
+          {
+            "name": "Pin",
+            "min": 200,
+            "max": 800,
+            "step": 50
+          },
+          {
+            "name": "e",
+            "min": 40,
+            "max": 80,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "Pout",
+            "expr": "e / 100 * Pin"
+          },
+          {
+            "name": "Ew",
+            "expr": "(Pin - e / 100 * Pin) * 60"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful output power of the motor.",
+          "answer": "Pout",
+          "unit": "W",
+          "points": [
+            {
+              "code": "C1",
+              "text": "useful power = efficiency × input power"
+            },
+            {
+              "code": "A1",
+              "text": "{{Pout}} W"
+            }
+          ],
+          "working": "P = {{e}} ÷ 100 × {{Pin}} = {{Pout}} W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy wasted by the motor in 1 minute.",
+          "answer": "Ew",
+          "unit": "J",
+          "points": [
+            {
+              "code": "C1",
+              "text": "wasted power × 60 s"
+            },
+            {
+              "code": "A1",
+              "text": "{{Ew}} J"
+            }
+          ],
+          "working": "wasted = ({{Pin}} − {{Pout}}) × 60 = {{Ew}} J"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State",
+        "Calculate"
+      ],
+      "stem": "A student wants to find her useful power output when she runs up a flight of stairs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State the three measurements she needs and the instrument used for each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "her mass, using bathroom scales (or her weight, using a newton meter)"
+            },
+            {
+              "code": "B1",
+              "text": "the vertical height of the stairs, using a metre rule / tape measure (count steps × height of one step)"
+            },
+            {
+              "code": "B1",
+              "text": "the time taken, using a stopwatch"
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Her mass is 55 kg, the stairs are 3.2 m high and she takes 4.0 s. Calculate her useful power output. g = 9.8 N/kg.",
+          "answer": 431.2,
+          "unit": "W",
+          "points": [
+            {
+              "code": "C1",
+              "text": "P = mgh ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "431 W"
+            }
+          ],
+          "working": "P = 55 × 9.8 × 3.2 ÷ 4.0 = 431 W"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

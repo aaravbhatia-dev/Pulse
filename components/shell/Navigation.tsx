@@ -83,7 +83,7 @@ export function Sidebar({ hidden }: { hidden: boolean }) {
     >
       <Link href="/today" className="flex items-center gap-2.5 px-2">
         <MiniRings focus={0.82} syllabus={0.7} wellness={0.88} size={30} />
-        <span className="font-display text-[20px] font-bold text-ink">StudyFit</span>
+        <span className="type-sport text-[22px] text-ink">StudyFit</span>
         {mode === 'demo' ? <span className="ml-auto rounded-full bg-ink/[0.07] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted">Demo</span> : null}
       </Link>
 

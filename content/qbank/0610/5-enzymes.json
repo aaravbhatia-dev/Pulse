@@ -1,0 +1,218 @@
+{
+  "subject": "0610",
+  "topicId": "0610-5",
+  "questions": [
+    {
+      "id": "0610-5-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Enzymes are found in all living cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an enzyme?",
+          "options": [
+            "a protein that acts as a biological catalyst",
+            "a carbohydrate that stores energy",
+            "a hormone that controls growth",
+            "a fat that insulates the body"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-002",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The graph shows the effect of temperature on the activity of an enzyme.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                20,
+                32
+              ],
+              [
+                30,
+                58
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                60
+              ],
+              [
+                60,
+                10
+              ],
+              [
+                70,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Enzyme activity"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "State the optimum temperature for this enzyme.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "A1",
+              "text": "40 °C"
+            }
+          ],
+          "working": "the peak is at 40 °C",
+          "unit": "°C"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the activity falls sharply above 50 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The enzyme is denatured."
+            },
+            {
+              "code": "B1",
+              "text": "The shape of the active site changes, so the substrate no longer fits (no enzyme–substrate complexes form)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-5-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Enzymes are specific: each enzyme catalyses only one reaction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why, using the idea of the active site.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The active site has a specific shape …"
+            },
+            {
+              "code": "B1",
+              "text": "… that is complementary to the shape of one substrate."
+            },
+            {
+              "code": "B1",
+              "text": "Only that substrate fits, forming an enzyme–substrate complex."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-5-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The pH of a reaction mixture is changed far from the enzyme’s optimum.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the enzyme?",
+          "options": [
+            "It is denatured and its activity falls.",
+            "It works faster.",
+            "It turns into the substrate.",
+            "It is unaffected."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student investigates the effect of pH on the time taken for amylase to break down starch.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could find when all the starch has been broken down, and how she keeps the test fair.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Take samples every 30 s onto a spotting tile with iodine solution."
+            },
+            {
+              "code": "B1",
+              "text": "All starch is broken down when the iodine stays orange-brown (no longer blue-black)."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the temperature (water bath) and the volumes/concentrations of starch and amylase the same."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

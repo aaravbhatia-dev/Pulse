@@ -2,20 +2,29 @@
 
 import { motion } from 'framer-motion';
 import { MiniRings } from '@/components/rings/ActivityRings';
+import { Sparkles, TrackLanes } from '@/components/ui/Motifs';
 
+/**
+ * Branded loading state (Phase 8C, matches the FINAL loading template): the rings draw in
+ * over the aurora glow, track lanes and graph-paper grid; the tagline sits on a
+ * highlighter stroke. Replaces any blank screen or generic spinner.
+ */
 export function Splash({ label = 'Warming up' }: { label?: string }) {
   return (
-    <div className="relative grid min-h-dvh place-items-center overflow-hidden bg-canvas">
-      {/* Phase 8C branded loading state: aurora glow + track lanes + graph-paper grid. */}
+    <div className="relative grid min-h-dvh place-items-center overflow-hidden bg-canvas" role="status" aria-label={`StudyFit: ${label}`}>
       <div className="motif-aurora" aria-hidden />
-      <div className="motif-track-lanes" aria-hidden />
       <div className="motif-graph-paper" aria-hidden />
-      <motion.div initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.4 }} className="relative z-10 flex flex-col items-center">
-        <motion.div animate={{ rotate: 360 }} transition={{ duration: 6, repeat: Infinity, ease: 'linear' }}>
-          <MiniRings focus={0.82} syllabus={0.7} wellness={0.9} size={72} />
-        </motion.div>
-        <p className="mt-5 font-display text-xl font-bold text-ink">StudyFit</p>
-        <p className="motif-highlighter mt-2 text-[13px] text-muted">{label}…</p>
+      <TrackLanes className="-left-16 top-20 w-[340px]" />
+      <Sparkles />
+      <motion.div initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.4 }} className="relative z-10 flex flex-col items-center gap-7">
+        <MiniRings focus={0.72} syllabus={0.65} wellness={0.6} size={168} />
+        <div className="flex flex-col items-center gap-4">
+          <p className="type-sport text-[44px] leading-none text-ink">
+            StudyFit
+          </p>
+          <p className="motif-highlighter text-[15px] font-bold text-ink">Study like an athlete</p>
+          <p className="text-[13px] text-muted">{label}…</p>
+        </div>
       </motion.div>
     </div>
   );

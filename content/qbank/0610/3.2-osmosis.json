@@ -1,0 +1,158 @@
+{
+  "subject": "0610",
+  "topicId": "0610-3.2",
+  "questions": [
+    {
+      "id": "0610-3.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A plant cell is placed in pure water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the cell?",
+          "options": [
+            "It takes in water by osmosis and becomes turgid.",
+            "It loses water and becomes plasmolysed.",
+            "It bursts.",
+            "Nothing happens."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A red blood cell is placed in a concentrated salt solution.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens?",
+          "options": [
+            "It loses water by osmosis and shrinks.",
+            "It gains water and bursts.",
+            "It stays the same.",
+            "Salt moves in and it swells."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "Potato cylinders are placed in sugar solutions for one hour and their masses are recorded.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "sugar solution / mol per dm³",
+          "start mass / g",
+          "end mass / g"
+        ],
+        "rows": [
+          [
+            "0.0",
+            "2.00",
+            "2.18"
+          ],
+          [
+            "0.2",
+            "2.00",
+            "2.10"
+          ],
+          [
+            "0.4",
+            "2.00",
+            "2.00"
+          ],
+          [
+            "0.8",
+            "2.00",
+            "1.82"
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass for the cylinder in 0.2 mol/dm³ sugar solution.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "C1",
+              "text": "(2.10 − 2.00) ÷ 2.00 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "+5%"
+            }
+          ],
+          "working": "(2.10 − 2.00) ÷ 2.00 × 100 = 5%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the cylinder in 0.8 mol/dm³ solution lost mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The solution has a lower water potential than the potato cells."
+            },
+            {
+              "code": "B1",
+              "text": "Water leaves the cells by osmosis through the partially permeable membrane."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Osmosis can be described using water potential.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which definition is correct?",
+          "options": [
+            "the net movement of water molecules from a region of higher water potential to lower water potential through a partially permeable membrane",
+            "the movement of water from low to high water potential using energy",
+            "the movement of solute particles through a membrane",
+            "the movement of water through a fully permeable membrane"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.2",
+  "questions": [
+    {
+      "id": "0625-5.2.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Radioactive sources can emit alpha, beta or gamma radiation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which radiation is stopped by a sheet of paper?",
+          "options": [
+            "alpha",
+            "beta",
+            "gamma",
+            "all three"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The three types of radiation have different ionising effects.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the most strongly ionising?",
+          "options": [
+            "alpha",
+            "beta",
+            "gamma",
+            "they are all the same"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Gamma radiation is emitted from some nuclei.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is gamma radiation?",
+          "options": [
+            "electromagnetic radiation",
+            "a helium nucleus",
+            "a fast electron",
+            "a neutron"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.2-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "A detector measures the count rate from a source with different absorbers between them (background subtracted): no absorber 250 counts/min; paper 248; 5 mm aluminium 12; 2 cm lead 7.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "absorber",
+          "count rate / counts per min"
+        ],
+        "rows": [
+          [
+            "none",
+            250
+          ],
+          [
+            "paper",
+            248
+          ],
+          [
+            "5 mm aluminium",
+            12
+          ],
+          [
+            "2 cm lead",
+            7
+          ]
+        ],
+        "caption": "Corrected count rates"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Deduce which type or types of radiation the source emits. Explain your answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No alpha: paper makes almost no difference."
+            },
+            {
+              "code": "B1",
+              "text": "Beta: most of the radiation is stopped by 5 mm aluminium."
+            },
+            {
+              "code": "B1",
+              "text": "Gamma: some radiation passes through the aluminium and is only reduced (not stopped) by the lead."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.2-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Alpha, beta and gamma radiation pass between two charged plates.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Alpha bends towards the negative plate, beta towards the positive plate, gamma is not deflected.",
+            "Alpha bends towards the positive plate, beta towards the negative plate, gamma is not deflected.",
+            "All three are deflected towards the negative plate.",
+            "Gamma is deflected the most because it has no mass."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.2-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A beta particle is emitted from a nucleus.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a beta particle?",
+          "options": [
+            "a fast-moving electron from the nucleus",
+            "an electron from the outer shell",
+            "a helium nucleus",
+            "a photon"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "subject": "0620",
+  "topicId": "0620-11.6",
+  "questions": [
+    {
+      "id": "0620-11.6-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Ethanol can be made by fermentation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which conditions are used?",
+          "options": [
+            "glucose solution with yeast, about 30 °C, no air",
+            "ethene and steam, 300 °C, acid catalyst",
+            "glucose with oxygen at 100 °C",
+            "yeast and ethene at 60 °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Ethanol is made either by fermentation or by the catalytic addition of steam to ethene.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Compare the two methods. Give two advantages of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fermentation: uses renewable raw materials (sugar crops)."
+            },
+            {
+              "code": "B1",
+              "text": "Fermentation: low temperature / simple equipment."
+            },
+            {
+              "code": "B1",
+              "text": "Hydration of ethene: fast, continuous process."
+            },
+            {
+              "code": "B1",
+              "text": "Hydration of ethene: produces pure ethanol (no need to separate from a mixture)."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Construct"
+      ],
+      "stem": "Ethanol burns in air.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write a balanced equation for the complete combustion of ethanol.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O"
+            },
+            {
+              "code": "B1",
+              "text": "correct balancing"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Ethanol has many uses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a use of ethanol?",
+          "options": [
+            "as a solvent",
+            "as a fertiliser",
+            "to sterilise water",
+            "as a catalyst"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

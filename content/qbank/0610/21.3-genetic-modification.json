@@ -1,0 +1,98 @@
+{
+  "subject": "0610",
+  "topicId": "0610-21.3",
+  "questions": [
+    {
+      "id": "0610-21.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Genetic modification is used in medicine and farming.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is genetic modification?",
+          "options": [
+            "changing the genetic material of an organism by removing, changing or inserting individual genes",
+            "breeding plants with useful features",
+            "producing clones by cuttings",
+            "using fertilisers to grow bigger crops"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.3-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 4,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Bacteria can be genetically modified to make human insulin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how this is done.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The human insulin gene is cut out using restriction enzymes (leaving sticky ends)."
+            },
+            {
+              "code": "B1",
+              "text": "A plasmid is cut with the same restriction enzyme."
+            },
+            {
+              "code": "B1",
+              "text": "DNA ligase joins the gene into the plasmid (recombinant plasmid)."
+            },
+            {
+              "code": "B1",
+              "text": "The plasmid is inserted into bacteria, which multiply and make insulin."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0610-21.3-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Some crops are genetically modified.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give two advantages and one disadvantage of genetically modified crops.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: resistance to pests / herbicides (less pesticide use)."
+            },
+            {
+              "code": "B1",
+              "text": "Advantage: higher yield / added nutrients (e.g. vitamin A)."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: genes may spread to wild plants / reduced biodiversity / seeds are expensive."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}
