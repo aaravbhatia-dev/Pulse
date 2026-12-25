@@ -1,0 +1,96 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.3",
+  "questions": [
+    {
+      "id": "0625-1.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "An astronaut has a mass of {{m}} kg. The gravitational field strength is 9.8 N/kg on Earth and 3.7 N/kg on Mars.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 55,
+            "max": 95,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "w",
+            "expr": "m * 3.7"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the astronaut’s weight on Mars.",
+          "answer": "w",
+          "points": [
+            {
+              "code": "M1",
+              "text": "W = mg"
+            },
+            {
+              "code": "A1",
+              "text": "{{w}} N"
+            }
+          ],
+          "working": "{{m}} × 3.7 = {{w}} N",
+          "unit": "N"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State and explain whether the astronaut’s mass on Mars is different from her mass on Earth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is the same."
+            },
+            {
+              "code": "B1",
+              "text": "Mass is the amount of matter, which does not depend on the gravitational field."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bag of sugar is measured on the Earth and then on the Moon, using a spring balance (newton meter) and a beam balance with standard masses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about the readings on the Moon is correct?",
+          "options": [
+            "The spring balance reading decreases; the beam balance reading is unchanged.",
+            "Both readings decrease.",
+            "The spring balance reading is unchanged; the beam balance reading decreases.",
+            "Both readings are unchanged."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "A spring balance measures weight, which falls on the Moon. A beam balance compares the bag with standard masses, which are affected equally, so it still balances."
+    }
+  ]
+}

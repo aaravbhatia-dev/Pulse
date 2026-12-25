@@ -1,0 +1,272 @@
+{
+  "subject": "0620",
+  "topicId": "0620-9.4",
+  "questions": [
+    {
+      "id": "0620-9.4-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "A student places pieces of four metals in solutions of metal salts and records whether a reaction happens (✓) or not (✗).",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "metal",
+          "magnesium sulfate",
+          "zinc sulfate",
+          "iron(II) sulfate",
+          "copper(II) sulfate"
+        ],
+        "rows": [
+          [
+            "magnesium",
+            "—",
+            "✓",
+            "✓",
+            "✓"
+          ],
+          [
+            "zinc",
+            "✗",
+            "—",
+            "✓",
+            "✓"
+          ],
+          [
+            "iron",
+            "✗",
+            "✗",
+            "—",
+            "✓"
+          ],
+          [
+            "copper",
+            "✗",
+            "✗",
+            "✗",
+            "—"
+          ]
+        ],
+        "caption": "Displacement results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the results to place the four metals in order of reactivity, most reactive first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "magnesium > zinc > iron > copper"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is seen when zinc is added to copper(II) sulfate solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A brown/pink solid (copper) forms on the zinc."
+            },
+            {
+              "code": "B1",
+              "text": "The blue colour of the solution fades."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the student does not test sodium in this way.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sodium would react violently with the water in the solution."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-9.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A metal does not react with cold water but reacts with steam. It also reacts with dilute hydrochloric acid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which metal could it be?",
+          "options": [
+            "zinc",
+            "potassium",
+            "copper",
+            "gold"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.4-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Aluminium is high in the reactivity series, but an aluminium saucepan does not react with water when boiled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain this observation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Aluminium is covered by a thin layer of aluminium oxide."
+            },
+            {
+              "code": "B1",
+              "text": "The oxide layer is unreactive and protects the metal underneath."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-9.4-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The reactivity series can be explained in terms of electrons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is magnesium more reactive than iron?",
+          "options": [
+            "Magnesium loses electrons more easily to form positive ions.",
+            "Magnesium gains electrons more easily.",
+            "Magnesium has more protons.",
+            "Magnesium forms negative ions."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.4-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Iron is added to copper(II) sulfate solution.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are the products?",
+          "options": [
+            "iron(II) sulfate and copper",
+            "copper(II) oxide and iron",
+            "no reaction",
+            "iron(II) oxide and copper(II) sulfate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.4-010",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "Metals X, Y and Z are added to dilute hydrochloric acid. X fizzes slowly, Y fizzes rapidly, and Z does not react.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "metal",
+          "observation with dilute hydrochloric acid"
+        ],
+        "rows": [
+          [
+            "X",
+            "slow fizzing"
+          ],
+          [
+            "Y",
+            "rapid fizzing"
+          ],
+          [
+            "Z",
+            "no reaction"
+          ]
+        ],
+        "caption": "Observations"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Put X, Y and Z in order of reactivity, most reactive first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Y > X > Z"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest which metal could be copper.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Z"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State two variables that must be controlled to make this a fair test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Any two: same concentration and volume of acid; same size/mass and surface area of metal; same temperature."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

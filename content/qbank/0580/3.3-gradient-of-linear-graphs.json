@@ -1,0 +1,137 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.3",
+  "questions": [
+    {
+      "id": "0580-3.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line passes through ({{x1}}, {{y1}}) and ({{x2}}, {{y2}}).",
+      "template": {
+        "vars": [
+          {
+            "name": "x1",
+            "min": -3,
+            "max": 2,
+            "step": 1
+          },
+          {
+            "name": "dx",
+            "min": 1,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "y1",
+            "min": -4,
+            "max": 4,
+            "step": 1
+          },
+          {
+            "name": "dy",
+            "min": 1,
+            "max": 9,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "x2",
+            "expr": "x1 + dx"
+          },
+          {
+            "name": "y2",
+            "expr": "y1 + dy"
+          },
+          {
+            "name": "g",
+            "expr": "dy / dx"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the gradient of the line.",
+          "answer": "g",
+          "points": [
+            {
+              "code": "M1",
+              "text": "change in y ÷ change in x"
+            },
+            {
+              "code": "A1",
+              "text": "{{g}}"
+            }
+          ],
+          "working": "{{dy}} ÷ {{dx}} = {{g}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-002",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The graph shows a straight line.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": 0,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": 0,
+          "max": 10,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                9
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "A straight line"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its gradient.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "8 ÷ 4"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "rise 8 over run 4"
+        }
+      ]
+    }
+  ]
+}

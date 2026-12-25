@@ -1,0 +1,1943 @@
+{
+  "subject": "0625",
+  "topicId": "0625-6.2.3",
+  "questions": [
+    {
+      "id": "0625-6.2.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Milky Way is one galaxy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many galaxies are there in the Universe?",
+          "options": [
+            "billions",
+            "one",
+            "eight",
+            "about a hundred"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Universe contains many structures.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which list is in order of increasing size?",
+          "options": [
+            "planet, star, galaxy, Universe",
+            "galaxy, star, planet, Universe",
+            "star, planet, Universe, galaxy",
+            "Universe, galaxy, star, planet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows spectra from the Sun and from a distant galaxy.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              40,
+              30,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              30,
+              90,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              30,
+              140,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              30,
+              200,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              30,
+              240,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              86
+            ],
+            "s": "Sun",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              40,
+              110,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              124,
+              110,
+              124,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              110,
+              174,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              110,
+              234,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              274,
+              110,
+              274,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              166
+            ],
+            "s": "distant galaxy",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              22
+            ],
+            "s": "blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              316,
+              22
+            ],
+            "s": "red",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Two absorption spectra. The top spectrum is from the Sun and shows dark lines at certain wavelengths. The bottom spectrum is from a distant galaxy and shows the same pattern of dark lines shifted towards the red (longer wavelength) end."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the shift of the lines show?",
+          "options": [
+            "The galaxy is moving away from us (redshift).",
+            "The galaxy is moving towards us.",
+            "The galaxy is hotter than the Sun.",
+            "The galaxy is not moving."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Light from distant galaxies is redshifted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is redshift?",
+          "options": [
+            "an increase in the observed wavelength of light from a receding source",
+            "a decrease in the wavelength of light",
+            "the colour of red stars",
+            "the light from the Sun at sunset"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows recession speed against distance for galaxies.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "distance / million light-years",
+          "min": 0,
+          "max": 500,
+          "step": 100
+        },
+        "y": {
+          "label": "recession speed / km/s",
+          "min": 0,
+          "max": 12000,
+          "step": 2000
+        },
+        "series": [
+          {
+            "points": [
+              [
+                50,
+                1100
+              ],
+              [
+                120,
+                2600
+              ],
+              [
+                200,
+                4500
+              ],
+              [
+                310,
+                6900
+              ],
+              [
+                400,
+                8800
+              ],
+              [
+                480,
+                10600
+              ]
+            ],
+            "style": "points"
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                500,
+                11000
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Recession speed of galaxies against distance"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the graph show?",
+          "options": [
+            "More distant galaxies are moving away faster.",
+            "Nearer galaxies move away faster.",
+            "All galaxies move at the same speed.",
+            "Galaxies are moving towards us."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Hubble constant H₀ is defined by an equation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation defines H₀?",
+          "options": [
+            "H₀ = v ÷ d",
+            "H₀ = d ÷ v",
+            "H₀ = v × d",
+            "H₀ = v + d"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Evidence supports the Big Bang theory.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is evidence for the Big Bang?",
+          "options": [
+            "cosmic microwave background radiation (CMBR)",
+            "the phases of the Moon",
+            "the seasons on Earth",
+            "the tides"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CMBR fills the Universe.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is CMBR thought to be?",
+          "options": [
+            "radiation left over from the early hot Universe, now stretched to microwave wavelengths",
+            "radiation from mobile phones",
+            "light from the Sun",
+            "radio waves from Jupiter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows galaxy data that follows Hubble’s law.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "galaxy",
+          "distance / million light-years",
+          "recession speed / km/s"
+        ],
+        "rows": [
+          [
+            "A",
+            "100",
+            "2200"
+          ],
+          [
+            "B",
+            "250",
+            "5500"
+          ],
+          [
+            "C",
+            "400",
+            "8800"
+          ],
+          [
+            "D",
+            "600",
+            "?"
+          ]
+        ],
+        "caption": "Galaxy data"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the recession speed of galaxy D?",
+          "options": [
+            "13 200 km/s",
+            "8800 km/s",
+            "6600 km/s",
+            "22 000 km/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "v ∝ d: 22 km/s per million light-years × 600 = 13 200 km/s."
+    },
+    {
+      "id": "0625-6.2.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Universe is expanding.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the expansion suggest about the past?",
+          "options": [
+            "The Universe was once much smaller, denser and hotter.",
+            "The Universe has always been the same size.",
+            "Galaxies were once further apart.",
+            "The Universe is shrinking."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The age of the Universe can be estimated from the Hubble constant.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which expression estimates the age?",
+          "options": [
+            "1 ÷ H₀",
+            "H₀²",
+            "H₀ ÷ 2",
+            "H₀ × c"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is a star in the Milky Way.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where in the Milky Way is the Sun?",
+          "options": [
+            "in one of the spiral arms, away from the centre",
+            "at the exact centre",
+            "outside the galaxy",
+            "at the edge of the Universe"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-023",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Distant supernovae are used to measure distances to galaxies.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They have a known brightness, so their observed brightness gives their distance.",
+            "They are always the same distance from Earth.",
+            "They emit only radio waves.",
+            "They do not move."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Universe is very large.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the Universe in terms of galaxies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Universe contains billions of galaxies."
+            },
+            {
+              "code": "B1",
+              "text": "Each galaxy contains billions of stars."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name our galaxy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Milky Way."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-025",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The diagram shows absorption spectra from the Sun and from a distant galaxy.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              40,
+              30,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              30,
+              90,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              30,
+              140,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              30,
+              200,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              30,
+              240,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              86
+            ],
+            "s": "Sun",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              40,
+              110,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              124,
+              110,
+              124,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              110,
+              174,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              110,
+              234,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              274,
+              110,
+              274,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              166
+            ],
+            "s": "distant galaxy",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              22
+            ],
+            "s": "blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              316,
+              22
+            ],
+            "s": "red",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Two absorption spectra. The top spectrum is from the Sun and shows dark lines at certain wavelengths. The bottom spectrum is from a distant galaxy and shows the same pattern of dark lines shifted towards the red (longer wavelength) end."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between the spectra.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same pattern of lines appears in both."
+            },
+            {
+              "code": "B1",
+              "text": "In the galaxy’s spectrum the lines are shifted towards the red (longer wavelength) end."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what this tells us about the galaxy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The galaxy is moving away from us (receding)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows recession speed against distance for galaxies.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "distance / million light-years",
+          "min": 0,
+          "max": 500,
+          "step": 100
+        },
+        "y": {
+          "label": "recession speed / km/s",
+          "min": 0,
+          "max": 12000,
+          "step": 2000
+        },
+        "series": [
+          {
+            "points": [
+              [
+                50,
+                1100
+              ],
+              [
+                120,
+                2600
+              ],
+              [
+                200,
+                4500
+              ],
+              [
+                310,
+                6900
+              ],
+              [
+                400,
+                8800
+              ],
+              [
+                480,
+                10600
+              ]
+            ],
+            "style": "points"
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                500,
+                11000
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Recession speed of galaxies against distance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the relationship shown by the graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Recession speed is directly proportional to distance (Hubble’s law)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Use the line to find the Hubble constant in km/s per million light-years.",
+          "answer": 22,
+          "points": [
+            {
+              "code": "M1",
+              "text": "11 000 ÷ 500"
+            },
+            {
+              "code": "A1",
+              "text": "22.0 km/s per Mly"
+            }
+          ],
+          "working": "11 000 ÷ 500 = 22.0 km/s per Mly",
+          "unit": "km/s per Mly"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this supports the Big Bang theory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All distant galaxies are receding, and further ones faster."
+            },
+            {
+              "code": "B1",
+              "text": "This means the Universe is expanding from an earlier, smaller, hotter state."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cosmic microwave background radiation (CMBR) was discovered in 1965.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe CMBR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Microwave radiation coming almost equally from all directions in space."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how CMBR supports the Big Bang theory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is radiation from the hot early Universe."
+            },
+            {
+              "code": "B1",
+              "text": "As the Universe expanded, its wavelength was stretched into the microwave region."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-028",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A galaxy is receding at 6600 km/s. The Hubble constant is 22 km/s per million light-years.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the distance to the galaxy in million light-years.",
+          "answer": 300,
+          "points": [
+            {
+              "code": "M1",
+              "text": "d = v ÷ H₀ = 6600 ÷ 22"
+            },
+            {
+              "code": "A1",
+              "text": "300 Mly"
+            }
+          ],
+          "working": "d = v ÷ H₀ = 6600 ÷ 22 = 300 Mly",
+          "unit": "Mly"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-029",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Hubble constant is about 2.3 × 10⁻¹⁸ per second.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Estimate the age of the Universe in units of 10¹⁷ s.",
+          "answer": 4.3478260869565215,
+          "points": [
+            {
+              "code": "M1",
+              "text": "t = 1 ÷ H₀ = 4.3 × 10¹⁷ s"
+            },
+            {
+              "code": "A1",
+              "text": "4.3 × 10¹⁷ s"
+            }
+          ],
+          "working": "t = 1 ÷ H₀ = 4.3 × 10¹⁷ s = 4.3 × 10¹⁷ s",
+          "unit": "× 10¹⁷ s"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Convert this to billions of years (1 year = 3.2 × 10⁷ s).",
+          "answer": 13.58695652173913,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.3 × 10¹⁷ ÷ 3.2 × 10⁷"
+            },
+            {
+              "code": "A1",
+              "text": "14 billion years"
+            }
+          ],
+          "working": "4.3 × 10¹⁷ ÷ 3.2 × 10⁷ = 14 billion years",
+          "unit": "billion years"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-030",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows data for galaxies that obey Hubble’s law.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "galaxy",
+          "distance / million light-years",
+          "recession speed / km/s"
+        ],
+        "rows": [
+          [
+            "A",
+            "100",
+            "2200"
+          ],
+          [
+            "B",
+            "250",
+            "5500"
+          ],
+          [
+            "C",
+            "400",
+            "8800"
+          ],
+          [
+            "D",
+            "600",
+            "?"
+          ]
+        ],
+        "caption": "Galaxy data"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the Hubble constant from galaxy A.",
+          "answer": 22,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2200 ÷ 100"
+            },
+            {
+              "code": "A1",
+              "text": "22.0 km/s per Mly"
+            }
+          ],
+          "working": "2200 ÷ 100 = 22.0 km/s per Mly",
+          "unit": "km/s per Mly"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Predict the recession speed of galaxy D.",
+          "answer": 13200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "22 × 600"
+            },
+            {
+              "code": "A1",
+              "text": "13 200 km/s"
+            }
+          ],
+          "working": "22 × 600 = 13 200 km/s",
+          "unit": "km/s"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The light from a galaxy has a measured wavelength of 680 nm for a line that is 656 nm in the laboratory.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether the galaxy is moving towards or away from us and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Away."
+            },
+            {
+              "code": "B1",
+              "text": "The observed wavelength is longer (redshifted)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Milky Way is a spiral galaxy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the shape of the Milky Way and the Sun’s position.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A flat spiral disc with a central bulge."
+            },
+            {
+              "code": "B1",
+              "text": "The Sun is in one of the spiral arms, about two thirds of the way out from the centre."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Redshift is used to measure the speed of distant galaxies.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a larger redshift means a faster recession speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The faster a source moves away, the more its waves are stretched."
+            },
+            {
+              "code": "B1",
+              "text": "So the increase in wavelength (redshift) is larger."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Big Bang theory describes the origin of the Universe.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the Big Bang theory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Universe began about 13.8 billion years ago from an extremely small, hot, dense state."
+            },
+            {
+              "code": "B1",
+              "text": "It has been expanding and cooling ever since."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Distances in the Universe are very large.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the unit used for distances between galaxies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light-years (millions/billions of light-years)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Some scientists once supported a “steady state” theory in which the Universe has always existed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the discovery of CMBR helped to decide between the theories.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Big Bang predicts leftover radiation from a hot early Universe; steady state does not."
+            },
+            {
+              "code": "B1",
+              "text": "The discovery of CMBR supported the Big Bang."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "All distant galaxies are moving away from us, but this does not mean the Earth is at the centre of the Universe.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Space itself is expanding."
+            },
+            {
+              "code": "B1",
+              "text": "Observers in any galaxy would see all other galaxies moving away from them."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-038",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A galaxy 450 million light-years away is receding. H₀ = 22 km/s per million light-years.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its recession speed.",
+          "answer": 9900,
+          "points": [
+            {
+              "code": "M1",
+              "text": "22 × 450"
+            },
+            {
+              "code": "A1",
+              "text": "9900 km/s"
+            }
+          ],
+          "working": "22 × 450 = 9900 km/s",
+          "unit": "km/s"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.3-039",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Determine"
+      ],
+      "stem": "The table shows data for several galaxies.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance / million light-years",
+          "50",
+          "120",
+          "200",
+          "310",
+          "400"
+        ],
+        "rows": [
+          [
+            "recession speed / km/s",
+            "1100",
+            "2600",
+            "4500",
+            "6900",
+            "8800"
+          ]
+        ],
+        "caption": "Galaxy measurements"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot recession speed against distance and draw the best-fit line through the origin.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through the origin."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Use the gradient to find the Hubble constant.",
+          "answer": 22,
+          "points": [
+            {
+              "code": "A1",
+              "text": "22.0 km/s per Mly"
+            }
+          ],
+          "working": "gradient ≈ 8800 ÷ 400 = 22.0 km/s per Mly",
+          "unit": "km/s per Mly",
+          "tolerance": 0.05
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Different research groups have measured slightly different values of the Hubble constant.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distances to galaxies are hard to measure accurately."
+            },
+            {
+              "code": "B1",
+              "text": "Different methods/data sets have different uncertainties."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how this affects the estimated age of the Universe.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A larger H₀ gives a younger age (age ≈ 1/H₀)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student models the expanding Universe with dots drawn on a balloon.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the dots as the balloon is inflated and what this models.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All dots move apart from each other."
+            },
+            {
+              "code": "B1",
+              "text": "Galaxies move apart as space expands."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one limitation of the model.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The balloon surface is 2D / the balloon has a centre and an edge."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to show with the balloon model that more distant dots move apart faster.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mark a reference dot and several others at different distances; measure distances with a flexible tape."
+            },
+            {
+              "code": "B1",
+              "text": "Inflate the balloon by a fixed amount and re-measure."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate the change in distance for each dot and compare with the original distance."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows distances between a reference dot and other dots on a balloon before and after inflating.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "dot",
+          "B",
+          "C",
+          "D"
+        ],
+        "rows": [
+          [
+            "distance before / cm",
+            "2.0",
+            "4.0",
+            "6.0"
+          ],
+          [
+            "distance after / cm",
+            "3.0",
+            "6.0",
+            "9.0"
+          ]
+        ],
+        "caption": "Balloon model"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the dots further away moved further.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases: 1.0, 2.0, 3.0 cm for original 2, 4, 6 cm."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how this relates to Hubble’s law.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The increase is proportional to distance, like recession speed in Hubble’s law."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the balloon model, a student changes how much the balloon is inflated.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the dependent variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The increase in distance between dots."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-045",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student measures a spectral line at 690 nm from a galaxy; the laboratory value is 656 nm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the change in wavelength.",
+          "answer": 34,
+          "points": [
+            {
+              "code": "A1",
+              "text": "34.0 nm"
+            }
+          ],
+          "working": "690 − 656 = 34.0 nm",
+          "unit": "nm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what this tells her.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The light is redshifted, so the galaxy is moving away."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-046",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The diagram shows spectra from the Sun and a distant galaxy.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              40,
+              30,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              30,
+              90,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              30,
+              140,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              30,
+              200,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              30,
+              240,
+              70
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              86
+            ],
+            "s": "Sun",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              40,
+              110,
+              280,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              124,
+              110,
+              124,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              110,
+              174,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              110,
+              234,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              274,
+              110,
+              274,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              166
+            ],
+            "s": "distant galaxy",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              22
+            ],
+            "s": "blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              316,
+              22
+            ],
+            "s": "red",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Two absorption spectra. The top spectrum is from the Sun and shows dark lines at certain wavelengths. The bottom spectrum is from a distant galaxy and shows the same pattern of dark lines shifted towards the red (longer wavelength) end."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to measure the redshift from the spectra.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the positions (wavelengths) of the same lines in both spectra."
+            },
+            {
+              "code": "B1",
+              "text": "Find the difference in wavelength."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student’s graph of recession speed against distance has one galaxy far below the line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two possible reasons.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The distance was overestimated."
+            },
+            {
+              "code": "B1",
+              "text": "The galaxy has its own motion (e.g. in a cluster) affecting its speed."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a slinky stretched across the room to model redshift.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how stretching the slinky models redshift.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The coils (waves) get further apart as the slinky stretches."
+            },
+            {
+              "code": "B1",
+              "text": "Like the wavelength of light increasing as space expands."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-049",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "From her graph, a student finds H₀ = 20 km/s per million light-years.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the distance to a galaxy receding at 5000 km/s.",
+          "answer": 250,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5000 ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "250 Mly"
+            }
+          ],
+          "working": "5000 ÷ 20 = 250 Mly",
+          "unit": "Mly"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Astronomers use telescopes that detect different types of radiation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of telescope used to detect CMBR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A microwave (radio) telescope."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

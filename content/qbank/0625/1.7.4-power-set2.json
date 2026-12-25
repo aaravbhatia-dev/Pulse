@@ -1,0 +1,184 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.4",
+  "questions": [
+    {
+      "id": "0625-1.7.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two motors, P and Q, each lift identical loads through the same height. Motor P takes 4.0 s and motor Q takes 8.0 s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Both do the same work, and P has twice the power of Q.",
+            "P does twice as much work as Q.",
+            "Both have the same power.",
+            "Q has twice the power of P."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric motor lifts a load of weight {{W}} N through a height of {{h}} m in {{t}} s. The electrical power input to the motor is 1000 W.",
+      "template": {
+        "vars": [
+          {
+            "name": "W",
+            "min": 200,
+            "max": 600,
+            "step": 50
+          },
+          {
+            "name": "h",
+            "min": 2,
+            "max": 5,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 4,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "pout",
+            "expr": "W * h / t"
+          },
+          {
+            "name": "eff",
+            "expr": "W * h / t / 1000 * 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful power output of the motor.",
+          "answer": "pout",
+          "points": [
+            {
+              "code": "M1",
+              "text": "P = Wh ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "{{pout}} W"
+            }
+          ],
+          "working": "{{W}} × {{h}} ÷ {{t}} = {{pout}} W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the motor.",
+          "answer": "eff",
+          "points": [
+            {
+              "code": "M1",
+              "text": "useful power ÷ input power × 100"
+            },
+            {
+              "code": "A1",
+              "text": "{{eff}}%"
+            }
+          ],
+          "working": "{{pout}} ÷ 1000 × 100 = {{eff}}%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-010",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "Students measure their power by running up a flight of stairs with a vertical height of 3.0 m.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "student",
+          "mass / kg",
+          "time / s"
+        ],
+        "rows": [
+          [
+            "A",
+            "50",
+            "4.0"
+          ],
+          [
+            "B",
+            "62",
+            "5.2"
+          ],
+          [
+            "C",
+            "45",
+            "3.6"
+          ]
+        ],
+        "caption": "Stair-climbing results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the power developed by student A.",
+          "answer": 367.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "P = mgh ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "368 W (accept 367–368)"
+            }
+          ],
+          "working": "50 × 9.8 × 3.0 ÷ 4.0 = 367.5 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to improve the reliability of the times measured.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat each run and take an average / use light gates or a video so reaction time does not matter."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

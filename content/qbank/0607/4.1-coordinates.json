@@ -1,0 +1,54 @@
+{
+  "subject": "0607",
+  "topicId": "0607-4.1",
+  "questions": [
+    {
+      "id": "0607-4.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "The point (−4, 5) is plotted on a coordinate grid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which quadrant does it lie?",
+          "options": [
+            "second",
+            "first",
+            "third",
+            "fourth"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.1-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "ABCD is a rectangle with A(−2, −1), B(4, −1) and C(4, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the fourth vertex D.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(−2, 3)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

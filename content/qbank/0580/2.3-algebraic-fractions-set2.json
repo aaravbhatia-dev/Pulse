@@ -1,0 +1,230 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.3",
+  "questions": [
+    {
+      "id": "0580-2.3-003",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Cancel common factors to simplify.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Simplify (x² − 16)/(x − 4).",
+          "options": [
+            "x + 4",
+            "x − 4",
+            "x² + 4",
+            "(x − 4)/x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Simplify fully (2x² − 7x + 3)/(x² − 9).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show the factorised forms.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "(2x − 1)(x − 3)/((x + 3)(x − 3))"
+            },
+            {
+              "code": "A1",
+              "text": "(2x − 1)/(x + 3)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Write (x + 1)/3 − (x − 2)/5 as a single fraction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Simplify the numerator.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "[5(x + 1) − 3(x − 2)]/15"
+            },
+            {
+              "code": "A1",
+              "text": "(2x + 11)/15"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Combine 3/(x − 2) − 2/(x + 1) into one algebraic fraction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Simplify the numerator fully.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "common denominator"
+            },
+            {
+              "code": "A1",
+              "text": "(x + 7)/((x − 2)(x + 1))"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve 4/(x + 1) + 2/x = 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Show all your working.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "4x + 2(x + 1) = 3x(x + 1)"
+            },
+            {
+              "code": "M1",
+              "text": "3x² − 3x − 2 = 0"
+            },
+            {
+              "code": "A1",
+              "text": "x = 1.46 or −0.457"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Simplify (x²/6) × (9/(x³)).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answer in its simplest form.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "9x²/6x³"
+            },
+            {
+              "code": "A1",
+              "text": "3/(2x)"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student simplifies (x + 6)/6 to x.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is wrong?",
+          "options": [
+            "6 is not a factor of the whole numerator, so it cannot cancel",
+            "Nothing is wrong",
+            "He should get x + 1",
+            "He should get 6x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.3-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that 1/(x − 1) − 1/(x + 1) = 2/(x² − 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Show every step.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "common denominator"
+            },
+            {
+              "code": "M1",
+              "text": "correct numerator"
+            },
+            {
+              "code": "A1",
+              "text": "reaches the given result"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

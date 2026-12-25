@@ -1,0 +1,224 @@
+{
+  "subject": "0610",
+  "topicId": "0610-7.2",
+  "questions": [
+    {
+      "id": "0610-7.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Food passes along the alimentary canal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the correct order?",
+          "options": [
+            "mouth, oesophagus, stomach, small intestine, large intestine",
+            "mouth, stomach, oesophagus, small intestine, large intestine",
+            "mouth, oesophagus, small intestine, stomach, large intestine",
+            "mouth, oesophagus, stomach, large intestine, small intestine"
+          ],
+          "key": 0,
+          "fixedOrder": true
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The digestive system includes organs that food passes through and associated organs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the organ that makes bile and the organ that stores it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "liver makes bile"
+            },
+            {
+              "code": "B1",
+              "text": "gall bladder stores it"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the organ that makes amylase, protease and lipase and releases them into the duodenum.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "pancreas"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Undigested food is removed from the body as faeces.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this process called?",
+          "options": [
+            "egestion",
+            "excretion",
+            "assimilation",
+            "absorption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Diarrhoea can be life-threatening in young children.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why diarrhoea is dangerous.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large amounts of water and salts are lost in watery faeces, causing dehydration."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how diarrhoea is treated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oral rehydration therapy: drinking a solution of water, salts and glucose."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cholera is a disease caused by a bacterium in contaminated water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how cholera causes diarrhoea.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The bacterium releases a toxin in the small intestine."
+            },
+            {
+              "code": "B1",
+              "text": "The toxin causes chloride ions to be secreted into the lumen of the intestine."
+            },
+            {
+              "code": "B1",
+              "text": "This lowers the water potential in the gut, so water moves out of the blood into the gut by osmosis."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Food moves along the oesophagus even when a person is upside down.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What moves the food?",
+          "options": [
+            "peristalsis",
+            "gravity",
+            "bile",
+            "enzymes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Digestion and assimilation are stages in human nutrition.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define digestion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The breakdown of large, insoluble molecules into small, soluble molecules."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define assimilation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The uptake and use of nutrients by cells."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.2",
+  "questions": [
+    {
+      "id": "0607-5.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The minute hand of a clock moves from 12 to 4.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Through how many degrees does it turn?",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "360 ÷ 12 = 30° per number"
+            },
+            {
+              "code": "A1",
+              "text": "120"
+            }
+          ],
+          "working": "4 × 30 = 120°",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A plane flies from P to Q on a bearing of 300°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "On what bearing must it fly to return from Q to P?",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "300 − 180"
+            },
+            {
+              "code": "A1",
+              "text": "120"
+            }
+          ],
+          "working": "300° − 180° = 120°",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Bearings are measured in a particular way.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about bearings is correct?",
+          "options": [
+            "They are measured clockwise from north and written with three figures.",
+            "They are measured anticlockwise from north.",
+            "They are measured clockwise from east.",
+            "They can be negative."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

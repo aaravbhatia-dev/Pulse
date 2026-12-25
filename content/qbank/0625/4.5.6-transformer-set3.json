@@ -1,0 +1,2874 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.6",
+  "questions": [
+    {
+      "id": "0625-4.5.6-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a transformer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 76.7 A 8 4 0 0 0 146 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 93.3 A 8 4 0 0 0 146 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 110.0 A 8 4 0 0 0 146 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 126.7 A 8 4 0 0 0 146 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 143.3 A 8 4 0 0 0 146 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 68.3 A 8 4 0 0 0 256 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 76.7 A 8 4 0 0 0 256 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 93.3 A 8 4 0 0 0 256 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 101.7 A 8 4 0 0 0 256 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 118.3 A 8 4 0 0 0 256 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 126.7 A 8 4 0 0 0 256 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 143.3 A 8 4 0 0 0 256 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 151.7 A 8 4 0 0 0 256 151.7"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "a.c. input",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer: two coils, the primary and the secondary, wound on the same soft iron core; the primary is connected to an a.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the core made of?",
+          "options": [
+            "soft iron",
+            "copper",
+            "steel magnet",
+            "plastic"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Transformers only work with a particular type of supply.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which supply is needed?",
+          "options": [
+            "alternating current (a.c.)",
+            "direct current (d.c.)",
+            "a battery",
+            "any supply"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a transformer with 200 primary turns and 800 secondary turns and a 12 V input.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 80.0 A 8 4 0 0 0 146 80.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 100.0 A 8 4 0 0 0 146 100.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 120.0 A 8 4 0 0 0 146 120.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 140.0 A 8 4 0 0 0 146 140.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 68.3 A 8 4 0 0 0 256 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 76.7 A 8 4 0 0 0 256 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 93.3 A 8 4 0 0 0 256 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 101.7 A 8 4 0 0 0 256 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 118.3 A 8 4 0 0 0 256 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 126.7 A 8 4 0 0 0 256 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 143.3 A 8 4 0 0 0 256 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 151.7 A 8 4 0 0 0 256 151.7"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "12 V a.c.",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary: 200 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary: 800 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer with a primary coil of 200 turns on the left and a secondary coil of 800 turns on the right, wound on a soft iron core. The input is 12 V a.c."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the output voltage?",
+          "options": [
+            "48 V",
+            "3.0 V",
+            "12 V",
+            "960 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A doorbell transformer plugged into 230 V mains has 4600 turns on its primary coil and 240 turns on its secondary coil.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What voltage does the doorbell receive?",
+          "options": [
+            "12 V",
+            "4400 V",
+            "230 V",
+            "19 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A transformer has more turns on its secondary coil than its primary coil.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of transformer is it?",
+          "options": [
+            "step-up",
+            "step-down",
+            "isolating only",
+            "it is not a transformer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electricity is transmitted at very high voltages.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              50,
+              60,
+              50
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              116
+            ],
+            "s": "power station",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              60,
+              40,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              116
+            ],
+            "s": "step-up",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              75,
+              100,
+              75
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              75,
+              250,
+              75
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              66
+            ],
+            "s": "transmission lines",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              250,
+              60,
+              40,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              270,
+              116
+            ],
+            "s": "step-down",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              75,
+              320,
+              75
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              320,
+              50,
+              50,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              345,
+              116
+            ],
+            "s": "homes",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              40
+            ],
+            "s": "25 kV",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              92
+            ],
+            "s": "400 kV",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              345,
+              40
+            ],
+            "s": "230 V",
+            "size": "s"
+          }
+        ],
+        "alt": "Electricity transmission: a power station generates at 25 kV; a step-up transformer raises the voltage to 400 kV for the transmission lines; a step-down transformer near the town reduces it to 230 V for homes."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "The current is smaller, so less energy is wasted heating the cables.",
+            "High voltage travels faster.",
+            "It is safer for people.",
+            "The cables need to be hot."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A transformer is connected to a 12 V battery.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the output?",
+          "options": [
+            "zero (except at the moment of switching)",
+            "12 V",
+            "a steady higher voltage",
+            "a.c."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A transformer is 100% efficient. Input: 230 V, 0.50 A. Output: 23 V.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the output current?",
+          "options": [
+            "5.0 A",
+            "0.050 A",
+            "0.50 A",
+            "50 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Power is lost as heat in transmission cables.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation gives this power loss?",
+          "options": [
+            "P = I²R",
+            "P = V ÷ R",
+            "P = IR",
+            "P = I ÷ R"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The current in a transmission cable is halved.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the power wasted in the cable?",
+          "options": [
+            "It falls to one quarter.",
+            "It halves.",
+            "It doubles.",
+            "It is unchanged."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the output voltage for different numbers of secondary turns.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "secondary turns",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "1.5",
+            "3.0",
+            "4.4",
+            "6.0",
+            "7.4"
+          ]
+        ],
+        "caption": "Output voltage with 400 primary turns and 12 V input"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the output voltage when the secondary turns are doubled?",
+          "options": [
+            "It doubles.",
+            "It halves.",
+            "It stays the same.",
+            "It quadruples."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The core of a transformer carries a changing magnetic field.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is an e.m.f. induced in the secondary coil?",
+          "options": [
+            "The alternating current in the primary produces a changing magnetic field that links the secondary.",
+            "Electrons flow from the primary to the secondary through the core.",
+            "The core is a permanent magnet.",
+            "The coils touch."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Phone chargers contain transformers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of transformer is in a phone charger?",
+          "options": [
+            "step-down",
+            "step-up",
+            "neither",
+            "both"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-024",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A step-up transformer increases voltage.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Does it increase power?",
+          "options": [
+            "No – the current decreases so power out is at most power in.",
+            "Yes – power increases by the turns ratio.",
+            "Yes – it creates energy.",
+            "No – power falls to zero."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a transformer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 76.7 A 8 4 0 0 0 146 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 93.3 A 8 4 0 0 0 146 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 110.0 A 8 4 0 0 0 146 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 126.7 A 8 4 0 0 0 146 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 143.3 A 8 4 0 0 0 146 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 68.3 A 8 4 0 0 0 256 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 76.7 A 8 4 0 0 0 256 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 93.3 A 8 4 0 0 0 256 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 101.7 A 8 4 0 0 0 256 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 118.3 A 8 4 0 0 0 256 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 126.7 A 8 4 0 0 0 256 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 143.3 A 8 4 0 0 0 256 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 151.7 A 8 4 0 0 0 256 151.7"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "a.c. input",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer: two coils, the primary and the secondary, wound on the same soft iron core; the primary is connected to an a.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the construction of a transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two coils of insulated wire (primary and secondary)."
+            },
+            {
+              "code": "B1",
+              "text": "Wound on a soft iron core."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why the transformer must use a.c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only a changing current produces a changing magnetic field to induce an e.m.f. in the secondary."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a transformer with 200 primary turns and 800 secondary turns. The input is 12 V a.c.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 80.0 A 8 4 0 0 0 146 80.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 100.0 A 8 4 0 0 0 146 100.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 120.0 A 8 4 0 0 0 146 120.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 140.0 A 8 4 0 0 0 146 140.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 68.3 A 8 4 0 0 0 256 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 76.7 A 8 4 0 0 0 256 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 93.3 A 8 4 0 0 0 256 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 101.7 A 8 4 0 0 0 256 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 118.3 A 8 4 0 0 0 256 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 126.7 A 8 4 0 0 0 256 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 143.3 A 8 4 0 0 0 256 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 151.7 A 8 4 0 0 0 256 151.7"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "12 V a.c.",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary: 200 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary: 800 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer with a primary coil of 200 turns on the left and a secondary coil of 800 turns on the right, wound on a soft iron core. The input is 12 V a.c."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the output voltage.",
+          "answer": 48,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Vs = 12 × 800 ÷ 200"
+            },
+            {
+              "code": "A1",
+              "text": "48.0 V"
+            }
+          ],
+          "working": "Vs = 12 × 800 ÷ 200 = 48.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Step-up."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A transformer changes 230 V mains to 6.0 V for a toy. The primary has 2300 turns.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the number of secondary turns.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Ns = 2300 × 6.0 ÷ 230"
+            },
+            {
+              "code": "A1",
+              "text": "60.0 turns"
+            }
+          ],
+          "working": "Ns = 2300 × 6.0 ÷ 230 = 60.0 turns",
+          "unit": "turns"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a transformer connected to an a.c. supply.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 76.7 A 8 4 0 0 0 146 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 93.3 A 8 4 0 0 0 146 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 110.0 A 8 4 0 0 0 146 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 126.7 A 8 4 0 0 0 146 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 143.3 A 8 4 0 0 0 146 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 68.3 A 8 4 0 0 0 256 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 76.7 A 8 4 0 0 0 256 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 93.3 A 8 4 0 0 0 256 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 101.7 A 8 4 0 0 0 256 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 118.3 A 8 4 0 0 0 256 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 126.7 A 8 4 0 0 0 256 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 143.3 A 8 4 0 0 0 256 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 214 151.7 A 8 4 0 0 0 256 151.7"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "a.c. input",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary coil",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer: two coils, the primary and the secondary, wound on the same soft iron core; the primary is connected to an a.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how a voltage is produced across the secondary coil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The alternating current in the primary coil produces an alternating (changing) magnetic field in the core."
+            },
+            {
+              "code": "B1",
+              "text": "The core carries this changing field through the secondary coil."
+            },
+            {
+              "code": "B1",
+              "text": "The changing field induces an alternating e.m.f. in the secondary."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-029",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A transformer steps 230 V down to 11.5 V. The output current is 2.0 A. Assume 100% efficiency.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the output power.",
+          "answer": 23,
+          "points": [
+            {
+              "code": "M1",
+              "text": "11.5 × 2.0"
+            },
+            {
+              "code": "A1",
+              "text": "23.0 W"
+            }
+          ],
+          "working": "11.5 × 2.0 = 23.0 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the input current.",
+          "answer": 0.1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "23 ÷ 230"
+            },
+            {
+              "code": "A1",
+              "text": "0.10 A"
+            }
+          ],
+          "working": "23 ÷ 230 = 0.10 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The diagram shows how electricity is transmitted from a power station to homes.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              50,
+              60,
+              50
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              116
+            ],
+            "s": "power station",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              60,
+              40,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              116
+            ],
+            "s": "step-up",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              75,
+              100,
+              75
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              75,
+              250,
+              75
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              66
+            ],
+            "s": "transmission lines",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              250,
+              60,
+              40,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              270,
+              116
+            ],
+            "s": "step-down",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              75,
+              320,
+              75
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              320,
+              50,
+              50,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              345,
+              116
+            ],
+            "s": "homes",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              40
+            ],
+            "s": "25 kV",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              92
+            ],
+            "s": "400 kV",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              345,
+              40
+            ],
+            "s": "230 V",
+            "size": "s"
+          }
+        ],
+        "alt": "Electricity transmission: a power station generates at 25 kV; a step-up transformer raises the voltage to 400 kV for the transmission lines; a step-down transformer near the town reduces it to 230 V for homes."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the job of each transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Step-up: increases the voltage (25 kV → 400 kV) for transmission."
+            },
+            {
+              "code": "B1",
+              "text": "Step-down: reduces it to 230 V for safe use in homes."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why electricity is transmitted at a high voltage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "For the same power, a higher voltage means a smaller current."
+            },
+            {
+              "code": "B1",
+              "text": "So less energy is wasted heating the cables."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A power station sends 50 MW through cables of total resistance 4.0 Ω.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current if transmitted at 400 kV.",
+          "answer": 125,
+          "points": [
+            {
+              "code": "M1",
+              "text": "50 × 10⁶ ÷ 400 × 10³"
+            },
+            {
+              "code": "A1",
+              "text": "125 A"
+            }
+          ],
+          "working": "50 × 10⁶ ÷ 400 × 10³ = 125 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the power lost in the cables.",
+          "answer": 62500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "125² × 4.0"
+            },
+            {
+              "code": "A1",
+              "text": "62 500 W"
+            }
+          ],
+          "working": "125² × 4.0 = 62 500 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "Calculate the power lost if transmitted at 25 kV.",
+          "answer": 16000000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "I = 2000 A"
+            },
+            {
+              "code": "A1",
+              "text": "16 000 000 W"
+            }
+          ],
+          "working": "I = 2000 A, 2000² × 4.0 = 16 000 000 W",
+          "unit": "W"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the output voltage of a transformer with 400 primary turns and a 12 V input, for different numbers of secondary turns.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "secondary turns",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "1.5",
+            "3.0",
+            "4.4",
+            "6.0",
+            "7.4"
+          ]
+        ],
+        "caption": "Output voltage with 400 primary turns and 12 V input"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The output voltage is directly proportional to the number of secondary turns."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the expected output for 150 turns.",
+          "answer": 4.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4.5 V"
+            }
+          ],
+          "working": "12 × 150 ÷ 400 = 4.5 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the measured value (4.4 V) is slightly lower.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The transformer is not 100% efficient / some magnetic field does not link the secondary."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Transformers are classified as step-up or step-down.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the number of turns on each coil differs in a step-down transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The secondary has fewer turns than the primary."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one use of a step-down transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phone/laptop charger / doorbell / low-voltage lighting."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Transformer cores are made of soft iron, often laminated.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why soft iron is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is easily magnetised and demagnetised."
+            },
+            {
+              "code": "B1",
+              "text": "So it carries the changing field efficiently from primary to secondary."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-035",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a transformer with 4600 primary turns and 240 secondary turns, connected to 230 V mains.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              110,
+              40,
+              140,
+              140
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              70,
+              80,
+              80
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              141,
+              71,
+              78,
+              78
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 104 60.0 A 8 4 0 0 0 146 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 68.3 A 8 4 0 0 0 146 68.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 76.7 A 8 4 0 0 0 146 76.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 85.0 A 8 4 0 0 0 146 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 93.3 A 8 4 0 0 0 146 93.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 101.7 A 8 4 0 0 0 146 101.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 110.0 A 8 4 0 0 0 146 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 118.3 A 8 4 0 0 0 146 118.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 126.7 A 8 4 0 0 0 146 126.7"
+          },
+          {
+            "t": "path",
+            "d": "M 104 135.0 A 8 4 0 0 0 146 135.0"
+          },
+          {
+            "t": "path",
+            "d": "M 104 143.3 A 8 4 0 0 0 146 143.3"
+          },
+          {
+            "t": "path",
+            "d": "M 104 151.7 A 8 4 0 0 0 146 151.7"
+          },
+          {
+            "t": "path",
+            "d": "M 214 60.0 A 8 4 0 0 0 256 60.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 85.0 A 8 4 0 0 0 256 85.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 110.0 A 8 4 0 0 0 256 110.0"
+          },
+          {
+            "t": "path",
+            "d": "M 214 135.0 A 8 4 0 0 0 256 135.0"
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              60,
+              60,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              104,
+              160,
+              60,
+              160
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              60,
+              300,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              160,
+              300,
+              160
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              114
+            ],
+            "s": "230 V a.c.",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "output",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              200
+            ],
+            "s": "primary: 4600 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              262,
+              200
+            ],
+            "s": "secondary: 240 turns",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              32
+            ],
+            "s": "soft iron core",
+            "size": "s"
+          }
+        ],
+        "alt": "A transformer with a primary coil of 4600 turns and a secondary coil of 240 turns on a soft iron core; the input is 230 V a.c."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the output voltage.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "230 × 240 ÷ 4600"
+            },
+            {
+              "code": "A1",
+              "text": "12.0 V"
+            }
+          ],
+          "working": "230 × 240 ÷ 4600 = 12.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a use for this transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Low-voltage lights / charging a 12 V battery."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Transformers get warm when they are working.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two causes of energy loss in a transformer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heating in the coils due to their resistance (I²R)."
+            },
+            {
+              "code": "B1",
+              "text": "Heating in the core from induced currents / magnetising and demagnetising."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A transformer will not work with a d.c. supply.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A steady current gives a steady magnetic field."
+            },
+            {
+              "code": "B1",
+              "text": "There is no change in field through the secondary, so no e.m.f. is induced."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-038",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An ideal transformer has 100 primary turns and 2500 secondary turns. The input is 9.0 V, 5.0 A.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the output voltage.",
+          "answer": 225,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.0 × 2500 ÷ 100"
+            },
+            {
+              "code": "A1",
+              "text": "225 V"
+            }
+          ],
+          "working": "9.0 × 2500 ÷ 100 = 225 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the output current.",
+          "answer": 0.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.0 × 5.0 ÷ 225"
+            },
+            {
+              "code": "A1",
+              "text": "0.20 A"
+            }
+          ],
+          "working": "9.0 × 5.0 ÷ 225 = 0.20 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the number of secondary turns affects the output voltage of a transformer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a low-voltage a.c. supply on a primary coil with a fixed number of turns on a C-core."
+            },
+            {
+              "code": "B1",
+              "text": "Wind different numbers of turns for the secondary; measure the output with an a.c. voltmeter."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the input voltage and primary turns constant."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Deduce"
+      ],
+      "stem": "The table shows the output voltage of a transformer for different numbers of secondary turns.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "secondary turns",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "1.5",
+            "3.0",
+            "4.4",
+            "6.0",
+            "7.4"
+          ]
+        ],
+        "caption": "Output voltage with 400 primary turns and 12 V input"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot output voltage against secondary turns and draw the best-fit line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through the origin."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Use the gradient to find the output voltage per turn.",
+          "answer": 0.03,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 ÷ 200"
+            },
+            {
+              "code": "A1",
+              "text": "0.030 V per turn"
+            }
+          ],
+          "working": "6.0 ÷ 200 = 0.030 V per turn",
+          "unit": "V per turn"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student uses a d.c. supply for her transformer experiment and gets no output.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Transformers need a changing current; d.c. gives no changing field."
+            },
+            {
+              "code": "B1",
+              "text": "Use an a.c. (low-voltage) supply."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student measures transformer output voltages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the type of voltmeter needed and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An a.c. voltmeter (or multimeter on a.c. setting)."
+            },
+            {
+              "code": "B1",
+              "text": "The output is alternating."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the measured output of a transformer compared with the value predicted by the turns ratio.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "predicted output / V",
+          "3.0",
+          "6.0",
+          "9.0",
+          "12.0"
+        ],
+        "rows": [
+          [
+            "measured output / V",
+            "2.8",
+            "5.6",
+            "8.5",
+            "11.3"
+          ]
+        ],
+        "caption": "Predicted and measured outputs"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the measured values compare with the predicted values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are always slightly less than predicted."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy losses: not all the magnetic field links the secondary, heating in the coils and core."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare transformer cores made of soft iron, steel and wood.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use identical primary and secondary coils and the same a.c. input."
+            },
+            {
+              "code": "B1",
+              "text": "Change only the core material; measure the output voltage each time."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat readings and compare."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Predict"
+      ],
+      "stem": "In the core experiment, a student predicts the order of output voltage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict the order from highest to lowest and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Soft iron > steel > wood."
+            },
+            {
+              "code": "B1",
+              "text": "Soft iron is best at carrying a changing magnetic field; wood is not magnetic."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates the effect of input voltage on the output of a transformer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Number of primary turns."
+            },
+            {
+              "code": "B1",
+              "text": "Number of secondary turns / same core."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student measures 3.0 V output with 100 secondary turns and 300 primary turns.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the input voltage expected for an ideal transformer.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 300 ÷ 100"
+            },
+            {
+              "code": "A1",
+              "text": "9.0 V"
+            }
+          ],
+          "working": "3.0 × 300 ÷ 100 = 9.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether this is step-up or step-down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Step-down."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A teacher demonstrates a model power line using two transformers and thin resistance wire with lamps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is seen with and without the transformers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Without transformers the lamp at the far end is dim (large current, large losses)."
+            },
+            {
+              "code": "B1",
+              "text": "With step-up and step-down transformers it is much brighter (small current in the wires)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The high-voltage section must be shielded / only the teacher operates it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student’s transformer output varies when the C-core halves are moved slightly apart.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the output falls when the gap increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The gap reduces the magnetic field linking the secondary (less flux)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to make the readings reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clamp the core halves tightly together each time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.6-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In an experiment, a transformer takes 12 V, 2.0 A and gives 48 V, 0.45 A.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the efficiency.",
+          "answer": 90.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(48 × 0.45) ÷ (12 × 2.0) × 100"
+            },
+            {
+              "code": "A1",
+              "text": "90 %"
+            }
+          ],
+          "working": "(48 × 0.45) ÷ (12 × 2.0) × 100 = 90 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

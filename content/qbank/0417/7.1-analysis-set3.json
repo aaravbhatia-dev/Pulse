@@ -1,0 +1,1780 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.1",
+  "questions": [
+    {
+      "id": "0417-7.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Analysis is the first stage of the systems life cycle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens during analysis?",
+          "options": [
+            "the current system is researched and its problems identified",
+            "the new system is installed",
+            "user guides are written",
+            "the new system is evaluated"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of research methods.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Method",
+          "Description"
+        ],
+        "rows": [
+          [
+            "A",
+            "Watching staff use the current system during a normal day"
+          ],
+          [
+            "B",
+            "Talking one-to-one with the manager and asking follow-up questions"
+          ],
+          [
+            "C",
+            "Giving 200 staff a form with mostly tick-box questions"
+          ],
+          [
+            "D",
+            "Reading the invoices, order forms and reports used now"
+          ]
+        ],
+        "caption": "Four ways of researching a current system"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method is observation?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An analyst needs the opinions of 400 factory workers within one week.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which research method is most suitable?",
+          "options": [
+            "questionnaire",
+            "interview",
+            "observation",
+            "examining documents"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the systems life cycle diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 560,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              45.0,
+              77.0
+            ],
+            "s": "Analysis",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80.0,
+              73,
+              104.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              104.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              139.0,
+              77.0
+            ],
+            "s": "Design",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              174.0,
+              73,
+              198.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              198.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              233.0,
+              70.5
+            ],
+            "s": "Develop",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              233.0,
+              83.5
+            ],
+            "s": "and test",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              268.0,
+              73,
+              292.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              292.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              327.0,
+              77.0
+            ],
+            "s": "Implement",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              362.0,
+              73,
+              386.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              386.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              421.0,
+              77.0
+            ],
+            "s": "Document",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              456.0,
+              73,
+              480.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              480.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              515.0,
+              77.0
+            ],
+            "s": "Evaluate",
+            "size": "s"
+          }
+        ],
+        "alt": "Systems life cycle: analysis, design, development and testing, implementation, documentation, evaluation"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which stage comes straight after analysis?",
+          "options": [
+            "design",
+            "implementation",
+            "evaluation",
+            "documentation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interviews allow follow-up questions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of interviews?",
+          "options": [
+            "they are time-consuming and the interviewee is not anonymous",
+            "no follow-up questions are possible",
+            "they can be completed by hundreds at once",
+            "answers are always anonymous"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Questionnaires can be anonymous.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might staff give more honest answers in a questionnaire than in an interview?",
+          "options": [
+            "it can be anonymous",
+            "it takes longer",
+            "the analyst can ask follow-up questions",
+            "it is done face to face"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Observation shows what really happens.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of observation?",
+          "options": [
+            "people may work differently when they know they are being watched",
+            "it is cheap",
+            "it shows the real system",
+            "it needs no analyst"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Examining documents is a research method.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which document would an analyst examine for a shop’s ordering system?",
+          "options": [
+            "existing order forms",
+            "staff holiday photos",
+            "the shop’s music playlist",
+            "newspaper adverts for other shops"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Analysis identifies the parts of a system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In the analysis of a library system, which is a process?",
+          "options": [
+            "calculating the fine for an overdue book",
+            "the book’s ISBN",
+            "a printed reminder letter",
+            "a barcode scanner"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A system specification lists requirements.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the hardware specification list?",
+          "options": [
+            "the devices and computer components needed for the new system",
+            "the questions in the questionnaire",
+            "the names of the users",
+            "the test results"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Inputs, processing and outputs are identified.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a payroll system, which is an output?",
+          "options": [
+            "a payslip",
+            "hours worked",
+            "the hourly rate",
+            "calculating tax"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Analysts identify problems with the current system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a typical problem found in a paper-based system?",
+          "options": [
+            "records are slow to search and can be lost",
+            "it needs electricity",
+            "it is too fast",
+            "it uses too much RAM"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Questionnaires need careful design.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which question type is easiest to analyse in a questionnaire?",
+          "options": [
+            "closed questions with tick boxes",
+            "open questions with long answers",
+            "questions with no answer space",
+            "questions in different languages"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An analyst reads the invoices and delivery notes used by a builders’ merchant.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which research method is this?",
+          "options": [
+            "examining documents",
+            "observation",
+            "interviewing",
+            "questionnaire"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "An analyst is researching a school’s current registration system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name four methods of researching the current system. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Observation."
+            },
+            {
+              "code": "B1",
+              "text": "Interviews."
+            },
+            {
+              "code": "B1",
+              "text": "Questionnaires."
+            },
+            {
+              "code": "B1",
+              "text": "Examining existing documents."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "An analyst interviews the manager of a dental surgery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of interviewing. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Can ask follow-up questions."
+            },
+            {
+              "code": "B1",
+              "text": "Detailed answers."
+            },
+            {
+              "code": "B1",
+              "text": "Can see body language."
+            },
+            {
+              "code": "B1",
+              "text": "Questions can be adapted."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Questionnaires are used to collect information.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of questionnaires. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Low return rate."
+            },
+            {
+              "code": "B1",
+              "text": "Questions may be misunderstood."
+            },
+            {
+              "code": "B1",
+              "text": "No follow-up possible."
+            },
+            {
+              "code": "B1",
+              "text": "People may not answer honestly/carefully."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The analyst examines documents used in the current system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two reasons why this is useful. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows what data is input/output."
+            },
+            {
+              "code": "B1",
+              "text": "Shows formats used."
+            },
+            {
+              "code": "B1",
+              "text": "Reveals volumes of data."
+            },
+            {
+              "code": "B1",
+              "text": "Helps design the new forms/reports."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hospital is choosing research methods for 300 nurses working shifts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a questionnaire is more suitable than interviews.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Interviewing 300 staff would take too long/is expensive."
+            },
+            {
+              "code": "B1",
+              "text": "Nurses can complete questionnaires at a time that suits their shifts (and anonymously)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The analyst records the inputs, processing and outputs of the current system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe why this is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows exactly what the new system must do."
+            },
+            {
+              "code": "B1",
+              "text": "Nothing important is missed when designing the new system."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A system specification is produced at the end of analysis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what it contains.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hardware requirements (devices/storage/processor)."
+            },
+            {
+              "code": "B1",
+              "text": "Software requirements (operating system/application software)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table describes four ways of researching a current system.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Method",
+          "Description"
+        ],
+        "rows": [
+          [
+            "A",
+            "Watching staff use the current system during a normal day"
+          ],
+          [
+            "B",
+            "Talking one-to-one with the manager and asking follow-up questions"
+          ],
+          [
+            "C",
+            "Giving 200 staff a form with mostly tick-box questions"
+          ],
+          [
+            "D",
+            "Reading the invoices, order forms and reports used now"
+          ]
+        ],
+        "caption": "Four ways of researching a current system"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name method B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Interview"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of method A.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Analyst sees what really happens/first-hand information"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage of method D.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Documents may be out of date/incomplete/hard to understand; time-consuming"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A cinema chain wants a new booking system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two inputs to the new system. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Film/screening chosen."
+            },
+            {
+              "code": "B1",
+              "text": "Number of seats."
+            },
+            {
+              "code": "B1",
+              "text": "Customer details."
+            },
+            {
+              "code": "B1",
+              "text": "Payment details."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two outputs from the new system. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "E-ticket."
+            },
+            {
+              "code": "B1",
+              "text": "Confirmation email."
+            },
+            {
+              "code": "B1",
+              "text": "Seat plan."
+            },
+            {
+              "code": "B1",
+              "text": "Receipt."
+            },
+            {
+              "code": "B1",
+              "text": "Sales report."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An analyst decides to observe workers in a warehouse.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of observation here. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "See the real process/problems."
+            },
+            {
+              "code": "B1",
+              "text": "Reliable first-hand data."
+            },
+            {
+              "code": "B1",
+              "text": "Workers do not have to stop to answer questions."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Workers may change behaviour; time-consuming; may miss tasks done rarely"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The analyst designs a questionnaire for library users.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two features of a good questionnaire. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear questions."
+            },
+            {
+              "code": "B1",
+              "text": "Tick boxes/closed questions."
+            },
+            {
+              "code": "B1",
+              "text": "Short."
+            },
+            {
+              "code": "B1",
+              "text": "Anonymous."
+            },
+            {
+              "code": "B1",
+              "text": "Logical order."
+            },
+            {
+              "code": "B1",
+              "text": "Instructions."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one way to increase the number returned.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Make it online/short/offer a prize/collection box"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The new system’s hardware and software must be specified.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two items in a hardware specification. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Processor speed."
+            },
+            {
+              "code": "B1",
+              "text": "RAM."
+            },
+            {
+              "code": "B1",
+              "text": "Storage capacity."
+            },
+            {
+              "code": "B1",
+              "text": "Input/output devices."
+            },
+            {
+              "code": "B1",
+              "text": "Network equipment."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item in a software specification.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Operating system; database/spreadsheet package; security software"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a school library system, classify each as input, process or output.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Student ID number",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Input"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Working out the return date",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Process"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Overdue letter",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Output"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The analyst identifies the problems of the current system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two problems with a paper-based stock system. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slow to update/search."
+            },
+            {
+              "code": "B1",
+              "text": "Records lost/damaged."
+            },
+            {
+              "code": "B1",
+              "text": "Errors in calculations."
+            },
+            {
+              "code": "B1",
+              "text": "Hard to produce reports."
+            },
+            {
+              "code": "B1",
+              "text": "Takes space."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how identifying problems helps later stages.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The new system can be designed to solve them/evaluated against them."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A small café with four staff wants a new ordering system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Recommend the most suitable research method, with a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Interviews."
+            },
+            {
+              "code": "B1",
+              "text": "There are only four staff, so detailed answers and follow-up questions are possible."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why questionnaires would be less useful here.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too few people; interviews give more detail."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Analysis includes identifying user requirements.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what user requirements are.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "What the users need the new system to do."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example for a hotel booking system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Show room availability; take online payments; send confirmations"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Interviews and questionnaires can be combined.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an analyst might interview managers but give questionnaires to staff. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Few managers need detailed discussion."
+            },
+            {
+              "code": "B1",
+              "text": "Many staff are quicker to survey."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An analyst studies the data flow in a doctor’s surgery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one data flow in the current system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Patient details passed from reception to doctor; prescription from doctor to pharmacy"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why mapping data flows is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows where delays/duplication happen and what the new system must handle."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the systems life cycle diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 560,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              45.0,
+              77.0
+            ],
+            "s": "Analysis",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80.0,
+              73,
+              104.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              104.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              139.0,
+              77.0
+            ],
+            "s": "Design",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              174.0,
+              73,
+              198.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              198.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              233.0,
+              70.5
+            ],
+            "s": "Develop",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              233.0,
+              83.5
+            ],
+            "s": "and test",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              268.0,
+              73,
+              292.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              292.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              327.0,
+              77.0
+            ],
+            "s": "Implement",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              362.0,
+              73,
+              386.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              386.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              421.0,
+              77.0
+            ],
+            "s": "Document",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              456.0,
+              73,
+              480.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              480.0,
+              50,
+              70.0,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              515.0,
+              77.0
+            ],
+            "s": "Evaluate",
+            "size": "s"
+          }
+        ],
+        "alt": "Systems life cycle: analysis, design, development and testing, implementation, documentation, evaluation"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the stage where the new system is installed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Implementation"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why evaluation is the last stage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The finished system can only be judged after it has been used."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Analysis may identify volumes of data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the analyst find out how many records the system holds?",
+          "options": [
+            "to make sure the new system has enough storage and speed",
+            "to choose the font",
+            "to choose the screen colour",
+            "to decide the users’ names"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Questionnaires can be paper-based or online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage of an online questionnaire.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Results collected/analysed automatically."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper/easier to distribute to many people."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An analyst examines the current system of a bike hire company.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one document the analyst could examine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hire forms; receipts; booking diary; customer records"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what it could show.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data recorded about each hire; formats; number of hires"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Analysts must understand the current system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the current system researched before designing a new one?",
+          "options": [
+            "to understand what it does and what problems need solving",
+            "to copy it exactly",
+            "to train the users",
+            "to choose the colour of the new screens"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An analyst produces a list of the current system’s problems.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two problems that might be found in a paper-based appointment diary. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Double bookings."
+            },
+            {
+              "code": "B1",
+              "text": "Hard to read handwriting."
+            },
+            {
+              "code": "B1",
+              "text": "Diary lost/damaged."
+            },
+            {
+              "code": "B1",
+              "text": "Slow to find free slots."
+            },
+            {
+              "code": "B1",
+              "text": "No reminders."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An analyst observes a busy hospital reception.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one thing the analyst could learn by observing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "How long tasks take; bottlenecks; what data is recorded; how staff use forms"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the analyst should observe at different times of day.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Workload varies, so busy and quiet periods show different problems."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interviews involve questions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which research method lets the analyst ask follow-up questions face to face?",
+          "options": [
+            "interview",
+            "questionnaire",
+            "examining documents",
+            "observation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Analysis identifies the users of the new system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why knowing the users is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The system must suit their skills/needs."
+            },
+            {
+              "code": "B1",
+              "text": "It affects the interface/training/documentation design."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

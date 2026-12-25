@@ -1,0 +1,182 @@
+{
+  "subject": "0620",
+  "topicId": "0620-10.1",
+  "questions": [
+    {
+      "id": "0620-10.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Water from a reservoir is treated before it reaches homes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which stage kills microbes?",
+          "options": [
+            "chlorination",
+            "filtration",
+            "sedimentation",
+            "adding carbon"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-10.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A colourless liquid is thought to be water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe a chemical test to show that the liquid contains water, and the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add anhydrous copper(II) sulfate."
+            },
+            {
+              "code": "B1",
+              "text": "It turns from white to blue."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a physical test to show that the water is pure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure its boiling point: pure water boils at exactly 100 °C (or freezes/melts at 0 °C)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-10.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Water from natural sources may contain different substances.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which substance in river water is beneficial to aquatic life?",
+          "options": [
+            "dissolved oxygen",
+            "sewage",
+            "plastics",
+            "nitrates from fertilisers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-10.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Farmers spread nitrate fertilisers on fields next to a river. Heavy rain washes some into the river.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how this can lead to the death of fish in the river.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nitrates cause rapid growth of algae (algal bloom)."
+            },
+            {
+              "code": "B1",
+              "text": "When the algae die, bacteria decompose them and use up the dissolved oxygen."
+            },
+            {
+              "code": "B1",
+              "text": "Fish die because there is not enough oxygen."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0620-10.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Distilled water is used in many school experiments.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is distilled water used instead of tap water?",
+          "options": [
+            "It contains no dissolved substances that could affect results.",
+            "It is cheaper.",
+            "It contains chlorine to kill microbes.",
+            "It has a lower boiling point."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-10.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Natural water can contain harmful substances.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three harmful substances that may be found in water from natural sources.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "One of: toxic metal compounds / plastics."
+            },
+            {
+              "code": "B1",
+              "text": "One of: sewage / harmful microbes."
+            },
+            {
+              "code": "B1",
+              "text": "One of: nitrates or phosphates from fertilisers or detergents (or any third different substance)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

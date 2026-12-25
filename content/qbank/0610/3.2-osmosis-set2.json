@@ -1,0 +1,237 @@
+{
+  "subject": "0610",
+  "topicId": "0610-3.2",
+  "questions": [
+    {
+      "id": "0610-3.2-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Deduce"
+      ],
+      "stem": "Potato cylinders are weighed, placed in sucrose solutions for 2 hours, blotted and reweighed.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "sucrose concentration / mol/dm³",
+          "0.0",
+          "0.2",
+          "0.3",
+          "0.4",
+          "0.6"
+        ],
+        "rows": [
+          [
+            "starting mass / g",
+            "2.00",
+            "2.00",
+            "2.00",
+            "2.00",
+            "2.00"
+          ],
+          [
+            "final mass / g",
+            "2.24",
+            "2.08",
+            "2.00",
+            "1.94",
+            "1.80"
+          ]
+        ],
+        "caption": "Potato cylinder results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass in 0.6 mol/dm³ sucrose.",
+          "answer": -10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(1.80 − 2.00) ÷ 2.00 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "−10%"
+            }
+          ],
+          "working": "(1.80 − 2.00) ÷ 2.00 × 100 = −10%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use the results to estimate the concentration of sucrose with the same water potential as the potato cells. Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 0.3 mol/dm³."
+            },
+            {
+              "code": "B1",
+              "text": "There is no change in mass, so no net movement of water by osmosis."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the cylinder in 0.0 mol/dm³ gained mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water has a higher water potential outside, so water entered the cells by osmosis."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A red blood cell is placed in distilled water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens and why?",
+          "options": [
+            "It bursts, because water enters by osmosis and there is no cell wall.",
+            "It shrinks, because water leaves by osmosis.",
+            "It becomes turgid, because the cell wall resists.",
+            "Nothing happens, because the membrane is fully permeable."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Lettuce leaves go limp if left out on a warm day, but become crisp again if placed in cold water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the leaves become crisp in water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the cells by osmosis."
+            },
+            {
+              "code": "B1",
+              "text": "The cells become turgid, pressing against each other and supporting the leaf."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A plant cell is placed in a concentrated salt solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water leaves the vacuole, which shrinks."
+            },
+            {
+              "code": "B1",
+              "text": "The cytoplasm and membrane pull away from the cell wall (plasmolysis)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain this using the term water potential.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The solution has a lower water potential than the cell contents, so water moves out by osmosis through the partially permeable membrane."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Visking tubing containing sugar solution is placed in a beaker of water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the tubing after an hour?",
+          "options": [
+            "It swells, because water enters by osmosis.",
+            "It shrinks, because water leaves by osmosis.",
+            "It shrinks, because sugar leaves by osmosis.",
+            "It stays the same."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Turgor pressure is important to plants.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What causes turgor pressure?",
+          "options": [
+            "water entering the vacuole, pushing the cell contents against the cell wall",
+            "the cell wall pushing water into the cell",
+            "sugar leaving the vacuole",
+            "the cell membrane pumping water out"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

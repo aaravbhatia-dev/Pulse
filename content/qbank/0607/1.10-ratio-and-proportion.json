@@ -1,0 +1,123 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.10",
+  "questions": [
+    {
+      "id": "0607-1.10-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A {{T}} g bag of nuts is split between two jars in the ratio 2 : 7.",
+      "template": {
+        "vars": [
+          {
+            "name": "T",
+            "min": 45,
+            "max": 450,
+            "step": 9
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "T * 2 / 9"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many grams go into the smaller share?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{T}} ÷ 9"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{T}} ÷ 9 × 2 = {{ans}}",
+          "unit": "g",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-1.10-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Five pens cost $3.40.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 2,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "0.68 * n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much do {{n}} pens cost?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.40 ÷ 5 = $0.68 each"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "0.68 × {{n}} = ${{ans}}",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-1.10-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Write both parts in the same units before simplifying.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Write 1.2 m : 40 cm in its simplest form.",
+          "options": [
+            "3 : 1",
+            "1 : 3",
+            "12 : 4",
+            "3 : 10"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

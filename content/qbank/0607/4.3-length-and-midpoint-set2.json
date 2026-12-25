@@ -1,0 +1,250 @@
+{
+  "subject": "0607",
+  "topicId": "0607-4.3",
+  "questions": [
+    {
+      "id": "0607-4.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Find the length of the line segment from M(1, −5) to N(13, 0).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Use Pythagoras.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(12² + 5²)"
+            },
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "√169 = 13",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Work out the coordinates of the point halfway between (3, 7) and (−5, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the coordinates.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(−1, 4)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The midpoint of PQ is (0, −2). P is (4, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the coordinates of Q.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(−4, −7)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The vertices of a triangle are A(0, 0), B(8, 6) and C(8, 0).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the perimeter of the triangle.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "AB = 10, BC = 6, AC = 8"
+            },
+            {
+              "code": "A1",
+              "text": "24"
+            }
+          ],
+          "working": "10 + 6 + 8",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Work out the length from (2, {{x1}}) to (8, {{x2}}).",
+      "template": {
+        "vars": [
+          {
+            "name": "x1",
+            "min": -3,
+            "max": 0,
+            "step": 1
+          },
+          {
+            "name": "x2",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "L",
+            "expr": "sqrt(36 + (x2 - x1)^2)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Give your answer correct to 3 significant figures.",
+          "answer": "L",
+          "points": [
+            {
+              "code": "M1",
+              "text": "Pythagoras with the differences"
+            },
+            {
+              "code": "A1",
+              "text": "{{L}}"
+            }
+          ],
+          "working": "length = {{L}}",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "The points P(−2, 1), Q(2, 4) and R(5, 0) form a triangle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Show that PQ = QR.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "PQ = √(16 + 9) = 5"
+            },
+            {
+              "code": "M1",
+              "text": "QR = √(9 + 16) = 5"
+            },
+            {
+              "code": "A1",
+              "text": "two sides equal"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two points lie on a vertical line.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the distance from (2, −5) to (2, 7)?",
+          "options": [
+            "12",
+            "2",
+            "7",
+            "0"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The point (a, 4) is 10 units from the origin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the possible values of a.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "a² + 16 = 100"
+            },
+            {
+              "code": "A1",
+              "text": "a = ±√84 = ±9.17"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

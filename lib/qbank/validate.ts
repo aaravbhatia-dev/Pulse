@@ -2,7 +2,7 @@ import { TOPICS } from '../syllabus';
 import type { SubjectCode } from '../types';
 import { toRpn } from './expr';
 import { placeholderNames, templateNames } from './template';
-import type { AuthoredQuestion, CircuitNode, DiagramSpec, QuestionDoc, QuestionFile, QuestionPart, TemplateSpec } from './types';
+import type { AuthoredQuestion, CircuitNode, DiagramSpec, FigureSpec, QuestionDoc, QuestionFile, QuestionPart, TemplateSpec } from './types';
 
 /**
  * The strict schema every authored question must pass before import. Errors block the
@@ -118,8 +118,79 @@ function validateDiagram(diagram: DiagramSpec, errors: string[]): void {
     else if ((diagram.max - diagram.min) / diagram.minor > 120) errors.push(`${diagram.kind} has too many divisions`);
     if (!okValue) errors.push(`${diagram.kind} value must be a number or a {{name}} placeholder`);
     else if (typeof diagram.value === 'number' && (diagram.value < diagram.min || diagram.value > diagram.max)) errors.push(`${diagram.kind} value is off the scale`);
+  } else if (diagram.kind === 'figure') {
+    validateFigure(diagram, errors);
+  } else if (diagram.kind === 'bar') {
+    const axis = diagram.y;
+    if (!axis || !isText(axis.label, 60) || !isNum(axis.min) || !isNum(axis.max) || !isNum(axis.step) || axis.min >= axis.max || axis.step <= 0) {
+      errors.push('bar chart needs a y axis with a label, min < max and step > 0');
+      return;
+    }
+    if ((axis.max - axis.min) / axis.step > 20) errors.push('bar chart y axis has more than 20 ticks');
+    if (!isText(diagram.xLabel, 60)) errors.push('bar chart needs an x label');
+    if (!Array.isArray(diagram.categories) || diagram.categories.length === 0 || diagram.categories.length > 16 || diagram.categories.some((c) => !isText(c, 24))) {
+      errors.push('bar chart needs 1–16 short category labels');
+      return;
+    }
+    if (!Array.isArray(diagram.series) || diagram.series.length === 0 || diagram.series.length > 3) errors.push('bar chart needs 1–3 series');
+    for (const series of diagram.series ?? []) {
+      if (!Array.isArray(series.values) || series.values.length !== diagram.categories.length) errors.push('each bar series needs one value per category');
+      else if (series.values.some((v) => !isNum(v) || v < axis.min || v > axis.max)) errors.push('a bar value is outside the y axis');
+    }
+  } else if (diagram.kind === 'pie') {
+    if (!Array.isArray(diagram.slices) || diagram.slices.length < 2 || diagram.slices.length > 10) errors.push('pie chart needs 2–10 slices');
+    else if (diagram.slices.some((s) => !isText(s.label, 30) || !isNum(s.value) || s.value <= 0)) errors.push('pie slices need a label and a positive value');
   } else {
     errors.push(`unknown diagram kind "${String((diagram as { kind?: unknown }).kind)}"`);
+  }
+}
+
+const FIGURE_PATH = /^[MLHVCSQTAZmlhvcsqtaz0-9.,\s-]{1,3000}$/;
+const FIGURE_FILLS = new Set(['none', 'light', 'mid', 'dark', 'water', 'glass']);
+
+function validateFigure(figure: FigureSpec, errors: string[]): void {
+  if (!isNum(figure.w) || !isNum(figure.h) || figure.w < 40 || figure.h < 40 || figure.w > 800 || figure.h > 800) {
+    errors.push('figure needs a width and height from 40 to 800');
+    return;
+  }
+  if (!isText(figure.alt, 400) || figure.alt.trim().length < 10) errors.push('figure needs alt text (10–400 characters)');
+  if (!Array.isArray(figure.shapes) || figure.shapes.length === 0 || figure.shapes.length > 400) {
+    errors.push('figure needs 1–400 shapes');
+    return;
+  }
+  const margin = 60;
+  const inside = (x: unknown, y: unknown) => isNum(x) && isNum(y) && x >= -margin && y >= -margin && x <= figure.w + margin && y <= figure.h + margin;
+  const sizes: Record<string, number> = { line: 4, circle: 3, rect: 4, arc: 5, text: 2, dot: 2 };
+  for (const shape of figure.shapes) {
+    const t = (shape as { t?: unknown }).t;
+    if (typeof t !== 'string' || !['line', 'poly', 'circle', 'rect', 'arc', 'path', 'text', 'dot'].includes(t)) {
+      errors.push(`figure: unknown shape "${String(t)}"`);
+      continue;
+    }
+    if ('fill' in shape && shape.fill !== undefined && !FIGURE_FILLS.has(shape.fill)) errors.push(`figure: unknown fill "${String(shape.fill)}"`);
+    if (shape.t === 'path') {
+      if (typeof shape.d !== 'string' || !FIGURE_PATH.test(shape.d)) errors.push('figure: path data may only use M L H V C S Q T A Z and numbers');
+      continue;
+    }
+    const p = (shape as { p?: unknown }).p;
+    if (!Array.isArray(p) || p.some((v) => !isNum(v))) {
+      errors.push(`figure: ${shape.t} needs numeric points`);
+      continue;
+    }
+    if (shape.t === 'poly') {
+      if (p.length < 4 || p.length % 2 !== 0) errors.push('figure: poly needs an even list of at least two points');
+      else for (let i = 0; i < p.length; i += 2) if (!inside(p[i], p[i + 1])) { errors.push('figure: poly point outside the figure'); break; }
+      continue;
+    }
+    if (p.length !== sizes[shape.t]) {
+      errors.push(`figure: ${shape.t} needs ${sizes[shape.t]} numbers`);
+      continue;
+    }
+    if (!inside(p[0], p[1])) errors.push(`figure: ${shape.t} starts outside the figure`);
+    if (shape.t === 'line' && !inside(p[2], p[3])) errors.push('figure: line ends outside the figure');
+    if ((shape.t === 'circle' || shape.t === 'arc') && (p[2] as number) <= 0) errors.push(`figure: ${shape.t} needs a positive radius`);
+    if (shape.t === 'rect' && ((p[2] as number) <= 0 || (p[3] as number) <= 0)) errors.push('figure: rect needs a positive width and height');
+    if (shape.t === 'text' && !isText(shape.s, 80)) errors.push('figure: text needs 1–80 characters');
   }
 }
 
@@ -228,8 +299,8 @@ export function validateQuestion(question: QuestionDoc): ValidationResult {
   if (question.style === 'practical' && question.type === 'mcq') errors.push('practical (Paper 6) questions are written, not multiple choice');
   if (question.style === 'mcq' && question.type !== 'mcq') errors.push('style mcq needs type mcq');
   const dataDiagrams = [question.diagram, ...question.parts.map((p) => p?.diagram)].filter((d): d is DiagramSpec => Boolean(d));
-  if (question.type === 'data' && !dataDiagrams.some((d) => d.kind === 'graph' || d.kind === 'table' || d.kind === 'meter' || d.kind === 'scale')) {
-    errors.push('type data: needs a graph, table, meter or scale');
+  if (question.type === 'data' && !dataDiagrams.some((d) => ['graph', 'table', 'meter', 'scale', 'bar', 'pie'].includes(d.kind))) {
+    errors.push('type data: needs a graph, table, chart, meter or scale');
   }
   if (question.type === 'structured' && !kinds.has('self')) warnings.push('type structured usually has a written part');
   if (question.parts.some((part) => part?.kind === 'numeric' && typeof part.answer === 'string') && !question.template) {

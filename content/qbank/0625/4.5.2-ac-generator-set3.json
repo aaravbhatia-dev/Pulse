@@ -1,0 +1,2792 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.2",
+  "questions": [
+    {
+      "id": "0625-4.5.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a simple a.c. generator.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              88,
+              250,
+              150,
+              110,
+              132
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              66
+            ],
+            "s": "coil",
+            "size": "s"
+          },
+          {
+            "t": "path",
+            "d": "M 150 40 A 30 8 0 0 0 210 40",
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              216,
+              38
+            ],
+            "s": "rotation",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              50,
+              180,
+              215
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              141,
+              170,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              143,
+              190,
+              205
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 162 185 A 18 6 0 1 0 198 185 A 18 6 0 1 0 162 185",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 162 205 A 18 6 0 1 0 198 205 A 18 6 0 1 0 162 205",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              195,
+              120,
+              200
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              116,
+              204
+            ],
+            "s": "slip rings",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              180,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              200,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              232
+            ],
+            "s": "brushes",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              185,
+              300,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              205,
+              300,
+              205
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              300,
+              195,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              200
+            ],
+            "s": "V",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "A simple a.c. generator: a rectangular coil rotates between the N pole (left) and S pole (right) of a magnet. Each end of the coil connects to its own slip ring on the axle; carbon brushes press on the slip rings and connect to a meter in the external circuit."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the purpose of the slip rings?",
+          "options": [
+            "to connect the rotating coil to the external circuit without tangling the wires",
+            "to reverse the current every half turn",
+            "to make the magnetic field stronger",
+            "to stop the coil rotating"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A generator transfers energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What energy transfer takes place in a generator?",
+          "options": [
+            "kinetic → electrical",
+            "electrical → kinetic",
+            "chemical → electrical",
+            "thermal → kinetic"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The graph shows the output of an a.c. generator.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 0.08,
+          "step": 0.01
+        },
+        "y": {
+          "label": "e.m.f. / V",
+          "min": -6,
+          "max": 6,
+          "step": 2.0
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.002,
+                1.483
+              ],
+              [
+                0.004,
+                2.821
+              ],
+              [
+                0.006,
+                3.883
+              ],
+              [
+                0.008,
+                4.565
+              ],
+              [
+                0.01,
+                4.8
+              ],
+              [
+                0.012,
+                4.565
+              ],
+              [
+                0.014,
+                3.883
+              ],
+              [
+                0.016,
+                2.821
+              ],
+              [
+                0.018,
+                1.483
+              ],
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.022,
+                -1.483
+              ],
+              [
+                0.024,
+                -2.821
+              ],
+              [
+                0.026,
+                -3.883
+              ],
+              [
+                0.028,
+                -4.565
+              ],
+              [
+                0.03,
+                -4.8
+              ],
+              [
+                0.032,
+                -4.565
+              ],
+              [
+                0.034,
+                -3.883
+              ],
+              [
+                0.036,
+                -2.821
+              ],
+              [
+                0.038,
+                -1.483
+              ],
+              [
+                0.04,
+                -0.0
+              ],
+              [
+                0.042,
+                1.483
+              ],
+              [
+                0.044,
+                2.821
+              ],
+              [
+                0.046,
+                3.883
+              ],
+              [
+                0.048,
+                4.565
+              ],
+              [
+                0.05,
+                4.8
+              ],
+              [
+                0.052,
+                4.565
+              ],
+              [
+                0.054,
+                3.883
+              ],
+              [
+                0.056,
+                2.821
+              ],
+              [
+                0.058,
+                1.483
+              ],
+              [
+                0.06,
+                0.0
+              ],
+              [
+                0.062,
+                -1.483
+              ],
+              [
+                0.064,
+                -2.821
+              ],
+              [
+                0.066,
+                -3.883
+              ],
+              [
+                0.068,
+                -4.565
+              ],
+              [
+                0.07,
+                -4.8
+              ],
+              [
+                0.072,
+                -4.565
+              ],
+              [
+                0.074,
+                -3.883
+              ],
+              [
+                0.076,
+                -2.821
+              ],
+              [
+                0.078,
+                -1.483
+              ],
+              [
+                0.08,
+                -0.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Output of an a.c. generator"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the frequency of the output?",
+          "options": [
+            "25 Hz",
+            "50 Hz",
+            "0.04 Hz",
+            "12.5 Hz"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "One cycle takes 0.04 s, so f = 1 ÷ 0.04 = 25 Hz."
+    },
+    {
+      "id": "0625-4.5.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the output of an a.c. generator.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 0.08,
+          "step": 0.01
+        },
+        "y": {
+          "label": "e.m.f. / V",
+          "min": -6,
+          "max": 6,
+          "step": 2.0
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.002,
+                1.483
+              ],
+              [
+                0.004,
+                2.821
+              ],
+              [
+                0.006,
+                3.883
+              ],
+              [
+                0.008,
+                4.565
+              ],
+              [
+                0.01,
+                4.8
+              ],
+              [
+                0.012,
+                4.565
+              ],
+              [
+                0.014,
+                3.883
+              ],
+              [
+                0.016,
+                2.821
+              ],
+              [
+                0.018,
+                1.483
+              ],
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.022,
+                -1.483
+              ],
+              [
+                0.024,
+                -2.821
+              ],
+              [
+                0.026,
+                -3.883
+              ],
+              [
+                0.028,
+                -4.565
+              ],
+              [
+                0.03,
+                -4.8
+              ],
+              [
+                0.032,
+                -4.565
+              ],
+              [
+                0.034,
+                -3.883
+              ],
+              [
+                0.036,
+                -2.821
+              ],
+              [
+                0.038,
+                -1.483
+              ],
+              [
+                0.04,
+                -0.0
+              ],
+              [
+                0.042,
+                1.483
+              ],
+              [
+                0.044,
+                2.821
+              ],
+              [
+                0.046,
+                3.883
+              ],
+              [
+                0.048,
+                4.565
+              ],
+              [
+                0.05,
+                4.8
+              ],
+              [
+                0.052,
+                4.565
+              ],
+              [
+                0.054,
+                3.883
+              ],
+              [
+                0.056,
+                2.821
+              ],
+              [
+                0.058,
+                1.483
+              ],
+              [
+                0.06,
+                0.0
+              ],
+              [
+                0.062,
+                -1.483
+              ],
+              [
+                0.064,
+                -2.821
+              ],
+              [
+                0.066,
+                -3.883
+              ],
+              [
+                0.068,
+                -4.565
+              ],
+              [
+                0.07,
+                -4.8
+              ],
+              [
+                0.072,
+                -4.565
+              ],
+              [
+                0.074,
+                -3.883
+              ],
+              [
+                0.076,
+                -2.821
+              ],
+              [
+                0.078,
+                -1.483
+              ],
+              [
+                0.08,
+                -0.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Output of an a.c. generator"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the peak e.m.f.?",
+          "options": [
+            "4.8 V",
+            "9.6 V",
+            "6.0 V",
+            "2.4 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The coil of a generator is rotated faster.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the output?",
+          "options": [
+            "Both the peak e.m.f. and the frequency increase.",
+            "Only the frequency increases.",
+            "Only the peak e.m.f. increases.",
+            "Neither changes."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The output of a generator can be increased.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change would NOT increase the peak e.m.f.?",
+          "options": [
+            "using thinner wire for the coil",
+            "using more turns on the coil",
+            "using a stronger magnet",
+            "rotating the coil faster"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The e.m.f. from a rotating coil varies during each turn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When is the e.m.f. greatest?",
+          "options": [
+            "when the plane of the coil is parallel to the field lines",
+            "when the plane of the coil is perpendicular to the field lines",
+            "when the coil is stationary",
+            "it is always the same"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The e.m.f. of a generator is zero at certain moments.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is it zero when the plane of the coil is perpendicular to the field?",
+          "options": [
+            "The sides of the coil are moving parallel to the field, so no field lines are cut.",
+            "The coil is not moving.",
+            "The brushes lose contact.",
+            "The field is reversed."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the output of a generator at different speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rotation speed / revolutions per second",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "rows": [
+          [
+            "peak e.m.f. / V",
+            "1.2",
+            "2.4",
+            "3.7",
+            "4.8"
+          ],
+          [
+            "frequency / Hz",
+            "5",
+            "10",
+            "15",
+            "20"
+          ]
+        ],
+        "caption": "Generator output"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relationship between peak e.m.f. and rotation speed?",
+          "options": [
+            "directly proportional",
+            "inversely proportional",
+            "no relationship",
+            "the e.m.f. decreases as speed increases"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mains electricity in many countries is produced by a.c. generators.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a.c. mean?",
+          "options": [
+            "a current that changes direction regularly",
+            "a current that flows one way only",
+            "a current that never changes",
+            "a current of zero"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A generator coil rotates 50 times per second.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many times does the current change direction each second?",
+          "options": [
+            "100",
+            "50",
+            "25",
+            "200"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bicycle dynamo has a rotating magnet inside a fixed coil.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does it produce an alternating current?",
+          "options": [
+            "The field through the coil reverses every half turn of the magnet.",
+            "The coil spins.",
+            "The lamp reverses the current.",
+            "The wheel changes direction."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-023",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The speed of a generator coil is doubled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the period of the output?",
+          "options": [
+            "It halves.",
+            "It doubles.",
+            "It stays the same.",
+            "It quadruples."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Power station generators often have rotating electromagnets and fixed coils.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What turns the generators in most power stations?",
+          "options": [
+            "turbines driven by steam, water or wind",
+            "electric motors",
+            "transformers",
+            "batteries"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Label",
+        "State"
+      ],
+      "stem": "The diagram shows a simple a.c. generator.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              88,
+              250,
+              150,
+              110,
+              132
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              66
+            ],
+            "s": "coil",
+            "size": "s"
+          },
+          {
+            "t": "path",
+            "d": "M 150 40 A 30 8 0 0 0 210 40",
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              216,
+              38
+            ],
+            "s": "rotation",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              50,
+              180,
+              215
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              141,
+              170,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              143,
+              190,
+              205
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 162 185 A 18 6 0 1 0 198 185 A 18 6 0 1 0 162 185",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 162 205 A 18 6 0 1 0 198 205 A 18 6 0 1 0 162 205",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              195,
+              120,
+              200
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              116,
+              204
+            ],
+            "s": "slip rings",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              180,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              200,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              232
+            ],
+            "s": "brushes",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              185,
+              300,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              205,
+              300,
+              205
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              300,
+              195,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              200
+            ],
+            "s": "V",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "A simple a.c. generator: a rectangular coil rotates between the N pole (left) and S pole (right) of a magnet. Each end of the coil connects to its own slip ring on the axle; carbon brushes press on the slip rings and connect to a meter in the external circuit."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the parts that connect the coil to the external circuit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slip rings."
+            },
+            {
+              "code": "B1",
+              "text": "Brushes (carbon)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the energy transfer in the generator.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kinetic energy (work done turning) → electrical energy."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a coil rotating between the poles of a magnet.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              88,
+              250,
+              150,
+              110,
+              132
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              66
+            ],
+            "s": "coil",
+            "size": "s"
+          },
+          {
+            "t": "path",
+            "d": "M 150 40 A 30 8 0 0 0 210 40",
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              216,
+              38
+            ],
+            "s": "rotation",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              50,
+              180,
+              215
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              141,
+              170,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              143,
+              190,
+              205
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 162 185 A 18 6 0 1 0 198 185 A 18 6 0 1 0 162 185",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 162 205 A 18 6 0 1 0 198 205 A 18 6 0 1 0 162 205",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              195,
+              120,
+              200
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              116,
+              204
+            ],
+            "s": "slip rings",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              180,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              199,
+              200,
+              12,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              232
+            ],
+            "s": "brushes",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              185,
+              300,
+              185
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              211,
+              205,
+              300,
+              205
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              300,
+              195,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              200
+            ],
+            "s": "V",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "A simple a.c. generator: a rectangular coil rotates between the N pole (left) and S pole (right) of a magnet. Each end of the coil connects to its own slip ring on the axle; carbon brushes press on the slip rings and connect to a meter in the external circuit."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why an e.m.f. is induced in the coil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sides of the coil cut the magnetic field lines as it rotates."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the e.m.f. is alternating.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each side moves up then down through the field every turn."
+            },
+            {
+              "code": "B1",
+              "text": "So the direction of the induced e.m.f. reverses every half turn."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use",
+        "Calculate"
+      ],
+      "stem": "The graph shows the output of an a.c. generator.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 0.08,
+          "step": 0.01
+        },
+        "y": {
+          "label": "e.m.f. / V",
+          "min": -6,
+          "max": 6,
+          "step": 2.0
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.002,
+                1.483
+              ],
+              [
+                0.004,
+                2.821
+              ],
+              [
+                0.006,
+                3.883
+              ],
+              [
+                0.008,
+                4.565
+              ],
+              [
+                0.01,
+                4.8
+              ],
+              [
+                0.012,
+                4.565
+              ],
+              [
+                0.014,
+                3.883
+              ],
+              [
+                0.016,
+                2.821
+              ],
+              [
+                0.018,
+                1.483
+              ],
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.022,
+                -1.483
+              ],
+              [
+                0.024,
+                -2.821
+              ],
+              [
+                0.026,
+                -3.883
+              ],
+              [
+                0.028,
+                -4.565
+              ],
+              [
+                0.03,
+                -4.8
+              ],
+              [
+                0.032,
+                -4.565
+              ],
+              [
+                0.034,
+                -3.883
+              ],
+              [
+                0.036,
+                -2.821
+              ],
+              [
+                0.038,
+                -1.483
+              ],
+              [
+                0.04,
+                -0.0
+              ],
+              [
+                0.042,
+                1.483
+              ],
+              [
+                0.044,
+                2.821
+              ],
+              [
+                0.046,
+                3.883
+              ],
+              [
+                0.048,
+                4.565
+              ],
+              [
+                0.05,
+                4.8
+              ],
+              [
+                0.052,
+                4.565
+              ],
+              [
+                0.054,
+                3.883
+              ],
+              [
+                0.056,
+                2.821
+              ],
+              [
+                0.058,
+                1.483
+              ],
+              [
+                0.06,
+                0.0
+              ],
+              [
+                0.062,
+                -1.483
+              ],
+              [
+                0.064,
+                -2.821
+              ],
+              [
+                0.066,
+                -3.883
+              ],
+              [
+                0.068,
+                -4.565
+              ],
+              [
+                0.07,
+                -4.8
+              ],
+              [
+                0.072,
+                -4.565
+              ],
+              [
+                0.074,
+                -3.883
+              ],
+              [
+                0.076,
+                -2.821
+              ],
+              [
+                0.078,
+                -1.483
+              ],
+              [
+                0.08,
+                -0.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Output of an a.c. generator"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Write down the peak e.m.f.",
+          "answer": 4.8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4.8 V"
+            }
+          ],
+          "working": "read from graph = 4.8 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the frequency.",
+          "answer": 25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1 ÷ 0.04"
+            },
+            {
+              "code": "A1",
+              "text": "25.0 Hz"
+            }
+          ],
+          "working": "1 ÷ 0.04 = 25.0 Hz",
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Relate"
+      ],
+      "stem": "The output of a generator varies as the coil rotates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the position of the coil when the e.m.f. is a maximum and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plane of the coil parallel to the field."
+            },
+            {
+              "code": "B1",
+              "text": "The sides move perpendicular to the field, cutting field lines fastest."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the position when the e.m.f. is zero and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plane of the coil perpendicular to the field."
+            },
+            {
+              "code": "B1",
+              "text": "The sides move parallel to the field and cut no field lines."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-029",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student sketches the output of a generator on a graph of e.m.f. against time.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 0.08,
+          "step": 0.01
+        },
+        "y": {
+          "label": "e.m.f. / V",
+          "min": -6,
+          "max": 6,
+          "step": 2.0
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.002,
+                1.483
+              ],
+              [
+                0.004,
+                2.821
+              ],
+              [
+                0.006,
+                3.883
+              ],
+              [
+                0.008,
+                4.565
+              ],
+              [
+                0.01,
+                4.8
+              ],
+              [
+                0.012,
+                4.565
+              ],
+              [
+                0.014,
+                3.883
+              ],
+              [
+                0.016,
+                2.821
+              ],
+              [
+                0.018,
+                1.483
+              ],
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.022,
+                -1.483
+              ],
+              [
+                0.024,
+                -2.821
+              ],
+              [
+                0.026,
+                -3.883
+              ],
+              [
+                0.028,
+                -4.565
+              ],
+              [
+                0.03,
+                -4.8
+              ],
+              [
+                0.032,
+                -4.565
+              ],
+              [
+                0.034,
+                -3.883
+              ],
+              [
+                0.036,
+                -2.821
+              ],
+              [
+                0.038,
+                -1.483
+              ],
+              [
+                0.04,
+                -0.0
+              ],
+              [
+                0.042,
+                1.483
+              ],
+              [
+                0.044,
+                2.821
+              ],
+              [
+                0.046,
+                3.883
+              ],
+              [
+                0.048,
+                4.565
+              ],
+              [
+                0.05,
+                4.8
+              ],
+              [
+                0.052,
+                4.565
+              ],
+              [
+                0.054,
+                3.883
+              ],
+              [
+                0.056,
+                2.821
+              ],
+              [
+                0.058,
+                1.483
+              ],
+              [
+                0.06,
+                0.0
+              ],
+              [
+                0.062,
+                -1.483
+              ],
+              [
+                0.064,
+                -2.821
+              ],
+              [
+                0.066,
+                -3.883
+              ],
+              [
+                0.068,
+                -4.565
+              ],
+              [
+                0.07,
+                -4.8
+              ],
+              [
+                0.072,
+                -4.565
+              ],
+              [
+                0.074,
+                -3.883
+              ],
+              [
+                0.076,
+                -2.821
+              ],
+              [
+                0.078,
+                -1.483
+              ],
+              [
+                0.08,
+                -0.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Output of an a.c. generator"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the graph changes when the coil rotates twice as fast.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The peak e.m.f. doubles."
+            },
+            {
+              "code": "B1",
+              "text": "There are twice as many cycles in the same time (frequency doubles)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The output of a generator can be increased.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three ways to increase the peak e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rotate the coil faster."
+            },
+            {
+              "code": "B1",
+              "text": "Use a stronger magnet."
+            },
+            {
+              "code": "B1",
+              "text": "Use more turns of wire on the coil (or larger coil area)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the peak e.m.f. and frequency of a generator at different rotation speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rotation speed / revolutions per second",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "rows": [
+          [
+            "peak e.m.f. / V",
+            "1.2",
+            "2.4",
+            "3.7",
+            "4.8"
+          ],
+          [
+            "frequency / Hz",
+            "5",
+            "10",
+            "15",
+            "20"
+          ]
+        ],
+        "caption": "Generator output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the peak e.m.f. depends on the rotation speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is directly proportional to rotation speed."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the frequency depends on the rotation speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The frequency equals the number of revolutions per second."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Predict the peak e.m.f. at 25 revolutions per second.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.0 V"
+            }
+          ],
+          "working": "4.8 × 25 ÷ 20 = 6.0 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A generator coil rotates at 3000 revolutions per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the frequency of the output.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3000 ÷ 60"
+            },
+            {
+              "code": "A1",
+              "text": "50.0 Hz"
+            }
+          ],
+          "working": "3000 ÷ 60 = 50.0 Hz",
+          "unit": "Hz"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the period.",
+          "answer": 0.02,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.020 s"
+            }
+          ],
+          "working": "1 ÷ 50 = 0.020 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "A generator and an electric motor are similar in construction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the energy transfers in a motor and a generator.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Motor: electrical → kinetic."
+            },
+            {
+              "code": "B1",
+              "text": "Generator: kinetic → electrical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A generator is connected to a lamp. When the lamp is switched on, the generator becomes harder to turn.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A current now flows in the coil."
+            },
+            {
+              "code": "B1",
+              "text": "The current in the field produces a force opposing the rotation (Lenz’s law), so more work is needed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Alternating current is used for mains electricity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the meaning of alternating current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A current that repeatedly reverses its direction."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the frequency of mains electricity in many countries.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50 Hz (or 60 Hz)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Sketch"
+      ],
+      "stem": "A generator coil starts with its plane perpendicular to the magnetic field and rotates at a steady rate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the shape of the graph of e.m.f. against time for one full rotation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A sine-shaped curve starting at zero."
+            },
+            {
+              "code": "B1",
+              "text": "Rising to a maximum at a quarter turn, back to zero at half a turn, negative maximum at three quarters, zero at one turn."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In power stations, the magnet rotates inside fixed coils rather than the coils rotating.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one advantage of this design.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No slip rings/brushes are needed to carry the large output current / the heavy coils do not have to rotate."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why an e.m.f. is still induced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rotating magnet produces a changing magnetic field through the coils."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Wind turbines contain generators.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the energy transfers in a wind turbine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kinetic energy of the wind → kinetic energy of the blades/coil."
+            },
+            {
+              "code": "B1",
+              "text": "Generator converts it to electrical energy (some wasted as heat/sound)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student uses a model generator connected to a data logger and turns it with a variable-speed motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan how to investigate the effect of rotation speed on the peak e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set the motor to different measured speeds (revolutions per second)."
+            },
+            {
+              "code": "B1",
+              "text": "Record the peak e.m.f. from the data logger at each speed."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the same magnet and coil; repeat and average."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Deduce"
+      ],
+      "stem": "The table shows the peak e.m.f. of a model generator at different speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rotation speed / revolutions per second",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "rows": [
+          [
+            "peak e.m.f. / V",
+            "1.2",
+            "2.4",
+            "3.7",
+            "4.8"
+          ],
+          [
+            "frequency / Hz",
+            "5",
+            "10",
+            "15",
+            "20"
+          ]
+        ],
+        "caption": "Generator output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot peak e.m.f. against rotation speed and draw the best-fit line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through the origin."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the gradient.",
+          "answer": 0.24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.8 ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "0.24 V per rev/s"
+            }
+          ],
+          "working": "4.8 ÷ 20 = 0.24 V per rev/s",
+          "unit": "V per rev/s"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student connects a hand-turned generator to an oscilloscope.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what the trace shows as she turns faster.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The waves become taller (larger peak e.m.f.)."
+            },
+            {
+              "code": "B1",
+              "text": "The waves become closer together (higher frequency)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-042",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Read",
+        "Calculate"
+      ],
+      "stem": "An oscilloscope trace shows 2 complete cycles across 8 squares with a time base of 5 ms per square.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the period.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "A1",
+              "text": "20.0 ms"
+            }
+          ],
+          "working": "8 × 5 ÷ 2 = 20.0 ms",
+          "unit": "ms"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the frequency.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1 ÷ 0.020"
+            },
+            {
+              "code": "A1",
+              "text": "50.0 Hz"
+            }
+          ],
+          "working": "1 ÷ 0.020 = 50.0 Hz",
+          "unit": "Hz"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the number of turns on a generator coil affects the peak e.m.f.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Identify the independent and dependent variables and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: number of turns."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: peak e.m.f."
+            },
+            {
+              "code": "B1",
+              "text": "Control: rotation speed / same magnet."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the peak e.m.f. for coils with different numbers of turns at the same speed.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of turns",
+          "100",
+          "200",
+          "300",
+          "400"
+        ],
+        "rows": [
+          [
+            "peak e.m.f. / V",
+            "0.9",
+            "1.8",
+            "2.6",
+            "3.6"
+          ]
+        ],
+        "caption": "Generator coils"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Peak e.m.f. is directly proportional to the number of turns."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the speed must be kept constant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Speed also affects the e.m.f., so it must be controlled for a fair test."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student turns a generator by hand and finds the peak e.m.f. varies a lot between readings.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rotation speed is not constant when turned by hand."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a motor with a controlled speed / measure the speed with a light gate."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A teacher demonstrates that a generator produces a.c. using a centre-zero meter and a slowly turned coil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what the meter shows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The needle swings one way then the other."
+            },
+            {
+              "code": "B1",
+              "text": "Reversing direction every half turn."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student wants to see the shape of the e.m.f. from a quickly turning generator.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a suitable instrument and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An oscilloscope or data logger."
+            },
+            {
+              "code": "B1",
+              "text": "A meter needle cannot follow rapid changes; the oscilloscope shows the waveform."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student connects a small lamp to a hand-turned generator.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State what happens to the brightness of the lamp as she turns faster, and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It gets brighter."
+            },
+            {
+              "code": "B1",
+              "text": "The induced e.m.f. (and current) increases."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare the output of a generator with magnets of different strength.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same coil rotated at the same measured speed by a motor."
+            },
+            {
+              "code": "B1",
+              "text": "Change only the magnet; record the peak e.m.f. with a data logger."
+            },
+            {
+              "code": "B1",
+              "text": "Measure each magnet’s strength (e.g. with a Hall probe) and compare."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.2-050",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A generator gives a peak e.m.f. of 3.0 V at 12 revolutions per second.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Predict the peak e.m.f. at 18 revolutions per second.",
+          "answer": 4.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 18 ÷ 12"
+            },
+            {
+              "code": "A1",
+              "text": "4.5 V"
+            }
+          ],
+          "working": "3.0 × 18 ÷ 12 = 4.5 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "State the frequency at 18 revolutions per second.",
+          "answer": 18,
+          "points": [
+            {
+              "code": "A1",
+              "text": "18.0 Hz"
+            }
+          ],
+          "working": "f = revolutions per second = 18.0 Hz",
+          "unit": "Hz"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.4",
+  "questions": [
+    {
+      "id": "0625-1.4-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Describe"
+      ],
+      "stem": "A student finds the density of an irregularly shaped stone. She measures its mass as 48.6 g, then lowers it into a measuring cylinder containing water.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "reading",
+          "before adding stone",
+          "after adding stone"
+        ],
+        "rows": [
+          [
+            "volume / cm³",
+            "45.0",
+            "63.0"
+          ]
+        ],
+        "caption": "Measuring cylinder readings"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the volume of the stone.",
+          "answer": 18.0,
+          "points": [
+            {
+              "code": "A1",
+              "text": "18.0 cm³"
+            }
+          ],
+          "working": "63.0 − 45.0 = 18.0 cm³",
+          "unit": "cm³",
+          "sf": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the density of the stone.",
+          "answer": 2.7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "mass ÷ volume"
+            },
+            {
+              "code": "A1",
+              "text": "2.7 g/cm³"
+            }
+          ],
+          "working": "48.6 ÷ 18.0 = 2.7 g/cm³",
+          "unit": "g/cm³"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two precautions that would make the volume measurement more accurate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Read the bottom of the meniscus with the eye level with the water surface."
+            },
+            {
+              "code": "B1",
+              "text": "Lower the stone gently on a thread so no water splashes out / remove air bubbles / cylinder on a level surface."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.4-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Predict"
+      ],
+      "stem": "Liquid P has a density of 0.80 g/cm³ and liquid Q has a density of 1.20 g/cm³. The liquids do not mix and are poured into the same beaker. A small plastic bead of density 1.00 g/cm³ is dropped in.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does the bead come to rest?",
+          "options": [
+            "at the boundary between P and Q",
+            "floating on the surface of P",
+            "on the bottom of the beaker",
+            "halfway down liquid Q"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The bead is denser than P, so it sinks through P, but less dense than Q, so it floats on Q."
+    }
+  ]
+}

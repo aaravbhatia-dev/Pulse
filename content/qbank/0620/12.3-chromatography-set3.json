@@ -1,0 +1,3303 @@
+{
+  "subject": "0620",
+  "topicId": "0620-12.3",
+  "questions": [
+    {
+      "id": "0620-12.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The chromatogram compares ink X with four dyes, A to D.",
+      "diagram": {
+        "kind": "figure",
+        "w": 310,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              270,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              290,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              290,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "X",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "A",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "B",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "C",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              104,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              220
+            ],
+            "s": "D",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with five lanes: an ink X and four known dyes A–D. X gives two spots, at the same heights as the spots for dyes A and C. B and D each give one spot at different heights."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which dyes are present in X?",
+          "options": [
+            "A and C",
+            "B and D",
+            "A and B",
+            "C and D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The chromatogram shows three food colourings.",
+      "diagram": {
+        "kind": "figure",
+        "w": 210,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              170,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              190,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              190,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              168,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "F",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "G",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "H",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with three lanes: food colouring F gives three spots; colouring G gives one spot; colouring H gives two spots, one level with a spot from F."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which colouring could be a pure substance?",
+          "options": [
+            "G",
+            "F",
+            "H",
+            "none of them"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spot travels 4.5 cm and the solvent front travels 9.0 cm from the start line.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the Rf value?",
+          "options": [
+            "0.50",
+            "2.0",
+            "4.5",
+            "0.45"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The start line in paper chromatography is drawn in a particular way.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is it drawn in pencil?",
+          "options": [
+            "Pencil does not dissolve in the solvent.",
+            "Pencil is easier to see.",
+            "Pencil absorbs the solvent.",
+            "Ink is too expensive."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a chromatography set-up.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              180,
+              120,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              40,
+              60,
+              220,
+              180,
+              220,
+              180,
+              40
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              54,
+              30,
+              132,
+              10
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              40,
+              40,
+              170
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              140,
+              196
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              196,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              184
+            ],
+            "s": "solvent",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              208
+            ],
+            "s": "start line",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              36
+            ],
+            "s": "lid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatography set-up: a strip of chromatography paper hangs in a beaker with a lid; the start line with a spot of ink is drawn below the level of the solvent."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What mistake has been made?",
+          "options": [
+            "The start line is below the solvent level.",
+            "There is a lid on the beaker.",
+            "The paper is too long.",
+            "The spot is too small."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Amino acids are colourless.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How are their spots made visible after chromatography?",
+          "options": [
+            "by spraying with a locating agent",
+            "by heating with a Bunsen",
+            "by adding water",
+            "by using a pen line"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The chromatogram shows an amino acid mixture M and three pure amino acids.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              220,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              240,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              240,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "M",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "P",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "Q",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "R",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram of an amino acid mixture M and three pure amino acids P, Q and R after spraying with a locating agent. M gives two spots, level with P and R."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which amino acids are in M?",
+          "options": [
+            "P and R",
+            "P and Q",
+            "Q and R",
+            "P, Q and R"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rf values are used to identify substances.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which Rf value is impossible?",
+          "options": [
+            "1.2",
+            "0.15",
+            "0.80",
+            "0.50"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two dyes have different Rf values in the same solvent.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do they travel different distances?",
+          "options": [
+            "They have different solubilities in the solvent and attraction to the paper.",
+            "They have different colours.",
+            "They were spotted at different heights.",
+            "One evaporated."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A lid is placed on the beaker during chromatography.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              180,
+              120,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              40,
+              60,
+              220,
+              180,
+              220,
+              180,
+              40
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              54,
+              30,
+              132,
+              10
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              40,
+              40,
+              170
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              160,
+              140,
+              160
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              160,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              204
+            ],
+            "s": "solvent",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              164
+            ],
+            "s": "start line",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              36
+            ],
+            "s": "lid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatography set-up: a strip of chromatography paper hangs in a beaker with a lid; the start line with a spot of ink is drawn above the level of the solvent."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "to stop the solvent evaporating",
+            "to keep light out",
+            "to keep the paper dry",
+            "to stop the spots fading"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The chromatogram shows food colouring F.",
+      "diagram": {
+        "kind": "figure",
+        "w": 210,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              170,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              190,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              190,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              168,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "F",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "G",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "H",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with three lanes: food colouring F gives three spots; colouring G gives one spot; colouring H gives two spots, one level with a spot from F."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many dyes does F contain?",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A dye has an Rf value of 0.40. The solvent front moves 12.0 cm.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How far does the dye move?",
+          "options": [
+            "4.8 cm",
+            "3.0 cm",
+            "30 cm",
+            "0.48 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The chromatogram compares ink X with dyes A to D.",
+      "diagram": {
+        "kind": "figure",
+        "w": 310,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              270,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              290,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              290,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "X",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "A",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "B",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "C",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              104,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              220
+            ],
+            "s": "D",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with five lanes: an ink X and four known dyes A–D. X gives two spots, at the same heights as the spots for dyes A and C. B and D each give one spot at different heights."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the dyes in X and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A and C."
+            },
+            {
+              "code": "B1",
+              "text": "Their spots are at the same heights as the spots from X."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the dyes separate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have different solubilities in the solvent / attractions to the paper, so they move different distances."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "On a chromatogram the solvent front is 8.0 cm from the start line. Spot P has moved 2.4 cm and spot Q has moved 6.0 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the Rf value of P.",
+          "answer": 0.3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.30"
+            }
+          ],
+          "working": "2.4 ÷ 8.0 = 0.30"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the Rf value of Q.",
+          "answer": 0.75,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.75"
+            }
+          ],
+          "working": "6.0 ÷ 8.0 = 0.75"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which substance is more soluble in the solvent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Q."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Rf values help identify substances.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define Rf value.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distance moved by the substance ÷ distance moved by the solvent front (both from the start line)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why Rf values are always less than 1.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A substance cannot travel further than the solvent front."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The chromatogram shows three food colourings, F, G and H.",
+      "diagram": {
+        "kind": "figure",
+        "w": 210,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              170,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              190,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              190,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              168,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "F",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "G",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "H",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with three lanes: food colouring F gives three spots; colouring G gives one spot; colouring H gives two spots, one level with a spot from F."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the dye common to F and H.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The dye at the same height in both (middle spot of F / lower spot of H)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the chromatogram shows that G is not in F.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "G’s spot is at a height not matched by any spot in F."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student wants to show that a sample is pure using chromatography.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what result shows a pure substance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only one spot."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why repeating with a different solvent gives more confidence.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two substances may have the same Rf in one solvent but separate in another."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Chromatography is used to identify amino acids in a protein.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              220,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              240,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              240,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "M",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "P",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "Q",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "R",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram of an amino acid mixture M and three pure amino acids P, Q and R after spraying with a locating agent. M gives two spots, level with P and R."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a locating agent is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Amino acids are colourless, so spots are invisible."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how unknown amino acids are identified.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Calculate Rf values and compare with known values (or run known samples alongside)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a correct chromatography set-up.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              180,
+              120,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              40,
+              60,
+              220,
+              180,
+              220,
+              180,
+              40
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              54,
+              30,
+              132,
+              10
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              40,
+              40,
+              170
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              160,
+              140,
+              160
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              160,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              204
+            ],
+            "s": "solvent",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              164
+            ],
+            "s": "start line",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              36
+            ],
+            "s": "lid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatography set-up: a strip of chromatography paper hangs in a beaker with a lid; the start line with a spot of ink is drawn above the level of the solvent."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the start line must be above the solvent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Otherwise the spots dissolve into the solvent in the beaker."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the paper is removed before the solvent reaches the top.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the solvent front can be marked and measured."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-030",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A dye has an Rf value of 0.65. The solvent front moves 10.0 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate how far the dye moved.",
+          "answer": 6.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.5 cm"
+            }
+          ],
+          "working": "0.65 × 10.0 = 6.5 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what would happen to the distance if the solvent moved 12.0 cm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would increase to 7.8 cm (Rf stays the same)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-031",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student wants to know whether a black ink is a single substance.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technique should she use?",
+          "options": [
+            "paper chromatography",
+            "filtration",
+            "crystallisation",
+            "simple distillation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Paper chromatography separates mixtures.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the stationary phase and the mobile phase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stationary phase: the paper."
+            },
+            {
+              "code": "B1",
+              "text": "Mobile phase: the solvent."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A spot of a substance stays on the start line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is insoluble in the solvent."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the student could make it move.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a different solvent."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses paper chromatography to find which dyes are in a black ink.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Draw a pencil start line near the bottom of the paper and spot the ink (and known dyes) on it."
+            },
+            {
+              "code": "B1",
+              "text": "Stand the paper in a beaker with solvent below the line; cover with a lid."
+            },
+            {
+              "code": "B1",
+              "text": "Remove when the solvent nears the top; mark the solvent front and dry."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the dyes are identified.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Compare spot heights/Rf values with those of known dyes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-035",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Measure"
+      ],
+      "stem": "A student measures a chromatogram: solvent front 9.6 cm; spot 1 at 2.4 cm; spot 2 at 7.2 cm.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "dye",
+          "red",
+          "yellow",
+          "green",
+          "blue"
+        ],
+        "rows": [
+          [
+            "Rf value",
+            "0.50",
+            "0.25",
+            "0.60",
+            "0.75"
+          ]
+        ],
+        "caption": "Rf values in this solvent"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the Rf value of spot 1.",
+          "answer": 0.25,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.25"
+            }
+          ],
+          "working": "2.4 ÷ 9.6 = 0.25"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the Rf value of spot 2.",
+          "answer": 0.75,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.75"
+            }
+          ],
+          "working": "7.2 ÷ 9.6 = 0.75"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use the table to identify the two dyes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Spot 1: yellow dye (Rf 0.25)."
+            },
+            {
+              "code": "B1",
+              "text": "Spot 2: blue dye (Rf 0.75)."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "The diagram shows a student’s chromatography set-up.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              180,
+              120,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              40,
+              60,
+              220,
+              180,
+              220,
+              180,
+              40
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              54,
+              30,
+              132,
+              10
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              40,
+              40,
+              170
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              140,
+              196
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              196,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              184
+            ],
+            "s": "solvent",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              208
+            ],
+            "s": "start line",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              36
+            ],
+            "s": "lid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatography set-up: a strip of chromatography paper hangs in a beaker with a lid; the start line with a spot of ink is drawn below the level of the solvent."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the error and its effect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The start line is below the solvent level."
+            },
+            {
+              "code": "B1",
+              "text": "The ink dissolves into the solvent instead of moving up the paper."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student draws the start line in ink.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is a mistake.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The ink would dissolve and separate, giving extra spots."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what she should use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pencil."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student tests four inks, W to Z, to find which was used on a forged cheque, C.",
+      "diagram": {
+        "kind": "figure",
+        "w": 310,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              270,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              290,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              290,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              288,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "C",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              168,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              104,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "W",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "X",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "Y",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              220
+            ],
+            "s": "Z",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with five lanes: cheque ink C has spots at two heights; ink Y has spots at exactly the same two heights; inks W, X and Z each have spots at other heights."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the ink used and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ink Y."
+            },
+            {
+              "code": "B1",
+              "text": "It has the same spots (same heights) as C."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student puts several small spots of the same ink on top of each other, drying between spots.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To make a concentrated spot that is easy to see after separation."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the spot should be small.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large spots spread and overlap, giving poor separation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student runs chromatography of a green sweet colouring in two solvents.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "solvent",
+          "number of spots",
+          "Rf values"
+        ],
+        "rows": [
+          [
+            "water",
+            "1",
+            "0.55"
+          ],
+          [
+            "ethanol",
+            "2",
+            "0.30, 0.70"
+          ]
+        ],
+        "caption": "Green colouring in two solvents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the result in water suggests one dye but ethanol shows two.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The two dyes have the same Rf in water but different Rf in ethanol."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which solvent gives better separation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student identifies amino acids from a protein sample.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              220,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              240,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              240,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              238,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "M",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              152,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "P",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "Q",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              220
+            ],
+            "s": "R",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram of an amino acid mixture M and three pure amino acids P, Q and R after spraying with a locating agent. M gives two spots, level with P and R."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the spots are made visible.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dry the chromatogram and spray with a locating agent; spots appear (often after warming)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the amino acids are identified.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure Rf values and compare with a data table or known samples."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student runs a chromatogram with several known dyes alongside an unknown.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same paper and solvent."
+            },
+            {
+              "code": "B1",
+              "text": "Same start line height / spot size / temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-043",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "On a chromatogram the solvent front has moved 7.5 cm. A spot has Rf = 0.20.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the distance moved by the spot.",
+          "answer": 1.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.5 cm"
+            }
+          ],
+          "working": "0.20 × 7.5 = 1.5 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the spot is close to the start line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It has low solubility in the solvent / strong attraction to the paper."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student removes the chromatogram before marking the solvent front, and it dries.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the Rf values cannot now be calculated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The distance moved by the solvent is unknown."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how this can be avoided.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mark the solvent front in pencil immediately after removing the paper."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The chromatogram shows food colourings F, G and H.",
+      "diagram": {
+        "kind": "figure",
+        "w": 210,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              170,
+              210
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              200,
+              190,
+              200
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              196
+            ],
+            "s": "start line",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              40,
+              190,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              188,
+              36
+            ],
+            "s": "solvent front",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              168,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              72,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              220
+            ],
+            "s": "F",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              136,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              220
+            ],
+            "s": "G",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              120,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              150,
+              88,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              220
+            ],
+            "s": "H",
+            "size": "s"
+          }
+        ],
+        "alt": "Chromatogram with three lanes: food colouring F gives three spots; colouring G gives one spot; colouring H gives two spots, one level with a spot from F."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the colouring with the most components.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "F (three spots)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a manufacturer might test colourings this way.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check that only permitted dyes are present."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to find out whether a felt-tip pen and a fountain pen contain the same blue dye.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Spot both inks on the same start line (pencil) on chromatography paper."
+            },
+            {
+              "code": "B1",
+              "text": "Run in the same solvent with the line above solvent level and a lid."
+            },
+            {
+              "code": "B1",
+              "text": "Compare spot heights/Rf values."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student finds that a water-insoluble pen ink does not move in water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a different solvent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol / propanone."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a safety precaution for this solvent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Flammable – keep away from flames / ventilate."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student records Rf values for three dyes in two solvents.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "dye",
+          "Rf in solvent 1",
+          "Rf in solvent 2"
+        ],
+        "rows": [
+          [
+            "A",
+            "0.42",
+            "0.30"
+          ],
+          [
+            "B",
+            "0.43",
+            "0.71"
+          ],
+          [
+            "C",
+            "0.80",
+            "0.55"
+          ]
+        ],
+        "caption": "Rf values in two solvents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the solvent that best separates dyes A and B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Solvent 2 (very different Rf values)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why solvent 1 is not suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A and B have almost the same Rf, so they would not separate."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student measures distances on a chromatogram.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the points used to measure each distance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From the start line to the centre of the spot (and to the solvent front)."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to recover a single dye after chromatography.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest how.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut out the spot and dissolve the dye in a small amount of solvent."
+            },
+            {
+              "code": "B1",
+              "text": "Filter off the paper and evaporate the solvent."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "subject": "0530",
+  "topicId": "0530-B.5",
+  "questions": [
+    {
+      "id": "0530-B.5-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "El tiempo libre.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Completa: Los sábados juego … fútbol.",
+          "options": [
+            "al",
+            "el",
+            "del",
+            "de la"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-B.5-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nLos martes, Sofía va a clases de baile. Los fines de semana lee novelas o sale con sus amigas. No le gusta ver la tele porque piensa que es una pérdida de tiempo.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Por qué no le gusta a Sofía ver la tele?",
+          "options": [
+            "Piensa que es una pérdida de tiempo.",
+            "No tiene televisión.",
+            "Prefiere el cine.",
+            "Sus padres no la dejan."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-B.5-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 3,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Escribe un correo electrónico a un(a) amigo/a español(a) (80–90 palabras).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Habla de lo que haces normalmente en tu tiempo libre, de lo que hiciste el fin de semana pasado y de lo que vas a hacer el próximo fin de semana.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "presente: actividades habituales"
+            },
+            {
+              "code": "B1",
+              "text": "pretérito: el fin de semana pasado"
+            },
+            {
+              "code": "B1",
+              "text": "futuro (ir a + infinitivo): el próximo fin de semana"
+            },
+            {
+              "code": "B1",
+              "text": "opiniones justificadas y lenguaje variado"
+            }
+          ],
+          "model": "En mi tiempo libre toco la guitarra y nado en la piscina. El fin de semana pasado fui a la playa con mi familia y comimos pescado. El próximo fin de semana voy a ir a un concierto porque me encanta la música en directo.",
+          "lines": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.4",
+  "questions": [
+    {
+      "id": "0625-4.5.4-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A loose copper wire carrying a current is placed between the poles of a strong U-shaped magnet. The wire jumps upwards.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens to the wire when the current is reversed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It moves downwards (opposite direction)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens when the current is switched off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No force acts, so it does not move."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens when the magnet is turned round and the current is reversed at the same time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It still moves upwards (two reversals cancel)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.4-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A wire carries current from left to right across a page. A magnetic field points into the page.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Using Fleming’s left-hand rule, in which direction is the force on the wire?",
+          "options": [
+            "towards the top of the page",
+            "towards the bottom of the page",
+            "out of the page",
+            "to the left"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "First finger: field into the page. Second finger: current to the right. The thumb points up the page."
+    },
+    {
+      "id": "0625-4.5.4-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A beam of positively charged particles enters a magnetic field at right angles to the field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the path of the particles in the field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They follow a circular path (arc)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why their speed does not change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The force is always at right angles to the motion."
+            },
+            {
+              "code": "B1",
+              "text": "So it changes the direction but does no work on the particles."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the path would differ for negatively charged particles with the same speed and charge size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They curve the opposite way."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.4-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Loudspeakers and electric motors use the motor effect.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which three things are needed for the motor effect?",
+          "options": [
+            "a magnetic field, a current in a wire, and the wire at an angle to the field",
+            "a magnet, a battery, and a coil touching the magnet",
+            "a changing magnetic field, a coil, and a meter",
+            "a current, an iron core, and a spring"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.4-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A loudspeaker has a coil attached to a paper cone. The coil sits in the field of a permanent magnet. An alternating current passes through the coil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how the loudspeaker produces sound.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The current in the coil in the magnetic field produces a force on the coil."
+            },
+            {
+              "code": "B1",
+              "text": "The current keeps changing direction, so the force changes direction and the coil and cone vibrate."
+            },
+            {
+              "code": "B1",
+              "text": "The vibrating cone makes the air vibrate, producing a sound wave of the same frequency."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    }
+  ]
+}

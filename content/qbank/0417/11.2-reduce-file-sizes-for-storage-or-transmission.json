@@ -1,0 +1,58 @@
+{
+  "subject": "0417",
+  "topicId": "0417-11.2",
+  "questions": [
+    {
+      "id": "0417-11.2-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A student needs to email a large photo.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two ways to reduce the size of an image file.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "crop unwanted parts / reduce the resolution or dimensions"
+            },
+            {
+              "code": "B1",
+              "text": "save in a compressed format such as .jpg / zip the file"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Several files are put into a .zip folder.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are files zipped?",
+          "options": [
+            "to reduce their total size for storage or sending",
+            "to make them easier to edit",
+            "to remove viruses",
+            "to print them faster"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

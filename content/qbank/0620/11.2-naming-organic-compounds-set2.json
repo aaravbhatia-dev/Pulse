@@ -1,0 +1,175 @@
+{
+  "subject": "0620",
+  "topicId": "0620-11.2",
+  "questions": [
+    {
+      "id": "0620-11.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Organic compounds are named using prefixes and endings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the name of C₂H₅OH?",
+          "options": [
+            "ethanol",
+            "ethane",
+            "ethene",
+            "ethanoic acid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A compound has the structural formula CH₃CH₂CH₂CH₃.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its name?",
+          "options": [
+            "butane",
+            "propane",
+            "butene",
+            "butanol"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "Name each compound from its formula.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Name: CH₄, C₃H₆, CH₃COOH, C₃H₇OH.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "methane"
+            },
+            {
+              "code": "B1",
+              "text": "propene"
+            },
+            {
+              "code": "B1",
+              "text": "ethanoic acid"
+            },
+            {
+              "code": "B1",
+              "text": "propanol (propan-1-ol)"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.2-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Esters are named from the alcohol and the carboxylic acid that make them.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which ester is made from methanol and ethanoic acid?",
+          "options": [
+            "methyl ethanoate",
+            "ethyl methanoate",
+            "methyl methanoate",
+            "ethyl ethanoate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.2-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Name",
+        "Deduce"
+      ],
+      "stem": "Propanoic acid reacts with ethanol to form an ester.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the ester.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ethyl propanoate"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give the structural formula of the ester.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "CH₃CH₂COOCH₂CH₃"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-11.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A compound contains three carbon atoms and a –COOH group.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its name?",
+          "options": [
+            "propanoic acid",
+            "propanol",
+            "ethanoic acid",
+            "butanoic acid"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

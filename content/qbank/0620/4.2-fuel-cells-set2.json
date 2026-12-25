@@ -1,0 +1,212 @@
+{
+  "subject": "0620",
+  "topicId": "0620-4.2",
+  "questions": [
+    {
+      "id": "0620-4.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A hydrogen–oxygen fuel cell is used to power a bus.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the only chemical product of the fuel cell?",
+          "options": [
+            "water",
+            "carbon dioxide",
+            "hydrogen peroxide",
+            "methane"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fuel cells and batteries both produce electricity.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which energy change happens in a hydrogen–oxygen fuel cell?",
+          "options": [
+            "chemical to electrical",
+            "electrical to chemical",
+            "thermal to electrical",
+            "kinetic to electrical"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare",
+        "Evaluate"
+      ],
+      "stem": "A city council is deciding whether to replace petrol-engined buses with hydrogen fuel-cell buses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of fuel-cell buses.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only water is produced, so no CO₂, carbon monoxide, nitrogen oxides or particulates from the bus."
+            },
+            {
+              "code": "B1",
+              "text": "More efficient / quieter / fewer moving parts."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of fuel-cell buses.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hydrogen is difficult and costly to store safely (high pressure, flammable)."
+            },
+            {
+              "code": "B1",
+              "text": "Few refuelling stations / hydrogen is often made from fossil fuels / fuel cells are expensive."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Write"
+      ],
+      "stem": "A hydrogen–oxygen fuel cell powers a small car.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the two reactants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "hydrogen and oxygen (from the air)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the overall equation for the reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2H₂ + O₂ → 2H₂O"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hydrogen for fuel cells can be produced in different ways.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method of producing hydrogen releases the least carbon dioxide?",
+          "options": [
+            "electrolysis of water using electricity from solar panels",
+            "reacting methane with steam",
+            "electrolysis of water using electricity from a coal power station",
+            "cracking of alkanes from petroleum"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fuel cells are described as a clean source of energy for vehicles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They do not produce carbon dioxide or other polluting gases at the vehicle.",
+            "They do not need any fuel.",
+            "They produce oxygen.",
+            "They remove carbon dioxide from the air."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-4.2-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some people argue that fuel-cell cars are not as environmentally friendly as they seem.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain this argument.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most hydrogen is made from fossil fuels (e.g. methane and steam), which releases CO₂."
+            },
+            {
+              "code": "B1",
+              "text": "Or electrolysis uses electricity that may come from fossil-fuel power stations."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

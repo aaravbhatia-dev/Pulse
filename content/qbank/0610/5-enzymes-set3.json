@@ -1,0 +1,1905 @@
+{
+  "subject": "0610",
+  "topicId": "0610-5",
+  "questions": [
+    {
+      "id": "0610-5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Enzymes are proteins.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do enzymes do?",
+          "options": [
+            "act as biological catalysts that speed up reactions",
+            "provide energy for reactions",
+            "are used up in reactions",
+            "slow down all reactions"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the effect of temperature on enzyme activity.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                14
+              ],
+              [
+                20,
+                32
+              ],
+              [
+                30,
+                58
+              ],
+              [
+                37,
+                82
+              ],
+              [
+                40,
+                86
+              ],
+              [
+                45,
+                70
+              ],
+              [
+                50,
+                35
+              ],
+              [
+                55,
+                10
+              ],
+              [
+                60,
+                2
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Effect of temperature on enzyme activity"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the optimum temperature?",
+          "options": [
+            "about 40 °C",
+            "20 °C",
+            "55 °C",
+            "60 °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the effect of pH on two enzymes.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "pH",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                40
+              ],
+              [
+                2,
+                90
+              ],
+              [
+                3,
+                60
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme P"
+          },
+          {
+            "points": [
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                20
+              ],
+              [
+                7,
+                70
+              ],
+              [
+                8,
+                95
+              ],
+              [
+                9,
+                70
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme Q"
+          }
+        ],
+        "caption": "Effect of pH on two enzymes"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which enzyme could be a protease from the stomach?",
+          "options": [
+            "P",
+            "Q",
+            "both",
+            "neither"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows the lock and key model.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 20 120 L 20 60 L 50 60 L 50 85 Q 65 100 80 85 L 80 60 L 110 60 L 110 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 52 40 L 78 40 L 78 58 Q 65 72 52 58 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              90,
+              145,
+              90
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "path",
+            "d": "M 155 120 L 155 60 L 185 60 L 185 85 Q 200 100 215 85 L 215 60 L 245 60 L 245 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 187 62 L 213 62 L 213 80 Q 200 94 187 80 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              255,
+              90,
+              280,
+              90
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "path",
+            "d": "M 290 120 L 290 60 L 320 60 L 320 85 Q 335 100 350 85 L 350 60 L 380 60 L 380 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 318 40 L 330 40 L 330 56 L 318 52 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 336 40 L 348 40 L 348 52 L 336 56 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              65,
+              145
+            ],
+            "s": "enzyme + substrate",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              145
+            ],
+            "s": "complex",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              335,
+              145
+            ],
+            "s": "enzyme + products",
+            "size": "s"
+          }
+        ],
+        "alt": "Lock and key model: an enzyme with an active site; a substrate with a complementary shape fits into the active site forming an enzyme–substrate complex; products then leave the unchanged enzyme."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why can an enzyme only act on one substrate?",
+          "options": [
+            "The active site has a shape complementary to one substrate.",
+            "Enzymes are very small.",
+            "Enzymes are used up.",
+            "All substrates have the same shape."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Enzyme activity falls sharply above the optimum temperature.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "The active site changes shape and the enzyme is denatured.",
+            "Molecules move more slowly.",
+            "The substrate is used up.",
+            "The enzyme multiplies."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Enzyme activity increases from 10 °C to 30 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which explanation is correct?",
+          "options": [
+            "Molecules have more kinetic energy, so more frequent successful collisions.",
+            "The enzyme becomes denatured.",
+            "The active site becomes larger.",
+            "Fewer enzyme–substrate complexes form."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Amylase breaks down starch.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the product?",
+          "options": [
+            "maltose (a simple sugar)",
+            "amino acids",
+            "fatty acids",
+            "glycerol"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Iodine solution is used to follow the digestion of starch by amylase.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which colour shows starch has been completely broken down?",
+          "options": [
+            "orange-brown",
+            "blue-black",
+            "purple",
+            "brick red"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An enzyme is boiled and then cooled to its optimum temperature.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to its activity?",
+          "options": [
+            "It does not recover, because it was denatured.",
+            "It returns to its maximum.",
+            "It doubles.",
+            "It recovers slowly."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Catalase breaks down hydrogen peroxide.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are the products?",
+          "options": [
+            "water and oxygen",
+            "hydrogen and oxygen",
+            "carbon dioxide and water",
+            "glucose and oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows enzyme Q with an optimum pH of 8.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "pH",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                40
+              ],
+              [
+                2,
+                90
+              ],
+              [
+                3,
+                60
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme P"
+          },
+          {
+            "points": [
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                20
+              ],
+              [
+                7,
+                70
+              ],
+              [
+                8,
+                95
+              ],
+              [
+                9,
+                70
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme Q"
+          }
+        ],
+        "caption": "Effect of pH on two enzymes"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where in the body might enzyme Q work?",
+          "options": [
+            "the small intestine",
+            "the stomach",
+            "the mouth only",
+            "the blood only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Enzymes are not used up in reactions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to an enzyme after the products are released?",
+          "options": [
+            "It can catalyse another reaction.",
+            "It is destroyed.",
+            "It becomes the product.",
+            "It changes into a different enzyme."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lipase is an enzyme.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the substrate of lipase?",
+          "options": [
+            "fats and oils",
+            "starch",
+            "proteins",
+            "hydrogen peroxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student increases the temperature of an enzyme reaction from 20 °C to 30 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What usually happens to the rate?",
+          "options": [
+            "It increases.",
+            "It decreases to zero.",
+            "It stays the same.",
+            "The enzyme is used up."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-5-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows the lock and key model of enzyme action.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 20 120 L 20 60 L 50 60 L 50 85 Q 65 100 80 85 L 80 60 L 110 60 L 110 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 52 40 L 78 40 L 78 58 Q 65 72 52 58 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              90,
+              145,
+              90
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "path",
+            "d": "M 155 120 L 155 60 L 185 60 L 185 85 Q 200 100 215 85 L 215 60 L 245 60 L 245 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 187 62 L 213 62 L 213 80 Q 200 94 187 80 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              255,
+              90,
+              280,
+              90
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "path",
+            "d": "M 290 120 L 290 60 L 320 60 L 320 85 Q 335 100 350 85 L 350 60 L 380 60 L 380 120 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 318 40 L 330 40 L 330 56 L 318 52 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 336 40 L 348 40 L 348 52 L 336 56 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              65,
+              145
+            ],
+            "s": "enzyme + substrate",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              145
+            ],
+            "s": "complex",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              335,
+              145
+            ],
+            "s": "enzyme + products",
+            "size": "s"
+          }
+        ],
+        "alt": "Lock and key model: an enzyme with an active site; a substrate with a complementary shape fits into the active site forming an enzyme–substrate complex; products then leave the unchanged enzyme."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how an enzyme catalyses a reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The substrate fits into the active site (complementary shape)."
+            },
+            {
+              "code": "B1",
+              "text": "An enzyme–substrate complex forms; products are released and the enzyme is unchanged."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why enzymes are specific.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each active site only fits one substrate shape."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows the effect of temperature on an enzyme.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                14
+              ],
+              [
+                20,
+                32
+              ],
+              [
+                30,
+                58
+              ],
+              [
+                37,
+                82
+              ],
+              [
+                40,
+                86
+              ],
+              [
+                45,
+                70
+              ],
+              [
+                50,
+                35
+              ],
+              [
+                55,
+                10
+              ],
+              [
+                60,
+                2
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Effect of temperature on enzyme activity"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the increase in rate from 10 °C to 40 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzyme and substrate molecules gain kinetic energy."
+            },
+            {
+              "code": "B1",
+              "text": "More frequent (effective) collisions; more enzyme–substrate complexes form."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the decrease above 40 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The enzyme is denatured: the active site changes shape so the substrate no longer fits."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the effect of pH on enzymes P and Q.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "pH",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "y": {
+          "label": "rate of reaction / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                40
+              ],
+              [
+                2,
+                90
+              ],
+              [
+                3,
+                60
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme P"
+          },
+          {
+            "points": [
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                20
+              ],
+              [
+                7,
+                70
+              ],
+              [
+                8,
+                95
+              ],
+              [
+                9,
+                70
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "enzyme Q"
+          }
+        ],
+        "caption": "Effect of pH on two enzymes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the optimum pH of each enzyme.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P: pH 2."
+            },
+            {
+              "code": "B1",
+              "text": "Q: pH 8."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why enzyme P has no activity at pH 7.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is denatured at this pH / active site shape changed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Enzymes are vital to living organisms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Define the terms catalyst and enzyme.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Catalyst: a substance that increases the rate of a chemical reaction and is not changed by the reaction."
+            },
+            {
+              "code": "B1",
+              "text": "Enzyme: a protein that acts as a biological catalyst."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-5-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Enzymes are needed for life.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why reactions in cells need enzymes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Without enzymes, reactions would be too slow at body temperature."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of an enzyme and its substrate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Amylase – starch / protease – protein / lipase – fat / catalase – hydrogen peroxide."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Changes in pH affect enzymes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a pH far from the optimum affects an enzyme.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It changes the shape of the active site (denaturation)."
+            },
+            {
+              "code": "B1",
+              "text": "The substrate can no longer fit / fewer enzyme–substrate complexes form."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-5-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Biological washing powders contain enzymes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why they work better at 40 °C than at 90 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "40 °C is near the optimum; at 90 °C the enzymes are denatured."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why they work better at 40 °C than at 10 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Molecules have more kinetic energy at 40 °C – more collisions."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Catalase is found in many tissues such as potato and liver.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how you could show that liver contains catalase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add liver to hydrogen peroxide; bubbles of oxygen form (relights a glowing splint)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the effect of boiled liver.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No bubbles – catalase denatured."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Enzymes speed up reactions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two factors that affect enzyme activity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature."
+            },
+            {
+              "code": "B1",
+              "text": "pH."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-5-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Enzymes from bacteria in hot springs work at 80 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why these enzymes are not denatured at 80 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Their structure/active site is stable at high temperatures (adapted)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one industrial advantage of these enzymes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reactions can be run at high temperatures, which are faster / reduces contamination."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Amylase in saliva continues to work in the mouth but stops in the stomach.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The stomach is very acidic (pH 2)."
+            },
+            {
+              "code": "B1",
+              "text": "Amylase works best near pH 7 and is denatured by acid."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-5-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Increasing substrate concentration increases the rate of an enzyme reaction up to a point.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the increase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More substrate molecules, so more collisions with active sites."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the rate levels off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All active sites are occupied – enzyme concentration becomes limiting."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Fever can be dangerous.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a body temperature of 42 °C can be harmful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzymes begin to denature, so metabolic reactions slow down."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the normal body temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 37 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-5-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Enzymes and chemical catalysts are both catalysts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one similarity and one difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Similarity: both speed up reactions without being used up."
+            },
+            {
+              "code": "B1",
+              "text": "Difference: enzymes are proteins, affected by temperature/pH and specific."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-5-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of temperature on the activity of amylase.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Put starch solution and amylase in separate tubes in a water bath at each temperature for a few minutes."
+            },
+            {
+              "code": "B1",
+              "text": "Mix, and every 30 s put a drop on a spotting tile with iodine."
+            },
+            {
+              "code": "B1",
+              "text": "Record the time when iodine no longer turns blue-black."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume and concentration of starch and amylase."
+            },
+            {
+              "code": "B1",
+              "text": "pH (use a buffer)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "A student records the time for amylase to digest starch at different temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "rows": [
+          [
+            "time for starch to disappear / s",
+            "240",
+            "120",
+            "60",
+            "40",
+            "150"
+          ]
+        ],
+        "caption": "Amylase results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Calculate the rate (1000 ÷ time) and plot rate against temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rates: 4.2, 8.3, 16.7, 25.0, 6.7."
+            },
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted and joined."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the optimum temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 40 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses catalase from potato to break down hydrogen peroxide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to measure the rate of reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Collect the oxygen in a gas syringe/upturned measuring cylinder."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the volume produced in a fixed time."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wear eye protection – hydrogen peroxide is an irritant."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the height of foam produced by catalase at different pH values.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "3",
+          "5",
+          "7",
+          "9",
+          "11"
+        ],
+        "series": [
+          {
+            "values": [
+              4,
+              18,
+              32,
+              20,
+              6
+            ]
+          }
+        ],
+        "xLabel": "pH",
+        "y": {
+          "label": "height of foam / mm",
+          "min": 0,
+          "max": 35,
+          "step": 5
+        },
+        "caption": "Catalase activity at different pH"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the optimum pH.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "pH 7."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the low result at pH 3.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzyme denatured / active site shape changed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student uses potato cubes of different sizes at each pH.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is a problem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Surface area (amount of enzyme exposed) differs."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same mass and size of potato pieces (or a cork borer)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the amylase investigation, the student uses a buffer solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the purpose of the buffer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To keep the pH constant."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student follows the digestion of starch by amylase on a spotting tile.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the colour changes seen over time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Blue-black at first."
+            },
+            {
+              "code": "B1",
+              "text": "Gradually becomes orange-brown when starch is digested."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the volume of oxygen produced from hydrogen peroxide by different masses of liver.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass of liver / g",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of O₂ in 1 min / cm³",
+            "12",
+            "23",
+            "35",
+            "46"
+          ]
+        ],
+        "caption": "Catalase concentration"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More liver (enzyme) – more oxygen, roughly proportional."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More enzyme molecules / active sites."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to show that amylase is denatured by boiling.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a suitable control experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat with amylase that has been boiled and cooled."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the result with boiled amylase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Starch is not digested (iodine stays blue-black)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-048",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Catalase produced 48 cm³ of oxygen in 2 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of oxygen production.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24 cm³/min"
+            }
+          ],
+          "working": "48 ÷ 2 = 24 cm³/min",
+          "unit": "cm³/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the rate is fastest at the start.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Highest substrate concentration at the start; hydrogen peroxide is used up."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student finds the time for starch to disappear at 40 °C is 40 s, 55 s and 42 s.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the anomalous result and suggest a cause.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "55 s."
+            },
+            {
+              "code": "B1",
+              "text": "Timing/judging the colour end-point / temperature not reached."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-5-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses iodine solution on a spotting tile.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wear eye protection / avoid skin contact."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

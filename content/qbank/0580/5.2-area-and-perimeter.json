@@ -1,0 +1,94 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.2",
+  "questions": [
+    {
+      "id": "0580-5.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A trapezium has parallel sides {{a}} cm and {{b}} cm, and height {{h}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 6,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 9,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "(a + b) * h / 2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its area.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "½(a + b)h"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "½ × ({{a}} + {{b}}) × {{h}} = {{ans}} cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.2-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A rectangle has a perimeter of 46 cm. Its length is 15 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area.",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "width = (46 − 30) ÷ 2 = 8"
+            },
+            {
+              "code": "A1",
+              "text": "120"
+            }
+          ],
+          "working": "15 × 8 = 120 cm²",
+          "unit": "cm²"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2098 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.5",
+  "questions": [
+    {
+      "id": "0580-6.5-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The sine rule: a/sin A = b/sin B = c/sin C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which rule is used when you know two angles and one side?",
+          "options": [
+            "The sine rule",
+            "The cosine rule",
+            "Pythagoras",
+            "SOHCAHTOA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The cosine rule: a² = b² + c² − 2bc cos A.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which rule finds the third side from two sides and the included angle?",
+          "options": [
+            "The cosine rule",
+            "The sine rule",
+            "Area formula",
+            "Pythagoras"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the sine rule with angle A opposite BC.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              200,
+              40
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              43.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              82.1,
+              177.3
+            ],
+            "s": "48°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              300,
+              190,
+              18,
+              123.7,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266.1,
+              175.9
+            ],
+            "s": "67°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              257.5,
+              108.0
+            ],
+            "s": "11 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              113.8,
+              106.4
+            ],
+            "s": "x cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle ABC with angle A = 48°, angle B = 67° and BC = 11 cm; AC is x cm"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation gives x?",
+          "options": [
+            "x/sin 67° = 11/sin 48°",
+            "x/sin 48° = 11/sin 67°",
+            "x = 11 sin 48°",
+            "x² = 11² + 67²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the cosine rule.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              120,
+              50
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              60.3
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              71.8,
+              175.6
+            ],
+            "s": "52°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170.0,
+              211.0
+            ],
+            "s": "11 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              215.5,
+              110.9
+            ],
+            "s": "y cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              72.2,
+              113.5
+            ],
+            "s": "8 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 8 cm and 11 cm and included angle 52°; the third side is y cm"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation gives y?",
+          "options": [
+            "y² = 8² + 11² − 2 × 8 × 11 cos 52°",
+            "y² = 8² + 11² + 2 × 8 × 11 cos 52°",
+            "y = 8 sin 52°",
+            "y/sin 52° = 8/sin 11°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange the cosine rule to find an angle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              310,
+              190,
+              130,
+              70
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              130,
+              70,
+              18,
+              233.1,
+              326.3
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              134.7,
+              101.6
+            ],
+            "s": "θ",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              175.0,
+              211.0
+            ],
+            "s": "13 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              225.0,
+              120.5
+            ],
+            "s": "9 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              77.8,
+              122.6
+            ],
+            "s": "7 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 7 cm, 9 cm and 13 cm; the angle opposite 13 cm is θ"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which expression gives cos θ?",
+          "options": [
+            "(7² + 9² − 13²)/(2 × 7 × 9)",
+            "(13² − 7² − 9²)/(2 × 7 × 9)",
+            "(7² + 13² − 9²)/(2 × 7 × 13)",
+            "13/(7 × 9)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Area = ½ab sin C.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              320,
+              190,
+              170,
+              80
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              40.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              84.3,
+              177.8
+            ],
+            "s": "38°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180.0,
+              211.0
+            ],
+            "s": "14 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              99.2,
+              126.1
+            ],
+            "s": "9 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 9 cm and 14 cm and included angle 38°"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area of the triangle, to 3 s.f.?",
+          "options": [
+            "38.8 cm²",
+            "63.0 cm²",
+            "77.6 cm²",
+            "49.6 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The ambiguous case: sin gives two possible angles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If sin B = 0.8, which two values could B be?",
+          "options": [
+            "53.1° and 126.9°",
+            "53.1° and 233.1°",
+            "36.9° and 143.1°",
+            "53.1° only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A negative cosine means an obtuse angle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If cos C = −0.3, what kind of angle is C?",
+          "options": [
+            "Obtuse",
+            "Acute",
+            "Right",
+            "Reflex"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the third angle first.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              200,
+              40
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              43.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              82.1,
+              177.3
+            ],
+            "s": "48°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              300,
+              190,
+              18,
+              123.7,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266.1,
+              175.9
+            ],
+            "s": "67°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              257.5,
+              108.0
+            ],
+            "s": "11 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              113.8,
+              106.4
+            ],
+            "s": "x cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle ABC with angle A = 48°, angle B = 67° and BC = 11 cm; AC is x cm"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In the triangle, what is angle C?",
+          "options": [
+            "65°",
+            "115°",
+            "48°",
+            "67°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The largest angle is opposite the longest side.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              310,
+              190,
+              130,
+              70
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              130,
+              70,
+              18,
+              233.1,
+              326.3
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              134.7,
+              101.6
+            ],
+            "s": "θ",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              175.0,
+              211.0
+            ],
+            "s": "13 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              225.0,
+              120.5
+            ],
+            "s": "9 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              77.8,
+              122.6
+            ],
+            "s": "7 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 7 cm, 9 cm and 13 cm; the angle opposite 13 cm is θ"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In the triangle with sides 7, 9 and 13, which angle is largest?",
+          "options": [
+            "θ, opposite 13 cm",
+            "The angle opposite 7 cm",
+            "The angle opposite 9 cm",
+            "They are equal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-021",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the sine rule in the triangle shown, where side x is opposite the 67° angle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              200,
+              40
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              43.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              82.1,
+              177.3
+            ],
+            "s": "48°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              300,
+              190,
+              18,
+              123.7,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266.1,
+              175.9
+            ],
+            "s": "67°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              257.5,
+              108.0
+            ],
+            "s": "11 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              113.8,
+              106.4
+            ],
+            "s": "x cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle ABC with angle A = 48°, angle B = 67° and BC = 11 cm; AC is x cm"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate x correct to 3 significant figures.",
+          "answer": 13.625276044238369,
+          "points": [
+            {
+              "code": "M1",
+              "text": "11 sin 67° ÷ sin 48°"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "13.6 cm"
+            }
+          ],
+          "working": "11 sin 67° ÷ sin 48° = 13.6 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-022",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has sides 8 cm and 11 cm with an included angle of 52°.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              120,
+              50
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              60.3
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              71.8,
+              175.6
+            ],
+            "s": "52°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170.0,
+              211.0
+            ],
+            "s": "11 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              215.5,
+              110.9
+            ],
+            "s": "y cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              72.2,
+              113.5
+            ],
+            "s": "8 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 8 cm and 11 cm and included angle 52°; the third side is y cm"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the third side, to 3 s.f.",
+          "answer": 8.754631936448508,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(64 + 121 − 176 cos 52°)"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "8.75 cm"
+            }
+          ],
+          "working": "√(64 + 121 − 176 cos 52°) = 8.75 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangular frame has rods of 7 cm, 9 cm and 13 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the smallest angle in the frame, to 1 d.p.",
+          "answer": 30.798381710293505,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cos = 201/234"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "30.8 °"
+            }
+          ],
+          "working": "cos = 201/234 = 30.8 °",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has sides 9 cm and 14 cm with an included angle of 38°.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              320,
+              190,
+              170,
+              80
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              40.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              84.3,
+              177.8
+            ],
+            "s": "38°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              180.0,
+              211.0
+            ],
+            "s": "14 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              99.2,
+              126.1
+            ],
+            "s": "9 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 9 cm and 14 cm and included angle 38°"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area, to 3 s.f.",
+          "answer": 38.78667294551647,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 9 × 14 × sin 38°"
+            },
+            {
+              "code": "A1",
+              "text": "38.8 cm²"
+            }
+          ],
+          "working": "½ × 9 × 14 × sin 38° = 38.8 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In triangle PQR, PQ = 10 cm, angle P = 35° and angle Q = 105°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find QR, to 3 s.f.",
+          "answer": 8.923265285570071,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle R = 40°"
+            },
+            {
+              "code": "M1",
+              "text": "10 sin 35° ÷ sin 40°"
+            },
+            {
+              "code": "A1",
+              "text": "8.92 cm"
+            }
+          ],
+          "working": "angle R = 40°, 10 sin 35° ÷ sin 40° = 8.92 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has area 30 cm² and two sides 8 cm and 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the acute included angle, to 1 d.p.",
+          "answer": 48.590377890729144,
+          "points": [
+            {
+              "code": "M1",
+              "text": "sin C = 30 ÷ 40"
+            },
+            {
+              "code": "A1",
+              "text": "48.6 °"
+            }
+          ],
+          "working": "sin C = 30 ÷ 40 = 48.6 °",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two boats leave a port. One sails 12 km on a bearing of 040°, the other 9 km on a bearing of 115°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the distance between them, to 3 s.f.",
+          "answer": 13.003656649491154,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle 75°"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "13.0 km"
+            }
+          ],
+          "working": "angle 75° = 13.0 km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain when to use the sine rule and when to use the cosine rule.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the information needed for each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sine rule: two angles and a side, or two sides and a non-included angle."
+            },
+            {
+              "code": "B1",
+              "text": "Cosine rule: two sides and the included angle, or all three sides."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the cosine rule becomes Pythagoras when the angle is 90°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use cos 90°.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a² = b² + c² − 2bc cos 90°"
+            },
+            {
+              "code": "B1",
+              "text": "cos 90° = 0, so a² = b² + c²"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In triangle ABC, AB = 8 cm, BC = 6 cm and angle A = 40°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the two possible values of angle C, to 1 d.p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "sin C = 8 sin 40° ÷ 6 = 0.857"
+            },
+            {
+              "code": "B1",
+              "text": "C = 59.0° or 121.0°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In triangle ABC, angle A = 48°, angle B = 67° and BC = 11 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              300,
+              190,
+              200,
+              40
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              40,
+              190,
+              18,
+              0.0,
+              43.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              82.1,
+              177.3
+            ],
+            "s": "48°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              300,
+              190,
+              18,
+              123.7,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266.1,
+              175.9
+            ],
+            "s": "67°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              257.5,
+              108.0
+            ],
+            "s": "11 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              113.8,
+              106.4
+            ],
+            "s": "x cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle ABC with angle A = 48°, angle B = 67° and BC = 11 cm; AC is x cm"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find angle C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "65°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find AC, to 3 s.f.",
+          "answer": 13.625276044238369,
+          "points": [
+            {
+              "code": "A1",
+              "text": "13.6 cm"
+            }
+          ],
+          "working": "sine rule = 13.6 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the area of the triangle, to 3 s.f.",
+          "answer": 67.91781578679435,
+          "points": [
+            {
+              "code": "A1",
+              "text": "67.9 cm²"
+            }
+          ],
+          "working": "½ × 11 × AC × sin 65° = 67.9 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A triangle has sides 7 cm, 9 cm and 13 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              190,
+              310,
+              190,
+              130,
+              70
+            ],
+            "closed": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              130,
+              70,
+              18,
+              233.1,
+              326.3
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              134.7,
+              101.6
+            ],
+            "s": "θ",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              175.0,
+              211.0
+            ],
+            "s": "13 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              225.0,
+              120.5
+            ],
+            "s": "9 cm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              77.8,
+              122.6
+            ],
+            "s": "7 cm",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Triangle with sides 7 cm, 9 cm and 13 cm; the angle opposite 13 cm is θ"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the largest angle θ, to 1 d.p.",
+          "answer": 108.03053539333797,
+          "points": [
+            {
+              "code": "A1",
+              "text": "108.0 °"
+            }
+          ],
+          "working": "cosine rule = 108.0 °",
+          "unit": "°"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the area, to 3 s.f.",
+          "answer": 29.953088321573787,
+          "points": [
+            {
+              "code": "A1",
+              "text": "30.0 cm²"
+            }
+          ],
+          "working": "½ × 7 × 9 × sin θ = 30.0 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-033",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A ship sails 25 km on a bearing of 060° from A to B, then 18 km on a bearing of 150° from B to C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find angle ABC.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "90°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find AC, to 3 s.f.",
+          "answer": 30.805843601498726,
+          "points": [
+            {
+              "code": "A1",
+              "text": "30.8 km"
+            }
+          ],
+          "working": "√(625 + 324) = 30.8 km",
+          "unit": "km"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the bearing of C from A, to the nearest degree.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60 + tan⁻¹(18/25) = 96°"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A field is a triangle with sides 120 m, 150 m and 200 m.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the largest angle, to 1 d.p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "cos⁻¹((120² + 150² − 200²)/(2 × 120 × 150)) = 94.9°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of the field, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "½ × 120 × 150 × sin 94.9° = 8970 m²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two observers 500 m apart on level ground see a balloon directly between them at angles of elevation 32° and 47°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the angle at the balloon.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "101°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the distance from the first observer to the balloon, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "500 sin 47° ÷ sin 101° = 373 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the height of the balloon, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "373 sin 32° = 197 m"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Parallelogram ABCD has AB = 9 cm, AD = 6 cm and angle DAB = 70°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length of diagonal BD, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(81 + 36 − 108 cos 70°) = 8.95 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of the parallelogram, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9 × 6 × sin 70° = 50.7 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-037",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Triangle XYZ has XY = 15 cm, YZ = 12 cm and angle XYZ = 120°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find XZ, to 3 s.f.",
+          "answer": 23.430749027719962,
+          "points": [
+            {
+              "code": "A1",
+              "text": "23.4 cm"
+            }
+          ],
+          "working": "√(225 + 144 + 180) = 23.4 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the area, to 3 s.f.",
+          "answer": 77.94228634059948,
+          "points": [
+            {
+              "code": "A1",
+              "text": "77.9 cm²"
+            }
+          ],
+          "working": "½ × 15 × 12 × sin 120° = 77.9 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A regular pentagon is drawn inside a circle of radius 8 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the angle at the centre in each of the five triangles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "72°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of the pentagon, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 × ½ × 64 × sin 72° = 152 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the side length, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(128 − 128 cos 72°) = 9.40 cm"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In triangle ABC, a = 7 cm, b = 10 cm and angle A = 35°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find sin B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10 sin 35° ÷ 7 = 0.819"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find both possible values of B, to 1 d.p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "55.0° and 125.0°"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangular plot has sides 40 m and 55 m enclosing an angle of 75°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "½ × 40 × 55 × sin 75° = 1060 m²"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length of fencing needed for the third side, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(1600 + 3025 − 4400 cos 75°) = 59.0 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "From A, a tower is on a bearing of 030° and 2 km away. From A, a church is 3 km away on a bearing of 100°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the angle between the two directions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "70°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the distance between the tower and the church, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(4 + 9 − 12 cos 70°) = 2.98 km"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Triangle PQR has PQ = 5 cm, QR = 8 cm and PR = 10 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find angle PQR, to 1 d.p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "cos⁻¹((25 + 64 − 100)/80) = 97.9°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "½ × 5 × 8 × sin 97.9° = 19.8 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has angles 40°, 60° and 80°. The side opposite 40° is 5 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the side opposite 80°, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 sin 80° ÷ sin 40° = 7.66 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the side opposite 60°, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 sin 60° ÷ sin 40° = 6.74 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A kite ABCD has AB = AD = 6 cm, CB = CD = 10 cm and angle BAD = 110°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find BD, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(36 + 36 − 72 cos 110°) = 9.83 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find angle BCD, to 1 d.p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "cos⁻¹((100 + 100 − 96.6)/200) = 58.9°"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-045",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Area formula needs the included angle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which angle is used in Area = ½ab sin C?",
+          "options": [
+            "The angle between sides a and b",
+            "The angle opposite side a",
+            "Any angle",
+            "The largest angle"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-046",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In triangle ABC, AB = 12 cm, AC = 9 cm and angle BAC = 50°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find BC, to 3 s.f.",
+          "answer": 9.282126712543171,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cosine rule"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "9.28 cm"
+            }
+          ],
+          "working": "cosine rule = 9.28 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has sides 5, 7 and 11 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, using the cosine rule, why its largest angle is obtuse.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "cos θ = (25 + 49 − 121)/70 = −0.671"
+            },
+            {
+              "code": "B1",
+              "text": "A negative cosine means θ > 90° (θ = 132.2°)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-048",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the area formula backwards.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A triangle with sides 6 cm and 10 cm has area 15 cm². What is the acute included angle?",
+          "options": [
+            "30°",
+            "60°",
+            "15°",
+            "45°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-049",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Town Q is 35 km from town P and town R is 48 km from P. Angle QPR = 64°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the distance QR, to 3 s.f.",
+          "answer": 45.34394057411309,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cosine rule"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "45.3 km"
+            }
+          ],
+          "working": "cosine rule = 45.3 km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In triangle LMN, LM = 14 cm, angle L = 42° and angle N = 75°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find MN, to 3 s.f., stating the rule used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sine rule: MN/sin 42° = 14/sin 75°"
+            },
+            {
+              "code": "B1",
+              "text": "MN = 9.70 cm"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

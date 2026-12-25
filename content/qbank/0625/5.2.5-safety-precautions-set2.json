@@ -1,0 +1,206 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.5",
+  "questions": [
+    {
+      "id": "0625-5.2.5-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A radioactive source is stored in a school.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How should it be stored?",
+          "options": [
+            "in a lead-lined box, labelled, and locked away",
+            "in a plastic bag on an open shelf",
+            "in a cardboard box near a window",
+            "in a glass beaker in a fridge"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.5-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A worker handles a radioactive source with long tongs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how using tongs reduces the worker’s exposure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases the distance between the source and the body."
+            },
+            {
+              "code": "B1",
+              "text": "The intensity of radiation reaching her is much less at a greater distance."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two other ways to reduce exposure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Limit the time near the source."
+            },
+            {
+              "code": "B1",
+              "text": "Use shielding (lead aprons / screens)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.5-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Ionising radiation can damage living cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how ionising radiation can cause cancer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It ionises atoms in cells and can damage DNA."
+            },
+            {
+              "code": "B1",
+              "text": "This can cause mutations, leading to cells dividing uncontrollably."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a beta source outside the body is more dangerous than an alpha source outside the body.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Alpha is stopped by the outer layer of dead skin."
+            },
+            {
+              "code": "B1",
+              "text": "Beta can penetrate the skin to reach living cells."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.5-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Workers in hospitals and nuclear power stations wear a film badge or electronic dosimeter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its purpose?",
+          "options": [
+            "to measure how much radiation the worker has been exposed to",
+            "to shield the worker from radiation",
+            "to make the worker’s clothes radioactive",
+            "to detect radon gas only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.5-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Radon is a radioactive gas that can build up in houses. It emits alpha particles.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why radon gas is a health hazard even though alpha particles cannot pass through skin.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radon is breathed in."
+            },
+            {
+              "code": "B1",
+              "text": "The alpha particles are then emitted inside the lungs, where they ionise and damage living cells."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to reduce radon levels in a house.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Improve ventilation / seal floors / fit a sump and fan under the house."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.5-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Nuclear waste from power stations remains radioactive for a very long time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the best long-term way of disposing of it?",
+          "options": [
+            "sealed in containers and stored deep underground in stable rock",
+            "buried in shallow pits near rivers",
+            "dissolved in the sea",
+            "burned in an incinerator"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

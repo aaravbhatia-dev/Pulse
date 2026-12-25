@@ -1,0 +1,3054 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.7",
+  "questions": [
+    {
+      "id": "0607-10.7-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Positive correlation: as one variable increases, so does the other.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of correlation does the revision graph show?",
+          "options": [
+            "Positive",
+            "Negative",
+            "None",
+            "Perfect negative"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Negative correlation: as one increases, the other decreases.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of correlation is shown?",
+          "options": [
+            "Negative",
+            "Positive",
+            "None",
+            "Zero gradient"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Points scattered with no pattern show no correlation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Shoe size",
+          "min": 3,
+          "max": 11,
+          "step": 1
+        },
+        "y": {
+          "label": "IQ score",
+          "min": 80,
+          "max": 130,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                4,
+                105
+              ],
+              [
+                5,
+                92
+              ],
+              [
+                5,
+                118
+              ],
+              [
+                6,
+                100
+              ],
+              [
+                7,
+                110
+              ],
+              [
+                7,
+                88
+              ],
+              [
+                8,
+                121
+              ],
+              [
+                9,
+                97
+              ],
+              [
+                9,
+                108
+              ],
+              [
+                10,
+                94
+              ]
+            ],
+            "style": "points",
+            "label": "People"
+          }
+        ],
+        "caption": "Scatter diagram of shoe size and IQ score"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of correlation is shown?",
+          "options": [
+            "No correlation",
+            "Strong positive",
+            "Strong negative",
+            "Weak positive"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line of best fit follows the trend of the points.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Using a line of best fit, estimate the mark for 4.5 hours of revision.",
+          "options": [
+            "About 56%",
+            "About 40%",
+            "About 75%",
+            "About 90%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interpolation is within the data; extrapolation is outside it.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is estimating the mark for 15 hours unreliable?",
+          "options": [
+            "It is outside the range of the data",
+            "It is inside the data",
+            "There is no correlation",
+            "The line is negative"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Correlation does not prove causation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Ice cream sales and sunburn cases show positive correlation. Which is the best explanation?",
+          "options": [
+            "Both increase in hot sunny weather",
+            "Ice cream causes sunburn",
+            "Sunburn causes ice cream sales",
+            "There is no relationship"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the hot drinks graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Estimate the number of hot drinks sold when the temperature is 12 °C.",
+          "options": [
+            "About 40",
+            "About 20",
+            "About 55",
+            "About 30"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The gradient of the line of best fit gives the rate of change.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Roughly how many fewer hot drinks are sold for each 1 °C rise?",
+          "options": [
+            "About 1.6",
+            "About 10",
+            "About 0.5",
+            "About 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Describe the strength of correlation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Points lie very close to a straight line sloping up. The correlation is",
+          "options": [
+            "strong positive",
+            "weak positive",
+            "strong negative",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Outliers do not fit the pattern.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On a scatter graph of height against arm span, which point is likely to be an outlier?",
+          "options": [
+            "A height of 150 cm with arm span 190 cm",
+            "A height of 160 cm with arm span 158 cm",
+            "A height of 175 cm with arm span 176 cm",
+            "A height of 182 cm with arm span 180 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "Use a line of best fit on the revision scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the mark for 7.5 hours of revision.",
+          "answer": 72,
+          "points": [
+            {
+              "code": "A1",
+              "text": "72 %"
+            }
+          ],
+          "working": "read from line = 72 %",
+          "unit": "%",
+          "tolerance": 0.08
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "Use a line of best fit on the hot drinks scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the temperature when 35 hot drinks are sold.",
+          "answer": 14.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "14.5 °C"
+            }
+          ],
+          "working": "read from line = 14.5 °C",
+          "unit": "°C",
+          "tolerance": 0.12
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-023",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line of best fit passes through (2, 42) and (8, 75) on the revision diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its gradient.",
+          "answer": 5.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "33 ÷ 6"
+            },
+            {
+              "code": "A1",
+              "text": "5.50"
+            }
+          ],
+          "working": "33 ÷ 6 = 5.50"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-024",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The revision line of best fit has gradient 5.5 and goes through the point (2, 42).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "At what mark does it cross the vertical axis?",
+          "answer": 31,
+          "points": [
+            {
+              "code": "M1",
+              "text": "42 − 2 × 5.5"
+            },
+            {
+              "code": "A1",
+              "text": "31"
+            }
+          ],
+          "working": "42 − 2 × 5.5 = 31"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "On the revision scatter diagram, how many students revised for more than 5 hours?",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Count the points.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "x > 5 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Describe the relationship shown in the hot drinks scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use the context.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Negative correlation."
+            },
+            {
+              "code": "B1",
+              "text": "As the temperature increases, fewer hot drinks are sold."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Use the revision scatter diagram. Two students revised for 3 hours but scored 48% and 55%.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a line of best fit gives only an estimate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Points do not lie exactly on the line."
+            },
+            {
+              "code": "B1",
+              "text": "Other factors also affect test marks."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student says \"taller people have higher IQs\" based on the shoe size graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Shoe size",
+          "min": 3,
+          "max": 11,
+          "step": 1
+        },
+        "y": {
+          "label": "IQ score",
+          "min": 80,
+          "max": 130,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                4,
+                105
+              ],
+              [
+                5,
+                92
+              ],
+              [
+                5,
+                118
+              ],
+              [
+                6,
+                100
+              ],
+              [
+                7,
+                110
+              ],
+              [
+                7,
+                88
+              ],
+              [
+                8,
+                121
+              ],
+              [
+                9,
+                97
+              ],
+              [
+                9,
+                108
+              ],
+              [
+                10,
+                94
+              ]
+            ],
+            "style": "points",
+            "label": "People"
+          }
+        ],
+        "caption": "Scatter diagram of shoe size and IQ score"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this conclusion is not supported.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The graph shows no correlation between shoe size and IQ."
+            },
+            {
+              "code": "B1",
+              "text": "Shoe size is also not the same as height."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-029",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The scatter diagram shows revision time and test mark for 12 students.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the correlation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Strong positive"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use a line of best fit to estimate the mark for 5.5 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 61%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why you should not use the line to predict the mark for 0 hours with confidence.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is just outside the data and marks cannot be predicted reliably by extrapolation."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The scatter diagram shows temperature and hot drinks sold.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the correlation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Negative"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the number sold at 22 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 22"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a reason for the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "People want fewer hot drinks when it is warm."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "For each pair, state the likely correlation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Age of a car and its value",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Negative"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Height and mass of adults",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Positive"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "House number and number of pets",
+          "points": [
+            {
+              "code": "B1",
+              "text": "None"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-032",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "A line of best fit for the hot drinks data is y = 59 − 1.65x.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does the gradient mean in context?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 1.65 fewer drinks are sold for each 1 °C rise."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the equation to estimate sales at 16 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "59 − 26.4 = 32.6, about 33"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Why might the model fail at 40 °C?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It predicts a negative number of sales; it is outside the data."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Data: (1, 3), (2, 5), (3, 6), (4, 8), (5, 9), (6, 12).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the correlation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Strong positive"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate y when x = 3.5.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 7"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the shoe size and IQ diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Shoe size",
+          "min": 3,
+          "max": 11,
+          "step": 1
+        },
+        "y": {
+          "label": "IQ score",
+          "min": 80,
+          "max": 130,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                4,
+                105
+              ],
+              [
+                5,
+                92
+              ],
+              [
+                5,
+                118
+              ],
+              [
+                6,
+                100
+              ],
+              [
+                7,
+                110
+              ],
+              [
+                7,
+                88
+              ],
+              [
+                8,
+                121
+              ],
+              [
+                9,
+                97
+              ],
+              [
+                9,
+                108
+              ],
+              [
+                10,
+                94
+              ]
+            ],
+            "style": "points",
+            "label": "People"
+          }
+        ],
+        "caption": "Scatter diagram of shoe size and IQ score"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What type of correlation is shown?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "None"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is a line of best fit useful? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No: there is no pattern."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A scatter diagram has a line of best fit through (10, 82) and (50, 34).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1.2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −1.2x + 94"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The number of firefighters at a fire and the damage caused show positive correlation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Does sending more firefighters cause more damage? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No: bigger fires need more firefighters and cause more damage."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is this kind of hidden factor called?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A confounding (lurking) variable"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "On the revision diagram the mean point is (5.3, 61.1).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Why should the line of best fit pass through the mean point?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It balances the points above and below the line."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which student’s point lies furthest below the trend?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The student with 6 hours and 58%."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A scatter graph shows that cars with bigger engines tend to use more fuel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What type of correlation is this?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Positive"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a sentence describing it in context.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As engine size increases, fuel use tends to increase."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-039",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The line of best fit for the revision data is y = 5.5x + 31.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the mark for 6.5 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "66.75%"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many hours would give a mark of 80%?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8.9 hours"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Decide"
+      ],
+      "stem": "Decide whether each estimate is interpolation or extrapolation for data with x from 2 to 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "An estimate at x = 7",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Interpolation"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "An estimate at x = 15",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Extrapolation"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Criticise"
+      ],
+      "stem": "A student draws a line of best fit that starts at the origin and passes through the first and last points only.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what is wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It need not pass through the origin or the end points; it should follow the trend of all points."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How should the line be drawn?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A straight line with roughly equal numbers of points on each side, through the mean point."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Weak correlation means points are widely spread around a trend.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes points loosely spread around a line sloping down?",
+          "options": [
+            "Weak negative correlation",
+            "Strong negative correlation",
+            "Weak positive correlation",
+            "No correlation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "Use a line of best fit on the revision scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the hours of revision needed for a mark of 70%.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7 hours"
+            }
+          ],
+          "working": "read from line = 7 hours",
+          "unit": "hours",
+          "tolerance": 0.12
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain the difference between correlation and causation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give an example.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Correlation means two variables change together."
+            },
+            {
+              "code": "B1",
+              "text": "Causation means one causes the other, e.g. shoe size and reading age correlate in children because both grow with age."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line of best fit should not be extended far.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The revision data cover 1 to 10 hours. Which prediction is least reliable?",
+          "options": [
+            "20 hours",
+            "5 hours",
+            "8 hours",
+            "3 hours"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "Use a line of best fit on the hot drinks scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Temperature (°C)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "y": {
+          "label": "Hot drinks sold",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2,
+                55
+              ],
+              [
+                5,
+                50
+              ],
+              [
+                8,
+                46
+              ],
+              [
+                10,
+                42
+              ],
+              [
+                13,
+                38
+              ],
+              [
+                15,
+                33
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                24,
+                18
+              ],
+              [
+                28,
+                12
+              ]
+            ],
+            "style": "points",
+            "label": "Days"
+          }
+        ],
+        "caption": "Scatter diagram of temperature and hot drinks sold"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the number of hot drinks sold at 6 °C.",
+          "answer": 49,
+          "points": [
+            {
+              "code": "A1",
+              "text": "49"
+            }
+          ],
+          "working": "read from line = 49",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Use the scatter diagram of revision and marks.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the strength and direction of the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Strong positive correlation."
+            },
+            {
+              "code": "B1",
+              "text": "Students who revised more tended to score higher."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A scatter diagram shows the age and price of 12 used cars of the same model.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What correlation would you expect?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Negative"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Why might a 3-year-old car cost more than a 2-year-old car?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Other factors such as mileage or condition matter."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-049",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "For some data, the line of best fit is y = 2.4x + 10 for 5 ≤ x ≤ 25.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate y when x = 12.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "38.8"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Why is it unreliable to use the line when x = 60?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60 is far outside the data range (extrapolation)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.7-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Identify an outlier on a scatter diagram.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Hours of revision",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Test mark (%)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                35
+              ],
+              [
+                2,
+                42
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                3,
+                55
+              ],
+              [
+                4,
+                52
+              ],
+              [
+                5,
+                60
+              ],
+              [
+                6,
+                66
+              ],
+              [
+                6,
+                58
+              ],
+              [
+                7,
+                72
+              ],
+              [
+                8,
+                75
+              ],
+              [
+                9,
+                82
+              ],
+              [
+                10,
+                88
+              ]
+            ],
+            "style": "points",
+            "label": "Students"
+          }
+        ],
+        "caption": "Scatter diagram of revision time and test mark"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On the revision diagram, which point fits the trend least well?",
+          "options": [
+            "(6, 58)",
+            "(9, 82)",
+            "(2, 42)",
+            "(10, 88)"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

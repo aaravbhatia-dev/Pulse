@@ -1,0 +1,219 @@
+{
+  "subject": "0620",
+  "topicId": "0620-2.4",
+  "questions": [
+    {
+      "id": "0620-2.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Potassium reacts with sulfur to form potassium sulfide.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the formula of potassium sulfide?",
+          "options": [
+            "K₂S",
+            "KS",
+            "KS₂",
+            "K₂S₂"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Lithium (proton number 3) reacts with fluorine (proton number 9) to form lithium fluoride.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe, in terms of electrons, how lithium fluoride forms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lithium loses one electron to become Li⁺ (2)."
+            },
+            {
+              "code": "B1",
+              "text": "Fluorine gains one electron to become F⁻ (2,8)."
+            },
+            {
+              "code": "B1",
+              "text": "The oppositely charged ions attract: an ionic bond."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the dot-and-cross diagram of the ions formed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "[Li]⁺ with an empty outer shell / 2 electrons in the first shell, and [F]⁻ with 8 outer electrons (7 dots and 1 cross), each in square brackets with its charge."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.4-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "The table shows properties of three substances.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "substance",
+          "melting point / °C",
+          "conducts as solid",
+          "conducts when molten"
+        ],
+        "rows": [
+          [
+            "J",
+            "−95",
+            "no",
+            "no"
+          ],
+          [
+            "K",
+            "772",
+            "no",
+            "yes"
+          ],
+          [
+            "L",
+            "1083",
+            "yes",
+            "yes"
+          ]
+        ],
+        "caption": "Properties"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Which substance is ionic? Give two pieces of evidence.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Substance K."
+            },
+            {
+              "code": "B1",
+              "text": "High melting point; conducts when molten/aqueous but not when solid."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why substance K conducts when molten but not when solid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In the solid the ions are fixed in a lattice."
+            },
+            {
+              "code": "B1",
+              "text": "In the melt the ions are free to move and carry charge."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.4-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Calcium oxide and potassium chloride are both ionic compounds.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does calcium oxide have a much higher melting point than potassium chloride?",
+          "options": [
+            "Its ions have larger charges, so the electrostatic attraction between them is stronger.",
+            "It has covalent bonds as well as ionic bonds.",
+            "Its ions are larger, so they attract more strongly.",
+            "It has a simple molecular structure."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.4-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Sodium chloride has a giant ionic lattice.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the structure of solid sodium chloride.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A regular 3D lattice of alternating Na⁺ and Cl⁻ ions."
+            },
+            {
+              "code": "B1",
+              "text": "Each ion is surrounded by ions of the opposite charge."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why sodium chloride dissolves in water to form a solution that conducts electricity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lattice breaks up and the ions separate in the water."
+            },
+            {
+              "code": "B1",
+              "text": "The ions are free to move, so they carry charge."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

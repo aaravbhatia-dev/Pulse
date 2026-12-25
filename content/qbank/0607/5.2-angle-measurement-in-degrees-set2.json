@@ -1,0 +1,188 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.2",
+  "questions": [
+    {
+      "id": "0607-5.2-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The minute hand of a clock turns for 25 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Through how many degrees does it turn?",
+          "answer": 150,
+          "points": [
+            {
+              "code": "A1",
+              "text": "150°"
+            }
+          ],
+          "working": "25 × 6",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the smaller angle between the hands of a clock at 2:00.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Show your working.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "A1",
+              "text": "60°"
+            }
+          ],
+          "working": "2 × 30",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A person faces north and turns clockwise to face west.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Through what angle do they turn?",
+          "options": [
+            "270°",
+            "90°",
+            "180°",
+            "360°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A wheel turns through 3 full turns and a quarter turn.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many degrees is this?",
+          "answer": 1170,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1170°"
+            }
+          ],
+          "working": "3 × 360 + 90",
+          "unit": "°",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An angle is drawn that is between 180° and 360°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of angle is it?",
+          "options": [
+            "reflex",
+            "obtuse",
+            "acute",
+            "right"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "At half past nine, what angle separates the hour hand from the minute hand?",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Give the smaller angle.",
+          "answer": 105,
+          "points": [
+            {
+              "code": "M1",
+              "text": "hour hand at 285°, minute hand at 180°"
+            },
+            {
+              "code": "A1",
+              "text": "105°"
+            }
+          ],
+          "working": "285 − 180 = 105",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to draw an angle of 305° using a 180° protractor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she can do this.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "draw 360° − 305° = 55° and mark the reflex angle on the outside"
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

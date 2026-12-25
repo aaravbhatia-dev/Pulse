@@ -1,0 +1,151 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.5.2",
+  "questions": [
+    {
+      "id": "0625-1.5.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "State"
+      ],
+      "stem": "A uniform beam is balanced on a pivot at its centre. A load of 30 N hangs 0.60 m to the left of the pivot. A load of 45 N hangs to the right of the pivot so that the beam balances.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the distance of the 45 N load from the pivot.",
+          "answer": 0.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "30 × 0.60 = 45 × d"
+            },
+            {
+              "code": "A1",
+              "text": "0.40 m"
+            }
+          ],
+          "working": "18 ÷ 45 = 0.40 m",
+          "unit": "m"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the two conditions needed for the beam to be in equilibrium.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is no resultant force."
+            },
+            {
+              "code": "B1",
+              "text": "There is no resultant moment (clockwise moments = anticlockwise moments)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.5.2-010",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student balances a metre rule at its centre. She hangs mass X at 20.0 cm from the pivot on the left and mass Y on the right, moving Y until the rule balances. She repeats with different positions for X.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "trial",
+          "distance of X / cm",
+          "distance of Y / cm"
+        ],
+        "rows": [
+          [
+            "1",
+            "20.0",
+            "40.0"
+          ],
+          [
+            "2",
+            "15.0",
+            "30.1"
+          ],
+          [
+            "3",
+            "25.0",
+            "49.8"
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "X has a weight of 1.0 N. Calculate the anticlockwise moment in trial 1, in N m.",
+          "answer": 0.2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.20 N m"
+            }
+          ],
+          "working": "1.0 × 0.200 = 0.20 N m",
+          "unit": "N m"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Y has a weight of 0.50 N. Calculate the clockwise moment in trial 1.",
+          "answer": 0.2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.20 N m"
+            }
+          ],
+          "working": "0.50 × 0.400 = 0.20 N m",
+          "unit": "N m"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain whether the results support the principle of moments.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yes: in each trial, (1.0 × distance of X) equals (0.50 × distance of Y) within experimental error."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one precaution to improve accuracy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check the rule balances before adding masses / read distances to the centre of each thread / use loops of thin thread that do not slip."
+            }
+          ],
+          "label": "d",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

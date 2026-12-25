@@ -1,0 +1,122 @@
+{
+  "subject": "0607",
+  "topicId": "0607-7.5",
+  "questions": [
+    {
+      "id": "0607-7.5-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In triangle PQR, PQ = {{b}} cm, PR = {{c}} cm and angle QPR = {{A}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "b",
+            "min": 5,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "c",
+            "min": 6,
+            "max": 18,
+            "step": 1
+          },
+          {
+            "name": "A",
+            "min": 30,
+            "max": 120,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "sqrt(b * b + c * c - 2 * b * c * cos(A))"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Use the cosine rule to find QR.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "QR² = {{b}}² + {{c}}² − 2 × {{b}} × {{c}} × cos {{A}}°"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "= {{ans}} cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.5-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A triangular field has sides of {{a}} m and {{b}} m meeting at an angle of {{C}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 5,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "C",
+            "min": 30,
+            "max": 150,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "0.5 * a * b * sin(C)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the field.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ab sin C"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "½ × {{a}} × {{b}} × sin {{C}}° = {{ans}}",
+          "unit": "m²"
+        }
+      ]
+    }
+  ]
+}

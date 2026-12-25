@@ -2,17 +2,18 @@
 
 import { usePathname } from 'next/navigation';
 
-type Tab = 'today' | 'training' | 'plan' | 'progress' | 'squads';
+type Tab = 'today' | 'training' | 'learning' | 'plan' | 'progress' | 'squads';
 
 function tabFor(pathname: string | null): Tab | null {
   const first = pathname?.split('/')[1] ?? '';
-  return first === 'today' || first === 'training' || first === 'plan' || first === 'progress' || first === 'squads' ? first : null;
+  return first === 'today' || first === 'training' || first === 'learning' || first === 'plan' || first === 'progress' || first === 'squads' ? first : null;
 }
 
 /** Two soft hues per tab, from the ring palette, so each tab has its own light. */
 const HUES: Record<Tab, [string, string]> = {
   today: ['#3B82F6', '#F59E0B'],
   training: ['#3B82F6', '#FF5A36'],
+  learning: ['#A78BFA', '#3B82F6'],
   plan: ['#10B981', '#3B82F6'],
   progress: ['#10B981', '#F59E0B'],
   squads: ['#FF5A36', '#10B981'],

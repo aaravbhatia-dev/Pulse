@@ -1,0 +1,212 @@
+{
+  "subject": "0607",
+  "topicId": "0607-3.3",
+  "questions": [
+    {
+      "id": "0607-3.3-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The function g is defined by g(x) = x² − 3x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find g(−2).",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10"
+            }
+          ],
+          "working": "4 + 6 = 10"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The functions are h(x) = 2x + 3 and k(x) = 1/x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find kh(x).",
+          "points": [
+            {
+              "code": "M1",
+              "text": "1/(2x + 3)"
+            },
+            {
+              "code": "A1",
+              "text": "1/(2x + 3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find hk(4).",
+          "answer": 3.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.5"
+            }
+          ],
+          "working": "k(4) = 0.25, h(0.25) = 3.5"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The function p is given by p(x) = 7 − 5x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the inverse function p⁻¹(x).",
+          "points": [
+            {
+              "code": "M1",
+              "text": "swap and rearrange"
+            },
+            {
+              "code": "A1",
+              "text": "(7 − x)/5"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "q(x) = 2x² − 1. Solve q(x) = 49 for x > 0.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "x² = 25"
+            },
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "x = 5"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "g(x) = √(x − 2).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the domain of g?",
+          "options": [
+            "x ≥ 2",
+            "x > 0",
+            "all real x",
+            "x ≤ 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "f(x) = x² and g(x) = x − 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Solve fg(x) = 16.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "(x − 3)² = 16"
+            },
+            {
+              "code": "A1",
+              "text": "x = 7 or x = −1"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-010",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "g(x) = (x + 8)/2. Find g⁻¹(5).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "g⁻¹(x) = 2x − 8"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "10 − 8 = 2"
+        }
+      ]
+    }
+  ]
+}

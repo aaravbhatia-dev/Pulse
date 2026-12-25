@@ -1,0 +1,117 @@
+{
+  "subject": "0607",
+  "topicId": "0607-3.1",
+  "questions": [
+    {
+      "id": "0607-3.1-001",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use",
+        "Estimate"
+      ],
+      "stem": "The curve y = 2ˣ is drawn for −1 ≤ x ≤ 3.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -1,
+          "max": 3,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                0.5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                8
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "y = 2ˣ"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Use the graph to estimate the value of x when y = 5.",
+          "answer": 2.32,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2.3 (accept 2.2 to 2.4)"
+            }
+          ],
+          "working": "reading across from y = 5",
+          "tolerance": {
+            "abs": 0.1
+          }
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Write down the value of y when x = 0.",
+          "answer": 1,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1"
+            }
+          ],
+          "working": "2⁰ = 1"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some graphs have lines they approach but never touch.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation has a graph with two asymptotes?",
+          "options": [
+            "y = 1/x",
+            "y = x³",
+            "y = x² + 1",
+            "y = 5 − x"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

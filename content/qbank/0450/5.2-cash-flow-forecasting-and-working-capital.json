@@ -1,0 +1,141 @@
+{
+  "subject": "0450",
+  "topicId": "0450-5.2",
+  "questions": [
+    {
+      "id": "0450-5.2-001",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Part of a cash-flow forecast for a small shop is shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "January ($)"
+        ],
+        "rows": [
+          [
+            "opening balance",
+            "2000"
+          ],
+          [
+            "total cash inflows",
+            "5000"
+          ],
+          [
+            "total cash outflows",
+            "6200"
+          ],
+          [
+            "net cash flow",
+            "?"
+          ],
+          [
+            "closing balance",
+            "?"
+          ]
+        ],
+        "caption": "Cash-flow forecast"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the net cash flow for January.",
+          "answer": -1200,
+          "points": [
+            {
+              "code": "A1",
+              "text": "−1200"
+            }
+          ],
+          "working": "5000 − 6200 = −$1200",
+          "tolerance": {
+            "abs": 1
+          }
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the closing balance for January.",
+          "answer": 800,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2000 + (−1200)"
+            },
+            {
+              "code": "A1",
+              "text": "800"
+            }
+          ],
+          "working": "2000 − 1200 = $800"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A business forecasts a negative cash balance next month.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two ways it could improve its cash flow.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ask customers to pay sooner / offer discounts for early payment."
+            },
+            {
+              "code": "B1",
+              "text": "Delay payments to suppliers / arrange an overdraft / reduce costs / sell unused assets."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A business has current assets of $45 000 and current liabilities of $30 000.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its working capital.",
+          "answer": 15000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "current assets − current liabilities"
+            },
+            {
+              "code": "A1",
+              "text": "15 000"
+            }
+          ],
+          "working": "45 000 − 30 000 = $15 000",
+          "sf": 5
+        }
+      ]
+    }
+  ]
+}

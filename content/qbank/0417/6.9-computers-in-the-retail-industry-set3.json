@@ -1,0 +1,1969 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.9",
+  "questions": [
+    {
+      "id": "0417-6.9-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Shops use point-of-sale terminals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does EPOS stand for?",
+          "options": [
+            "electronic point of sale",
+            "electronic purchase order system",
+            "external point of service",
+            "easy payment online system"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stock file.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Barcode",
+          "Item",
+          "Price ($)",
+          "Stock",
+          "Reorder level",
+          "Reorder qty"
+        ],
+        "rows": [
+          [
+            "5012345",
+            "Milk 1 L",
+            "1.20",
+            "42",
+            "30",
+            "100"
+          ],
+          [
+            "5012346",
+            "Bread",
+            "1.80",
+            "18",
+            "20",
+            "60"
+          ],
+          [
+            "5012347",
+            "Eggs (12)",
+            "3.10",
+            "25",
+            "15",
+            "40"
+          ],
+          [
+            "5012348",
+            "Butter",
+            "2.40",
+            "9",
+            "10",
+            "30"
+          ]
+        ],
+        "caption": "Part of a supermarket stock file"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which items are below their reorder level?",
+          "options": [
+            "bread and butter",
+            "milk and eggs",
+            "milk and bread",
+            "eggs and butter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stock file.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Barcode",
+          "Item",
+          "Price ($)",
+          "Stock",
+          "Reorder level",
+          "Reorder qty"
+        ],
+        "rows": [
+          [
+            "5012345",
+            "Milk 1 L",
+            "1.20",
+            "42",
+            "30",
+            "100"
+          ],
+          [
+            "5012346",
+            "Bread",
+            "1.80",
+            "18",
+            "20",
+            "60"
+          ],
+          [
+            "5012347",
+            "Eggs (12)",
+            "3.10",
+            "25",
+            "15",
+            "40"
+          ],
+          [
+            "5012348",
+            "Butter",
+            "2.40",
+            "9",
+            "10",
+            "30"
+          ]
+        ],
+        "caption": "Part of a supermarket stock file"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Three bottles of milk are sold. What is the new stock level?",
+          "options": [
+            "39",
+            "45",
+            "27",
+            "97"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the point-of-sale diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              70.5
+            ],
+            "s": "Scan",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              83.5
+            ],
+            "s": "barcode",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              70.5
+            ],
+            "s": "Look up",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              83.5
+            ],
+            "s": "stock file",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Display",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "price",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              70.5
+            ],
+            "s": "Reduce",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              83.5
+            ],
+            "s": "stock",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              70.5
+            ],
+            "s": "Print",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              83.5
+            ],
+            "s": "receipt",
+            "size": "s"
+          }
+        ],
+        "alt": "Point-of-sale process: scan barcode, look up item, display price, update stock, print receipt"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the system look up after the barcode is scanned?",
+          "options": [
+            "the item’s record in the stock file",
+            "the customer’s PIN",
+            "the weather",
+            "the shop’s opening hours"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Automatic stock control reorders goods.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When does the system reorder an item?",
+          "options": [
+            "when stock falls to or below the reorder level",
+            "every hour regardless of stock",
+            "when a customer complains",
+            "only at the end of the year"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Loyalty cards collect data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the main benefit of loyalty cards to a supermarket?",
+          "options": [
+            "data about customers’ buying habits for targeted offers",
+            "customers pay more",
+            "fewer customers visit",
+            "staff work longer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Internet shopping has grown.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of online shopping for customers?",
+          "options": [
+            "shop at any time and compare prices easily",
+            "see and touch items before buying",
+            "no delivery waiting",
+            "no need for a bank card"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Self-checkouts are common.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of self-checkouts for a shop?",
+          "options": [
+            "fewer cashiers are needed",
+            "more staff are needed",
+            "customers never make mistakes",
+            "they never break"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online shops use customer data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do online shops suggest products a customer might like?",
+          "options": [
+            "by analysing the customer’s browsing and purchase history",
+            "by asking the delivery driver",
+            "by reading the barcode",
+            "by random selection only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electronic funds transfer is used in shops.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does EFTPOS allow?",
+          "options": [
+            "paying by card at the till with money transferred electronically",
+            "paying only with cash",
+            "ordering stock by post",
+            "printing price labels"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online shopping affects high streets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a negative effect of internet shopping on society?",
+          "options": [
+            "some town-centre shops close",
+            "more people visit town centres",
+            "delivery costs disappear",
+            "fewer parcels are sent"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Barcodes identify products.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the price not stored in the barcode itself?",
+          "options": [
+            "so prices can be changed in the stock file without relabelling",
+            "barcodes cannot store numbers",
+            "prices are secret",
+            "barcodes only store names"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online shops need security.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature shows a customer that card details will be encrypted?",
+          "options": [
+            "https and a padlock in the address bar",
+            "a bright logo",
+            "many pop-up adverts",
+            "a slow-loading page"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stock file.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Barcode",
+          "Item",
+          "Price ($)",
+          "Stock",
+          "Reorder level",
+          "Reorder qty"
+        ],
+        "rows": [
+          [
+            "5012345",
+            "Milk 1 L",
+            "1.20",
+            "42",
+            "30",
+            "100"
+          ],
+          [
+            "5012346",
+            "Bread",
+            "1.80",
+            "18",
+            "20",
+            "60"
+          ],
+          [
+            "5012347",
+            "Eggs (12)",
+            "3.10",
+            "25",
+            "15",
+            "40"
+          ],
+          [
+            "5012348",
+            "Butter",
+            "2.40",
+            "9",
+            "10",
+            "30"
+          ]
+        ],
+        "caption": "Part of a supermarket stock file"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the reorder quantity for eggs?",
+          "options": [
+            "40",
+            "15",
+            "25",
+            "3.10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A barcode is scanned at a supermarket checkout.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens next.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The barcode number is used to search the stock file for the item."
+            },
+            {
+              "code": "B1",
+              "text": "The name and price are sent to the till/receipt and the stock level is reduced by one."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Supermarkets use automatic stock control.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Goods are reordered automatically so shelves are not empty."
+            },
+            {
+              "code": "B1",
+              "text": "Less overstocking/waste."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer staff needed."
+            },
+            {
+              "code": "B1",
+              "text": "Accurate stock records."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Internet shopping has drawbacks for customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot see/try items."
+            },
+            {
+              "code": "B1",
+              "text": "Delivery costs/delays."
+            },
+            {
+              "code": "B1",
+              "text": "Fraud risk."
+            },
+            {
+              "code": "B1",
+              "text": "Returns are harder."
+            },
+            {
+              "code": "B1",
+              "text": "Need internet/card."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A shop uses loyalty cards.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the card collects data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The card is scanned at each purchase."
+            },
+            {
+              "code": "B1",
+              "text": "Items bought are stored against the customer’s record."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Online retailers need fewer shops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage for the company and one effect on employment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: lower rent/costs/reach more customers."
+            },
+            {
+              "code": "B1",
+              "text": "Employment: fewer shop jobs but more warehouse/delivery/IT jobs."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Some shops use electronic shelf labels.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage of electronic shelf labels.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prices updated centrally and instantly."
+            },
+            {
+              "code": "B1",
+              "text": "Shelf price always matches the till price/less staff time."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Customers use contactless payments at tills.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits for the shop. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster queues."
+            },
+            {
+              "code": "B1",
+              "text": "Less cash handling/theft."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer errors giving change."
+            },
+            {
+              "code": "B1",
+              "text": "Customers may spend more."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table is part of a supermarket stock file.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Barcode",
+          "Item",
+          "Price ($)",
+          "Stock",
+          "Reorder level",
+          "Reorder qty"
+        ],
+        "rows": [
+          [
+            "5012345",
+            "Milk 1 L",
+            "1.20",
+            "42",
+            "30",
+            "100"
+          ],
+          [
+            "5012346",
+            "Bread",
+            "1.80",
+            "18",
+            "20",
+            "60"
+          ],
+          [
+            "5012347",
+            "Eggs (12)",
+            "3.10",
+            "25",
+            "15",
+            "40"
+          ],
+          [
+            "5012348",
+            "Butter",
+            "2.40",
+            "9",
+            "10",
+            "30"
+          ]
+        ],
+        "caption": "Part of a supermarket stock file"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which item has the lowest stock and whether it needs reordering.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Butter (9); yes, it is below its reorder level of 10."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the new stock of bread after the reorder arrives.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "78"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the barcode is used as the key field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is unique for each product."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a point-of-sale process.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              70.5
+            ],
+            "s": "Scan",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              83.5
+            ],
+            "s": "barcode",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              70.5
+            ],
+            "s": "Look up",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              83.5
+            ],
+            "s": "stock file",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Display",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "price",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              70.5
+            ],
+            "s": "Reduce",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              83.5
+            ],
+            "s": "stock",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              70.5
+            ],
+            "s": "Print",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              83.5
+            ],
+            "s": "receipt",
+            "size": "s"
+          }
+        ],
+        "alt": "Point-of-sale process: scan barcode, look up item, display price, update stock, print receipt"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens if the barcode cannot be read.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The assistant types the number in manually."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the check digit helps at the scanning step.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is recalculated to detect a misread barcode."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two items printed on the receipt. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Item names."
+            },
+            {
+              "code": "B1",
+              "text": "Prices."
+            },
+            {
+              "code": "B1",
+              "text": "Total."
+            },
+            {
+              "code": "B1",
+              "text": "Payment method."
+            },
+            {
+              "code": "B1",
+              "text": "Date/time."
+            },
+            {
+              "code": "B1",
+              "text": "Shop name."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A clothing shop opens an online store.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages for the shop. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sales 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Reach more customers."
+            },
+            {
+              "code": "B1",
+              "text": "Lower costs per sale."
+            },
+            {
+              "code": "B1",
+              "text": "Collect customer data."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two problems the shop may face. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Delivery/returns costs."
+            },
+            {
+              "code": "B1",
+              "text": "Website security."
+            },
+            {
+              "code": "B1",
+              "text": "Competition."
+            },
+            {
+              "code": "B1",
+              "text": "Fraud."
+            },
+            {
+              "code": "B1",
+              "text": "Need IT skills."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Self-checkout tills are used in supermarkets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage for customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shorter queues/faster for few items"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Errors with weighing/unexpected item alerts."
+            },
+            {
+              "code": "B1",
+              "text": "Harder for elderly."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer jobs."
+            },
+            {
+              "code": "B1",
+              "text": "Theft."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A customer pays by chip and PIN at an EFTPOS terminal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the bank checks the payment can go ahead.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Card details and amount are sent to the bank, which checks funds/card validity and authorises."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens if there are not enough funds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The payment is declined."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the retail ICT system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A card that earns points on each purchase",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loyalty card"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The system that reorders bread automatically",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Automatic stock control"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Buying shoes from a website",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Internet/online shopping"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Supermarkets analyse loyalty card data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one use of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Targeted offers/vouchers; deciding what stock to order; store layout"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one privacy concern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shopping habits are personal and could be shared/sold/hacked."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Town centres have lost shops to online retailers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two effects on the community. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Empty shops."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer jobs."
+            },
+            {
+              "code": "B1",
+              "text": "Less social contact."
+            },
+            {
+              "code": "B1",
+              "text": "More delivery traffic."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way local shops can use ICT to compete.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Online ordering/click and collect; social media marketing; loyalty apps"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Online shops use shopping baskets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a virtual basket works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Selected items are stored until the customer checks out and pays."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason customers abandon baskets.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Unexpected delivery costs; complicated checkout; security worries"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Warehouses use computers for online orders.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how an order is picked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The order is sent to the warehouse system, which lists items/locations; staff or robots collect them."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the customer tracks delivery.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A tracking number/barcode is scanned at each stage and shown online."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A supermarket sets the reorder level for milk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the reorder level must be above zero.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "New stock takes time to arrive, so the shop needs enough to sell meanwhile."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one problem if the reorder level is too high.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too much stock ordered; waste of perishable goods/money tied up"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the stock file.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Barcode",
+          "Item",
+          "Price ($)",
+          "Stock",
+          "Reorder level",
+          "Reorder qty"
+        ],
+        "rows": [
+          [
+            "5012345",
+            "Milk 1 L",
+            "1.20",
+            "42",
+            "30",
+            "100"
+          ],
+          [
+            "5012346",
+            "Bread",
+            "1.80",
+            "18",
+            "20",
+            "60"
+          ],
+          [
+            "5012347",
+            "Eggs (12)",
+            "3.10",
+            "25",
+            "15",
+            "40"
+          ],
+          [
+            "5012348",
+            "Butter",
+            "2.40",
+            "9",
+            "10",
+            "30"
+          ]
+        ],
+        "caption": "Part of a supermarket stock file"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the price of butter?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.40"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which item has the highest stock?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Milk 1 L"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online shopping uses customer accounts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do online shops ask customers to create accounts?",
+          "options": [
+            "to save addresses and order history for faster checkout",
+            "to slow down purchases",
+            "to make prices higher",
+            "to stop deliveries"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some supermarkets let customers scan items with their phones as they shop.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage and one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: no queue at the till/see running total."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: phone battery/data needed/theft risk for shop."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A shop uses EPOS data at the end of the day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one report produced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Total sales; best-selling items; sales by hour; stock levels"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the manager uses it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Decide staffing/what to reorder/promotions"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Click and collect combines online and shops.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is click and collect?",
+          "options": [
+            "ordering online and picking up from a store",
+            "collecting coupons from newspapers",
+            "clicking a barcode reader",
+            "paying in cash on delivery"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Online shops send order confirmation emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two reasons for this. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Proof of purchase."
+            },
+            {
+              "code": "B1",
+              "text": "Shows order details/total."
+            },
+            {
+              "code": "B1",
+              "text": "Gives order number for tracking/queries."
+            },
+            {
+              "code": "B1",
+              "text": "Reassures customer."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A shop’s stock system links to suppliers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how an order is sent automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When stock reaches the reorder level, an electronic order is sent to the supplier."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens to the stock file when the delivery arrives.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The stock level is increased by the quantity delivered."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Receipts are printed at the till.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which output device prints a receipt at a till?",
+          "options": [
+            "a thermal printer",
+            "a plotter",
+            "a 3D printer",
+            "a projector"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Online shops use customer reviews.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one benefit to customers and one to the shop.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customers: help decide what to buy."
+            },
+            {
+              "code": "B1",
+              "text": "Shop: builds trust/feedback to improve products."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

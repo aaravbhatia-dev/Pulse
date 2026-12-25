@@ -1,0 +1,1645 @@
+{
+  "subject": "0417",
+  "topicId": "0417-21.2",
+  "questions": [
+    {
+      "id": "0417-21.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "HTML pages have a head and a body.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which section contains the content shown in the browser window?",
+          "options": [
+            "body",
+            "head",
+            "title",
+            "link"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the café HTML.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does the text “Harbour Café” on line 4 appear?",
+          "options": [
+            "in the browser tab",
+            "as the main heading on the page",
+            "in the footer",
+            "as an image caption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the café HTML.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the purpose of line 5?",
+          "options": [
+            "to link an external stylesheet",
+            "to display an image",
+            "to create a hyperlink",
+            "to add a heading"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images use the img tag.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which attribute gives alternative text for an image?",
+          "options": [
+            "alt",
+            "src",
+            "href",
+            "title"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Links use the a tag.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which attribute makes a link open in a new tab?",
+          "options": [
+            "target=\"_blank\"",
+            "href=\"new\"",
+            "alt=\"tab\"",
+            "rel=\"stylesheet\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lists can be ordered or unordered.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tag creates a bulleted list?",
+          "options": [
+            "<ul>",
+            "<ol>",
+            "<li> only",
+            "<dl>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Tables use several tags.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tag creates a row in an HTML table?",
+          "options": [
+            "<tr>",
+            "<td>",
+            "<th>",
+            "<row>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Headings range from h1 to h6.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tag gives the most important heading?",
+          "options": [
+            "<h1>",
+            "<h6>",
+            "<head>",
+            "<header>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cells can span columns.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which attribute makes a table cell stretch across three columns?",
+          "options": [
+            "colspan=\"3\"",
+            "rowspan=\"3\"",
+            "span=\"3\"",
+            "width=\"3\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email links use mailto.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which HTML creates a link that opens an email to info@harbour.cafe?",
+          "options": [
+            "<a href=\"mailto:info@harbour.cafe\">Email us</a>",
+            "<a src=\"info@harbour.cafe\">Email us</a>",
+            "<mail>info@harbour.cafe</mail>",
+            "<a href=\"info@harbour.cafe\">Email us</a>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Anchors link within a page.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which link jumps to an element with id=\"contact\" on the same page?",
+          "options": [
+            "<a href=\"#contact\">Contact</a>",
+            "<a href=\"contact\">Contact</a>",
+            "<a id=\"#contact\">Contact</a>",
+            "<a href=\".contact\">Contact</a>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Relative paths depend on folders.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In line 9, where must cafe.jpg be stored?",
+          "options": [
+            "in a folder called images inside the folder holding the HTML file",
+            "on the desktop",
+            "in the css folder",
+            "on another website"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Paragraphs use the p tag.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tag defines a paragraph?",
+          "options": [
+            "<p>",
+            "<para>",
+            "<br>",
+            "<pg>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "An HTML page has a head section.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three items that can be placed in the head section. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<title>."
+            },
+            {
+              "code": "B1",
+              "text": "Link to stylesheet."
+            },
+            {
+              "code": "B1",
+              "text": "Meta charset."
+            },
+            {
+              "code": "B1",
+              "text": "Meta viewport."
+            },
+            {
+              "code": "B1",
+              "text": "Meta description/keywords."
+            },
+            {
+              "code": "B1",
+              "text": "Script link."
+            },
+            {
+              "code": "B1",
+              "text": "Internal <style>."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Images should have alt text.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two reasons for using the alt attribute. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Screen readers read it to visually impaired users."
+            },
+            {
+              "code": "B1",
+              "text": "Shown if the image fails to load."
+            },
+            {
+              "code": "B1",
+              "text": "Helps search engines."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Relative file paths are used for images.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why relative paths are better than absolute paths for a website.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The site still works when the whole folder is moved/uploaded to a server."
+            },
+            {
+              "code": "B1",
+              "text": "Absolute paths point to a specific computer location that will not exist on the server."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A web page needs a numbered list of three steps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the HTML for the list.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<ol><li>Step one</li><li>Step two</li><li>Step three</li></ol>"
+            },
+            {
+              "code": "B1",
+              "text": "Uses <ol> for ordered list and <li> for each item."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The viewport meta tag is added to the head.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain its purpose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It tells mobile browsers to set the page width to the device width."
+            },
+            {
+              "code": "B1",
+              "text": "So the page scales/displays correctly on phones."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A table needs a heading row.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between <th> and <td>.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<th> defines a header cell (usually bold and centred)."
+            },
+            {
+              "code": "B1",
+              "text": "<td> defines a normal data cell."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bookmark link is used at the bottom of a long page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it returns the user to the top.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An element at the top is given an id, e.g. id=\"top\"."
+            },
+            {
+              "code": "B1",
+              "text": "The link uses href=\"#top\" to jump to it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The HTML is for a café home page.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the user sees when they click the text on line 11.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The menu.html page opens."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect of the <strong> tags on line 10.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "“8am” is displayed in bold/with strong importance."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML to add a second heading “Opening times” below line 10.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<h2>Opening times</h2>"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The café owner wants changes to the HTML.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Edit line 9 so the image is 300 pixels wide and 200 pixels high.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"300\" height=\"200\">"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Edit line 11 so the menu opens in a new tab.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<a href=\"menu.html\" target=\"_blank\">See our menu</a>"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML for a link to email bookings@harbour.cafe.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<a href=\"mailto:bookings@harbour.cafe\">Email bookings</a>"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A page needs a table showing Day and Opening time with rows for Monday (8:00) and Tuesday (8:30).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the HTML for the table.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<table><tr><th>Day</th><th>Opening time</th></tr><tr><td>Monday</td><td>8:00</td></tr><tr><td>Tuesday</td><td>8:30</td></tr></table>"
+            },
+            {
+              "code": "B1",
+              "text": "Correct use of <tr>, <th> for headings and <td> for data."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make a title cell span both columns.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a row with one <th colspan=\"2\">."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "HTML comments can be added.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an HTML comment saying “navigation starts”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<!-- navigation starts -->"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why comments are useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Explain the code to other developers; not shown in the browser"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the HTML tag for each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A line break",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<br>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "An item in a list",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<li>"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A hyperlink",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<a>"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A video is added to a web page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML to show clip.mp4 from a videos folder with controls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<video src=\"videos/clip.mp4\" controls></video>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the controls attribute is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Users can play/pause/adjust volume."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student writes <img src=\"C:/Users/Sam/Pictures/dog.jpg\">.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the image will not show on the published website.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is an absolute path to Sam’s computer, which the server/users cannot access."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Rewrite it correctly, assuming dog.jpg is in an images folder.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<img src=\"images/dog.jpg\" alt=\"Dog\">"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A page uses div elements with id and class attributes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML for a div with id=\"footer\".",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<div id=\"footer\">…</div>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why id values must be unique.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An id identifies one element (for CSS/links/scripts)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The DOCTYPE is the first line of an HTML file.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the DOCTYPE for HTML5.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<!DOCTYPE html>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain its purpose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tells the browser which version of HTML the page uses."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A form collects a visitor’s name.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML for a text box with the label “Name”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<label for=\"name\">Name</label> <input type=\"text\" id=\"name\" name=\"name\">"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the label is linked to the input.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clicking the label focuses the box; screen readers announce it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Text can be emphasised in HTML.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML to make “today” italic for emphasis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<em>today</em>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why <em> is better than styling with CSS for meaning.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows emphasis in the content/screen readers can stress it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images need a source.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which attribute gives the file name of an image?",
+          "options": [
+            "src",
+            "alt",
+            "href",
+            "id"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Row spans are used in tables.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of rowspan=\"2\" on a <td>.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cell stretches down over two rows."
+            },
+            {
+              "code": "B1",
+              "text": "The next row has one fewer cell in that column."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the café HTML.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "HTML"
+        ],
+        "rows": [
+          [
+            "1",
+            "<!DOCTYPE html>"
+          ],
+          [
+            "2",
+            "<html>"
+          ],
+          [
+            "3",
+            "<head>"
+          ],
+          [
+            "4",
+            "<title>Harbour Café</title>"
+          ],
+          [
+            "5",
+            "<link rel=\"stylesheet\" href=\"css/style.css\">"
+          ],
+          [
+            "6",
+            "</head>"
+          ],
+          [
+            "7",
+            "<body>"
+          ],
+          [
+            "8",
+            "<h1>Welcome to Harbour Café</h1>"
+          ],
+          [
+            "9",
+            "<img src=\"images/cafe.jpg\" alt=\"Café front\" width=\"400\">"
+          ],
+          [
+            "10",
+            "<p>Open daily from <strong>8am</strong>.</p>"
+          ],
+          [
+            "11",
+            "<a href=\"menu.html\">See our menu</a>"
+          ],
+          [
+            "12",
+            "</body>"
+          ],
+          [
+            "13",
+            "</html>"
+          ]
+        ],
+        "caption": "HTML for a café home page"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the line that contains a relative path to a stylesheet.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Line 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the closing tag of the head section.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Line 6 (</head>)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "HTML tags usually come in pairs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the closing tag for <body>?",
+          "options": [
+            "</body>",
+            "<body/>",
+            "<\\body>",
+            "<end body>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A page title is set in the head.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain where the title appears.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In the browser tab/bookmarks/search results."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a meaningful title is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Users and search engines can identify the page."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lists can be nested.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which HTML creates a list item that contains a link?",
+          "options": [
+            "<li><a href=\"faq.html\">FAQ</a></li>",
+            "<a><li href=\"faq.html\">FAQ</li></a>",
+            "<li href=\"faq.html\">FAQ</li>",
+            "<ul href=\"faq.html\">FAQ</ul>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Character encoding is set in the head.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the purpose of <meta charset=\"UTF-8\">.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tells the browser which character set to use."
+            },
+            {
+              "code": "B1",
+              "text": "So symbols and characters from different languages display correctly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An image must link to the home page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML that makes logo.png a link to index.html.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<a href=\"index.html\"><img src=\"logo.png\" alt=\"Home\"></a>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the alt text should describe the link destination.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Screen reader users know where the link goes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.2-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ordered lists are numbered.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tag creates a numbered list?",
+          "options": [
+            "<ol>",
+            "<ul>",
+            "<nl>",
+            "<list>"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

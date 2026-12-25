@@ -1,0 +1,2992 @@
+{
+  "subject": "0610",
+  "topicId": "0610-16.5",
+  "questions": [
+    {
+      "id": "0610-16.5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the thickness of the uterus lining during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which days does menstruation occur?",
+          "options": [
+            "days 1–5",
+            "days 12–16",
+            "days 20–24",
+            "days 26–28 only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the thickness of the uterus lining during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the maximum thickness of the lining?",
+          "options": [
+            "7 mm",
+            "4.5 mm",
+            "1 mm",
+            "8 mm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which hormone peaks just before ovulation and causes it?",
+          "options": [
+            "LH",
+            "FSH",
+            "oestrogen",
+            "progesterone"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which hormone is highest between days 18 and 24?",
+          "options": [
+            "progesterone",
+            "LH",
+            "FSH",
+            "oestrogen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows changes at puberty.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "change at puberty",
+          "boys",
+          "girls"
+        ],
+        "rows": [
+          [
+            "growth of pubic and underarm hair",
+            "yes",
+            "yes"
+          ],
+          [
+            "breasts develop",
+            "no",
+            "yes"
+          ],
+          [
+            "voice deepens",
+            "yes",
+            "slightly"
+          ],
+          [
+            "hips widen",
+            "no",
+            "yes"
+          ],
+          [
+            "growth of facial hair",
+            "yes",
+            "no"
+          ]
+        ],
+        "caption": "Secondary sexual characteristics"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change is caused by oestrogen?",
+          "options": [
+            "breasts develop",
+            "growth of facial hair",
+            "voice deepens greatly",
+            "muscle growth in boys"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows progesterone levels.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "progesterone concentration / arbitrary units"
+        ],
+        "rows": [
+          [
+            "day 7 of cycle",
+            "0.5"
+          ],
+          [
+            "day 21 of cycle",
+            "7.0"
+          ],
+          [
+            "3 months pregnant",
+            "40"
+          ],
+          [
+            "8 months pregnant",
+            "150"
+          ]
+        ],
+        "caption": "Progesterone levels"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does progesterone stay high during pregnancy?",
+          "options": [
+            "to maintain the uterus lining",
+            "to cause ovulation",
+            "to start menstruation",
+            "to stimulate FSH release"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Puberty is controlled by sex hormones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which hormone causes secondary sexual characteristics in boys?",
+          "options": [
+            "testosterone",
+            "oestrogen",
+            "progesterone",
+            "insulin"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Oestrogen and progesterone are produced by an organ.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are they produced?",
+          "options": [
+            "ovaries",
+            "pituitary gland",
+            "uterus",
+            "adrenal glands"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "FSH is a hormone involved in the menstrual cycle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is FSH produced?",
+          "options": [
+            "pituitary gland",
+            "ovaries",
+            "testes",
+            "pancreas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "During the menstrual cycle, the uterus lining changes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the lining thicken after menstruation?",
+          "options": [
+            "to prepare for implantation of an embryo",
+            "to release an egg",
+            "to make hormones",
+            "to produce sperm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "FSH has an effect on the ovaries.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does FSH stimulate?",
+          "options": [
+            "the development of an egg in a follicle",
+            "menstruation",
+            "the breakdown of the uterus lining",
+            "milk production"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A menstrual cycle lasts about 28 days.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which day does ovulation usually occur?",
+          "options": [
+            "day 14",
+            "day 1",
+            "day 5",
+            "day 28"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the thickness of the uterus lining during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the changes in the uterus lining from day 1 to day 28.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lining breaks down and is lost in days 1–5 (menstruation)."
+            },
+            {
+              "code": "B1",
+              "text": "Lining thickens from day 6 to a maximum around day 23."
+            },
+            {
+              "code": "B1",
+              "text": "Begins to break down again at the end of the cycle."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the lining thickens.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To receive and nourish an embryo if fertilisation occurs."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-024",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the roles of FSH and LH.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "FSH stimulates an egg to develop in the ovary."
+            },
+            {
+              "code": "B1",
+              "text": "LH causes ovulation (release of the egg)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the roles of oestrogen and progesterone.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oestrogen causes the uterus lining to build up/thicken."
+            },
+            {
+              "code": "B1",
+              "text": "Progesterone maintains the lining."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why menstruation begins at the end of the cycle when no pregnancy occurs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Progesterone concentration falls."
+            },
+            {
+              "code": "B1",
+              "text": "The lining is no longer maintained and breaks down."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the day on which LH peaks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Day 14."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows changes at puberty.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "change at puberty",
+          "boys",
+          "girls"
+        ],
+        "rows": [
+          [
+            "growth of pubic and underarm hair",
+            "yes",
+            "yes"
+          ],
+          [
+            "breasts develop",
+            "no",
+            "yes"
+          ],
+          [
+            "voice deepens",
+            "yes",
+            "slightly"
+          ],
+          [
+            "hips widen",
+            "no",
+            "yes"
+          ],
+          [
+            "growth of facial hair",
+            "yes",
+            "no"
+          ]
+        ],
+        "caption": "Secondary sexual characteristics"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the hormone responsible for changes in boys and where it is made.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Testosterone."
+            },
+            {
+              "code": "B1",
+              "text": "Testes."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one change that happens in both boys and girls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Growth of pubic and underarm hair."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-027",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows progesterone levels.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "progesterone concentration / arbitrary units"
+        ],
+        "rows": [
+          [
+            "day 7 of cycle",
+            "0.5"
+          ],
+          [
+            "day 21 of cycle",
+            "7.0"
+          ],
+          [
+            "3 months pregnant",
+            "40"
+          ],
+          [
+            "8 months pregnant",
+            "150"
+          ]
+        ],
+        "caption": "Progesterone levels"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how progesterone changes during pregnancy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases greatly (from 7 to 150 units)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why menstruation does not happen during pregnancy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "High progesterone maintains the uterus lining."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Puberty involves secondary sexual characteristics.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two secondary sexual characteristics in girls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Breasts develop."
+            },
+            {
+              "code": "B1",
+              "text": "Hips widen / menstruation starts / pubic hair grows."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The menstrual cycle involves changes in the ovaries and uterus.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens in the ovaries during the cycle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An egg matures in a follicle."
+            },
+            {
+              "code": "B1",
+              "text": "It is released at ovulation (about day 14)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hormones are carried in the blood.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how FSH from the pituitary gland reaches the ovaries.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is secreted into the blood and carried around the body."
+            },
+            {
+              "code": "B1",
+              "text": "It acts on target cells in the ovaries."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "The menstrual cycle lasts about 28 days.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is meant by menstruation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The loss of the uterus lining and blood through the vagina."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A woman’s cycle is 32 days long. Ovulation occurs 14 days before the next menstruation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the day on which she ovulates.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Day 18."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why knowing the day of ovulation can help a couple trying to have a baby.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fertilisation is most likely around ovulation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Boys and girls both go through puberty.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the hormones and organs involved in boys and girls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boys: testosterone made in the testes."
+            },
+            {
+              "code": "B1",
+              "text": "Girls: oestrogen made in the ovaries."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-034",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what would happen to progesterone if the woman became pregnant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would stay high."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why oestrogen rises before ovulation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To build up the uterus lining ready for an embryo."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the follicle produces less oestrogen after day 14.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The follicle has released the egg (and becomes the corpus luteum producing progesterone)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-035",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The uterus lining becomes thick and full of blood vessels.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the lining needs many blood vessels.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To supply oxygen and nutrients to an implanted embryo."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the hormone that causes the lining to thicken.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oestrogen."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Puberty happens during adolescence.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the hormone produced by the ovaries that causes breast development.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oestrogen."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows the thickness of the uterus lining.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the increase in thickness from day 5 to day 23.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6 mm"
+            }
+          ],
+          "working": "7 − 1 = 6 mm",
+          "unit": "mm"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of increase in mm per day.",
+          "answer": 0.33,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.33 mm/day"
+            }
+          ],
+          "working": "6 ÷ 18 = 0.33 mm/day",
+          "unit": "mm/day"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the thickness of the uterus lining on different days.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "1",
+          "5",
+          "10",
+          "14",
+          "20",
+          "24",
+          "28"
+        ],
+        "rows": [
+          [
+            "thickness of lining / mm",
+            "4",
+            "1",
+            "3",
+            "4.5",
+            "6.5",
+            "7",
+            "4.5"
+          ]
+        ],
+        "caption": "Uterus lining"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a line graph of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The average age of starting puberty was recorded over 100 years.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1920",
+          "1960",
+          "2000",
+          "2020"
+        ],
+        "rows": [
+          [
+            "mean age at first menstruation / years",
+            "14.6",
+            "13.5",
+            "12.8",
+            "12.4"
+          ]
+        ],
+        "caption": "Age at puberty"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Puberty starts earlier now than 100 years ago."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Better nutrition / higher body mass."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A girl records her cycle lengths as 27, 29, 28, 30 and 26 days.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate her mean cycle length.",
+          "answer": 28,
+          "points": [
+            {
+              "code": "A1",
+              "text": "28 days"
+            }
+          ],
+          "working": "(27 + 29 + 28 + 30 + 26) ÷ 5 = 28 days",
+          "unit": "days"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the range.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30 − 26 = 4 days."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-041",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows hormone concentrations during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "concentration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                8,
+                3.4
+              ],
+              [
+                12,
+                4.5
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                1.5
+              ],
+              [
+                24,
+                1.5
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            "style": "curve",
+            "label": "FSH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                8,
+                1.5
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "LH"
+          },
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "oestrogen"
+          },
+          {
+            "points": [
+              [
+                0,
+                0.5
+              ],
+              [
+                12,
+                0.5
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                20,
+                7
+              ],
+              [
+                23,
+                7.5
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                28,
+                0.5
+              ]
+            ],
+            "style": "curve",
+            "label": "progesterone"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the maximum concentration of LH and the day it occurs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9 units on day 14."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a test for LH in urine can predict ovulation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LH rises sharply just before ovulation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the heights of boys and girls of different ages.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "age / years",
+          "8",
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "rows": [
+          [
+            "mean height of boys / cm",
+            "128",
+            "138",
+            "149",
+            "163",
+            "173"
+          ],
+          [
+            "mean height of girls / cm",
+            "127",
+            "138",
+            "151",
+            "160",
+            "162"
+          ]
+        ],
+        "caption": "Heights"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot both sets of data on the same axes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct for both."
+            },
+            {
+              "code": "B1",
+              "text": "Lines with a key."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one difference in the growth patterns.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Girls have a growth spurt earlier; boys grow taller later."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student surveys five friends about the age at which their voices broke.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons why the results may not be reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small sample."
+            },
+            {
+              "code": "B1",
+              "text": "People may not remember accurately."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Surveys about puberty must be carried out sensitively.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way to make the survey ethical.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Anonymous answers / consent / optional questions."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-045",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows progesterone levels.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "progesterone concentration / arbitrary units"
+        ],
+        "rows": [
+          [
+            "day 7 of cycle",
+            "0.5"
+          ],
+          [
+            "day 21 of cycle",
+            "7.0"
+          ],
+          [
+            "3 months pregnant",
+            "40"
+          ],
+          [
+            "8 months pregnant",
+            "150"
+          ]
+        ],
+        "caption": "Progesterone levels"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate how many times higher progesterone is at 8 months of pregnancy than on day 21 of the cycle.",
+          "answer": 21.4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "21.4"
+            }
+          ],
+          "working": "150 ÷ 7.0 = 21.4"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest which organ makes most progesterone in late pregnancy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Placenta."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Days of menstruation were recorded for a girl over three cycles.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "cycle",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "day menstruation started (counting from day 1 of cycle 1)",
+            "1",
+            "29",
+            "57"
+          ]
+        ],
+        "caption": "Menstruation record"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the length of each cycle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "29 − 1 = 28 days; 57 − 29 = 28 days."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the start day of the next menstruation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Day 85."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A pregnancy test detects a hormone in urine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the test is done on urine rather than blood.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easy to collect / non-invasive."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The age at which boys’ voices broke was recorded for a class.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "age when voice broke / years",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "rows": [
+          [
+            "number of boys",
+            "1",
+            "4",
+            "7",
+            "5",
+            "2"
+          ]
+        ],
+        "caption": "Voice breaking"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the most common age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13 years."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why boys do not all start puberty at the same age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genetic and environmental differences (nutrition)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.5-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the thickness of the uterus lining during a menstrual cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "day of menstrual cycle",
+          "min": 0,
+          "max": 28,
+          "step": 2
+        },
+        "y": {
+          "label": "thickness of uterus lining / mm",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                11,
+                3.5
+              ],
+              [
+                14,
+                4.5
+              ],
+              [
+                17,
+                5.5
+              ],
+              [
+                20,
+                6.5
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                28,
+                4.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ovulation occurs on day 14."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Between which days is the lining thickest?",
+          "options": [
+            "days 20–25",
+            "days 1–5",
+            "days 8–11",
+            "days 12–14"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.5-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some contraceptive pills contain progesterone-like hormones.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest how keeping progesterone high could prevent pregnancy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "FSH/LH release is inhibited."
+            },
+            {
+              "code": "B1",
+              "text": "No egg matures or is released (no ovulation)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

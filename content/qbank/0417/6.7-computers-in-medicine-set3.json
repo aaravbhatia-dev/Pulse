@@ -1,0 +1,1580 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.7",
+  "questions": [
+    {
+      "id": "0417-6.7-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hospitals use computers to monitor patients.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which can be measured by a patient monitoring system?",
+          "options": [
+            "heart rate",
+            "room size",
+            "bed colour",
+            "visitor names"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the patient readings.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time",
+          "Heart rate (bpm)",
+          "Temperature (°C)",
+          "Oxygen (%)"
+        ],
+        "rows": [
+          [
+            "08:00",
+            "72",
+            "36.8",
+            "98"
+          ],
+          [
+            "08:15",
+            "78",
+            "37.1",
+            "97"
+          ],
+          [
+            "08:30",
+            "95",
+            "37.9",
+            "93"
+          ],
+          [
+            "08:45",
+            "118",
+            "38.6",
+            "89"
+          ]
+        ],
+        "caption": "Readings from a patient monitoring system (alarm if oxygen is below 90%)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what time would the oxygen alarm first sound?",
+          "options": [
+            "08:45",
+            "08:30",
+            "08:15",
+            "08:00"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the patient readings.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time",
+          "Heart rate (bpm)",
+          "Temperature (°C)",
+          "Oxygen (%)"
+        ],
+        "rows": [
+          [
+            "08:00",
+            "72",
+            "36.8",
+            "98"
+          ],
+          [
+            "08:15",
+            "78",
+            "37.1",
+            "97"
+          ],
+          [
+            "08:30",
+            "95",
+            "37.9",
+            "93"
+          ],
+          [
+            "08:45",
+            "118",
+            "38.6",
+            "89"
+          ]
+        ],
+        "caption": "Readings from a patient monitoring system (alarm if oxygen is below 90%)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the trend in the patient’s temperature?",
+          "options": [
+            "it is rising",
+            "it is falling",
+            "it stays the same",
+            "it rises then falls"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electronic patient records replace paper notes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of electronic patient records?",
+          "options": [
+            "they can be accessed quickly by authorised staff in different departments",
+            "they cannot be hacked",
+            "they need no passwords",
+            "they are only available on paper"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pharmacy records hold prescription data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can a pharmacy computer help prevent harm?",
+          "options": [
+            "it warns about dangerous combinations of medicines",
+            "it delivers medicines to homes",
+            "it diagnoses all illnesses",
+            "it replaces doctors"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "3D printing has many medical uses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a medical use of 3D printing?",
+          "options": [
+            "making custom hearing aid shells",
+            "printing patient letters",
+            "scanning barcodes",
+            "storing X-rays"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Computers monitor patients continuously.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of computer monitoring over nurses taking readings?",
+          "options": [
+            "readings are taken continuously without tiring",
+            "it needs no electricity",
+            "patients do not need sensors",
+            "it never gives false alarms"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sensors are attached to patients.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sensor measures blood oxygen levels?",
+          "options": [
+            "pulse oximeter",
+            "light sensor in a street lamp",
+            "pH sensor in soil",
+            "motion sensor in an alarm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Monitoring systems compare readings to limits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a monitoring system do if a reading is outside the safe range?",
+          "options": [
+            "sounds an alarm to alert staff",
+            "switches itself off",
+            "deletes the reading",
+            "prints the patient’s bill"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "3D printing can create tissue.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is “bioprinting”?",
+          "options": [
+            "printing layers of living cells to make tissue",
+            "printing on biological paper",
+            "printing medical leaflets",
+            "printing barcodes on medicine"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Patient data is sensitive.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a way to keep electronic patient records secure?",
+          "options": [
+            "access levels so staff see only what they need",
+            "storing passwords on sticky notes",
+            "sharing records by public email",
+            "turning off encryption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Medical scans produce digital images.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of digital X-ray images?",
+          "options": [
+            "they can be sent instantly to specialists",
+            "they must be developed in a darkroom",
+            "they cannot be enlarged",
+            "they fade over time"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "3D printed prosthetics are custom-made.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are 3D printed prosthetic limbs useful for growing children?",
+          "options": [
+            "new limbs can be made cheaply as the child grows",
+            "they never need replacing",
+            "they are made of metal",
+            "they are printed on paper"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the patient readings.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time",
+          "Heart rate (bpm)",
+          "Temperature (°C)",
+          "Oxygen (%)"
+        ],
+        "rows": [
+          [
+            "08:00",
+            "72",
+            "36.8",
+            "98"
+          ],
+          [
+            "08:15",
+            "78",
+            "37.1",
+            "97"
+          ],
+          [
+            "08:30",
+            "95",
+            "37.9",
+            "93"
+          ],
+          [
+            "08:45",
+            "118",
+            "38.6",
+            "89"
+          ]
+        ],
+        "caption": "Readings from a patient monitoring system (alarm if oxygen is below 90%)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What was the heart rate at 08:30?",
+          "options": [
+            "95",
+            "78",
+            "118",
+            "72"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A hospital uses computers to monitor patients in intensive care.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the system works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sensors measure readings (e.g. heart rate, temperature) and send them to the computer."
+            },
+            {
+              "code": "B1",
+              "text": "The computer compares them with safe limits and sounds an alarm if they are outside."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Pharmacies keep records of prescriptions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits of computerised pharmacy records. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Checks for drug interactions/allergies."
+            },
+            {
+              "code": "B1",
+              "text": "Prints labels."
+            },
+            {
+              "code": "B1",
+              "text": "Tracks stock."
+            },
+            {
+              "code": "B1",
+              "text": "Records patient history."
+            },
+            {
+              "code": "B1",
+              "text": "Faster repeat prescriptions."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "3D printing is used in surgery planning.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a 3D printed model helps a surgeon.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A model of the patient’s organ/bone is printed from scans."
+            },
+            {
+              "code": "B1",
+              "text": "The surgeon can examine/practise the operation before surgery."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Electronic patient records have drawbacks.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of electronic patient records. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Risk of hacking/data breaches."
+            },
+            {
+              "code": "B1",
+              "text": "System failure stops access."
+            },
+            {
+              "code": "B1",
+              "text": "Expensive."
+            },
+            {
+              "code": "B1",
+              "text": "Staff training."
+            },
+            {
+              "code": "B1",
+              "text": "Errors spread quickly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Computer monitoring can give false alarms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why false alarms are a problem and how they can be reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Staff may waste time or start ignoring alarms (alarm fatigue)."
+            },
+            {
+              "code": "B1",
+              "text": "Set limits carefully/check sensors are fitted correctly/use averaged readings."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Hospitals keep electronic records of each patient.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two items of data stored in a patient record. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Name/ID/date of birth."
+            },
+            {
+              "code": "B1",
+              "text": "Medical history."
+            },
+            {
+              "code": "B1",
+              "text": "Allergies."
+            },
+            {
+              "code": "B1",
+              "text": "Current medication."
+            },
+            {
+              "code": "B1",
+              "text": "Test results."
+            },
+            {
+              "code": "B1",
+              "text": "Appointments."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Surgeons sometimes use robotic arms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two advantages of robotic surgery. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More precise movements."
+            },
+            {
+              "code": "B1",
+              "text": "Smaller cuts/faster recovery."
+            },
+            {
+              "code": "B1",
+              "text": "Surgeon less tired."
+            },
+            {
+              "code": "B1",
+              "text": "Can operate remotely."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows readings from a patient monitoring system.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time",
+          "Heart rate (bpm)",
+          "Temperature (°C)",
+          "Oxygen (%)"
+        ],
+        "rows": [
+          [
+            "08:00",
+            "72",
+            "36.8",
+            "98"
+          ],
+          [
+            "08:15",
+            "78",
+            "37.1",
+            "97"
+          ],
+          [
+            "08:30",
+            "95",
+            "37.9",
+            "93"
+          ],
+          [
+            "08:45",
+            "118",
+            "38.6",
+            "89"
+          ]
+        ],
+        "caption": "Readings from a patient monitoring system (alarm if oxygen is below 90%)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend in heart rate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases steadily (from 72 to 118)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the system sounds an alarm at 08:45.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oxygen (89%) is below the 90% limit."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of the computer taking readings every 15 minutes or more often.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes are detected early/continuous record without nurse time"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A patient is monitored by computer after an operation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name three sensors that could be used. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Pulse/heart rate."
+            },
+            {
+              "code": "B1",
+              "text": "Blood pressure."
+            },
+            {
+              "code": "B1",
+              "text": "Oxygen (pulse oximeter)."
+            },
+            {
+              "code": "B1",
+              "text": "Breathing rate."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason nurses are still needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To respond to alarms/give care/check the patient/interpret data"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hospital uses 3D printing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two uses of 3D printing in a hospital. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prosthetics."
+            },
+            {
+              "code": "B1",
+              "text": "Implants."
+            },
+            {
+              "code": "B1",
+              "text": "Surgical models."
+            },
+            {
+              "code": "B1",
+              "text": "Dental crowns."
+            },
+            {
+              "code": "B1",
+              "text": "Medical tools."
+            },
+            {
+              "code": "B1",
+              "text": "Casts/splints."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage over traditional manufacturing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Custom-fitted to the patient/quicker/cheaper for one-off items"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A doctor views a patient’s electronic record on a tablet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits of using a tablet on the ward. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Records available at the bedside."
+            },
+            {
+              "code": "B1",
+              "text": "Update immediately."
+            },
+            {
+              "code": "B1",
+              "text": "See test results quickly."
+            },
+            {
+              "code": "B1",
+              "text": "Less paper."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one security risk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tablet lost/stolen; screen seen by others; data intercepted on Wi-Fi"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Pharmacy systems print labels for medicines.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two items printed on a label. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Patient name."
+            },
+            {
+              "code": "B1",
+              "text": "Medicine name."
+            },
+            {
+              "code": "B1",
+              "text": "Dose/instructions."
+            },
+            {
+              "code": "B1",
+              "text": "Date."
+            },
+            {
+              "code": "B1",
+              "text": "Warnings."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why computer-printed labels are safer than handwritten ones.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are clear to read and generated from the prescription, reducing errors."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the medical ICT application.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Printing a replacement jaw bone",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3D printing"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Alarms when a heart rate is too high",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Patient monitoring"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Checking a new prescription against a patient’s allergies",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pharmacy records/system"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Patients can book appointments and see test results online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to patients.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Convenient/see results quickly/no phone calls"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why strong authentication is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Medical data is highly sensitive and must be protected from unauthorised access."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A hospital is replacing paper records with electronic ones.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits for staff. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster access."
+            },
+            {
+              "code": "B1",
+              "text": "Legible."
+            },
+            {
+              "code": "B1",
+              "text": "Shared between departments."
+            },
+            {
+              "code": "B1",
+              "text": "Easy to search."
+            },
+            {
+              "code": "B1",
+              "text": "No lost files."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two problems during the changeover. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Training needed."
+            },
+            {
+              "code": "B1",
+              "text": "Data entry errors when copying."
+            },
+            {
+              "code": "B1",
+              "text": "System downtime."
+            },
+            {
+              "code": "B1",
+              "text": "Cost."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Wearable devices monitor patients at home.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a wearable can alert a doctor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It measures readings and sends them over the internet; an alert is sent if they are outside limits."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage for the patient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Can stay at home/fewer hospital visits"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Medical images are stored digitally.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage for patients.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Specialists elsewhere can view them quickly, so diagnosis is faster."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why backups are needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Images must not be lost if the system fails."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Artificial tissue can be bioprinted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how bioprinting works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Layers of living cells are printed in a pattern to build up tissue."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one possible future benefit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Replacement organs/fewer transplant waits/testing drugs without animals"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the patient readings.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time",
+          "Heart rate (bpm)",
+          "Temperature (°C)",
+          "Oxygen (%)"
+        ],
+        "rows": [
+          [
+            "08:00",
+            "72",
+            "36.8",
+            "98"
+          ],
+          [
+            "08:15",
+            "78",
+            "37.1",
+            "97"
+          ],
+          [
+            "08:30",
+            "95",
+            "37.9",
+            "93"
+          ],
+          [
+            "08:45",
+            "118",
+            "38.6",
+            "89"
+          ]
+        ],
+        "caption": "Readings from a patient monitoring system (alarm if oxygen is below 90%)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "By how much did the temperature rise between 08:00 and 08:45?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.8 °C"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what a nurse should do at 08:45.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check the patient/call a doctor/give oxygen"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Monitoring data can be shown on screens.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are readings often shown as graphs on the monitor?",
+          "options": [
+            "trends are easier to see",
+            "graphs use less electricity",
+            "numbers cannot be stored",
+            "graphs stop alarms"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A dentist uses 3D printing to make crowns.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits for patients. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Better fit from a digital scan."
+            },
+            {
+              "code": "B1",
+              "text": "Made faster/same day."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer visits."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Hospitals share records with family doctors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one benefit of sharing electronic records.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The doctor knows what treatment was given/follow-up is safer."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one rule that should apply to sharing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only authorised staff; encrypted transfer; patient consent"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Telemedicine uses video calls.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of a video consultation with a doctor?",
+          "options": [
+            "the patient does not need to travel",
+            "the doctor can physically examine the patient",
+            "no internet is needed",
+            "it replaces all hospital care"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Medicines in hospitals carry barcodes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how scanning barcodes helps patient safety.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The patient’s wristband and the medicine are both scanned."
+            },
+            {
+              "code": "B1",
+              "text": "The system checks the right medicine/dose is given to the right patient."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Computers are used to schedule operations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item of data needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Surgeon availability; theatre availability; patient priority; length of operation"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Better use of theatres/shorter waiting lists"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pharmacies use computer records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data is stored in a pharmacy record?",
+          "options": [
+            "the medicines a patient has been prescribed",
+            "the patient’s favourite colour",
+            "the weather",
+            "the pharmacist’s holiday plans"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.7-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some 3D printers can print with metal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is useful for medical implants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metal implants such as hip joints are strong and long-lasting."
+            },
+            {
+              "code": "B1",
+              "text": "They can be printed to fit the individual patient exactly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

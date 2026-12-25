@@ -1,0 +1,4157 @@
+{
+  "subject": "0610",
+  "topicId": "0610-17.2",
+  "questions": [
+    {
+      "id": "0610-17.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows four cells at different stages of mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Four cells A to D at different stages of mitosis, not in order. A: chromosomes lined up across the middle of the cell, attached to fibres. B: two sets of chromosomes being pulled to opposite ends. C: the cell pinching in two with a nucleus forming in each half. D: chromosomes visible as short thick X shapes inside the nucleus."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the correct order of the stages?",
+          "options": [
+            "D, A, B, C",
+            "A, B, C, D",
+            "C, B, A, D",
+            "D, B, A, C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows four cells at different stages of mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Drawings of four dividing cells labelled A–D (not in order): A with chromosomes on the equator of a spindle; B with chromatids moving to the poles; C dividing into two cells each with a new nucleus; D with condensed chromosomes in an intact nucleus."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which cell are the chromatids being separated?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows cells counted in a root tip squash.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "interphase (not dividing)",
+          "prophase",
+          "metaphase",
+          "anaphase",
+          "telophase"
+        ],
+        "rows": [
+          [
+            "number of cells",
+            "160",
+            "20",
+            "8",
+            "4",
+            "8"
+          ]
+        ],
+        "caption": "Cells counted in a root tip squash"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage of cells were dividing?",
+          "options": [
+            "20%",
+            "80%",
+            "25%",
+            "40%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the mass of DNA in a cell during one cell cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "mass of DNA per cell / arbitrary units",
+          "min": 0,
+          "max": 5,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                18,
+                4
+              ],
+              [
+                18.1,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "DNA in a cell during one cell cycle ending in mitosis."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the mass of DNA double between 6 and 10 hours?",
+          "options": [
+            "The chromosomes are copied before mitosis.",
+            "The cell divides.",
+            "The cell takes in DNA from food.",
+            "Meiosis occurs."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the mass of DNA in a cell during one cell cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "mass of DNA per cell / arbitrary units",
+          "min": 0,
+          "max": 5,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                18,
+                4
+              ],
+              [
+                18.1,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "DNA in a cell during one cell cycle ending in mitosis."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens at 18 hours?",
+          "options": [
+            "The cell divides into two cells.",
+            "The DNA is copied.",
+            "The cell dies.",
+            "Fertilisation occurs."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mitosis is a type of nuclear division.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does mitosis produce?",
+          "options": [
+            "genetically identical cells",
+            "gametes",
+            "genetically different cells",
+            "cells with half the chromosomes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mitosis has several roles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is NOT a role of mitosis?",
+          "options": [
+            "production of gametes",
+            "growth",
+            "repair of damaged tissues",
+            "asexual reproduction"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A human skin cell has 46 chromosomes and divides by mitosis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many chromosomes are in each new cell?",
+          "options": [
+            "46",
+            "23",
+            "92",
+            "44"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Stem cells are found in embryos and bone marrow.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a stem cell?",
+          "options": [
+            "an unspecialised cell that divides by mitosis to give cells that can become specialised",
+            "a fully specialised cell",
+            "a cell that divides by meiosis",
+            "a cell with no nucleus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell division is normally controlled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What can uncontrolled cell division lead to?",
+          "options": [
+            "cancer",
+            "diabetes",
+            "anaemia",
+            "scurvy"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cut in the skin heals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process produces the new cells?",
+          "options": [
+            "mitosis",
+            "meiosis",
+            "fertilisation",
+            "pollination"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Before mitosis, chromosomes are copied.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the two copies of each chromosome during mitosis?",
+          "options": [
+            "They separate, one copy going to each new cell.",
+            "They both go into the same new cell.",
+            "They join together permanently.",
+            "They are destroyed."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows four cells at different stages of mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Four cells A to D at different stages of mitosis, not in order. A: chromosomes lined up across the middle of the cell, attached to fibres. B: two sets of chromosomes being pulled to opposite ends. C: the cell pinching in two with a nucleus forming in each half. D: chromosomes visible as short thick X shapes inside the nucleus."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Put the stages A to D in the correct order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "D → A → B → C."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is happening in cell A.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chromosomes line up across the middle (equator) of the cell."
+            },
+            {
+              "code": "B1",
+              "text": "Attached to spindle fibres."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the two cells formed in C compare genetically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genetically identical."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-024",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows four cells at different stages of mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Drawings of four dividing cells labelled A–D (not in order): A with chromosomes on the equator of a spindle; B with chromatids moving to the poles; C dividing into two cells each with a new nucleus; D with condensed chromosomes in an intact nucleus."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why each chromosome in D appears X-shaped.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The chromosome has been copied (two identical chromatids) joined in the middle."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens to the chromatids in B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are pulled apart to opposite ends of the cell by spindle fibres."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the new cells have the same number of chromosomes as the parent cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exact copies of each chromosome are made and one copy goes to each cell."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows cells counted in a root tip squash.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "interphase (not dividing)",
+          "prophase",
+          "metaphase",
+          "anaphase",
+          "telophase"
+        ],
+        "rows": [
+          [
+            "number of cells",
+            "160",
+            "20",
+            "8",
+            "4",
+            "8"
+          ]
+        ],
+        "caption": "Cells counted in a root tip squash"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the total number of cells counted.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "200."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage of cells in metaphase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8 ÷ 200 × 100 = 4%."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why most cells are in interphase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Interphase is the longest stage / cells spend most time growing and copying DNA."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the mass of DNA in a cell during one cell cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "mass of DNA per cell / arbitrary units",
+          "min": 0,
+          "max": 5,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                18,
+                4
+              ],
+              [
+                18.1,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "DNA in a cell during one cell cycle ending in mitosis."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the changes in DNA mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stays at 2 units until 6 hours."
+            },
+            {
+              "code": "B1",
+              "text": "Doubles to 4 units by 10 hours."
+            },
+            {
+              "code": "B1",
+              "text": "Falls back to 2 units at 18 hours."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the fall at 18 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cell divides; each new cell gets half the DNA (one copy of each chromosome)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Mitosis is important in living organisms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "State four roles of mitosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Growth."
+            },
+            {
+              "code": "B1",
+              "text": "Repair of damaged tissues."
+            },
+            {
+              "code": "B1",
+              "text": "Replacement of cells."
+            },
+            {
+              "code": "B1",
+              "text": "Asexual reproduction."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Stem cells can be used in medicine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why stem cells could be used to treat damaged tissue.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are unspecialised and divide by mitosis."
+            },
+            {
+              "code": "B1",
+              "text": "They can become specialised cells to replace the damaged ones."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cancer is caused by uncontrolled cell division.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a tumour forms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cells divide by mitosis repeatedly without control."
+            },
+            {
+              "code": "B1",
+              "text": "A mass of cells (tumour) forms."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Root tips are used to observe mitosis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why root tips are used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cells there are dividing rapidly (growth)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a stain is added.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To make the chromosomes visible."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Red blood cells live about 120 days.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why mitosis is needed to replace them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "New cells must be made continually (in bone marrow) to replace old cells."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why red blood cells themselves cannot divide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have no nucleus."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Mitosis produces new cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the cells produced by mitosis compare with the parent cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genetically identical (same number and type of chromosomes)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Before a cell divides by mitosis, its chromosomes are copied.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this copying is necessary.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So each new cell receives a complete set of chromosomes."
+            },
+            {
+              "code": "B1",
+              "text": "Cells remain genetically identical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Mitosis and asexual reproduction are linked.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why offspring produced by asexual reproduction are identical to the parent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are produced by mitosis."
+            },
+            {
+              "code": "B1",
+              "text": "Each new cell receives identical copies of the chromosomes."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Bone marrow contains stem cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two types of cell produced from bone marrow stem cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Red blood cells."
+            },
+            {
+              "code": "B1",
+              "text": "White blood cells / platelets."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A newt can regrow a lost leg.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the type of cell division involved and explain why the new leg has the same features as the old one.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mitosis."
+            },
+            {
+              "code": "B1",
+              "text": "New cells are genetically identical to the original cells."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student prepares a root tip squash to observe mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Four cells A to D at different stages of mitosis, not in order. A: chromosomes lined up across the middle of the cell, attached to fibres. B: two sets of chromosomes being pulled to opposite ends. C: the cell pinching in two with a nucleus forming in each half. D: chromosomes visible as short thick X shapes inside the nucleus."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she prepares the slide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut the tip (about 5 mm) of a growing root; soften in warm dilute acid."
+            },
+            {
+              "code": "B1",
+              "text": "Place on a slide, add stain, cover with a coverslip and squash gently."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she observes the cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use low power to find the tip, then high power to see chromosomes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Acid is corrosive – wear eye protection / gloves."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows cells counted in a root tip squash.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "interphase (not dividing)",
+          "prophase",
+          "metaphase",
+          "anaphase",
+          "telophase"
+        ],
+        "rows": [
+          [
+            "number of cells",
+            "160",
+            "20",
+            "8",
+            "4",
+            "8"
+          ]
+        ],
+        "caption": "Cells counted in a root tip squash"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct heights."
+            },
+            {
+              "code": "B1",
+              "text": "Equal width bars."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cell cycle takes 24 hours. In a root tip, 10% of cells were in mitosis.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "interphase (not dividing)",
+          "prophase",
+          "metaphase",
+          "anaphase",
+          "telophase"
+        ],
+        "rows": [
+          [
+            "number of cells",
+            "160",
+            "20",
+            "8",
+            "4",
+            "8"
+          ]
+        ],
+        "caption": "Cells counted in a root tip squash"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Estimate the time taken for mitosis in hours.",
+          "answer": 2.4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2.4 h"
+            }
+          ],
+          "working": "10 ÷ 100 × 24 = 2.4 h",
+          "unit": "h"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the assumption made.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The percentage of cells in a stage is proportional to the time spent in it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cell in a drawing is 40 mm across. The actual cell is 0.02 mm across.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the magnification.",
+          "answer": 2000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2000 ×"
+            }
+          ],
+          "working": "40 ÷ 0.02 = 2000 ×",
+          "unit": "×"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Convert 0.02 mm into µm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 µm."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student counted cells in only one field of view of a root tip.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why her percentages may not be reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small sample / one area may not be typical."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count cells in several fields of view and calculate a total/mean."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "A student draws a cell in metaphase from a root tip slide.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Drawings of four dividing cells labelled A–D (not in order): A with chromosomes on the equator of a spindle; B with chromatids moving to the poles; C dividing into two cells each with a new nucleus; D with condensed chromosomes in an intact nucleus."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what the drawing should show.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cell outline with chromosomes lined up across the middle."
+            },
+            {
+              "code": "B1",
+              "text": "Clear lines, labels, no shading."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-043",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows the mass of DNA in a cell during one cell cycle.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "mass of DNA per cell / arbitrary units",
+          "min": 0,
+          "max": 5,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                18,
+                4
+              ],
+              [
+                18.1,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "DNA in a cell during one cell cycle ending in mitosis."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the time taken to copy the DNA.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4 hours (from 6 to 10 h)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the DNA mass in each daughter cell at 20 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2 units."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Root tips are softened in warm acid before squashing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To separate the cells so they spread out in a single layer."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The percentage of dividing cells was counted at different distances from the root tip.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance from tip / mm",
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "rows": [
+          [
+            "dividing cells / %",
+            "22",
+            "15",
+            "4",
+            "0"
+          ]
+        ],
+        "caption": "Dividing cells in a root"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most dividing cells are near the tip; fewer further away."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Growth (mitosis) happens just behind the tip; cells further back are elongating/specialising."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the root tip investigation, all roots are the same age.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Age may affect the rate of cell division."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bacterium divides every 30 minutes by binary fission (similar to mitosis).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the number of cells produced from one cell in 3 hours.",
+          "answer": 64,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 divisions"
+            },
+            {
+              "code": "A1",
+              "text": "64 cells"
+            }
+          ],
+          "working": "6 divisions, 2⁶ = 64 cells",
+          "unit": "cells"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Healing time of skin wounds was recorded for young and old people.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "age group",
+          "20–30 years",
+          "70–80 years"
+        ],
+        "rows": [
+          [
+            "mean healing time / days",
+            "7",
+            "12"
+          ]
+        ],
+        "caption": "Wound healing"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Compare the healing times.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Young people healed faster (7 days compared with 12 days)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cells divide by mitosis more quickly in younger people."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows four cells at different stages of mitosis.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 12 80 A 48 38 0 1 0 108 80 A 48 38 0 1 0 12 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              52.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              60,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              72.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              80,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              53,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              92.0,
+              5,
+              16
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              60,
+              100,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              62
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              14,
+              80,
+              52,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              80,
+              68,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 118 80 A 52 38 0 1 0 222 80 A 52 38 0 1 0 118 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 140 64 L 150 60 L 150 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 64 L 190 60 L 190 68 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 80 L 150 76 L 150 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 80 L 190 76 L 190 84 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 140 96 L 150 92 L 150 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 200 96 L 190 92 L 190 100 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              80,
+              220,
+              80
+            ],
+            "thin": true
+          },
+          {
+            "t": "path",
+            "d": "M 240 50 Q 290 40 290 70 Q 290 110 240 110 Q 228 80 240 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 340 50 Q 290 40 290 70 Q 290 110 340 110 Q 352 80 340 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              80,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 364 80 A 36 36 0 1 0 436 80 A 36 36 0 1 0 364 80 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              400,
+              80,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              385,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              394,
+              66.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              392,
+              72,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              401,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              410,
+              80.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              408,
+              86,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              391,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "rect",
+            "p": [
+              400,
+              86.0,
+              5,
+              12
+            ],
+            "fill": "dark",
+            "r": 2
+          },
+          {
+            "t": "circle",
+            "p": [
+              398,
+              92,
+              3
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              150
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              150
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              150
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              400,
+              150
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "Four cells A to D at different stages of mitosis, not in order. A: chromosomes lined up across the middle of the cell, attached to fibres. B: two sets of chromosomes being pulled to opposite ends. C: the cell pinching in two with a nucleus forming in each half. D: chromosomes visible as short thick X shapes inside the nucleus."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which cell is the cell dividing into two?",
+          "options": [
+            "C",
+            "A",
+            "B",
+            "D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants grow taller because cells near the shoot tip divide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the type of cell division that occurs at the shoot tip.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mitosis."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why all the cells of a plant have the same genes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All produced by mitosis from the zygote."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

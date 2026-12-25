@@ -1,0 +1,139 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.6",
+  "questions": [
+    {
+      "id": "0607-1.6-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "Remember that brackets come first. Evaluate (8 − 3)² ÷ 5 + 2.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(8 − 3)² = 25 first"
+            },
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "25 ÷ 5 + 2 = 7"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.6-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "A diver is {{a}} m below the surface. She rises {{b}} m.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 20,
+            "max": 40,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 5,
+            "max": 15,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "t",
+            "expr": "a - b"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far below the surface is she now?",
+          "answer": "t",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{t}}"
+            }
+          ],
+          "working": "{{a}} − {{b}} = {{t}} m below",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.6-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "Using long division or another written method, divide {{p}} by {{b}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 3,
+            "max": 19,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 0.2,
+            "max": 0.8,
+            "step": 0.2
+          }
+        ],
+        "derived": [
+          {
+            "name": "p",
+            "expr": "c * b"
+          },
+          {
+            "name": "ans",
+            "expr": "c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "multiplies both numbers by 10 first"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{p}} ÷ {{b}} = {{ans}}",
+          "sf": 4
+        }
+      ]
+    }
+  ]
+}

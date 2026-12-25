@@ -1,0 +1,1613 @@
+{
+  "subject": "0417",
+  "topicId": "0417-8.3",
+  "questions": [
+    {
+      "id": "0417-8.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hacking is unauthorised access.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is hacking?",
+          "options": [
+            "gaining unauthorised access to a computer system",
+            "backing up files",
+            "installing updates",
+            "encrypting data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the suspicious email.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              380,
+              180
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              32
+            ],
+            "s": "From: security@bank-acc0unts.co",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              50
+            ],
+            "s": "Subject: URGENT – account suspended",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              60,
+              390,
+              60
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              82
+            ],
+            "s": "Dear Customer,",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              104
+            ],
+            "s": "Your account will be closed in 24 hours.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              122
+            ],
+            "s": "Click below and enter your password to verify.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              138,
+              140,
+              26
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              155
+            ],
+            "s": "VERIFY NOW",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "A suspicious email: sender security@bank-acc0unts.co, greeting Dear Customer, urgent warning that the account will be closed in 24 hours, and a link to verify your password"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature most clearly shows the email is phishing?",
+          "options": [
+            "it asks for a password through a link and uses a misspelt sender address",
+            "it has a subject line",
+            "it is in English",
+            "it has a button"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of threats.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Threat",
+          "Description"
+        ],
+        "rows": [
+          [
+            "P",
+            "A fake email tries to trick the user into entering bank details"
+          ],
+          [
+            "Q",
+            "Malicious code redirects a correct web address to a fake site"
+          ],
+          [
+            "R",
+            "A text message contains a link to a fake website"
+          ],
+          [
+            "S",
+            "A phone call pretends to be from the bank and asks for a PIN"
+          ],
+          [
+            "T",
+            "Software secretly records every key the user presses"
+          ]
+        ],
+        "caption": "Five security threats"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which threat is pharming?",
+          "options": [
+            "Q",
+            "P",
+            "R",
+            "S"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Smishing uses text messages.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is smishing?",
+          "options": [
+            "phishing using SMS text messages",
+            "phishing using phone calls",
+            "malware that copies itself",
+            "a type of firewall"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Vishing uses voice calls.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A caller pretending to be from a bank asks for a customer’s PIN. What is this called?",
+          "options": [
+            "vishing",
+            "pharming",
+            "smishing",
+            "spyware"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Malware includes several types.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which malware encrypts files and demands payment?",
+          "options": [
+            "ransomware",
+            "adware",
+            "a worm",
+            "spyware"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Viruses attach to files.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a computer virus spread?",
+          "options": [
+            "by attaching itself to files or programs that are shared",
+            "through the monitor",
+            "by changing the screen brightness",
+            "through the power cable only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Spyware collects information.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does spyware do?",
+          "options": [
+            "secretly gathers information about the user",
+            "cleans the hard drive",
+            "speeds up the computer",
+            "blocks adverts"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Digital certificates authenticate websites.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the purpose of a digital certificate?",
+          "options": [
+            "to confirm a website is genuine and allow secure encrypted connections",
+            "to speed up downloads",
+            "to store backups",
+            "to block all cookies"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "SSL/TLS protects data in transit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does SSL/TLS do?",
+          "options": [
+            "encrypts data sent between a browser and a web server",
+            "stores passwords in plain text",
+            "deletes viruses",
+            "creates backups"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Worms spread across networks.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a worm differ from a virus?",
+          "options": [
+            "a worm spreads by itself across networks without attaching to files",
+            "a worm needs a user to open a file",
+            "a worm is harmless",
+            "a worm only affects printers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Trojans disguise themselves.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a Trojan horse?",
+          "options": [
+            "malware disguised as useful software",
+            "a firewall",
+            "an anti-virus program",
+            "a type of encryption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Card fraud has several forms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of card fraud?",
+          "options": [
+            "shoulder surfing to see a PIN at an ATM",
+            "paying with a contactless card normally",
+            "checking a bank statement",
+            "changing a PIN"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hidden software on a library computer records every key a user presses, including passwords.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this software?",
+          "options": [
+            "a keylogger",
+            "a firewall",
+            "adware",
+            "a compiler"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Phishing is a common threat.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what phishing is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fake emails that appear to come from a trusted organisation."
+            },
+            {
+              "code": "B1",
+              "text": "They trick users into giving personal data/clicking a link to a fake website."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Pharming is harder to spot than phishing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The user types the correct web address but is redirected to a fake site."
+            },
+            {
+              "code": "B1",
+              "text": "There is no suspicious email/link to warn them."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company uses encryption.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how encryption protects data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data is scrambled using a key."
+            },
+            {
+              "code": "B1",
+              "text": "Anyone intercepting it cannot read it without the decryption key."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Users must protect themselves from malware.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three ways to protect a computer from malware. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Anti-malware software kept updated."
+            },
+            {
+              "code": "B1",
+              "text": "Firewall."
+            },
+            {
+              "code": "B1",
+              "text": "Do not open unknown attachments/links."
+            },
+            {
+              "code": "B1",
+              "text": "Update OS/software."
+            },
+            {
+              "code": "B1",
+              "text": "Download only from trusted sources."
+            },
+            {
+              "code": "B1",
+              "text": "Scan USB drives."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A firewall and anti-virus software protect a network in different ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A firewall monitors/blocks unauthorised traffic in and out of the network."
+            },
+            {
+              "code": "B1",
+              "text": "Anti-virus scans files for malware and removes/quarantines it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Hackers can damage organisations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two effects of hacking on a company. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data stolen/deleted/changed."
+            },
+            {
+              "code": "B1",
+              "text": "Loss of money."
+            },
+            {
+              "code": "B1",
+              "text": "Loss of reputation/customer trust."
+            },
+            {
+              "code": "B1",
+              "text": "Legal action."
+            },
+            {
+              "code": "B1",
+              "text": "Systems shut down."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Biometric methods protect data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two advantages of biometrics over passwords. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot be forgotten."
+            },
+            {
+              "code": "B1",
+              "text": "Unique/hard to copy."
+            },
+            {
+              "code": "B1",
+              "text": "Cannot be shared."
+            },
+            {
+              "code": "B1",
+              "text": "Quicker."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a suspicious email.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              380,
+              180
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              32
+            ],
+            "s": "From: security@bank-acc0unts.co",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              50
+            ],
+            "s": "Subject: URGENT – account suspended",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              60,
+              390,
+              60
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              82
+            ],
+            "s": "Dear Customer,",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              104
+            ],
+            "s": "Your account will be closed in 24 hours.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              122
+            ],
+            "s": "Click below and enter your password to verify.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              138,
+              140,
+              26
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              155
+            ],
+            "s": "VERIFY NOW",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "A suspicious email: sender security@bank-acc0unts.co, greeting Dear Customer, urgent warning that the account will be closed in 24 hours, and a link to verify your password"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Identify three features that suggest it is a phishing email. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Misspelt/suspicious sender address."
+            },
+            {
+              "code": "B1",
+              "text": "Generic greeting."
+            },
+            {
+              "code": "B1",
+              "text": "Urgent threat."
+            },
+            {
+              "code": "B1",
+              "text": "Asks for password."
+            },
+            {
+              "code": "B1",
+              "text": "Link/button to verify."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what the user should do.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Do not click; delete/report it; contact the bank via its official website/number"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table lists five security threats.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Threat",
+          "Description"
+        ],
+        "rows": [
+          [
+            "P",
+            "A fake email tries to trick the user into entering bank details"
+          ],
+          [
+            "Q",
+            "Malicious code redirects a correct web address to a fake site"
+          ],
+          [
+            "R",
+            "A text message contains a link to a fake website"
+          ],
+          [
+            "S",
+            "A phone call pretends to be from the bank and asks for a PIN"
+          ],
+          [
+            "T",
+            "Software secretly records every key the user presses"
+          ]
+        ],
+        "caption": "Five security threats"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name threat P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phishing"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name threat R.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smishing"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way to protect against threat T.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Anti-spyware/anti-malware; on-screen keyboard/drop-down entry of password characters; 2FA"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An online shop protects customers’ data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the role of SSL/TLS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Encrypts data between the browser and the server so card details cannot be read if intercepted."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the role of a digital certificate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Proves the website is genuine/owned by the company."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a customer can see these are in use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "https and padlock in the address bar"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ransomware attacked a hospital.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what ransomware does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Encrypts files and demands payment for the key."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways the hospital could protect itself. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Regular offline backups."
+            },
+            {
+              "code": "B1",
+              "text": "Updated anti-malware."
+            },
+            {
+              "code": "B1",
+              "text": "Staff training."
+            },
+            {
+              "code": "B1",
+              "text": "Firewall."
+            },
+            {
+              "code": "B1",
+              "text": "Patching systems."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Card fraud can happen in shops and online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way card details can be stolen in a shop.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Skimming device; shoulder surfing to see PIN; card stolen"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way card details can be stolen online.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phishing/pharming websites; hacking a shop’s database; spyware/keylogger"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the threat.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A text message with a link to a fake parcel delivery site",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smishing"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A phone call asking for your bank PIN",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vishing"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A program that copies itself across a network",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Worm"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Two-factor authentication is used to protect accounts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe two-factor authentication.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two different types of evidence are needed, e.g. password plus code sent to phone."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it protects against phishing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Even if the password is stolen, the attacker lacks the second factor."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A company wants to protect its data from hackers and accidental loss.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two measures against hackers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Firewall."
+            },
+            {
+              "code": "B1",
+              "text": "Strong passwords/2FA."
+            },
+            {
+              "code": "B1",
+              "text": "Encryption."
+            },
+            {
+              "code": "B1",
+              "text": "Access rights."
+            },
+            {
+              "code": "B1",
+              "text": "Updates."
+            },
+            {
+              "code": "B1",
+              "text": "Intrusion detection."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one measure against accidental loss.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Regular backups stored off-site/in the cloud"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Adware and spyware are types of malware.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe adware.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Displays unwanted adverts/pop-ups."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe spyware.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Secretly collects user data such as browsing/passwords and sends it to a third party."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Software updates are released regularly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how updates improve security.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They fix vulnerabilities that hackers/malware could exploit."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one risk of ignoring updates.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Computer becomes vulnerable to known attacks"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Banks ask for random characters from a password, e.g. the 2nd, 5th and 7th.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this protects against keyloggers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only some characters are typed each time, never the full password."
+            },
+            {
+              "code": "B1",
+              "text": "A keylogger records only part of it, and different characters are asked for next time."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one other method banks use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Drop-down menus for characters; 2FA; on-screen keypad"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Access rights limit what users can do.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of access rights?",
+          "options": [
+            "a receptionist can view but not edit patient records",
+            "every user can delete any file",
+            "nobody needs a password",
+            "all files are public"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Shoulder surfing is a security risk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe shoulder surfing and one way to prevent it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Watching someone enter a PIN/password over their shoulder."
+            },
+            {
+              "code": "B1",
+              "text": "Cover the keypad/privacy screen/be aware of people nearby."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company receives a phone call claiming to be from its IT supplier, asking for a staff password.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name this type of threat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vishing/social engineering"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what staff should do.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Never give passwords; hang up and call the supplier on a known number; report it"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Backups protect against data loss.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which action protects data if ransomware encrypts a computer?",
+          "options": [
+            "restoring files from a recent offline backup",
+            "paying the ransom immediately",
+            "turning up the screen brightness",
+            "deleting the anti-virus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pharming changes where a web address goes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can users protect themselves from pharming?",
+          "options": [
+            "check for the padlock and correct certificate and use updated anti-malware",
+            "click links in all emails",
+            "turn off the firewall",
+            "use the same password everywhere"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Smishing messages are sent to phones.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two signs of a smishing message. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Unknown sender."
+            },
+            {
+              "code": "B1",
+              "text": "Urgent request."
+            },
+            {
+              "code": "B1",
+              "text": "Link to click."
+            },
+            {
+              "code": "B1",
+              "text": "Asks for personal/bank details."
+            },
+            {
+              "code": "B1",
+              "text": "Spelling errors."
+            },
+            {
+              "code": "B1",
+              "text": "Prize/delivery claims."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hackers may try to guess passwords.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way systems stop repeated guessing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lock account after a few failed attempts/CAPTCHA/delays"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why long passwords resist guessing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Many more combinations to try"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Anti-virus software must be updated.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must anti-virus software be updated regularly?",
+          "options": [
+            "so it can recognise new viruses",
+            "so it uses more memory",
+            "so it removes all files",
+            "so the screen is brighter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A company encrypts its laptops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this protects data if a laptop is stolen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The data on the disk is scrambled."
+            },
+            {
+              "code": "B1",
+              "text": "The thief cannot read it without the decryption key/password."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

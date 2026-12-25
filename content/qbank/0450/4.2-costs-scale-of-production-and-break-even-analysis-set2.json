@@ -1,0 +1,282 @@
+{
+  "subject": "0450",
+  "topicId": "0450-4.2",
+  "questions": [
+    {
+      "id": "0450-4.2-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "PhoneCase Co has fixed costs of $9000 a month. Each case sells for $15 and has a variable cost of $6.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the contribution per case.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "15 − 6 = $9"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the break-even output.",
+          "answer": 1000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9000 ÷ 9"
+            },
+            {
+              "code": "A1",
+              "text": "1000 cases"
+            }
+          ],
+          "working": "9000 ÷ 9 = 1000 cases",
+          "unit": "cases"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "The firm sells 1400 cases. Calculate the margin of safety.",
+          "answer": 400,
+          "points": [
+            {
+              "code": "A1",
+              "text": "400 cases"
+            }
+          ],
+          "working": "1400 − 1000 = 400 cases",
+          "unit": "cases"
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A gym has fixed costs of $24 000 a year and variable costs of $5 per member visit. It records 6000 visits in a year.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the total cost for the year.",
+          "answer": 54000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6000 × 5 = 30 000"
+            },
+            {
+              "code": "A1",
+              "text": "54 000"
+            }
+          ],
+          "working": "24 000 + 30 000 = $54 000"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the average cost per visit.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "54 000 ÷ 6000"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "54 000 ÷ 6000 = $9"
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which cost is a fixed cost for a restaurant?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the fixed cost.",
+          "options": [
+            "rent for the building",
+            "food ingredients",
+            "paper napkins",
+            "packaging for takeaways"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A large firm finds that communication between departments has become slow and managers lose control.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this an example of?",
+          "options": [
+            "a diseconomy of scale",
+            "a purchasing economy",
+            "a financial economy",
+            "a marketing economy"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "GreenGrow is a growing garden-products company.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two economies of scale GreenGrow could benefit from as it grows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Purchasing economies — bulk discounts on materials."
+            },
+            {
+              "code": "B1",
+              "text": "Financial economies — cheaper loans from banks."
+            },
+            {
+              "code": "B1",
+              "text": "Marketing economies — advertising costs spread over more units."
+            },
+            {
+              "code": "B1",
+              "text": "Technical economies — can afford more efficient machinery."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one diseconomy of scale GreenGrow might suffer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Poor communication as more layers are added."
+            },
+            {
+              "code": "B1",
+              "text": "Low morale as workers feel less valued."
+            },
+            {
+              "code": "B1",
+              "text": "Slow decision-making / coordination problems."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A new business is using break-even analysis to plan its first year.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two uses of break-even analysis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows how many units must be sold to cover costs."
+            },
+            {
+              "code": "B1",
+              "text": "Shows the effect of changing price or costs on profit."
+            },
+            {
+              "code": "B1",
+              "text": "Helps support a loan application."
+            },
+            {
+              "code": "B1",
+              "text": "Shows the margin of safety."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two limitations of break-even analysis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Assumes all output is sold."
+            },
+            {
+              "code": "B1",
+              "text": "Assumes price and variable cost per unit stay the same."
+            },
+            {
+              "code": "B1",
+              "text": "Fixed costs may change at higher output."
+            },
+            {
+              "code": "B1",
+              "text": "Only as accurate as the forecast data."
+            }
+          ],
+          "label": "b",
+          "lines": 5
+        }
+      ]
+    }
+  ]
+}

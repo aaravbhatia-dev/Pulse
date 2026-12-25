@@ -1,0 +1,122 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.17",
+  "questions": [
+    {
+      "id": "0580-1.17-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "${{P}} is invested at {{r}}% per year compound interest.",
+      "template": {
+        "vars": [
+          {
+            "name": "P",
+            "min": 500,
+            "max": 5000,
+            "step": 100
+          },
+          {
+            "name": "r",
+            "min": 2,
+            "max": 6,
+            "step": 0.5
+          },
+          {
+            "name": "n",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "P * (1 + r / 100) ^ n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the value after {{n}} years.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{P}} × (1 + {{r}}/100)^{{n}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{P}} × (1 + {{r}}/100)^{{n}} = {{ans}}",
+          "sf": 6
+        }
+      ]
+    },
+    {
+      "id": "0580-1.17-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car is worth ${{P}}. Its value falls by {{r}}% each year.",
+      "template": {
+        "vars": [
+          {
+            "name": "P",
+            "min": 8000,
+            "max": 20000,
+            "step": 1000
+          },
+          {
+            "name": "r",
+            "min": 8,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "n",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "P * (1 - r / 100) ^ n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its value after {{n}} years.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "multiplier 1 − {{r}}/100"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{P}} × (1 − {{r}}/100)^{{n}} = {{ans}}",
+          "sf": 6
+        }
+      ]
+    }
+  ]
+}

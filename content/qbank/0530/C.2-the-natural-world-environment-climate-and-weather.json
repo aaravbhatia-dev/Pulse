@@ -1,0 +1,101 @@
+{
+  "subject": "0530",
+  "topicId": "0530-C.2",
+  "questions": [
+    {
+      "id": "0530-C.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "El tiempo.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «Hace viento»?",
+          "options": [
+            "It’s windy.",
+            "It’s raining.",
+            "It’s cloudy.",
+            "It’s foggy."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.2-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nEn mi barrio hemos plantado árboles y hemos puesto contenedores para reciclar vidrio. Sin embargo, todavía hay mucha contaminación porque muchas personas usan el coche para todo.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Da dos cosas que han hecho en el barrio.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "plantar árboles"
+            },
+            {
+              "code": "B1",
+              "text": "poner contenedores para reciclar vidrio"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Por qué todavía hay contaminación?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "muchas personas usan el coche para todo"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0530-C.2-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "El medio ambiente.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Escribe dos frases sobre lo que haces para cuidar el medio ambiente.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "dos acciones diferentes"
+            },
+            {
+              "code": "B1",
+              "text": "verbos en presente correctos"
+            }
+          ],
+          "model": "Apago las luces cuando salgo de una habitación. Llevo mi propia bolsa cuando voy de compras.",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1655 @@
+{
+  "subject": "0417",
+  "topicId": "0417-17",
+  "questions": [
+    {
+      "id": "0417-17-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mail merge combines documents.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a mail merge combine?",
+          "options": [
+            "a master document and a data source",
+            "two images",
+            "a chart and a table",
+            "a header and a footer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the data source.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Title",
+          "FirstName",
+          "Surname",
+          "Class",
+          "Fee due ($)",
+          "Paid"
+        ],
+        "rows": [
+          [
+            "Mr",
+            "Arun",
+            "Mehta",
+            "9A",
+            "45",
+            "No"
+          ],
+          [
+            "Ms",
+            "Lina",
+            "Hassan",
+            "10B",
+            "45",
+            "Yes"
+          ],
+          [
+            "Mrs",
+            "Grace",
+            "Okafor",
+            "9A",
+            "60",
+            "No"
+          ],
+          [
+            "Mr",
+            "Tom",
+            "Reyes",
+            "11C",
+            "60",
+            "No"
+          ]
+        ],
+        "caption": "Data source for a mail merge to parents"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Letters are needed only for parents who have not paid. How many letters will be produced?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the master document.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              340,
+              190
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              32
+            ],
+            "s": "Riverside College",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              58
+            ],
+            "s": "«Title» «FirstName» «Surname»",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              98
+            ],
+            "s": "Dear «Title» «Surname»,",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              118
+            ],
+            "s": "The trip fee of $«Fee due» for class «Class»",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              138
+            ],
+            "s": "is due by Friday 20 June.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              178
+            ],
+            "s": "Yours sincerely,  Ms K. Rao",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A master document for a mail merge with merge fields: «Title» «Surname» in the greeting, «FirstName» in the address, and «Fee due» in the text"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does «Surname» represent?",
+          "options": [
+            "a merge field replaced by each record’s surname",
+            "text that is always printed as «Surname»",
+            "a spelling error",
+            "a header"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data sources can be different files.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which file can be used as a mail merge data source?",
+          "options": [
+            "a spreadsheet or database table",
+            "an image file",
+            "an audio file",
+            "a video file"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Merges can be filtered.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do you produce letters only for class 9A?",
+          "options": [
+            "filter the records where Class = 9A before merging",
+            "delete the other letters after printing",
+            "type the letters by hand",
+            "sort by surname"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Templates speed up production.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of using a template for invoices?",
+          "options": [
+            "every invoice has the same layout and is quicker to create",
+            "invoices are encrypted",
+            "invoices cannot be edited",
+            "it removes the need for data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Automated contents pages need styles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What must headings use for an automated table of contents?",
+          "options": [
+            "heading styles",
+            "bold text only",
+            "larger font only",
+            "page breaks"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mail merge saves time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of mail merge?",
+          "options": [
+            "many personalised letters can be produced quickly",
+            "every letter must be typed separately",
+            "it works only for one letter",
+            "it removes the need for a printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Merges can include conditions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature prints “Please pay now” only when Paid = No?",
+          "options": [
+            "an IF…THEN…ELSE merge field",
+            "a page break",
+            "a section break",
+            "a footer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Merged documents can be checked.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should merged letters be previewed before printing?",
+          "options": [
+            "to check fields show the right data in the right places",
+            "to change the data source",
+            "to make the letters shorter",
+            "to remove the merge fields"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Labels can be merged.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which mail merge output prints names and addresses on sticky labels?",
+          "options": [
+            "labels",
+            "letters",
+            "directory",
+            "envelopes only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Field codes show instructions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is shown when field codes are toggled on?",
+          "options": [
+            "the instructions behind fields instead of their results",
+            "the printed result only",
+            "the file name",
+            "nothing"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the data source.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Title",
+          "FirstName",
+          "Surname",
+          "Class",
+          "Fee due ($)",
+          "Paid"
+        ],
+        "rows": [
+          [
+            "Mr",
+            "Arun",
+            "Mehta",
+            "9A",
+            "45",
+            "No"
+          ],
+          [
+            "Ms",
+            "Lina",
+            "Hassan",
+            "10B",
+            "45",
+            "Yes"
+          ],
+          [
+            "Mrs",
+            "Grace",
+            "Okafor",
+            "9A",
+            "60",
+            "No"
+          ],
+          [
+            "Mr",
+            "Tom",
+            "Reyes",
+            "11C",
+            "60",
+            "No"
+          ]
+        ],
+        "caption": "Data source for a mail merge to parents"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which field would be used in the greeting “Dear Mrs Okafor”?",
+          "options": [
+            "Title and Surname",
+            "FirstName and Class",
+            "Fee due",
+            "Paid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A dentist sends appointment reminders using mail merge.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the main steps of a mail merge.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Create/open the master document and select/connect the data source."
+            },
+            {
+              "code": "B1",
+              "text": "Insert merge fields where personal data is needed."
+            },
+            {
+              "code": "B1",
+              "text": "Preview/filter, then merge to print/new document/email."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-17-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Mail merge is used by many organisations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of mail merge. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves time."
+            },
+            {
+              "code": "B1",
+              "text": "Personalised letters."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer typing errors."
+            },
+            {
+              "code": "B1",
+              "text": "Same letter for many people."
+            },
+            {
+              "code": "B1",
+              "text": "Can filter recipients."
+            },
+            {
+              "code": "B1",
+              "text": "Data reused."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An automated table of contents is used in a 60-page handbook.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why it is better than typing one by hand.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Page numbers update automatically when content changes."
+            },
+            {
+              "code": "B1",
+              "text": "All headings are included/saves time/fewer errors."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company keeps a template for all its letters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two items the template should contain. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Logo."
+            },
+            {
+              "code": "B1",
+              "text": "Company address."
+            },
+            {
+              "code": "B1",
+              "text": "Styles/fonts."
+            },
+            {
+              "code": "B1",
+              "text": "Margins."
+            },
+            {
+              "code": "B1",
+              "text": "Date field."
+            },
+            {
+              "code": "B1",
+              "text": "Placeholder text."
+            },
+            {
+              "code": "B1",
+              "text": "Footer with contact details."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A mail merge prints “«Surname»” on every letter instead of names.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the likely cause and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The text was typed rather than inserted as a merge field/data source not connected or merge not run."
+            },
+            {
+              "code": "B1",
+              "text": "Insert real merge fields linked to the data source and complete the merge."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Mail merge can send emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage and one requirement of merging to email.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: no printing/postage; instant delivery."
+            },
+            {
+              "code": "B1",
+              "text": "Requirement: the data source must contain an email address field."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Merge results can be sorted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why letters might be sorted by postcode before printing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They can be posted more easily/cheaply in postcode order."
+            },
+            {
+              "code": "B1",
+              "text": "Delivery sorting is quicker."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table is the data source for a mail merge to parents.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Title",
+          "FirstName",
+          "Surname",
+          "Class",
+          "Fee due ($)",
+          "Paid"
+        ],
+        "rows": [
+          [
+            "Mr",
+            "Arun",
+            "Mehta",
+            "9A",
+            "45",
+            "No"
+          ],
+          [
+            "Ms",
+            "Lina",
+            "Hassan",
+            "10B",
+            "45",
+            "Yes"
+          ],
+          [
+            "Mrs",
+            "Grace",
+            "Okafor",
+            "9A",
+            "60",
+            "No"
+          ],
+          [
+            "Mr",
+            "Tom",
+            "Reyes",
+            "11C",
+            "60",
+            "No"
+          ]
+        ],
+        "caption": "Data source for a mail merge to parents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the filter needed to send letters only to parents who have not paid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Paid = No (Paid equal to “No”)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the surnames that would receive letters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mehta, Okafor, Reyes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the Title field is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Allows a correct, polite greeting (Mr/Ms/Mrs)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the master document for the mail merge.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              340,
+              190
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              32
+            ],
+            "s": "Riverside College",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              58
+            ],
+            "s": "«Title» «FirstName» «Surname»",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              98
+            ],
+            "s": "Dear «Title» «Surname»,",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              118
+            ],
+            "s": "The trip fee of $«Fee due» for class «Class»",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              138
+            ],
+            "s": "is due by Friday 20 June.",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              178
+            ],
+            "s": "Yours sincerely,  Ms K. Rao",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A master document for a mail merge with merge fields: «Title» «Surname» in the greeting, «FirstName» in the address, and «Fee due» in the text"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the greeting line that would be printed for the first record.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dear Mr Mehta,"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the fee sentence that would be printed for Grace Okafor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The trip fee of $60 for class 9A is due by Friday 20 June."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one extra field that should be added to the address.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Address/street/town/postcode"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A charity merges 2000 letters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the data source should be checked first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Errors in the data (e.g. misspelt names) would appear in every affected letter."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test the merge before printing all letters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Preview results/merge a few records/print one test copy."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A report needs a table of contents.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to create it automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply heading styles to headings, then insert a table of contents."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to update it after editing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Update field/update table → entire table."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the document feature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A placeholder such as «FirstName»",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Merge field"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The file containing the names and addresses",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data source"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The letter containing the fixed text",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Master document"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school wants letters to say “Thank you for paying” or “Please pay by Friday” depending on the Paid field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the merge feature needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An IF…THEN…ELSE rule/field based on Paid."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the rule in words.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "IF Paid = Yes THEN “Thank you for paying” ELSE “Please pay by Friday”"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Templates are used for reports.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the difference between a template and a normal document.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Opening a template creates a new document based on it, leaving the template unchanged."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit for a company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent house style/saves time"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A mail merge produces envelopes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the address fields are arranged on the envelope.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert merge fields for name and address lines in the address area."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a postcode field is kept separate in the data source.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Can sort/filter by postcode and format it correctly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A small club with eight members considers mail merge for its newsletter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason mail merge may not be worth it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Few letters, so setting up may take longer than typing."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason it may still be useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data source can be reused for future letters/labels/emails."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Field codes can be displayed in a document.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what a date field code shows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The instruction e.g. { DATE \\@ \"dd/MM/yyyy\" } rather than the date."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a designer might view field codes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check/edit how fields are set up."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A merged document can be saved rather than printed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason to merge to a new document.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check/edit individual letters before printing; keep a record"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large file with many pages"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mail merge can create lists.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which merge type produces a single list of all records, such as a phone directory?",
+          "options": [
+            "directory (catalogue)",
+            "letters",
+            "envelopes",
+            "emails"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A business inserts an index at the end of a manual.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how an automated index is created.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mark the words/terms to be indexed."
+            },
+            {
+              "code": "B1",
+              "text": "Insert the index, which lists terms with page numbers automatically."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the data source for the mail merge.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Title",
+          "FirstName",
+          "Surname",
+          "Class",
+          "Fee due ($)",
+          "Paid"
+        ],
+        "rows": [
+          [
+            "Mr",
+            "Arun",
+            "Mehta",
+            "9A",
+            "45",
+            "No"
+          ],
+          [
+            "Ms",
+            "Lina",
+            "Hassan",
+            "10B",
+            "45",
+            "Yes"
+          ],
+          [
+            "Mrs",
+            "Grace",
+            "Okafor",
+            "9A",
+            "60",
+            "No"
+          ],
+          [
+            "Mr",
+            "Tom",
+            "Reyes",
+            "11C",
+            "60",
+            "No"
+          ]
+        ],
+        "caption": "Data source for a mail merge to parents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how many records are in the data source.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the filter to select parents in class 9A who have not paid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class = 9A AND Paid = No"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Merges can be previewed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does “preview results” do in a mail merge?",
+          "options": [
+            "shows the letter with real data from each record",
+            "deletes the data source",
+            "prints all letters",
+            "removes merge fields"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Footnotes and endnotes are used in reports.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the difference between a footnote and an endnote.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A footnote appears at the bottom of the page; an endnote at the end of the document/section."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one use of a footnote.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Source/reference/extra explanation"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-17-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mail merge fields can be formatted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A merged date appears as 2025-06-14 but should show 14 June 2025. What should be changed?",
+          "options": [
+            "the format of the merge field",
+            "the data source file name",
+            "the printer",
+            "the page orientation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A data source contains blank address lines for some records.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the problem in merged letters and one solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Blank lines appear in the address block."
+            },
+            {
+              "code": "B1",
+              "text": "Use an address block that skips blank fields/clean the data first."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A club merges membership cards from a spreadsheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to connect the spreadsheet as the data source.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select recipients → use existing list → choose the spreadsheet and sheet."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to fit several cards on one page.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the labels/cards option and update all labels with the fields."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Merges personalise documents.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of a merged letter changes for each person?",
+          "options": [
+            "the merge fields",
+            "the fixed text",
+            "the letterhead",
+            "the margins"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company uses document templates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a template prevents the original from being overwritten.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Opening the template creates a new document."
+            },
+            {
+              "code": "B1",
+              "text": "The template file stays unchanged for future use."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

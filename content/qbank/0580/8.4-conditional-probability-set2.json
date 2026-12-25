@@ -1,0 +1,280 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.4",
+  "questions": [
+    {
+      "id": "0580-8.4-003",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The two-way table shows 60 students and whether they have a pet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "pet",
+          "no pet",
+          "total"
+        ],
+        "rows": [
+          [
+            "boys",
+            "14",
+            "16",
+            "30"
+          ],
+          [
+            "girls",
+            "18",
+            "12",
+            "30"
+          ],
+          [
+            "total",
+            "32",
+            "28",
+            "60"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A student with a pet is chosen at random. Find the probability that it is a girl.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "18/32 = 9/16"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A boy is chosen at random. Find the probability that he has no pet.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "16/30 = 8/15"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 6 red and 4 white counters. Two counters are taken without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Given that the first counter is red, find the probability that the second is also red.",
+          "answer": 0.556,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5/9"
+            }
+          ],
+          "working": "5 red left out of 9",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find P(A | B).",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.2 ÷ 0.4"
+            },
+            {
+              "code": "A1",
+              "text": "0.5"
+            }
+          ],
+          "working": "P(A ∩ B) ÷ P(B)"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "If it is sunny, the probability that Kim walks to school is 0.8. If it is not sunny, it is 0.3. The probability that it is sunny is 0.6.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the probability that Kim walks to school.",
+          "answer": 0.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.6 × 0.8 + 0.4 × 0.3"
+            },
+            {
+              "code": "A1",
+              "text": "0.6"
+            }
+          ],
+          "working": "0.48 + 0.12"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Given that Kim walks, find the probability that it is sunny.",
+          "answer": 0.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.48 ÷ 0.6"
+            },
+            {
+              "code": "A1",
+              "text": "0.8"
+            }
+          ],
+          "working": "0.48 ÷ 0.6 = 0.8"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box has 5 good and 3 faulty fuses. Three are taken at random without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that all three are good.",
+          "answer": 0.179,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5/8 × 4/7 × 3/6"
+            },
+            {
+              "code": "A1",
+              "text": "5/28"
+            }
+          ],
+          "working": "60/336 = 5/28"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a Venn diagram, n(A) = 20, n(B) = 15, n(A ∩ B) = 6 and n(ℰ) = 40.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is P(B | A)?",
+          "options": [
+            "6/20",
+            "6/15",
+            "6/40",
+            "15/40"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "P(A) = 0.3, P(B) = 0.5 and P(A ∩ B) = 0.15.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that A and B are independent.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "P(A) × P(B) = 0.15 = P(A ∩ B), or P(A | B) = 0.15 ÷ 0.5 = 0.3 = P(A)"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-010",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two cards are taken without replacement from 5 cards numbered 1, 2, 3, 4, 5.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that both numbers are odd.",
+          "answer": 0.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3/5 × 2/4"
+            },
+            {
+              "code": "A1",
+              "text": "0.3"
+            }
+          ],
+          "working": "6/20"
+        }
+      ]
+    }
+  ]
+}

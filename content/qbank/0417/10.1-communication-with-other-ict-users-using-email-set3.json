@@ -1,0 +1,1724 @@
+{
+  "subject": "0417",
+  "topicId": "0417-10.1",
+  "questions": [
+    {
+      "id": "0417-10.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email is a common communication method.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which email field is used to send a copy to someone else so that all recipients can see it?",
+          "options": [
+            "Cc",
+            "Bcc",
+            "Subject",
+            "Attachment"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the email.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              400,
+              170
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              36
+            ],
+            "s": "To:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              36
+            ],
+            "s": "team@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              60
+            ],
+            "s": "Cc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              60
+            ],
+            "s": "head@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              84
+            ],
+            "s": "Bcc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              84
+            ],
+            "s": "Parents (group of 240)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              108
+            ],
+            "s": "Subject:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              108
+            ],
+            "s": "Sports day moved to Friday",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              128,
+              410,
+              128
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              152
+            ],
+            "s": "Attachment: timetable.pdf (180 KB)",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An email being written: To field shows team@school.org, Cc shows head@school.org, Bcc shows parents list, Subject shows Sports day moved to Friday, with an attachment called timetable.pdf"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the parents in the Bcc field?",
+          "options": [
+            "so their addresses are hidden from all other recipients",
+            "so they receive it last",
+            "so they cannot read it",
+            "so the email is encrypted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the email.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              400,
+              170
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              36
+            ],
+            "s": "To:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              36
+            ],
+            "s": "team@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              60
+            ],
+            "s": "Cc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              60
+            ],
+            "s": "head@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              84
+            ],
+            "s": "Bcc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              84
+            ],
+            "s": "Parents (group of 240)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              108
+            ],
+            "s": "Subject:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              108
+            ],
+            "s": "Sports day moved to Friday",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              128,
+              410,
+              128
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              152
+            ],
+            "s": "Attachment: timetable.pdf (180 KB)",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An email being written: To field shows team@school.org, Cc shows head@school.org, Bcc shows parents list, Subject shows Sports day moved to Friday, with an attachment called timetable.pdf"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What will happen to timetable.pdf?",
+          "options": [
+            "it will be sent as an attachment with the email",
+            "it will be deleted",
+            "it will be printed automatically",
+            "it will replace the subject line"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Netiquette is good online behaviour.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is good email netiquette?",
+          "options": [
+            "use a clear subject line and polite language",
+            "type everything in capital letters",
+            "forward chain letters to everyone",
+            "leave the subject blank"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Spam is unwanted email.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is spam?",
+          "options": [
+            "unsolicited bulk email, often advertising",
+            "an email from a friend",
+            "an encrypted email",
+            "a reply to a question"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email groups save time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the advantage of an email group (contact list)?",
+          "options": [
+            "one address sends the message to many people at once",
+            "it encrypts every email",
+            "it blocks spam",
+            "it makes attachments smaller"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Forwarding passes an email on.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What should you consider before forwarding an email?",
+          "options": [
+            "whether the original sender would want it shared",
+            "the colour of the email",
+            "the size of your screen",
+            "the time of day"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Capital letters have meaning online.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should you avoid writing whole emails in capital letters?",
+          "options": [
+            "it is seen as shouting",
+            "it uses more storage",
+            "it cannot be sent",
+            "it is encrypted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Laws apply to marketing emails.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a legal requirement for many marketing emails?",
+          "options": [
+            "a clear way to unsubscribe",
+            "at least five attachments",
+            "a red font",
+            "no subject line"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Attachments can be dangerous.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which attachment is most likely to contain malware?",
+          "options": [
+            "an unexpected .exe file from an unknown sender",
+            "a photo from a friend you asked for",
+            "a PDF timetable from your school you expected",
+            "a document you sent yourself"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email has limits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a large video fail to send as an attachment?",
+          "options": [
+            "it exceeds the maximum attachment size",
+            "videos cannot be emailed ever",
+            "the subject is too short",
+            "Bcc was used"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Employers set email rules.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a company have an acceptable-use policy for email?",
+          "options": [
+            "to make sure staff use email professionally and securely",
+            "to stop all emails",
+            "to make emails slower",
+            "to share passwords"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Cc and Bcc are both used in emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between Cc and Bcc.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cc recipients’ addresses can be seen by all recipients."
+            },
+            {
+              "code": "B1",
+              "text": "Bcc recipients’ addresses are hidden from the others."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Netiquette applies to emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three rules of netiquette. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Be polite."
+            },
+            {
+              "code": "B1",
+              "text": "Do not use all capitals."
+            },
+            {
+              "code": "B1",
+              "text": "Clear subject."
+            },
+            {
+              "code": "B1",
+              "text": "Check spelling."
+            },
+            {
+              "code": "B1",
+              "text": "Do not forward without permission."
+            },
+            {
+              "code": "B1",
+              "text": "Keep it concise."
+            },
+            {
+              "code": "B1",
+              "text": "No offensive language."
+            },
+            {
+              "code": "B1",
+              "text": "Reply promptly."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Spam filters are used by email providers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a spam filter helps users.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It detects likely spam using rules/content/sender."
+            },
+            {
+              "code": "B1",
+              "text": "It moves it to a junk folder so the inbox is not cluttered and dangerous emails are avoided."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company sends emails to customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two legal requirements it should follow. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customers must have agreed/opted in."
+            },
+            {
+              "code": "B1",
+              "text": "Must include an unsubscribe option."
+            },
+            {
+              "code": "B1",
+              "text": "Must identify the sender."
+            },
+            {
+              "code": "B1",
+              "text": "Must not be misleading."
+            },
+            {
+              "code": "B1",
+              "text": "Protect personal data."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An employee accidentally replies to all 500 staff.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain two problems this causes and one way to avoid it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wastes staff time/clutters inboxes."
+            },
+            {
+              "code": "B1",
+              "text": "May share private information with people who should not see it/extra network load."
+            },
+            {
+              "code": "B1",
+              "text": "Avoid: check recipients before sending/use Bcc for large lists/disable reply-all for groups."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Email groups are used by clubs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage and one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: quick to email all members at once."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: group must be kept up to date/messages may reach the wrong people."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Email attachments need care.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two precautions when opening attachments. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only open expected attachments from known senders."
+            },
+            {
+              "code": "B1",
+              "text": "Scan with anti-virus."
+            },
+            {
+              "code": "B1",
+              "text": "Check file type."
+            },
+            {
+              "code": "B1",
+              "text": "Do not enable macros."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows an email being written by a teacher.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              400,
+              170
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              36
+            ],
+            "s": "To:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              36
+            ],
+            "s": "team@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              60
+            ],
+            "s": "Cc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              60
+            ],
+            "s": "head@school.org",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              84
+            ],
+            "s": "Bcc:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              84
+            ],
+            "s": "Parents (group of 240)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              108
+            ],
+            "s": "Subject:",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              108
+            ],
+            "s": "Sports day moved to Friday",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              128,
+              410,
+              128
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              152
+            ],
+            "s": "Attachment: timetable.pdf (180 KB)",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An email being written: To field shows team@school.org, Cc shows head@school.org, Bcc shows parents list, Subject shows Sports day moved to Friday, with an attachment called timetable.pdf"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State who can see the head teacher’s address.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All recipients (team, head and parents)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the teacher used a group for parents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves typing 240 addresses; one entry sends to all"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the subject line is suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is short and tells readers what the email is about."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student writes an email to a teacher asking for an extension.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two features of a suitable email. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear subject."
+            },
+            {
+              "code": "B1",
+              "text": "Polite greeting/closing."
+            },
+            {
+              "code": "B1",
+              "text": "Formal language."
+            },
+            {
+              "code": "B1",
+              "text": "Concise reason."
+            },
+            {
+              "code": "B1",
+              "text": "Correct spelling."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why text-message abbreviations should be avoided.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are informal and may not be understood."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An email appears to come from a colleague but asks for urgent payment to a new bank account.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the employee should be suspicious.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Unusual request/urgency; address may be spoofed; possible fraud/phishing."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two actions the employee should take. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Do not pay."
+            },
+            {
+              "code": "B1",
+              "text": "Check with the colleague by phone."
+            },
+            {
+              "code": "B1",
+              "text": "Report to IT/manager."
+            },
+            {
+              "code": "B1",
+              "text": "Check the sender address."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Spam can be a security risk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two risks of spam. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phishing."
+            },
+            {
+              "code": "B1",
+              "text": "Malware attachments."
+            },
+            {
+              "code": "B1",
+              "text": "Wastes time/storage."
+            },
+            {
+              "code": "B1",
+              "text": "Scams."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way users can reduce spam.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Do not publish email address; use spam filters; unsubscribe from genuine lists; do not reply"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Emails can be forwarded.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one situation where forwarding is appropriate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Passing work information to a colleague who needs it"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one situation where forwarding is inappropriate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sharing private/confidential messages; chain letters/hoaxes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the email feature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A file sent with an email",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Attachment"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A hidden copy to another person",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bcc"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A brief description of the email’s content",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Subject"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Companies archive old emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason for keeping emails.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Legal requirements/evidence/reference"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why archived emails must be secure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They may contain personal/confidential data."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A school is choosing between email and a messaging app to contact parents.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of email.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Formal record; attachments; works on any device; easy to archive"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of the messaging app.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster/more likely to be seen quickly; notifications"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Recommend one for sending a long report, with a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Email: can attach documents and is better for formal/long content."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Email addresses have a structure.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the user name in sara.k@greenfield.org.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "sara.k"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the domain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "greenfield.org"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Large files are often shared by link rather than attachment.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how this works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The file is uploaded to cloud storage and a link is emailed."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Avoids attachment size limits/saves mailbox space"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An email contains offensive jokes and is forwarded around a company.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is a problem for the company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Breaks acceptable-use policy; harassment/legal action; damages reputation"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the company could prevent it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear email policy/training/monitoring/filters/disciplinary action"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-041",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Replying sends a message back.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which button sends a reply to everyone who received the original email?",
+          "options": [
+            "Reply all",
+            "Forward",
+            "Bcc",
+            "Delete"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An out-of-office reply can be set.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what it does and one piece of information it should contain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Automatically replies to incoming emails while the person is away."
+            },
+            {
+              "code": "B1",
+              "text": "Return date/alternative contact."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A charity emails its newsletter to 3000 supporters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why it should not put all addresses in the To field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Everyone would see everyone else’s address (privacy/data protection)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bcc/mailing list service"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email signatures add details.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is usually included in a work email signature?",
+          "options": [
+            "the sender’s name, job title and contact details",
+            "their password",
+            "their home address",
+            "their bank details"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email addresses must be correct.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens if an email is sent to an address that does not exist?",
+          "options": [
+            "it bounces back with an error message",
+            "it is delivered to a random person",
+            "it is printed",
+            "it is stored forever on the sender’s screen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Emails can be encrypted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain when a business should encrypt emails.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When sending confidential/personal data, e.g. medical or financial details."
+            },
+            {
+              "code": "B1",
+              "text": "So the content cannot be read if intercepted."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A worker receives too many emails.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one email feature that helps organise them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Folders; rules/filters; flags; search; labels"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it helps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Important emails are easier to find/prioritise."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email can include attachments.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of an attachment?",
+          "options": [
+            "a PDF file sent with an email",
+            "the subject line",
+            "the sender’s name",
+            "the Reply button"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Chain emails ask readers to forward them to everyone.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two reasons not to forward them. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Often hoaxes/false information."
+            },
+            {
+              "code": "B1",
+              "text": "Spread malware."
+            },
+            {
+              "code": "B1",
+              "text": "Waste time/storage."
+            },
+            {
+              "code": "B1",
+              "text": "Share addresses."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A teacher emails students’ grades.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why each student should receive a separate email.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grades are personal data; others should not see them."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one other way to share grades securely.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Secure school portal/VLE with login"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-10.1-051",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Emails should be proofread.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should an email to a client be checked before sending?",
+          "options": [
+            "to correct mistakes that could look unprofessional",
+            "to make the file larger",
+            "to add more recipients",
+            "to remove the subject"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

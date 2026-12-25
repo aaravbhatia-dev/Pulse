@@ -1,0 +1,1635 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.3",
+  "questions": [
+    {
+      "id": "0625-4.2.3-104",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Potential difference is measured with a voltmeter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is a voltmeter connected?",
+          "options": [
+            "in parallel with the component",
+            "in series with the component",
+            "between the cell and the switch only",
+            "it is not connected to the circuit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-105",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electromotive force (e.m.f.) and potential difference (p.d.) share a unit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the unit?",
+          "options": [
+            "volt (V)",
+            "ampere (A)",
+            "ohm (Ω)",
+            "joule (J)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-106",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "The diagram shows a voltmeter dial.",
+      "diagram": {
+        "kind": "meter",
+        "label": "V",
+        "unit": "V",
+        "min": 0,
+        "max": 10,
+        "major": 2,
+        "minor": 0.2,
+        "value": 7.4,
+        "caption": "Voltmeter reading"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the reading?",
+          "options": [
+            "7.4 V",
+            "7.2 V",
+            "8.4 V",
+            "74 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-107",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows two lamps in series with a 9.0 V battery. V₁ reads 5.0 V.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Two lamps in series with a voltmeter across each"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does V₂ read?",
+          "options": [
+            "4.0 V",
+            "5.0 V",
+            "9.0 V",
+            "14 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two lamps in parallel across a 1.5 V cell.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell",
+            "value": "1.5 V"
+          }
+        ],
+        "caption": "Two lamps in parallel with a voltmeter"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the voltmeter read?",
+          "options": [
+            "1.5 V",
+            "0.75 V",
+            "3.0 V",
+            "0 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The e.m.f. of a source is defined in terms of work done.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes e.m.f.?",
+          "options": [
+            "the electrical work done by the source in moving unit charge around a complete circuit",
+            "the current from the source",
+            "the charge stored in the source",
+            "the resistance of the source"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a voltmeter connected in series with a lamp.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp"
+          },
+          {
+            "el": "voltmeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          }
+        ],
+        "caption": "A voltmeter connected in series with a lamp"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens?",
+          "options": [
+            "The lamp does not light because the voltmeter has a very high resistance.",
+            "The lamp is brighter than normal.",
+            "The voltmeter reads zero.",
+            "The battery short-circuits."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-111",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A battery does 54 J of work moving 9.0 C of charge around a circuit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its e.m.f.?",
+          "options": [
+            "6.0 V",
+            "486 V",
+            "0.17 V",
+            "63 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-112",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The p.d. across a lamp is 12 V. A charge of 5.0 C passes through it.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy is transferred?",
+          "options": [
+            "60 J",
+            "2.4 J",
+            "0.42 J",
+            "17 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-113",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Potential difference is the work done per unit charge.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is equivalent to 1 V?",
+          "options": [
+            "1 J/C",
+            "1 C/J",
+            "1 A/s",
+            "1 J s"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-114",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Three identical 1.5 V cells are connected in series, all facing the same way.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the total e.m.f.?",
+          "options": [
+            "4.5 V",
+            "1.5 V",
+            "0.5 V",
+            "3.0 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-115",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "The diagram shows a voltmeter dial with range 0–3 V.",
+      "diagram": {
+        "kind": "meter",
+        "label": "V",
+        "unit": "V",
+        "min": 0,
+        "max": 3,
+        "major": 1,
+        "minor": 0.1,
+        "value": 1.6,
+        "caption": "Voltmeter reading"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the reading?",
+          "options": [
+            "1.6 V",
+            "1.3 V",
+            "16 V",
+            "2.6 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-116",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A voltmeter has a property that makes it suitable for connecting in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What property is this?",
+          "options": [
+            "very high resistance",
+            "very low resistance",
+            "zero resistance",
+            "it is magnetic"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-117",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "State"
+      ],
+      "stem": "Cells and batteries provide an electromotive force.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define electromotive force (e.m.f.).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The electrical work done by a source in moving unit charge around a complete circuit."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the unit of e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volt (V)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-118",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define",
+        "Describe"
+      ],
+      "stem": "A voltmeter is used to measure potential difference.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Voltmeter across a lamp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define potential difference (p.d.).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The work done by unit charge passing through a component (energy transferred per coulomb)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to connect a voltmeter to measure the p.d. across a lamp.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect it in parallel (across) the lamp, + side to the positive terminal side."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-119",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "The diagram shows two lamps in series with a 9.0 V battery. V₁ reads 3.5 V.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Two lamps in series with a voltmeter across each"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the reading on V₂.",
+          "answer": 5.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5.5 V"
+            }
+          ],
+          "working": "9.0 − 3.5 = 5.5 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the readings add up to the battery e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The energy given to each coulomb by the battery is shared between the lamps."
+            },
+            {
+              "code": "B1",
+              "text": "Energy is conserved."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-120",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows two lamps in parallel with a 1.5 V cell.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell",
+            "value": "1.5 V"
+          }
+        ],
+        "caption": "Two lamps in parallel with a voltmeter"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the p.d. across each lamp and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.5 V across each."
+            },
+            {
+              "code": "B1",
+              "text": "Each lamp is connected directly across the cell, so each coulomb passes through only one lamp."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-121",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 12 V car battery drives a current through a starter motor.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred when 450 C of charge flows.",
+          "answer": 5400,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 × 450"
+            },
+            {
+              "code": "A1",
+              "text": "5400 J"
+            }
+          ],
+          "working": "12 × 450 = 5400 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The current is 150 A. Calculate the time taken for this charge to flow.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "450 ÷ 150"
+            },
+            {
+              "code": "A1",
+              "text": "3.0 s"
+            }
+          ],
+          "working": "450 ÷ 150 = 3.0 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-122",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain",
+        "Calculate"
+      ],
+      "stem": "A cell has an e.m.f. of 1.5 V.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what “an e.m.f. of 1.5 V” means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cell does 1.5 J of work on each coulomb of charge moved round the circuit."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the work done by the cell when 40 C of charge flows.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.5 × 40"
+            },
+            {
+              "code": "A1",
+              "text": "60.0 J"
+            }
+          ],
+          "working": "1.5 × 40 = 60.0 J",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-123",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "The diagram shows a voltmeter dial.",
+      "diagram": {
+        "kind": "meter",
+        "label": "V",
+        "unit": "V",
+        "min": 0,
+        "max": 15,
+        "major": 5,
+        "minor": 0.5,
+        "value": 11.5,
+        "caption": "Voltmeter reading"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Write down the reading.",
+          "answer": 11.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "11.5 V"
+            }
+          ],
+          "working": "read the needle = 11.5 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the value of one small division.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.5 V."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-124",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a voltmeter connected in series with a lamp.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp"
+          },
+          {
+            "el": "voltmeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          }
+        ],
+        "caption": "A voltmeter connected in series with a lamp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the lamp does not light.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A voltmeter has a very high resistance."
+            },
+            {
+              "code": "B1",
+              "text": "So almost no current flows."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the reading on the voltmeter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About the battery e.m.f. (almost all the p.d. is across the voltmeter)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-125",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Cells can be connected in series.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the total e.m.f. of four 1.5 V cells in series all facing the same way.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.0 V"
+            }
+          ],
+          "working": "4 × 1.5 = 6.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "One cell is reversed. Calculate the new total e.m.f.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.0 V"
+            }
+          ],
+          "working": "1.5 + 1.5 + 1.5 − 1.5 = 3.0 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-126",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A lamp transfers 180 J of energy when 15 C of charge passes through it.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across the lamp.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "180 ÷ 15"
+            },
+            {
+              "code": "A1",
+              "text": "12.0 V"
+            }
+          ],
+          "working": "180 ÷ 15 = 12.0 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-127",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "E.m.f. and p.d. are both measured in volts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one difference between e.m.f. and p.d.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "E.m.f. is energy given to charge by a source; p.d. is energy transferred from charge in a component."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-128",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 6.0 V battery delivers a current of 0.25 A for 10 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the charge that flows.",
+          "answer": 150,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.25 × 600"
+            },
+            {
+              "code": "A1",
+              "text": "150 C"
+            }
+          ],
+          "working": "0.25 × 600 = 150 C",
+          "unit": "C"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred by the battery.",
+          "answer": 900,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 × 150"
+            },
+            {
+              "code": "A1",
+              "text": "900 J"
+            }
+          ],
+          "working": "6.0 × 150 = 900 J",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-129",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to measure the e.m.f. of a cell.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she connects the voltmeter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Directly across the terminals of the cell (in parallel), with nothing else connected / switch open."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a digital voltmeter may be preferred.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It gives a precise reading without parallax error."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-130",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Three identical lamps are connected in series to a 6.0 V battery.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the p.d. across each lamp.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2.0 V"
+            }
+          ],
+          "working": "6.0 ÷ 3 = 2.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why each lamp is dimmer than one lamp on its own across the battery.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each lamp gets only one third of the p.d."
+            },
+            {
+              "code": "B1",
+              "text": "So less current and power in each lamp."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-131",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student says “a battery stores current”.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what a battery actually stores and provides.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It stores chemical energy."
+            },
+            {
+              "code": "B1",
+              "text": "It provides an e.m.f. that transfers energy to charges, making current flow."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-132",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that the p.d.s across two lamps in series add up to the battery e.m.f.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Two lamps in series with a voltmeter across each"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect two lamps in series with a battery and switch."
+            },
+            {
+              "code": "B1",
+              "text": "Connect a voltmeter across each lamp in turn and across the battery."
+            },
+            {
+              "code": "B1",
+              "text": "Compare V₁ + V₂ with the battery reading."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-133",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows voltmeter readings across components in a series circuit.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "component",
+          "supply",
+          "lamp",
+          "resistor",
+          "switch"
+        ],
+        "rows": [
+          [
+            "p.d. / V",
+            "6.0",
+            "2.1",
+            "3.6",
+            "0.3"
+          ]
+        ],
+        "caption": "P.d.s in a series circuit"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the results support the rule for p.d.s in series.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.1 + 3.6 + 0.3 = 6.0 V, equal to the supply reading."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the p.d. across the switch is small but not zero.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The switch contacts have a small resistance."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-134",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "A student reads the voltmeter shown.",
+      "diagram": {
+        "kind": "meter",
+        "label": "V",
+        "unit": "V",
+        "min": 0,
+        "max": 10,
+        "major": 2,
+        "minor": 0.2,
+        "value": 7.4,
+        "caption": "Voltmeter reading"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Write down the reading.",
+          "answer": 7.4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7.4 V"
+            }
+          ],
+          "working": "read the needle = 7.4 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how to avoid parallax error.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "View the needle at right angles to the scale."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-135",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student needs to measure a p.d. of about 2 V.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which voltmeter range is most suitable: 0–15 V, 0–5 V or 0–3 V, and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0–3 V."
+            },
+            {
+              "code": "B1",
+              "text": "It gives the most precise reading while still covering 2 V."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-136",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the p.d. across a lamp changes as more identical lamps are added in series.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect one lamp to a battery with a voltmeter across it; record the p.d."
+            },
+            {
+              "code": "B1",
+              "text": "Add identical lamps in series one at a time; record the p.d. across the first lamp each time."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the same battery; check the battery e.m.f. stays constant."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-137",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "The table shows the p.d. across one lamp as more identical lamps are added in series to a 6.0 V battery.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of lamps",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "p.d. across one lamp / V",
+            "6.0",
+            "3.0",
+            "2.0",
+            "1.5"
+          ]
+        ],
+        "caption": "P.d. across one lamp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The p.d. across each lamp decreases as more lamps are added."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the p.d. × number of lamps is about 6 V.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6.0 × 1, 3.0 × 2, 2.0 × 3, 1.5 × 4 all ≈ 6.0 V."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-138",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses a digital multimeter to measure the p.d. across a resistor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the setting she must choose and how the meter is connected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A d.c. voltage (V) setting with a suitable range."
+            },
+            {
+              "code": "B1",
+              "text": "In parallel across the resistor."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-139",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student finds the voltmeter reads −2.4 V across a lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest the reason and how to correct it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The voltmeter terminals are connected the wrong way round."
+            },
+            {
+              "code": "B1",
+              "text": "Swap the leads so + is connected to the side nearer the positive terminal."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-140",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student measures the e.m.f. of a cell as 1.52 V with the switch open and 1.38 V when a lamp is lit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the reading falls when the lamp is lit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cell has internal resistance; some energy is transferred inside the cell when current flows."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which reading is the e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.52 V (no current flowing)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-141",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to check that the p.d. is the same across each branch of a parallel circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell",
+            "value": "1.5 V"
+          }
+        ],
+        "caption": "Two lamps in parallel with a voltmeter"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up two (or three) lamps in parallel with a cell."
+            },
+            {
+              "code": "B1",
+              "text": "Connect the voltmeter across each lamp in turn and across the cell; compare the readings."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-142",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the number of cells in series affects the p.d. across a resistor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same resistor / same type of cell / same wires."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.3-143",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In an experiment, a heater connected to a 12 V supply transfers 2880 J.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the charge that flowed through the heater.",
+          "answer": 240,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2880 ÷ 12"
+            },
+            {
+              "code": "A1",
+              "text": "240 C"
+            }
+          ],
+          "working": "2880 ÷ 12 = 240 C",
+          "unit": "C"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

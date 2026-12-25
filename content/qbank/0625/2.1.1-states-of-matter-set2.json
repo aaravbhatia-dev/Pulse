@@ -1,0 +1,176 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.1.1",
+  "questions": [
+    {
+      "id": "0625-2.1.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A substance has no fixed shape and no fixed volume. It spreads out to fill any container.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which state is the substance in?",
+          "options": [
+            "gas",
+            "liquid",
+            "solid",
+            "it could be a solid or a liquid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "On a cold morning, water vapour in the air turns into droplets on a window.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this change of state called?",
+          "options": [
+            "condensation",
+            "evaporation",
+            "melting",
+            "solidification"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "A table compares the properties of the three states of matter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether each state has a fixed shape.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "solid: yes; liquid: no (takes the shape of its container); gas: no"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether each state has a fixed volume.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "solid: yes; liquid: yes; gas: no (fills its container)"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which state is the easiest to compress and describe one everyday use of this property.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "gas"
+            },
+            {
+              "code": "B1",
+              "text": "e.g. air in car tyres / gas cylinders / bicycle pumps / air bags"
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Four changes of state are listed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which change does the substance release thermal energy to its surroundings?",
+          "options": [
+            "liquid to solid",
+            "solid to liquid",
+            "liquid to gas",
+            "solid to gas"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Solidification (freezing) releases energy as bonds form between particles. The other changes all need energy to be supplied."
+    },
+    {
+      "id": "0625-2.1.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A block of wax is heated from room temperature until it melts, and then the liquid wax is heated until it starts to boil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the two changes of state that take place, in order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "melting"
+            },
+            {
+              "code": "B1",
+              "text": "then boiling (evaporation at the boiling point)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the shape and volume of the wax change when it melts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It loses its fixed shape and flows to take the shape of the container."
+            },
+            {
+              "code": "B1",
+              "text": "Its volume stays about the same (it may increase slightly)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

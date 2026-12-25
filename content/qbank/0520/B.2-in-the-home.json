@@ -1,0 +1,92 @@
+{
+  "subject": "0520",
+  "topicId": "0520-B.2",
+  "questions": [
+    {
+      "id": "0520-B.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "À la maison.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Où est-ce qu’on prépare les repas ?",
+          "options": [
+            "dans la cuisine",
+            "dans la salle de bains",
+            "dans le jardin",
+            "dans la chambre"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-B.2-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nNous habitons dans un appartement au troisième étage. Il y a deux chambres, un petit salon et un balcon avec des plantes. Je partage ma chambre avec ma sœur, ce qui est parfois difficile.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "À quel étage est l’appartement ?",
+          "options": [
+            "au troisième étage",
+            "au rez-de-chaussée",
+            "au deuxième étage",
+            "au dernier étage"
+          ],
+          "key": 0,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Qu’est-ce qui est parfois difficile ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "partager sa chambre avec sa sœur"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0520-B.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Les tâches ménagères.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Que veut dire « Je fais la vaisselle » ?",
+          "options": [
+            "I do the washing-up.",
+            "I do the shopping.",
+            "I make my bed.",
+            "I do the vacuuming."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

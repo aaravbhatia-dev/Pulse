@@ -1,0 +1,187 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.1.1",
+  "questions": [
+    {
+      "id": "0625-5.1.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An atom has a central nucleus with electrons around it.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about the nucleus is correct?",
+          "options": [
+            "It is very small compared with the atom and contains almost all of its mass.",
+            "It takes up most of the volume of the atom.",
+            "It contains the electrons and protons.",
+            "It has a negative charge."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A neutral atom loses two electrons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is formed?",
+          "options": [
+            "a positive ion with a charge of +2",
+            "a negative ion with a charge of −2",
+            "an isotope of the atom",
+            "a neutral atom of a different element"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.1-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In the alpha-particle scattering experiment, a beam of alpha particles was aimed at a very thin sheet of gold.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why most alpha particles passed straight through the foil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most of the atom is empty space."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a few were deflected through large angles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They passed close to a small, positively charged nucleus."
+            },
+            {
+              "code": "B1",
+              "text": "They were repelled by its positive charge."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why very few bounced back.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The nucleus is tiny, so very few alpha particles hit it almost head-on."
+            },
+            {
+              "code": "B1",
+              "text": "It is massive (contains most of the mass), so it can turn them right round."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The nuclear model of the atom replaced an earlier model.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the structure of an atom according to the nuclear model.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A tiny, dense, positively charged nucleus at the centre, made of protons and neutrons."
+            },
+            {
+              "code": "B1",
+              "text": "Negatively charged electrons orbit the nucleus; most of the atom is empty space."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An atom of sodium contains 11 protons, 12 neutrons and 11 electrons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many particles are in the nucleus?",
+          "options": [
+            "23",
+            "11",
+            "12",
+            "34"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.1-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The alpha-particle scattering experiment gave evidence about the nucleus.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which conclusion could not be made from the experiment alone?",
+          "options": [
+            "The nucleus contains neutrons.",
+            "Most of the atom is empty space.",
+            "The nucleus is positively charged.",
+            "Most of the mass is concentrated in a very small volume."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Neutrons have no charge and do not affect the alpha particles. They were discovered later, by other experiments."
+    }
+  ]
+}

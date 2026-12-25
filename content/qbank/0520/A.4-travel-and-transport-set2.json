@@ -1,0 +1,264 @@
+{
+  "subject": "0520",
+  "topicId": "0520-A.4",
+  "questions": [
+    {
+      "id": "0520-A.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "À la gare : « Le train pour Bordeaux a vingt minutes de retard. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Quel est le problème ?",
+          "options": [
+            "the train is 20 minutes late",
+            "the train is cancelled",
+            "the train leaves in 20 minutes",
+            "the train is full"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Un passant dit : « Prenez la deuxième rue à gauche, puis allez tout droit. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Quelle est la direction ?",
+          "options": [
+            "second street on the left, then straight on",
+            "second street on the right, then turn left",
+            "first street on the left, then straight on",
+            "go back, then turn right"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Choisissez la bonne préposition : « Je vais à l’école ______ pied. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Quel mot complète la phrase ?",
+          "options": [
+            "à",
+            "en",
+            "par",
+            "avec"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nPour aller au collège, Lucas prend le bus à sept heures vingt. Le trajet dure vingt-cinq minutes. Quand il fait beau, il préfère y aller à vélo, parce que c’est plus rapide et moins cher.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "À quelle heure Lucas prend-il le bus ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "à sept heures vingt"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Combien de temps dure le trajet en bus ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "vingt-cinq minutes"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Pourquoi préfère-t-il le vélo ? (deux raisons)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "plus rapide"
+            },
+            {
+              "code": "B1",
+              "text": "moins cher"
+            }
+          ],
+          "lines": 2,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-008",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez l’annonce.\n\nAnnonce : Le vol AF 342 à destination de Montréal partira de la porte 12 à 16 h 05. Les passagers sont priés de se présenter à l’enregistrement deux heures avant le départ.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Quelle est la destination du vol ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Montréal"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "De quelle porte part le vol ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "la porte 12"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Quand faut-il arriver à l’enregistrement ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "deux heures avant le départ"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "Vous êtes à Paris et vous cherchez la gare.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Écrivez une question pour demander le chemin et une question sur l’heure du prochain train pour Lille.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "demande le chemin (Où est la gare ? / Pour aller à la gare, s’il vous plaît ?)"
+            },
+            {
+              "code": "B1",
+              "text": "demande l’heure du prochain train pour Lille"
+            }
+          ],
+          "model": "Pardon, où est la gare, s’il vous plaît ? À quelle heure part le prochain train pour Lille ?",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-010",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nLe week-end dernier, la famille Martin est allée à la mer en voiture. Il y avait beaucoup d’embouteillages et le voyage a duré cinq heures au lieu de trois. La prochaine fois, ils vont prendre le train.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Comment la famille est-elle allée à la mer ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "en voiture"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Pourquoi le voyage a-t-il été long ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "il y avait beaucoup d’embouteillages"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Comment vont-ils voyager la prochaine fois ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "en train"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    }
+  ]
+}

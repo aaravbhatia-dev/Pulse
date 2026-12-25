@@ -1,0 +1,115 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.1",
+  "questions": [
+    {
+      "id": "0625-1.1-010",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Suggest"
+      ],
+      "stem": "A student measures the time for 20 complete swings of a pendulum three times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "attempt",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "time for 20 swings / s",
+            "31.2",
+            "30.8",
+            "31.0"
+          ]
+        ],
+        "caption": "Pendulum timings"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the average time for 20 swings.",
+          "answer": 31.0,
+          "points": [
+            {
+              "code": "A1",
+              "text": "31.0 s"
+            }
+          ],
+          "working": "(31.2 + 30.8 + 31.0) ÷ 3 = 31.0 s",
+          "unit": "s",
+          "sf": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the period of the pendulum (the time for one swing).",
+          "answer": 1.55,
+          "points": [
+            {
+              "code": "M1",
+              "text": "31.0 ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "1.55 s"
+            }
+          ],
+          "working": "31.0 ÷ 20 = 1.55 s",
+          "unit": "s"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the student timed 20 swings instead of one.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The time for one swing is short, so reaction time would cause a large percentage error."
+            },
+            {
+              "code": "B1",
+              "text": "Timing many swings and dividing reduces the effect of this error."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.1-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A boat is steered due north at 4.0 m/s across a river. The river flows due east at 3.0 m/s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the size of the boat’s resultant velocity?",
+          "options": [
+            "5.0 m/s",
+            "7.0 m/s",
+            "1.0 m/s",
+            "3.5 m/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The velocities are at right angles, so use Pythagoras: √(4.0² + 3.0²) = 5.0 m/s."
+    }
+  ]
+}

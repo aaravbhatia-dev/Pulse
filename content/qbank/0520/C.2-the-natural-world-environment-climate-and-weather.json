@@ -1,0 +1,101 @@
+{
+  "subject": "0520",
+  "topicId": "0520-C.2",
+  "questions": [
+    {
+      "id": "0520-C.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "La météo.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Que veut dire « Il pleut » ?",
+          "options": [
+            "It’s raining.",
+            "It’s windy.",
+            "It’s sunny.",
+            "It’s snowing."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-C.2-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nDans mon collège, on recycle le papier et les bouteilles en plastique. Nous avons aussi créé un jardin pour les abeilles. Le problème, c’est que beaucoup d’élèves jettent encore leurs déchets par terre.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Donnez deux actions du collège pour l’environnement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "recycler le papier et les bouteilles en plastique"
+            },
+            {
+              "code": "B1",
+              "text": "un jardin pour les abeilles"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Quel est le problème ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "beaucoup d’élèves jettent leurs déchets par terre"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0520-C.2-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "L’environnement.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Écrivez deux phrases : qu’est-ce que vous faites pour protéger l’environnement ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "deux actions différentes"
+            },
+            {
+              "code": "B1",
+              "text": "verbes au présent corrects"
+            }
+          ],
+          "model": "Je recycle le papier et le verre. Je vais au collège à vélo au lieu de prendre la voiture.",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

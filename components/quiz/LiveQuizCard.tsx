@@ -5,13 +5,15 @@ import { useEffect, useMemo, useState } from 'react';
 import { useDecks } from '@/components/flashcards/useDecks';
 import { Button } from '@/components/ui/Button';
 import { Card, CardHeader } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Input } from '@/components/ui/Field';
 import { Sheet } from '@/components/ui/Sheet';
 import { useToast } from '@/components/ui/Toast';
 import type { Deck } from '@/lib/flashcards';
 import { createRoom, joinRoom, openRooms, quizFromDeck, type QuizQuestionWithAnswer, type QuizRoom } from '@/lib/quiz';
 import { useStudyFit, useStudyFitData } from '@/lib/state/studyfit-store';
 import { SUBJECTS } from '@/lib/syllabus';
-import type { Squad } from '@/lib/types';
+import type { SubjectCode, Squad } from '@/lib/types';
 import { LiveQuizRoom, SoloSpeedDrill } from './QuizScreens';
 
 type Picking = 'host' | 'solo' | null;
@@ -143,27 +145,49 @@ export function LiveQuizCard({ squad }: { squad: Squad | null }) {
 
 function DeckPickerSheet({ open, title, subjects, onClose, onPick }: { open: boolean; title: string; subjects: string[]; onClose: () => void; onPick: (deck: Deck) => void }) {
   const { decks } = useDecks(open);
-  const list = useMemo(() => (decks ?? []).filter((d) => d.cards.length >= 4 && (subjects.length === 0 || subjects.includes(d.subject))), [decks, subjects]);
+  const usable = useMemo(() => (decks ?? []).filter((d) => d.cards.length >= 4 && (subjects.length === 0 || subjects.includes(d.subject))), [decks, subjects]);
+  const choices = useMemo(() => [...new Set(usable.map((d) => d.subject))], [usable]);
+  const [subject, setSubject] = useState<string | null>(null);
+  const [query, setQuery] = useState('');
+  const active = subject && choices.includes(subject as SubjectCode) ? (subject as SubjectCode) : choices[0] ?? null;
+  const q = query.trim().toLowerCase();
+  const list = usable.filter((d) => d.subject === active && (!q || d.title.toLowerCase().includes(q)));
   return (
     <Sheet open={open} onClose={onClose} title={title}>
       {decks === null ? (
         <div className="h-40 animate-pulse rounded-2xl bg-surface" />
       ) : (
-        <ul className="overflow-hidden rounded-[20px] border border-hairline bg-surface [&>*+*]:border-t [&>*+*]:border-hairline">
-          {list.map((deck) => (
-            <li key={deck.key}>
-              <button type="button" onClick={() => onPick(deck)} className="flex w-full items-center gap-3 px-4 py-3 text-left outline-none hover:bg-ink/[0.03] focus-visible:bg-ink/[0.05]">
-                <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: SUBJECTS[deck.subject].color }} aria-hidden />
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate text-[15px] text-ink">{deck.title}</span>
-                  <span className="text-[12px] text-muted">
-                    {SUBJECTS[deck.subject].short} · {deck.cards.length} cards
-                  </span>
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <>
+          {choices.length > 1 ? (
+            <div className="-mx-1 mb-3 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="group" aria-label="Subject">
+              {choices.map((code) => (
+                <Chip key={code} selected={code === active} color={SUBJECTS[code].color} onClick={() => setSubject(code)}>
+                  {SUBJECTS[code].short}
+                </Chip>
+              ))}
+            </div>
+          ) : null}
+          <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Find a topic or deck" aria-label="Find a topic or deck" className="mb-3" />
+          {list.length === 0 ? (
+            <p className="py-6 text-center text-[14px] text-muted">No decks match.</p>
+          ) : (
+            <ul className="max-h-[55vh] overflow-y-auto rounded-[20px] border border-hairline bg-surface [&>*+*]:border-t [&>*+*]:border-hairline">
+              {list.map((deck) => (
+                <li key={deck.key}>
+                  <button type="button" onClick={() => onPick(deck)} className="flex w-full items-center gap-3 px-4 py-3 text-left outline-none hover:bg-ink/[0.03] focus-visible:bg-ink/[0.05]">
+                    <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: SUBJECTS[deck.subject].color }} aria-hidden />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[15px] text-ink">{deck.title}</span>
+                      <span className="text-[12px] text-muted">
+                        {deck.starter ? 'Topic deck' : 'Your deck'} · {deck.cards.length} cards
+                      </span>
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </>
       )}
     </Sheet>
   );

@@ -1,0 +1,93 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.4",
+  "questions": [
+    {
+      "id": "0580-8.4-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Of 50 students, 30 study French, 20 study Spanish and 8 study both.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "A student who studies French is chosen at random. Find the probability that they also study Spanish.",
+          "answer": 0.26666666666666666,
+          "points": [
+            {
+              "code": "M1",
+              "text": "8 out of the 30 French students"
+            },
+            {
+              "code": "A1",
+              "text": "8/30 = 0.267"
+            }
+          ],
+          "working": "8 ÷ 30 = 0.267"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.4-002",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The table shows 40 students by eyesight and handedness.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "left-handed",
+          "right-handed",
+          "total"
+        ],
+        "rows": [
+          [
+            "wears glasses",
+            "3",
+            "9",
+            "12"
+          ],
+          [
+            "no glasses",
+            "5",
+            "23",
+            "28"
+          ],
+          [
+            "total",
+            "8",
+            "32",
+            "40"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Given that a student wears glasses, find the probability that they are left-handed.",
+          "answer": 0.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3 out of 12"
+            },
+            {
+              "code": "A1",
+              "text": "0.25"
+            }
+          ],
+          "working": "3 ÷ 12 = 0.25"
+        }
+      ]
+    }
+  ]
+}

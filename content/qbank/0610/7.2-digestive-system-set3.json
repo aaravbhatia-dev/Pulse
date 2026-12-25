@@ -1,0 +1,2530 @@
+{
+  "subject": "0610",
+  "topicId": "0610-7.2",
+  "questions": [
+    {
+      "id": "0610-7.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows the human digestive system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 360,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              170,
+              20,
+              170,
+              110
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 170 110 Q 180 100 210 110 Q 245 130 230 160 Q 200 180 175 160 Q 165 140 170 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 160 110 Q 80 90 70 130 Q 80 160 160 140 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 130 152 A 10 7 0 1 0 150 152 A 10 7 0 1 0 130 152 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 180 170 Q 220 180 250 170 Q 240 182 180 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 100 310 L 100 190 L 260 190 L 260 310"
+          },
+          {
+            "t": "path",
+            "d": "M 108 310 L 108 198 L 252 198 L 252 310"
+          },
+          {
+            "t": "path",
+            "d": "M 130 215 Q 150 203 170 215 Q 190 227 210 215 Q 225 223 210 229"
+          },
+          {
+            "t": "path",
+            "d": "M 130 237 Q 150 225 170 237 Q 190 249 210 237 Q 225 245 210 251"
+          },
+          {
+            "t": "path",
+            "d": "M 130 259 Q 150 247 170 259 Q 190 271 210 259 Q 225 267 210 273"
+          },
+          {
+            "t": "path",
+            "d": "M 130 281 Q 150 269 170 281 Q 190 293 210 281 Q 225 289 210 295"
+          },
+          {
+            "t": "path",
+            "d": "M 256 310 Q 256 325 210 325 L 190 325 L 190 345"
+          },
+          {
+            "t": "path",
+            "d": "M 178 166 Q 140 188 130 215"
+          },
+          {
+            "t": "path",
+            "d": "M 210 295 Q 160 312 108 302"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              70,
+              300,
+              40
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              44
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              140,
+              300,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              30,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              64
+            ],
+            "s": "C",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              152,
+              30,
+              180
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              184
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              175,
+              320,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              324,
+              174
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              250,
+              330,
+              240
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              334,
+              244
+            ],
+            "s": "F",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              240,
+              340,
+              300
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              344,
+              304
+            ],
+            "s": "G",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              335,
+              80,
+              340
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              76,
+              344
+            ],
+            "s": "H",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of the human digestive system with labels A to H: A oesophagus, B stomach, C liver, D gall bladder, E pancreas, F small intestine, G large intestine (colon), H rectum."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which organ produces bile?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "B"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows the human digestive system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 360,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              170,
+              20,
+              170,
+              110
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 170 110 Q 180 100 210 110 Q 245 130 230 160 Q 200 180 175 160 Q 165 140 170 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 160 110 Q 80 90 70 130 Q 80 160 160 140 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 130 152 A 10 7 0 1 0 150 152 A 10 7 0 1 0 130 152 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 180 170 Q 220 180 250 170 Q 240 182 180 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 100 310 L 100 190 L 260 190 L 260 310"
+          },
+          {
+            "t": "path",
+            "d": "M 108 310 L 108 198 L 252 198 L 252 310"
+          },
+          {
+            "t": "path",
+            "d": "M 130 215 Q 150 203 170 215 Q 190 227 210 215 Q 225 223 210 229"
+          },
+          {
+            "t": "path",
+            "d": "M 130 237 Q 150 225 170 237 Q 190 249 210 237 Q 225 245 210 251"
+          },
+          {
+            "t": "path",
+            "d": "M 130 259 Q 150 247 170 259 Q 190 271 210 259 Q 225 267 210 273"
+          },
+          {
+            "t": "path",
+            "d": "M 130 281 Q 150 269 170 281 Q 190 293 210 281 Q 225 289 210 295"
+          },
+          {
+            "t": "path",
+            "d": "M 256 310 Q 256 325 210 325 L 190 325 L 190 345"
+          },
+          {
+            "t": "path",
+            "d": "M 178 166 Q 140 188 130 215"
+          },
+          {
+            "t": "path",
+            "d": "M 210 295 Q 160 312 108 302"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              70,
+              300,
+              40
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              44
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              140,
+              300,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              30,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              64
+            ],
+            "s": "C",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              152,
+              30,
+              180
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              184
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              175,
+              320,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              324,
+              174
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              250,
+              330,
+              240
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              334,
+              244
+            ],
+            "s": "F",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              240,
+              340,
+              300
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              344,
+              304
+            ],
+            "s": "G",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              335,
+              80,
+              340
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              76,
+              344
+            ],
+            "s": "H",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of the human digestive system with labels A to H: A oesophagus, B stomach, C liver, D gall bladder, E pancreas, F small intestine, G large intestine (colon), H rectum."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is most water absorbed?",
+          "options": [
+            "F",
+            "G",
+            "B",
+            "H"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows the human digestive system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 360,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              170,
+              20,
+              170,
+              110
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 170 110 Q 180 100 210 110 Q 245 130 230 160 Q 200 180 175 160 Q 165 140 170 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 160 110 Q 80 90 70 130 Q 80 160 160 140 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 130 152 A 10 7 0 1 0 150 152 A 10 7 0 1 0 130 152 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 180 170 Q 220 180 250 170 Q 240 182 180 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 100 310 L 100 190 L 260 190 L 260 310"
+          },
+          {
+            "t": "path",
+            "d": "M 108 310 L 108 198 L 252 198 L 252 310"
+          },
+          {
+            "t": "path",
+            "d": "M 130 215 Q 150 203 170 215 Q 190 227 210 215 Q 225 223 210 229"
+          },
+          {
+            "t": "path",
+            "d": "M 130 237 Q 150 225 170 237 Q 190 249 210 237 Q 225 245 210 251"
+          },
+          {
+            "t": "path",
+            "d": "M 130 259 Q 150 247 170 259 Q 190 271 210 259 Q 225 267 210 273"
+          },
+          {
+            "t": "path",
+            "d": "M 130 281 Q 150 269 170 281 Q 190 293 210 281 Q 225 289 210 295"
+          },
+          {
+            "t": "path",
+            "d": "M 256 310 Q 256 325 210 325 L 190 325 L 190 345"
+          },
+          {
+            "t": "path",
+            "d": "M 178 166 Q 140 188 130 215"
+          },
+          {
+            "t": "path",
+            "d": "M 210 295 Q 160 312 108 302"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              70,
+              300,
+              40
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              44
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              140,
+              300,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              30,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              64
+            ],
+            "s": "C",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              152,
+              30,
+              180
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              184
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              175,
+              320,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              324,
+              174
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              250,
+              330,
+              240
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              334,
+              244
+            ],
+            "s": "F",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              240,
+              340,
+              300
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              344,
+              304
+            ],
+            "s": "G",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              335,
+              80,
+              340
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              76,
+              344
+            ],
+            "s": "H",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of the human digestive system with labels A to H: A oesophagus, B stomach, C liver, D gall bladder, E pancreas, F small intestine, G large intestine (colon), H rectum."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which organ stores bile?",
+          "options": [
+            "D",
+            "C",
+            "E",
+            "A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Food passes along the alimentary canal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the correct order?",
+          "options": [
+            "mouth, oesophagus, stomach, small intestine, large intestine",
+            "mouth, stomach, oesophagus, small intestine, large intestine",
+            "mouth, oesophagus, large intestine, small intestine, stomach",
+            "mouth, small intestine, stomach, large intestine"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Several processes happen in the digestive system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is ingestion?",
+          "options": [
+            "taking substances into the body through the mouth",
+            "removing undigested food",
+            "breaking down large molecules",
+            "using absorbed molecules in cells"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Absorbed food molecules are used by cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this process called?",
+          "options": [
+            "assimilation",
+            "egestion",
+            "ingestion",
+            "absorption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cholera is a disease of the digestive system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is cholera spread?",
+          "options": [
+            "in water contaminated with faeces",
+            "by mosquitoes",
+            "through the air",
+            "by touching skin"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Diarrhoea causes the loss of watery faeces.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is dehydration from diarrhoea treated?",
+          "options": [
+            "oral rehydration therapy (water with salts and sugar)",
+            "antibiotics only",
+            "eating more fibre",
+            "stopping drinking"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pancreas is an associated organ of the digestive system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which substances does it release into the small intestine?",
+          "options": [
+            "amylase, protease and lipase",
+            "bile only",
+            "hydrochloric acid",
+            "pepsin only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The stomach contains hydrochloric acid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is one function of the acid?",
+          "options": [
+            "kills harmful microorganisms in food",
+            "digests fat",
+            "absorbs water",
+            "neutralises bile"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Faeces are stored before egestion.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are faeces stored?",
+          "options": [
+            "rectum",
+            "colon",
+            "stomach",
+            "gall bladder"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cholera bacteria produce a toxin.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does the toxin cause diarrhoea?",
+          "options": [
+            "It causes chloride ions to be secreted into the gut, so water follows by osmosis.",
+            "It stops peristalsis.",
+            "It destroys the villi completely.",
+            "It blocks the bile duct."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The liver makes a substance that is stored in the gall bladder.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Into which part of the gut is this substance released?",
+          "options": [
+            "duodenum",
+            "stomach",
+            "colon",
+            "oesophagus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The oesophagus connects the mouth to the stomach.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how food moves down the oesophagus even when a person is upside down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Peristalsis – muscle contractions push the food along."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the muscle layers involved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Circular and longitudinal muscles."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the human digestive system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 360,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              170,
+              20,
+              170,
+              110
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 170 110 Q 180 100 210 110 Q 245 130 230 160 Q 200 180 175 160 Q 165 140 170 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 160 110 Q 80 90 70 130 Q 80 160 160 140 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 130 152 A 10 7 0 1 0 150 152 A 10 7 0 1 0 130 152 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 180 170 Q 220 180 250 170 Q 240 182 180 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 100 310 L 100 190 L 260 190 L 260 310"
+          },
+          {
+            "t": "path",
+            "d": "M 108 310 L 108 198 L 252 198 L 252 310"
+          },
+          {
+            "t": "path",
+            "d": "M 130 215 Q 150 203 170 215 Q 190 227 210 215 Q 225 223 210 229"
+          },
+          {
+            "t": "path",
+            "d": "M 130 237 Q 150 225 170 237 Q 190 249 210 237 Q 225 245 210 251"
+          },
+          {
+            "t": "path",
+            "d": "M 130 259 Q 150 247 170 259 Q 190 271 210 259 Q 225 267 210 273"
+          },
+          {
+            "t": "path",
+            "d": "M 130 281 Q 150 269 170 281 Q 190 293 210 281 Q 225 289 210 295"
+          },
+          {
+            "t": "path",
+            "d": "M 256 310 Q 256 325 210 325 L 190 325 L 190 345"
+          },
+          {
+            "t": "path",
+            "d": "M 178 166 Q 140 188 130 215"
+          },
+          {
+            "t": "path",
+            "d": "M 210 295 Q 160 312 108 302"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              70,
+              300,
+              40
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              44
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              140,
+              300,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              30,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              64
+            ],
+            "s": "C",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              152,
+              30,
+              180
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              184
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              175,
+              320,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              324,
+              174
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              250,
+              330,
+              240
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              334,
+              244
+            ],
+            "s": "F",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              240,
+              340,
+              300
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              344,
+              304
+            ],
+            "s": "G",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              335,
+              80,
+              340
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              76,
+              344
+            ],
+            "s": "H",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of the human digestive system with labels A to H: A oesophagus, B stomach, C liver, D gall bladder, E pancreas, F small intestine, G large intestine (colon), H rectum."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Name organs A, B, E and F.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: oesophagus."
+            },
+            {
+              "code": "B1",
+              "text": "B: stomach."
+            },
+            {
+              "code": "B1",
+              "text": "E: pancreas."
+            },
+            {
+              "code": "B1",
+              "text": "F: small intestine."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the human digestive system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 360,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              170,
+              20,
+              170,
+              110
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 170 110 Q 180 100 210 110 Q 245 130 230 160 Q 200 180 175 160 Q 165 140 170 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 160 110 Q 80 90 70 130 Q 80 160 160 140 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 130 152 A 10 7 0 1 0 150 152 A 10 7 0 1 0 130 152 Z",
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 180 170 Q 220 180 250 170 Q 240 182 180 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 100 310 L 100 190 L 260 190 L 260 310"
+          },
+          {
+            "t": "path",
+            "d": "M 108 310 L 108 198 L 252 198 L 252 310"
+          },
+          {
+            "t": "path",
+            "d": "M 130 215 Q 150 203 170 215 Q 190 227 210 215 Q 225 223 210 229"
+          },
+          {
+            "t": "path",
+            "d": "M 130 237 Q 150 225 170 237 Q 190 249 210 237 Q 225 245 210 251"
+          },
+          {
+            "t": "path",
+            "d": "M 130 259 Q 150 247 170 259 Q 190 271 210 259 Q 225 267 210 273"
+          },
+          {
+            "t": "path",
+            "d": "M 130 281 Q 150 269 170 281 Q 190 293 210 281 Q 225 289 210 295"
+          },
+          {
+            "t": "path",
+            "d": "M 256 310 Q 256 325 210 325 L 190 325 L 190 345"
+          },
+          {
+            "t": "path",
+            "d": "M 178 166 Q 140 188 130 215"
+          },
+          {
+            "t": "path",
+            "d": "M 210 295 Q 160 312 108 302"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              70,
+              300,
+              40
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              44
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              140,
+              300,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              114
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              30,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              64
+            ],
+            "s": "C",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              152,
+              30,
+              180
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              26,
+              184
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              175,
+              320,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              324,
+              174
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              250,
+              330,
+              240
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              334,
+              244
+            ],
+            "s": "F",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              256,
+              240,
+              340,
+              300
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              344,
+              304
+            ],
+            "s": "G",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              335,
+              80,
+              340
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              76,
+              344
+            ],
+            "s": "H",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of the human digestive system with labels A to H: A oesophagus, B stomach, C liver, D gall bladder, E pancreas, F small intestine, G large intestine (colon), H rectum."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the functions of C and D.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C (liver): makes bile."
+            },
+            {
+              "code": "B1",
+              "text": "D (gall bladder): stores bile."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the function of G.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Absorbs water (colon)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Human nutrition involves several stages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Define digestion, absorption and egestion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Digestion: breakdown of large insoluble molecules into small soluble ones."
+            },
+            {
+              "code": "B1",
+              "text": "Absorption: movement of nutrients from the intestines into the blood."
+            },
+            {
+              "code": "B1",
+              "text": "Egestion: passing out of undigested food as faeces through the anus."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Diarrhoea is a major cause of death in young children worldwide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why diarrhoea is dangerous.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loss of large amounts of water and salts (ions)."
+            },
+            {
+              "code": "B1",
+              "text": "Causes dehydration, which can be fatal."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the treatment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oral rehydration therapy – drinking water containing salts and glucose."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-029",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the mass of a child treated with oral rehydration solution.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time after starting treatment / h",
+          "0",
+          "6",
+          "12",
+          "24"
+        ],
+        "rows": [
+          [
+            "child’s mass / kg",
+            "9.2",
+            "9.5",
+            "9.8",
+            "10.1"
+          ]
+        ],
+        "caption": "Child treated with oral rehydration solution"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the increase in mass over 24 hours.",
+          "answer": 0.9,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.90 kg"
+            }
+          ],
+          "working": "10.1 − 9.2 = 0.90 kg",
+          "unit": "kg"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the mass increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The child regains water (and salts) lost through diarrhoea."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cholera causes severe diarrhoea.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how the cholera toxin causes water loss.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The toxin causes chloride ions to be secreted into the small intestine."
+            },
+            {
+              "code": "B1",
+              "text": "This lowers the water potential of the gut contents."
+            },
+            {
+              "code": "B1",
+              "text": "Water moves out of the blood into the gut by osmosis."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The mouth is the first part of the digestive system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two things that happen to food in the mouth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Teeth chew food (physical digestion), increasing surface area."
+            },
+            {
+              "code": "B1",
+              "text": "Saliva (with amylase) begins starch digestion and moistens food."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The small intestine has two parts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the two parts and state the main function of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Duodenum – digestion (receives pancreatic juice and bile)."
+            },
+            {
+              "code": "B1",
+              "text": "Ileum – absorption of digested food."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Food is moved through the alimentary canal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the process and describe how it works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Peristalsis."
+            },
+            {
+              "code": "B1",
+              "text": "Waves of muscle contraction push food along."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cholera is common where there is poor sanitation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two ways to reduce the spread of cholera.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Treat drinking water / boil water."
+            },
+            {
+              "code": "B1",
+              "text": "Proper sewage disposal / hand washing."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The liver and pancreas are associated organs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what “associated organ” means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An organ that helps digestion but that food does not pass through."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Distinguish"
+      ],
+      "stem": "Egestion and excretion are different.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why removing faeces is egestion, not excretion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faeces are mostly undigested food that never entered cells – not made by metabolism."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of excretion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Urea in urine / carbon dioxide breathed out."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The large intestine absorbs water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens if too little water is absorbed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faeces are watery – diarrhoea."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens if too much water is absorbed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faeces are hard – constipation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The stomach churns food.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two functions of the stomach.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Muscular walls churn food (physical digestion)."
+            },
+            {
+              "code": "B1",
+              "text": "Secretes protease (pepsin) and acid that kills bacteria."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Trace"
+      ],
+      "stem": "A molecule of starch is eaten.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe its journey and changes until glucose enters the blood.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mouth: amylase begins digestion to maltose."
+            },
+            {
+              "code": "B1",
+              "text": "Small intestine: pancreatic amylase and maltase complete digestion to glucose."
+            },
+            {
+              "code": "B1",
+              "text": "Glucose absorbed through villi into blood capillaries."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-7.2-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the length of each part of the alimentary canal of a cadaver (data book values).",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "oesophagus",
+          "stomach",
+          "small intestine",
+          "large intestine"
+        ],
+        "series": [
+          {
+            "values": [
+              0.25,
+              0.25,
+              6.0,
+              1.5
+            ]
+          }
+        ],
+        "xLabel": "part",
+        "y": {
+          "label": "length / m",
+          "min": 0,
+          "max": 7,
+          "step": 1
+        },
+        "caption": "Lengths of parts of the alimentary canal"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the longest part.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small intestine."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why it is so long.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large surface area for digestion and absorption."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A teacher models the gut using Visking tubing filled with starch and amylase in warm water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test whether sugar has passed out of the tubing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Test the water outside with Benedict’s solution and heat – brick red if sugar is present."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why starch does not pass out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Starch molecules are too large to pass through the tubing."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Results of the Visking tubing model after 30 minutes are shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "test",
+          "inside tubing",
+          "outside tubing"
+        ],
+        "rows": [
+          [
+            "iodine",
+            "blue-black",
+            "orange-brown"
+          ],
+          [
+            "Benedict’s (heated)",
+            "brick red",
+            "orange"
+          ]
+        ],
+        "caption": "Visking tubing model"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Amylase digested starch to sugar (small enough to pass through)."
+            },
+            {
+              "code": "B1",
+              "text": "Starch stayed inside (too large)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the Visking tubing model, the tubing represents part of the gut.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which part and what the water represents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small intestine wall."
+            },
+            {
+              "code": "B1",
+              "text": "Blood."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Give two ways the Visking tubing model is different from the real small intestine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Visking tubing has no villi (small surface area)."
+            },
+            {
+              "code": "B1",
+              "text": "No blood flow/no active transport; not living."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Use the oral rehydration data to plot a graph.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time after starting treatment / h",
+          "0",
+          "6",
+          "12",
+          "24"
+        ],
+        "rows": [
+          [
+            "child’s mass / kg",
+            "9.2",
+            "9.5",
+            "9.8",
+            "10.1"
+          ]
+        ],
+        "caption": "Child treated with oral rehydration solution"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot mass against time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Line through points."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the mass after 30 hours if the trend continues.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 10.3 kg."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A survey records cases of cholera before and after a water treatment plant was built.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "year 1",
+          "year 2",
+          "year 3 (plant built)",
+          "year 4",
+          "year 5"
+        ],
+        "series": [
+          {
+            "values": [
+              420,
+              390,
+              210,
+              45,
+              20
+            ]
+          }
+        ],
+        "xLabel": "year",
+        "y": {
+          "label": "cholera cases",
+          "min": 0,
+          "max": 450,
+          "step": 50
+        },
+        "caption": "Cholera cases in a town"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cases fell sharply after treatment."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Treated water does not contain cholera bacteria."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to show that bile helps fat digestion by lipase.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe a suitable experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up tubes of milk + lipase with and without bile salts, with an indicator."
+            },
+            {
+              "code": "B1",
+              "text": "Time how long the indicator takes to change colour (fatty acids lower pH)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student dissects a model of the digestive system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to label a diagram of the digestive system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use ruled label lines that touch the structure and do not cross."
+            },
+            {
+              "code": "B1",
+              "text": "Write labels outside the drawing."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses Visking tubing and Benedict’s solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Eye protection when heating / use a water bath."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-7.2-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student compares the pH in different parts of the gut.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "region",
+          "mouth",
+          "stomach",
+          "duodenum"
+        ],
+        "rows": [
+          [
+            "pH",
+            "7",
+            "2",
+            "8"
+          ]
+        ],
+        "caption": "pH in the gut"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the most acidic region and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stomach – hydrochloric acid."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the duodenum is slightly alkaline.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bile (and pancreatic juice) neutralise the acid."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

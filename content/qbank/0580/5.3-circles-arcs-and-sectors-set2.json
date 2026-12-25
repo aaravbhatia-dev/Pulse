@@ -1,0 +1,282 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.3",
+  "questions": [
+    {
+      "id": "0580-5.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A circular pond has diameter {{d}} m.",
+      "template": {
+        "vars": [
+          {
+            "name": "d",
+            "min": 4,
+            "max": 12,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "3.14159265 * (d / 2)^2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of the pond.",
+          "answer": "A",
+          "points": [
+            {
+              "code": "M1",
+              "text": "πr²"
+            },
+            {
+              "code": "A1",
+              "text": "{{A}}"
+            }
+          ],
+          "working": "π × ({{d}}/2)² = {{A}}",
+          "unit": "m²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A circle has area 200 cm².",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its radius.",
+          "answer": 7.98,
+          "points": [
+            {
+              "code": "M1",
+              "text": "r² = 200/π"
+            },
+            {
+              "code": "A1",
+              "text": "7.98 cm"
+            }
+          ],
+          "working": "√63.66 = 7.98",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sector of a circle has radius {{r}} cm and angle {{t}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 6,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 30,
+            "max": 150,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "3.14159265 * r^2 * t / 360"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of the sector.",
+          "answer": "A",
+          "points": [
+            {
+              "code": "M1",
+              "text": "θ/360 × πr²"
+            },
+            {
+              "code": "A1",
+              "text": "{{A}}"
+            }
+          ],
+          "working": "{{t}}/360 × π × {{r}}² = {{A}}",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sector has radius 8 cm and angle 45°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the perimeter of the sector.",
+          "answer": 22.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "arc = 45/360 × 2π × 8 = 6.28"
+            },
+            {
+              "code": "A1",
+              "text": "22.3 cm"
+            }
+          ],
+          "working": "6.28 + 16",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A sector has radius 10 cm and area 75π cm².",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle of the sector.",
+          "answer": 270,
+          "points": [
+            {
+              "code": "M1",
+              "text": "θ/360 × 100π = 75π"
+            },
+            {
+              "code": "A1",
+              "text": "270°"
+            }
+          ],
+          "working": "θ = 270",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Give answers in terms of π where asked.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the circumference of a circle of radius 7 cm, in terms of π?",
+          "options": [
+            "14π cm",
+            "49π cm",
+            "7π cm",
+            "28π cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A segment is cut off a circle of radius 6 cm by a chord that subtends 90° at the centre.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the minor segment.",
+          "answer": 10.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "sector 9π = 28.27"
+            },
+            {
+              "code": "M1",
+              "text": "triangle ½ × 6 × 6 = 18"
+            },
+            {
+              "code": "A1",
+              "text": "10.3 cm²"
+            }
+          ],
+          "working": "28.27 − 18",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.3-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A wheel of diameter 60 cm rolls along the ground for 500 complete turns.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far does it travel, in metres?",
+          "answer": 942,
+          "points": [
+            {
+              "code": "M1",
+              "text": "circumference 60π cm"
+            },
+            {
+              "code": "A1",
+              "text": "942 m"
+            }
+          ],
+          "working": "500 × 1.885 m",
+          "unit": "m"
+        }
+      ]
+    }
+  ]
+}

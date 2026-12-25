@@ -1,0 +1,166 @@
+{
+  "subject": "0625",
+  "topicId": "0625-3.2.1",
+  "questions": [
+    {
+      "id": "0625-3.2.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A ray of light strikes a plane mirror at an angle of incidence of 35°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the angle between the reflected ray and the mirror surface?",
+          "options": [
+            "55°",
+            "35°",
+            "70°",
+            "145°"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The angle of reflection is 35° from the normal, so the angle to the mirror surface is 90° − 35° = 55°."
+    },
+    {
+      "id": "0625-3.2.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A boy stands 3.0 m from a plane mirror. He walks 1.0 m towards the mirror.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How far is he now from his image?",
+          "options": [
+            "4.0 m",
+            "2.0 m",
+            "5.0 m",
+            "6.0 m"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "He is now 2.0 m from the mirror, and the image is 2.0 m behind it, so they are 4.0 m apart."
+    },
+    {
+      "id": "0625-3.2.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "Light is reflected from a plane mirror.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the law of reflection.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The angle of incidence equals the angle of reflection (both measured from the normal)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what is meant by the normal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A line drawn at 90° to the surface at the point where the ray hits it."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the image in a plane mirror is called virtual.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The light rays do not actually pass through the image; they only appear to come from behind the mirror, so it cannot be shown on a screen."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.1-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student is given a plane mirror, a pin, a sheet of paper on a cork board and a ruler. She wants to find the position of the image of the pin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how she can locate the image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stand the mirror upright on a line on the paper and put the object pin in front of it."
+            },
+            {
+              "code": "B1",
+              "text": "Look at the image from two (or more) different positions and line up sighting pins or draw lines towards the image."
+            },
+            {
+              "code": "B1",
+              "text": "Extend the lines behind the mirror; the image is where they meet."
+            },
+            {
+              "code": "B1",
+              "text": "Measure: the image distance behind the mirror equals the object distance in front."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-3.2.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A periscope uses two plane mirrors to let a person see over a wall.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what angle to the tube are the mirrors set?",
+          "options": [
+            "45°",
+            "30°",
+            "60°",
+            "90°"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

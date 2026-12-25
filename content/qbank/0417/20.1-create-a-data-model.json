@@ -1,0 +1,107 @@
+{
+  "subject": "0417",
+  "topicId": "0417-20.1",
+  "questions": [
+    {
+      "id": "0417-20.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spreadsheet needs to add up the values in cells B2 to B10.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which formula is correct?",
+          "options": [
+            "=SUM(B2:B10)",
+            "=SUM(B2,B10)",
+            "=ADD(B2:B10)",
+            "=B2+B10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.1-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Cell A1 contains 12 and cell B1 contains 5.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "What value does the formula =A1*B1-A1/4 give?",
+          "answer": 57,
+          "points": [
+            {
+              "code": "M1",
+              "text": "multiplication and division before subtraction"
+            },
+            {
+              "code": "A1",
+              "text": "57"
+            }
+          ],
+          "working": "60 − 3 = 57"
+        }
+      ]
+    },
+    {
+      "id": "0417-20.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A formula uses a cell reference that must not change when it is copied to other cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which reference stays exactly the same when copied in any direction?",
+          "options": [
+            "$B$2",
+            "B2",
+            "B$2",
+            "$B2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell D2 contains the formula =IF(C2>=50,\"Pass\",\"Fail\").",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is displayed if C2 contains 49?",
+          "options": [
+            "Fail",
+            "Pass",
+            "49",
+            "an error"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

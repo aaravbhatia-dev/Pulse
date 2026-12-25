@@ -1,0 +1,58 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.1",
+  "questions": [
+    {
+      "id": "0417-7.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An analyst is researching how a current system works.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method lets the analyst see the system being used in practice?",
+          "options": [
+            "observation",
+            "a questionnaire",
+            "an interview",
+            "examining documents"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.1-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Analysts collect information about the current system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two research methods and give one advantage of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Questionnaires: many people can answer quickly / anonymously."
+            },
+            {
+              "code": "B1",
+              "text": "Interviews: can ask follow-up questions (or observation: sees what really happens; document examination: shows the data used)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

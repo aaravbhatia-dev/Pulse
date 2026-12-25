@@ -1,0 +1,134 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.1",
+  "questions": [
+    {
+      "id": "0607-1.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Here are four whole numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which one is a prime number?",
+          "options": [
+            "41",
+            "49",
+            "63",
+            "87"
+          ],
+          "key": 0,
+          "fixedOrder": true
+        }
+      ],
+      "explanation": "49 = 7², 63 = 7 × 9 and 87 = 3 × 29, so only 41 is prime."
+    },
+    {
+      "id": "0607-1.1-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two lighthouse beams flash together at midnight. One flashes every 90 seconds and the other every 126 seconds.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the highest common factor (HCF) of 90 and 126.",
+          "answer": 18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "writes both numbers as products of primes"
+            },
+            {
+              "code": "A1",
+              "text": "18"
+            }
+          ],
+          "working": "90 = 2 × 3² × 5, 126 = 2 × 3² × 7, HCF = 2 × 3² = 18"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "After how many seconds do they next flash together?",
+          "answer": 630,
+          "points": [
+            {
+              "code": "M1",
+              "text": "finds the lowest common multiple"
+            },
+            {
+              "code": "A1",
+              "text": "630"
+            }
+          ],
+          "working": "LCM = 2 × 3² × 5 × 7 = 630",
+          "unit": "seconds",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-1.1-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Express 540 as a product of prime factors in index form.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answer in index form.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "a correct factor tree or repeated division"
+            },
+            {
+              "code": "A1",
+              "text": "2² × 3³ × 5"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-1.1-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A rational number can be written as a fraction of two integers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which number is irrational?",
+          "options": [
+            "π",
+            "√49",
+            "0.3 recurring",
+            "5/8"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1456 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.3",
+  "questions": [
+    {
+      "id": "0580-3.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Gradient = change in y ÷ change in x.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of the line through (1, 2) and (3, 8)?",
+          "options": [
+            "3",
+            "1/3",
+            "6",
+            "2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use two points on the line.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": 0,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "style": "line",
+            "label": "line L"
+          }
+        ],
+        "caption": "Line L passing through (0, 1) and (6, 10)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of line L?",
+          "options": [
+            "1.5",
+            "1",
+            "0.67",
+            "9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line sloping down from left to right has a negative gradient.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                7
+              ],
+              [
+                6,
+                -3
+              ]
+            ],
+            "style": "line",
+            "label": "line M"
+          }
+        ],
+        "caption": "Line M passing through (−2, 7) and (6, −3)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of line M?",
+          "options": [
+            "−1.25",
+            "1.25",
+            "−0.8",
+            "−10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In y = mx + c, m is the gradient.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of y = 7 − 4x?",
+          "options": [
+            "−4",
+            "7",
+            "4",
+            "−7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Horizontal lines have gradient 0.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of y = 5?",
+          "options": [
+            "0",
+            "5",
+            "undefined",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Steeper lines have larger gradients (in size).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is steepest?",
+          "options": [
+            "y = −5x + 1",
+            "y = 3x + 7",
+            "y = 0.5x",
+            "y = 2x − 9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange to y = mx + c first.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of 4x + 2y = 9?",
+          "options": [
+            "−2",
+            "4",
+            "2",
+            "−4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the gradient to find a missing coordinate.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The line through (2, 5) and (6, k) has gradient 3. What is k?",
+          "options": [
+            "17",
+            "12",
+            "15",
+            "11"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Gradient can represent a rate.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On a distance–time graph, what does the gradient represent?",
+          "options": [
+            "Speed",
+            "Distance",
+            "Time",
+            "Acceleration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Vertical lines have undefined gradient.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line has an undefined gradient?",
+          "options": [
+            "x = 4",
+            "y = 4",
+            "y = 4x",
+            "y = x + 4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line passes through (0, −2) and (4, 6).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find its gradient.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "8 ÷ 4 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A straight path goes downhill from (−3, 4) to (1, −8) on a coordinate plan.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Work out change in y ÷ change in x for the path.",
+          "answer": -3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "−12 ÷ 4"
+            },
+            {
+              "code": "A1",
+              "text": "-3"
+            }
+          ],
+          "working": "−12 ÷ 4 = -3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use line L on the grid.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": 0,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "style": "line",
+            "label": "line L"
+          }
+        ],
+        "caption": "Line L passing through (0, 1) and (6, 10)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the y-value on line L when x = 4.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "1 + 1.5 × 4 = 7"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A ramp rises 0.6 m over a horizontal distance of 4.8 m.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find its gradient.",
+          "answer": 0.125,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.125"
+            }
+          ],
+          "working": "0.6 ÷ 4.8 = 0.125"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the gradient of the line 3y − 2x = 12.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Give your answer as a decimal to 3 s.f.",
+          "answer": 0.6666666666666666,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.667"
+            }
+          ],
+          "working": "y = (2/3)x + 4 = 0.667"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The points (a, 3) and (5, 11) lie on a line with gradient 4.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "8 ÷ (5 − a) = 4"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "8 ÷ (5 − a) = 4 = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use line M on the grid.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                7
+              ],
+              [
+                6,
+                -3
+              ]
+            ],
+            "style": "line",
+            "label": "line M"
+          }
+        ],
+        "caption": "Line M passing through (−2, 7) and (6, −3)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find where line M crosses the x-axis.",
+          "answer": 3.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = 4.5 − 1.25x = 0"
+            },
+            {
+              "code": "A1",
+              "text": "3.60"
+            }
+          ],
+          "working": "y = 4.5 − 1.25x = 0 = 3.60"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Kim works out the gradient through (2, 3) and (5, 9) as 3/6.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain her mistake and give the correct gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "She divided change in x by change in y."
+            },
+            {
+              "code": "B1",
+              "text": "Correct: 6 ÷ 3 = 2."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Line A has gradient 3 and line B has gradient −3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the lines differ.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both are equally steep."
+            },
+            {
+              "code": "B1",
+              "text": "A slopes upwards and B slopes downwards (left to right)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that A(1, 2), B(3, 6) and C(6, 12) lie on a straight line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use gradients.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient AB = 4/2 = 2; gradient BC = 6/3 = 2."
+            },
+            {
+              "code": "B1",
+              "text": "Same gradient and a common point B, so collinear."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A graph of a taxi fare against distance has gradient 1.8.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what the gradient means in context.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The fare increases by $1.80"
+            },
+            {
+              "code": "B1",
+              "text": "for each extra kilometre."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Line L passes through (0, 1) and (6, 10).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": 0,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "style": "line",
+            "label": "line L"
+          }
+        ],
+        "caption": "Line L passing through (0, 1) and (6, 10)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of L.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the y-intercept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation of L.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 1.5x + 1"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Line M passes through (−2, 7) and (6, −3).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                7
+              ],
+              [
+                6,
+                -3
+              ]
+            ],
+            "style": "line",
+            "label": "line M"
+          }
+        ],
+        "caption": "Line M passing through (−2, 7) and (6, −3)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of M.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−10/8 = −1.25"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the y-intercept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Does the point (2, 2) lie on M? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4.5 − 2.5 = 2, so yes."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the gradient of each line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 3x + 8",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = −x/2 + 1",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1/2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 10",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the gradient of each line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2x + y = 7",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "5x − 4y = 20",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5/4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x = 3y − 9",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/3"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A water tank empties so that the depth D cm after t minutes is D = 120 − 4t.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the gradient and what does it mean?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−4: the depth falls by 4 cm per minute."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the D-intercept and what does it mean?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "120: the starting depth is 120 cm."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-037",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A road rises 45 m over a horizontal distance of 900 m.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the gradient.",
+          "answer": 0.05,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.0500"
+            }
+          ],
+          "working": "45 ÷ 900 = 0.0500"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the gradient as a percentage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Points P(−1, 4), Q(3, k) and R(5, 13) lie on a straight line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of PR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9/6 = 1.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4 + 1.5 × 4 = 10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Order"
+      ],
+      "stem": "Put these lines in order of steepness, least steep first: y = 4x, y = −x, y = 0.25x + 6.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the size of each gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4, 1, 0.25"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write them in order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 0.25x + 6, y = −x, y = 4x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line through (2, −1) and (p, 7) is parallel to y = 2x + 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8/(p − 2) = 2, p = 6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A conversion graph from kilograms to pounds passes through (0, 0) and (10, 22).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what it means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 kg ≈ 2.2 pounds."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A line has gradient −2/3 and passes through (6, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find another point on the line with an integer x-coordinate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. (3, 3) or (9, −1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the y-intercept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 + 4 = 5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A staircase has steps 18 cm high and 27 cm deep.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of the staircase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "18/27 = 2/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How high does the staircase rise over a horizontal distance of 3.24 m?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2/3 × 324 = 216 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A speed–time graph is a straight line from (0, 4) to (10, 24).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does the gradient represent?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Acceleration of 2 m/s²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the points (−4, −1) and (2, 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of the line joining them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/6 = 0.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the y-intercept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Positive gradient: the line goes up from left to right.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line has a positive gradient?",
+          "options": [
+            "y = 2 + 3x",
+            "y = 2 − 3x",
+            "y = −3x",
+            "y = 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The points (2, 9) and (7, −1) lie on a sloping line.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the gradient, taking care with the negative change in y.",
+          "answer": -2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "−10 ÷ 5"
+            },
+            {
+              "code": "A1",
+              "text": "-2"
+            }
+          ],
+          "working": "−10 ÷ 5 = -2"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-048",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the line through (3, 1) and (3, 8) has no gradient value.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use the formula.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Change in x = 0."
+            },
+            {
+              "code": "B1",
+              "text": "Dividing by 0 is undefined; the line is vertical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read the gradient from the equation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of y = (3x − 6)/2?",
+          "options": [
+            "1.5",
+            "3",
+            "−3",
+            "−6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-050",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A hill path climbs 120 m vertically over 1.5 km horizontally.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the gradient as a decimal.",
+          "answer": 0.08,
+          "points": [
+            {
+              "code": "M1",
+              "text": "120 ÷ 1500"
+            },
+            {
+              "code": "A1",
+              "text": "0.0800"
+            }
+          ],
+          "working": "120 ÷ 1500 = 0.0800"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "subject": "0450",
+  "topicId": "0450-1.1",
+  "questions": [
+    {
+      "id": "0450-1.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A café owner has $5000 and can spend it on a new coffee machine or on advertising. She buys the machine.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the opportunity cost of her decision?",
+          "options": [
+            "the advertising she gave up",
+            "the $5000 spent on the machine",
+            "the profit from selling coffee",
+            "the cost of running the machine"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-1.1-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bakery buys ingredients and packaging costing ${{c}} for each cake. It sells each cake for ${{p}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 2.5,
+            "max": 8,
+            "step": 0.5
+          },
+          {
+            "name": "p",
+            "min": 9,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "av",
+            "expr": "p - c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the added value per cake.",
+          "answer": "av",
+          "points": [
+            {
+              "code": "M1",
+              "text": "selling price − cost of bought-in materials"
+            },
+            {
+              "code": "A1",
+              "text": "{{av}}"
+            }
+          ],
+          "working": "{{p}} − {{c}} = ${{av}}"
+        }
+      ]
+    },
+    {
+      "id": "0450-1.1-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A car factory divides work so that each worker does one task on the production line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two advantages of specialisation for the business.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Workers become skilled at their task, so output and quality rise."
+            },
+            {
+              "code": "B1",
+              "text": "Less time is lost moving between tasks / training is quicker and cheaper."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

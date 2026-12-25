@@ -1,0 +1,174 @@
+{
+  "subject": "0610",
+  "topicId": "0610-1.3",
+  "questions": [
+    {
+      "id": "0610-1.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An animal has a body in two parts, four pairs of jointed legs and no antennae.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which group does it belong to?",
+          "options": [
+            "arachnids",
+            "insects",
+            "crustaceans",
+            "myriapods"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-1.3-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Classify"
+      ],
+      "stem": "The table describes four vertebrates.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "vertebrate",
+          "body covering",
+          "eggs"
+        ],
+        "rows": [
+          [
+            "A",
+            "feathers",
+            "hard shell, laid on land"
+          ],
+          [
+            "B",
+            "moist skin, no scales",
+            "soft, laid in water"
+          ],
+          [
+            "C",
+            "fur",
+            "none: live young"
+          ],
+          [
+            "D",
+            "dry scales",
+            "leathery shell, laid on land"
+          ]
+        ],
+        "caption": "Four vertebrates"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Identify the class of each vertebrate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: bird"
+            },
+            {
+              "code": "B1",
+              "text": "B: amphibian"
+            },
+            {
+              "code": "B1",
+              "text": "C: mammal"
+            },
+            {
+              "code": "B1",
+              "text": "D: reptile"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-1.3-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Compare"
+      ],
+      "stem": "Maize is a monocotyledon and a bean plant is a dicotyledon.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two differences between monocotyledons and dicotyledons.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Monocots have parallel leaf veins; dicots have branching (net) veins."
+            },
+            {
+              "code": "B1",
+              "text": "Monocots have one cotyledon (seed leaf); dicots have two. (Also flower parts in threes vs fours/fives.)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-1.3-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An organism is single-celled, has a cell wall and a nucleus, and contains chloroplasts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which kingdom does it belong to?",
+          "options": [
+            "protoctists",
+            "prokaryotes",
+            "fungi",
+            "animals"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-1.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Many animals have an exoskeleton and jointed legs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which group do these animals belong to?",
+          "options": [
+            "arthropods",
+            "vertebrates",
+            "mammals",
+            "molluscs"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

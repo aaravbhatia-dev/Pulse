@@ -1,0 +1,187 @@
+{
+  "subject": "0620",
+  "topicId": "0620-3.2",
+  "questions": [
+    {
+      "id": "0620-3.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: Al = 27, O = 16.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relative formula mass of aluminium oxide, Al₂O₃?",
+          "options": [
+            "102",
+            "43",
+            "86",
+            "70"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-3.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: Mg = 24, N = 14, O = 16.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the relative formula mass of magnesium nitrate, Mg(NO₃)₂.",
+          "answer": 148,
+          "points": [
+            {
+              "code": "M1",
+              "text": "24 + 2 × (14 + 48)"
+            },
+            {
+              "code": "A1",
+              "text": "148"
+            }
+          ],
+          "working": "24 + 2 × 62 = 148"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage by mass of magnesium in magnesium nitrate.",
+          "answer": 16.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "24 ÷ 148 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "16.2%"
+            }
+          ],
+          "working": "24 ÷ 148 × 100 = 16.2%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: Fe = 56, O = 16.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the relative formula mass of iron(III) oxide, Fe₂O₃.",
+          "answer": 160,
+          "points": [
+            {
+              "code": "A1",
+              "text": "160"
+            }
+          ],
+          "working": "2 × 56 + 3 × 16 = 160"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage by mass of iron in iron(III) oxide.",
+          "answer": 70,
+          "points": [
+            {
+              "code": "M1",
+              "text": "112 ÷ 160 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "70%"
+            }
+          ],
+          "working": "112 ÷ 160 × 100 = 70%",
+          "unit": "%"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate the mass of iron in 400 tonnes of iron(III) oxide.",
+          "answer": 280,
+          "points": [
+            {
+              "code": "A1",
+              "text": "280 tonnes"
+            }
+          ],
+          "working": "400 × 0.70 = 280 tonnes",
+          "unit": "tonnes"
+        }
+      ]
+    },
+    {
+      "id": "0620-3.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The relative atomic mass of an element is compared with a standard.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which atom is used as the standard?",
+          "options": [
+            "carbon-12",
+            "hydrogen-1",
+            "oxygen-16",
+            "carbon-14"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-3.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use Ar: C = 12, H = 1, O = 16.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relative molecular mass of ethanol, C₂H₅OH?",
+          "options": [
+            "46",
+            "45",
+            "29",
+            "62"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

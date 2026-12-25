@@ -1,0 +1,1594 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.5",
+  "questions": [
+    {
+      "id": "0625-4.2.5-105",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electrical power depends on current and p.d.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation is correct?",
+          "options": [
+            "P = IV",
+            "P = V ÷ I",
+            "P = I ÷ V",
+            "P = I + V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-106",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A lamp works at 12 V with a current of 2.0 A.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its power?",
+          "options": [
+            "24 W",
+            "6.0 W",
+            "0.17 W",
+            "14 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-107",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy transferred can be calculated from current, p.d. and time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation is correct?",
+          "options": [
+            "E = IVt",
+            "E = IV ÷ t",
+            "E = It ÷ V",
+            "E = Vt ÷ I"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 230 V kettle draws a current of 10 A.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its power?",
+          "options": [
+            "2300 W",
+            "23 W",
+            "240 W",
+            "0.043 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The kilowatt-hour is a unit of energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy is 1 kWh?",
+          "options": [
+            "3 600 000 J",
+            "1000 J",
+            "3600 J",
+            "60 000 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 2.0 kW heater is used for 3.0 hours.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy does it transfer?",
+          "options": [
+            "6.0 kWh",
+            "0.67 kWh",
+            "1.5 kWh",
+            "5.0 kWh"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-111",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Electricity costs $0.20 per kWh.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the cost of using a 1.5 kW iron for 2.0 hours?",
+          "options": [
+            "$0.60",
+            "$0.30",
+            "$1.50",
+            "$6.00"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-112",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows household appliances.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "appliance",
+          "power / W",
+          "time used per day / h"
+        ],
+        "rows": [
+          [
+            "kettle",
+            "2400",
+            "0.5"
+          ],
+          [
+            "television",
+            "120",
+            "4"
+          ],
+          [
+            "LED lamp",
+            "10",
+            "6"
+          ],
+          [
+            "fridge",
+            "150",
+            "24"
+          ]
+        ],
+        "caption": "Household appliances"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which appliance uses the most energy each day?",
+          "options": [
+            "fridge",
+            "kettle",
+            "television",
+            "LED lamp"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Fridge: 0.15 kW × 24 h = 3.6 kWh; kettle 2.4 × 0.5 = 1.2 kWh."
+    },
+    {
+      "id": "0625-4.2.5-113",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows meter readings at the start and end of a month.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "meter reading / kWh"
+        ],
+        "rows": [
+          [
+            "start of month",
+            "14 562"
+          ],
+          [
+            "end of month",
+            "14 912"
+          ]
+        ],
+        "caption": "Electricity meter readings"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many units were used?",
+          "options": [
+            "350 kWh",
+            "29 474 kWh",
+            "14 912 kWh",
+            "35 kWh"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-114",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A circuit transfers energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does the energy come from and go to in a battery-powered torch?",
+          "options": [
+            "from the battery’s chemical store to the lamp and then to the surroundings",
+            "from the lamp to the battery",
+            "from the surroundings to the battery",
+            "it is created in the wires"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-115",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 6.0 V motor draws 0.50 A for 2.0 minutes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy is transferred?",
+          "options": [
+            "360 J",
+            "6.0 J",
+            "1440 J",
+            "3.0 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-116",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 60 W lamp operates on 230 V mains.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What current does it draw?",
+          "options": [
+            "0.26 A",
+            "3.8 A",
+            "13 800 A",
+            "170 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-117",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the power ratings of some appliances.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "kettle",
+          "microwave",
+          "hair dryer",
+          "TV",
+          "phone charger"
+        ],
+        "series": [
+          {
+            "values": [
+              2.4,
+              0.8,
+              1.6,
+              0.12,
+              0.01
+            ]
+          }
+        ],
+        "xLabel": "appliance",
+        "y": {
+          "label": "power / kW",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.5
+        },
+        "caption": "Power of appliances"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which appliance has a power of 1.6 kW?",
+          "options": [
+            "hair dryer",
+            "kettle",
+            "microwave",
+            "TV"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-118",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "State",
+        "Calculate"
+      ],
+      "stem": "An electric drill works at 230 V and draws a current of 3.0 A.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the equation linking power, current and p.d.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P = IV."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the power of the drill.",
+          "answer": 690,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 230"
+            },
+            {
+              "code": "A1",
+              "text": "690 W"
+            }
+          ],
+          "working": "3.0 × 230 = 690 W",
+          "unit": "W"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-119",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 12 V lamp draws a current of 4.0 A for 5.0 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the power of the lamp.",
+          "answer": 48,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 × 4.0"
+            },
+            {
+              "code": "A1",
+              "text": "48.0 W"
+            }
+          ],
+          "working": "12 × 4.0 = 48.0 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred.",
+          "answer": 14400,
+          "points": [
+            {
+              "code": "M1",
+              "text": "48 × 300"
+            },
+            {
+              "code": "A1",
+              "text": "14 400 J"
+            }
+          ],
+          "working": "48 × 300 = 14 400 J",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-120",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Define",
+        "Calculate"
+      ],
+      "stem": "Electricity companies charge for energy in kilowatt-hours.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define the kilowatt-hour.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The energy transferred by a 1 kW appliance in 1 hour."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy used by a 3.0 kW oven in 45 minutes, in kWh.",
+          "answer": 2.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 0.75"
+            },
+            {
+              "code": "A1",
+              "text": "2.25 kWh"
+            }
+          ],
+          "working": "3.0 × 0.75 = 2.25 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate the cost at $0.24 per kWh.",
+          "answer": 0.54,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.54 $"
+            }
+          ],
+          "working": "2.25 × 0.24 = 0.54 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-121",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use",
+        "Calculate"
+      ],
+      "stem": "The table shows the power and daily use of some appliances.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "appliance",
+          "power / W",
+          "time used per day / h"
+        ],
+        "rows": [
+          [
+            "kettle",
+            "2400",
+            "0.5"
+          ],
+          [
+            "television",
+            "120",
+            "4"
+          ],
+          [
+            "LED lamp",
+            "10",
+            "6"
+          ],
+          [
+            "fridge",
+            "150",
+            "24"
+          ]
+        ],
+        "caption": "Household appliances"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy used by the television each day in kWh.",
+          "answer": 0.48,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.12 kW × 4 h"
+            },
+            {
+              "code": "A1",
+              "text": "0.48 kWh"
+            }
+          ],
+          "working": "0.12 kW × 4 h = 0.48 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the total energy used by all four appliances each day.",
+          "answer": 5.34,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.2 + 0.48 + 0.06 + 3.6"
+            },
+            {
+              "code": "A1",
+              "text": "5.34 kWh"
+            }
+          ],
+          "working": "1.2 + 0.48 + 0.06 + 3.6 = 5.34 kWh",
+          "unit": "kWh"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-122",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the readings on a household electricity meter.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "meter reading / kWh"
+        ],
+        "rows": [
+          [
+            "start of month",
+            "14 562"
+          ],
+          [
+            "end of month",
+            "14 912"
+          ]
+        ],
+        "caption": "Electricity meter readings"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the number of kWh used in the month.",
+          "answer": 350,
+          "points": [
+            {
+              "code": "A1",
+              "text": "350 kWh"
+            }
+          ],
+          "working": "14 912 − 14 562 = 350 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the cost at $0.18 per kWh.",
+          "answer": 63,
+          "points": [
+            {
+              "code": "M1",
+              "text": "350 × 0.18"
+            },
+            {
+              "code": "A1",
+              "text": "63.0 $"
+            }
+          ],
+          "working": "350 × 0.18 = 63.0 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-123",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric shower is rated at 9.2 kW, 230 V.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current it draws.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9200 ÷ 230"
+            },
+            {
+              "code": "A1",
+              "text": "40.0 A"
+            }
+          ],
+          "working": "9200 ÷ 230 = 40.0 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy, in kWh, used by a 10-minute shower.",
+          "answer": 1.5333333333333332,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.2 × 10/60"
+            },
+            {
+              "code": "A1",
+              "text": "1.5 kWh"
+            }
+          ],
+          "working": "9.2 × 10/60 = 1.5 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the shower needs a thick cable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The current is very large."
+            },
+            {
+              "code": "B1",
+              "text": "A thick cable has low resistance, so it does not overheat."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-124",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A battery-powered fan is switched on.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the energy transfers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chemical store in the battery → electrical work (current) in the circuit."
+            },
+            {
+              "code": "B1",
+              "text": "Kinetic store of the fan blades; some thermal energy in the motor and surroundings (and sound)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-125",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Rearrange",
+        "Calculate"
+      ],
+      "stem": "A 1.2 kW microwave oven runs on 230 V.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current.",
+          "answer": 5.217391304347826,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1200 ÷ 230"
+            },
+            {
+              "code": "A1",
+              "text": "5.2 A"
+            }
+          ],
+          "working": "1200 ÷ 230 = 5.2 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the time it takes to transfer 90 000 J.",
+          "answer": 75,
+          "points": [
+            {
+              "code": "M1",
+              "text": "90 000 ÷ 1200"
+            },
+            {
+              "code": "A1",
+              "text": "75.0 s"
+            }
+          ],
+          "working": "90 000 ÷ 1200 = 75.0 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-126",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "A 2.0 kW heater runs for 2 hours. A 100 W lamp runs for 30 hours.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy used by each in kWh.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "heater 2.0 × 2 = 4 kWh"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 kWh"
+            }
+          ],
+          "working": "heater 2.0 × 2 = 4 kWh, lamp 0.1 × 30 = 3 kWh = 4.0 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which costs more to run and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The heater – it uses more energy (4 kWh vs 3 kWh)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-127",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The bar chart shows the power ratings of some appliances.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "kettle",
+          "microwave",
+          "hair dryer",
+          "TV",
+          "phone charger"
+        ],
+        "series": [
+          {
+            "values": [
+              2.4,
+              0.8,
+              1.6,
+              0.12,
+              0.01
+            ]
+          }
+        ],
+        "xLabel": "appliance",
+        "y": {
+          "label": "power / kW",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.5
+        },
+        "caption": "Power of appliances"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy used by the microwave in 15 minutes, in kWh.",
+          "answer": 0.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.8 × 0.25"
+            },
+            {
+              "code": "A1",
+              "text": "0.20 kWh"
+            }
+          ],
+          "working": "0.8 × 0.25 = 0.20 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why leaving a phone charger plugged in uses little energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It has a very low power (0.01 kW), so it transfers little energy each hour."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-128",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 3.0 V torch bulb transfers 270 J in 2.5 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the power.",
+          "answer": 1.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "270 ÷ 150"
+            },
+            {
+              "code": "A1",
+              "text": "1.8 W"
+            }
+          ],
+          "working": "270 ÷ 150 = 1.8 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current.",
+          "answer": 0.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.8 ÷ 3.0"
+            },
+            {
+              "code": "A1",
+              "text": "0.60 A"
+            }
+          ],
+          "working": "1.8 ÷ 3.0 = 0.60 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-129",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "LED lamps are replacing filament lamps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this saves money.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LEDs have a much lower power for the same light output."
+            },
+            {
+              "code": "B1",
+              "text": "So they use fewer kWh, reducing cost."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-130",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A school has 400 lamps of 60 W each that are left on for 10 hours every night unnecessarily. Electricity costs $0.15 per kWh.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy wasted each night in kWh.",
+          "answer": 240,
+          "points": [
+            {
+              "code": "M1",
+              "text": "400 × 0.060 × 10"
+            },
+            {
+              "code": "A1",
+              "text": "240 kWh"
+            }
+          ],
+          "working": "400 × 0.060 × 10 = 240 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the cost of this waste over 200 nights.",
+          "answer": 7200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "240 × 200 × 0.15"
+            },
+            {
+              "code": "A1",
+              "text": "7200 $"
+            }
+          ],
+          "working": "240 × 200 × 0.15 = 7200 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.5-131",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Calculate"
+      ],
+      "stem": "The diagram shows a circuit used to measure the power of a small heater.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ammeter"
+          },
+          {
+            "parallel": [
+              {
+                "el": "heater"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Heater with ammeter and voltmeter"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the readings are used to find the power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Record the ammeter reading (current) and voltmeter reading (p.d.)."
+            },
+            {
+              "code": "B1",
+              "text": "Power = current × p.d."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The readings are 2.5 A and 12 V. Calculate the power.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2.5 × 12"
+            },
+            {
+              "code": "A1",
+              "text": "30.0 W"
+            }
+          ],
+          "working": "2.5 × 12 = 30.0 W",
+          "unit": "W"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-132",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the p.d. across a lamp affects its power.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up the lamp with an ammeter in series and voltmeter in parallel, with a variable power supply."
+            },
+            {
+              "code": "B1",
+              "text": "Increase the p.d. in steps and record current and p.d. each time."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate P = IV; plot power against p.d."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-133",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Plot"
+      ],
+      "stem": "The table shows current and p.d. readings for a lamp.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "p.d. / V",
+          "1.0",
+          "2.0",
+          "3.0",
+          "4.0"
+        ],
+        "rows": [
+          [
+            "current / A",
+            "0.10",
+            "0.17",
+            "0.26",
+            "0.33"
+          ]
+        ],
+        "caption": "Lamp readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the power at each p.d.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.10 W, 0.34 W, 0.78 W, 1.32 W (P = IV)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the power changes as the p.d. increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Power increases more and more rapidly with p.d."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-134",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a joulemeter to measure the energy transferred by an immersion heater.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to find the power from the joulemeter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Record the joulemeter reading before and after a measured time."
+            },
+            {
+              "code": "B1",
+              "text": "Power = energy transferred ÷ time."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-135",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A joulemeter reads 1250 J at the start and 19 250 J after 6.0 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the energy transferred.",
+          "answer": 18000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "18 000 J"
+            }
+          ],
+          "working": "19 250 − 1250 = 18 000 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the power of the heater.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "18 000 ÷ 360"
+            },
+            {
+              "code": "A1",
+              "text": "50.0 W"
+            }
+          ],
+          "working": "18 000 ÷ 360 = 50.0 W",
+          "unit": "W"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-136",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student measures the power of a heater using an ammeter and a voltmeter.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ammeter"
+          },
+          {
+            "parallel": [
+              {
+                "el": "heater"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Heater with ammeter and voltmeter"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State how each meter is connected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ammeter in series with the heater."
+            },
+            {
+              "code": "B1",
+              "text": "Voltmeter in parallel with the heater."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-137",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student calculates the power of a 12 V, 36 W lamp from her readings as 31 W.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The supply p.d. was less than 12 V."
+            },
+            {
+              "code": "B1",
+              "text": "Meter calibration errors / lamp not at full operating temperature."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to check the supply.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the p.d. directly across the lamp with an accurate digital voltmeter."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-138",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare the energy used by two kettles to boil the same volume of water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the comparison.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same volume and starting temperature of water."
+            },
+            {
+              "code": "B1",
+              "text": "Plug each kettle into a plug-in energy meter and record the energy (kWh) to boil."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat and compare averages."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-139",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the energy used by two kettles to boil 1.0 litre of water.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "kettle",
+          "trial 1 / kWh",
+          "trial 2 / kWh",
+          "mean / kWh"
+        ],
+        "rows": [
+          [
+            "A",
+            "0.118",
+            "0.122",
+            "0.120"
+          ],
+          [
+            "B",
+            "0.104",
+            "0.106",
+            "0.105"
+          ]
+        ],
+        "caption": "Energy to boil 1 litre"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which kettle is more efficient and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kettle B."
+            },
+            {
+              "code": "B1",
+              "text": "It used less energy to do the same job."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-140",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the kettle experiment, a student compares the energy used to boil water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume of water."
+            },
+            {
+              "code": "B1",
+              "text": "Starting temperature of the water."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.5-141",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A motor raises a load using 6.0 V and 1.5 A for 12 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the electrical energy supplied.",
+          "answer": 108,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 × 1.5 × 12"
+            },
+            {
+              "code": "A1",
+              "text": "108 J"
+            }
+          ],
+          "working": "6.0 × 1.5 × 12 = 108 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The load gains 72 J of potential energy. Suggest where the rest goes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermal energy in the motor/wires (and sound, friction)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

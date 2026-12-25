@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Activity, CalendarDays, Dumbbell, Flame, Moon, Settings, Sun, TrendingUp, Users, type LucideIcon } from 'lucide-react';
+import { Activity, CalendarDays, Dumbbell, Flame, GraduationCap, Moon, Settings, Sun, TrendingUp, Users, type LucideIcon } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { MiniRings } from '@/components/rings/ActivityRings';
@@ -11,10 +11,11 @@ import { useStudyFit, useMetrics } from '@/lib/state/studyfit-store';
 import { useSquads } from '@/lib/state/squad-store';
 import { useShell } from './ShellContext';
 
-/** Five tabs, one question each: do now · train · what's coming · how I'm doing · friends. */
+/** Six tabs, one question each: do now · train · learn · what's coming · how I'm doing · friends. */
 export const TABS: { href: string; label: string; icon: LucideIcon }[] = [
   { href: '/today', label: 'Today', icon: Activity },
   { href: '/training', label: 'Training', icon: Dumbbell },
+  { href: '/learning', label: 'Learning', icon: GraduationCap },
   { href: '/plan', label: 'Plan', icon: CalendarDays },
   { href: '/progress', label: 'Progress', icon: TrendingUp },
   { href: '/squads', label: 'Squads', icon: Users },

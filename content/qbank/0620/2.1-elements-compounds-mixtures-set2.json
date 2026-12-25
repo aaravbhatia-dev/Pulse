@@ -1,0 +1,207 @@
+{
+  "subject": "0620",
+  "topicId": "0620-2.1",
+  "questions": [
+    {
+      "id": "0620-2.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Diagrams can show particles of elements, compounds and mixtures.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes a compound?",
+          "options": [
+            "two different types of atom chemically joined in fixed proportions",
+            "one type of atom only",
+            "two elements mixed but not joined",
+            "two compounds mixed together"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Classify"
+      ],
+      "stem": "Here are six substances: copper, sea water, carbon dioxide, air, sulfur, sodium chloride.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Classify each as an element, a compound or a mixture.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Elements: copper, sulfur."
+            },
+            {
+              "code": "B1",
+              "text": "Compounds: carbon dioxide, sodium chloride."
+            },
+            {
+              "code": "B1",
+              "text": "Mixtures: sea water, air."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-2.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A substance cannot be broken down into simpler substances by chemical reactions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the substance?",
+          "options": [
+            "an element",
+            "a compound",
+            "a mixture",
+            "a solution"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.1-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare",
+        "Describe"
+      ],
+      "stem": "A student compares a mixture of iron and sulfur powders with iron(II) sulfide made by heating them together.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "test",
+          "mixture of iron and sulfur",
+          "iron(II) sulfide"
+        ],
+        "rows": [
+          [
+            "appearance",
+            "grey and yellow powders",
+            "black solid"
+          ],
+          [
+            "magnet held near",
+            "grey particles attracted",
+            "not attracted"
+          ],
+          [
+            "dilute hydrochloric acid added",
+            "hydrogen given off",
+            "hydrogen sulfide (bad egg smell) given off"
+          ]
+        ],
+        "caption": "Comparing the mixture and the compound"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two differences in observations between the mixture and the compound.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A magnet attracts the iron out of the mixture but not from iron(II) sulfide."
+            },
+            {
+              "code": "B1",
+              "text": "The mixture shows grey and yellow specks; the compound is a single black/dark solid (and reacts differently with acid)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the student could show that a chemical reaction took place on heating.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The mixture glows/gives out heat (exothermic) and a new substance with different properties forms."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-2.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A sample of a solid melts over the range 76–81 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this suggest?",
+          "options": [
+            "It is a mixture or impure.",
+            "It is a pure element.",
+            "It is a pure compound.",
+            "It has a fixed composition."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hydrogen burns in oxygen to form water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why water is a compound and not a mixture of hydrogen and oxygen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hydrogen and oxygen are chemically combined in a fixed ratio (2 : 1)."
+            },
+            {
+              "code": "B1",
+              "text": "Water has different properties from hydrogen and oxygen and cannot be separated by physical means."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

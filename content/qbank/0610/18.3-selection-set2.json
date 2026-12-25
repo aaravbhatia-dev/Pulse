@@ -1,0 +1,191 @@
+{
+  "subject": "0610",
+  "topicId": "0610-18.3",
+  "questions": [
+    {
+      "id": "0610-18.3-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Peppered moths can be pale or dark. The table shows the percentage of dark moths in an industrial area as air pollution changed.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1850",
+          "1900",
+          "1950",
+          "2000"
+        ],
+        "rows": [
+          [
+            "dark moths / %",
+            "2",
+            "90",
+            "95",
+            "10"
+          ]
+        ],
+        "caption": "Dark peppered moths"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend in the percentage of dark moths.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increased to a peak (about 95%) when pollution was high, then decreased as air became cleaner."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the increase using the idea of natural selection.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Soot darkened tree bark, so dark moths were better camouflaged."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer dark moths were eaten by birds, so more survived and reproduced, passing on the allele for dark colour."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-18.3-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Farmers want cows that produce a lot of milk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how selective breeding is used to produce cows with a high milk yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Choose the cows with the highest milk yield (and bulls whose mothers had high yields) and breed them."
+            },
+            {
+              "code": "B1",
+              "text": "Select the best offspring and breed them; repeat over many generations."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-18.3-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Natural selection and selective breeding both change populations over time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement describes selective breeding?",
+          "options": [
+            "Humans choose which individuals reproduce.",
+            "The environment decides which individuals survive.",
+            "It always takes millions of years.",
+            "It increases genetic variation."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.3-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Populations change over many generations.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is evolution?",
+          "options": [
+            "the change in adaptive features of a population over time due to natural selection",
+            "the change in an individual during its lifetime",
+            "the production of offspring by meiosis",
+            "the formation of a zygote"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Selective breeding can cause problems.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one disadvantage of selective breeding.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It reduces genetic variation (inbreeding), so the population is less able to resist disease or adapt / may increase inherited health problems."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Organisms produce more offspring than can survive.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the result?",
+          "options": [
+            "competition for resources",
+            "all offspring survive",
+            "no variation",
+            "asexual reproduction"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

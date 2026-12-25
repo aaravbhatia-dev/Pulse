@@ -1,0 +1,58 @@
+{
+  "subject": "0607",
+  "topicId": "0607-4.4",
+  "questions": [
+    {
+      "id": "0607-4.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "A line has equation 2y = 6x + 8.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its gradient?",
+          "options": [
+            "3",
+            "6",
+            "4",
+            "2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.4-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A straight line passes through (1, 4) and (3, 10).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its equation in the form y = mx + c.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient = 6 ÷ 2 = 3"
+            },
+            {
+              "code": "A1",
+              "text": "y = 3x + 1"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

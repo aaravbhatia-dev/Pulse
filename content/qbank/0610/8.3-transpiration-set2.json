@@ -1,0 +1,221 @@
+{
+  "subject": "0610",
+  "topicId": "0610-8.3",
+  "questions": [
+    {
+      "id": "0610-8.3-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A potometer is used to measure water uptake by a leafy shoot under different conditions. The air bubble moves along a capillary tube.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "distance moved by bubble in 5 min / mm"
+        ],
+        "rows": [
+          [
+            "still air",
+            "30"
+          ],
+          [
+            "moving air (fan)",
+            "55"
+          ],
+          [
+            "humid air",
+            "12"
+          ]
+        ],
+        "caption": "Potometer results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the rate of bubble movement in still air.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "30 ÷ 5"
+            },
+            {
+              "code": "A1",
+              "text": "6 mm/min"
+            }
+          ],
+          "working": "30 ÷ 5 = 6 mm/min",
+          "unit": "mm/min"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the bubble moves faster with a fan.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Moving air removes water vapour from around the leaf."
+            },
+            {
+              "code": "B1",
+              "text": "This keeps a steep concentration gradient, so transpiration (and water uptake) is faster."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the bubble moves more slowly in humid air.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The air already contains much water vapour, so the gradient is less steep and less water diffuses out."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Transpiration is the loss of water vapour from leaves.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does water evaporate in the leaf?",
+          "options": [
+            "from the surfaces of mesophyll cells into the air spaces",
+            "from the xylem directly into the air",
+            "from the upper epidermis through the cuticle",
+            "from the phloem"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Water moves up the xylem from the roots to the leaves.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how transpiration causes water to move up the xylem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water evaporates from mesophyll cells and diffuses out of the stomata."
+            },
+            {
+              "code": "B1",
+              "text": "This creates a pull (transpiration pull) on the water in the xylem."
+            },
+            {
+              "code": "B1",
+              "text": "Water molecules are attracted to each other (cohesion), so a continuous column is pulled up."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A potometer is set up.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the shoot cut under water?",
+          "options": [
+            "to stop air entering the xylem",
+            "to keep the leaves cool",
+            "to stop the shoot photosynthesising",
+            "to kill bacteria"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Marram grass grows on sand dunes. Its leaves roll up in dry conditions, with stomata on the inside.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does this reduce water loss?",
+          "options": [
+            "Humid air is trapped inside the rolled leaf, reducing the diffusion gradient.",
+            "It increases the surface area for evaporation.",
+            "It opens the stomata wider.",
+            "It increases air movement over the stomata."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants wilt on hot, dry days.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More water is lost by transpiration than is absorbed by the roots."
+            },
+            {
+              "code": "B1",
+              "text": "Cells lose water and become flaccid, so they no longer support the leaves and stem."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

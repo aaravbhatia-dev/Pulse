@@ -1,0 +1,210 @@
+{
+  "subject": "0610",
+  "topicId": "0610-12.3",
+  "questions": [
+    {
+      "id": "0610-12.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Yeast respires anaerobically in bread dough.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which product makes the dough rise?",
+          "options": [
+            "carbon dioxide",
+            "ethanol",
+            "lactic acid",
+            "oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.3-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A student sets up yeast in sugar solution with an oil layer on top and measures the volume of gas produced each minute at different sugar concentrations.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "sugar concentration / %",
+          "0",
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "rows": [
+          [
+            "volume of gas per minute / cm³",
+            "0",
+            "0.8",
+            "1.5",
+            "2.4",
+            "2.5"
+          ]
+        ],
+        "caption": "Yeast results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a layer of oil is added.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To stop oxygen dissolving, so the yeast respires anaerobically."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the effect of sugar concentration on the rate of gas production.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate increases as sugar concentration increases, then levels off at about 4%."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the rate levels off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Another factor is limiting, e.g. amount of yeast/enzymes or temperature."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A sprinter keeps breathing deeply for several minutes after a race.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "During the sprint, muscles respired anaerobically and built up lactic acid (an oxygen debt)."
+            },
+            {
+              "code": "B1",
+              "text": "Extra oxygen is needed to break down the lactic acid by aerobic respiration in the liver."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-12.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Muscles respire anaerobically during vigorous exercise.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the word equation?",
+          "options": [
+            "glucose → lactic acid",
+            "glucose → ethanol + carbon dioxide",
+            "glucose + oxygen → carbon dioxide + water",
+            "lactic acid → glucose"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Aerobic and anaerobic respiration both release energy from glucose.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three differences between aerobic and anaerobic respiration in humans.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Aerobic uses oxygen; anaerobic does not."
+            },
+            {
+              "code": "B1",
+              "text": "Aerobic releases much more energy."
+            },
+            {
+              "code": "B1",
+              "text": "Aerobic produces carbon dioxide and water; anaerobic produces lactic acid."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-12.3-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lactic acid produced in muscles is removed after exercise.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is it carried to be broken down?",
+          "options": [
+            "the liver",
+            "the kidneys",
+            "the lungs",
+            "the small intestine"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

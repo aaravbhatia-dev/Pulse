@@ -1,0 +1,1936 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.5",
+  "questions": [
+    {
+      "id": "0417-6.5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online booking systems are used for many services.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is booked using an online booking system?",
+          "options": [
+            "theatre tickets",
+            "a library book return",
+            "a school register",
+            "a weather forecast"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the seat availability table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Row",
+          "Seat 1",
+          "Seat 2",
+          "Seat 3",
+          "Seat 4",
+          "Seat 5"
+        ],
+        "rows": [
+          [
+            "A",
+            "Booked",
+            "Booked",
+            "Free",
+            "Free",
+            "Booked"
+          ],
+          [
+            "B",
+            "Free",
+            "Booked",
+            "Booked",
+            "Booked",
+            "Booked"
+          ],
+          [
+            "C",
+            "Free",
+            "Free",
+            "Free",
+            "Booked",
+            "Free"
+          ]
+        ],
+        "caption": "Seat availability for one cinema screening"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many seats are free in row C?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the seat availability table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Row",
+          "Seat 1",
+          "Seat 2",
+          "Seat 3",
+          "Seat 4",
+          "Seat 5"
+        ],
+        "rows": [
+          [
+            "A",
+            "Booked",
+            "Booked",
+            "Free",
+            "Free",
+            "Booked"
+          ],
+          [
+            "B",
+            "Free",
+            "Booked",
+            "Booked",
+            "Booked",
+            "Booked"
+          ],
+          [
+            "C",
+            "Free",
+            "Free",
+            "Free",
+            "Booked",
+            "Free"
+          ]
+        ],
+        "caption": "Seat availability for one cinema screening"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A family wants three seats together. Which row and seats could they book?",
+          "options": [
+            "row C, seats 1 to 3",
+            "row A, seats 3 to 5",
+            "row B, seats 1 to 3",
+            "row A, seats 1 to 3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the booking steps diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              70.5
+            ],
+            "s": "Search for",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              83.5
+            ],
+            "s": "event",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              70.5
+            ],
+            "s": "Choose",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              83.5
+            ],
+            "s": "seats",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Enter",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "details",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              70.5
+            ],
+            "s": "Pay",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              83.5
+            ],
+            "s": "securely",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              70.5
+            ],
+            "s": "E-ticket",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              83.5
+            ],
+            "s": "sent",
+            "size": "s"
+          }
+        ],
+        "alt": "Steps of an online booking: search, select, pay, confirm"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which step should happen before payment?",
+          "options": [
+            "enter details",
+            "e-ticket sent",
+            "attend the event",
+            "leave a review"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking systems update instantly.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to a seat once it is booked?",
+          "options": [
+            "it is marked as unavailable so no one else can book it",
+            "it stays free for others",
+            "it is deleted from the system",
+            "it is sold again later"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "E-tickets are sent after booking.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of an e-ticket?",
+          "options": [
+            "it cannot be lost in the post and can be shown on a phone",
+            "it needs a printer to use",
+            "it costs more to send",
+            "it can only be used once printed"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Secure websites use HTTPS.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can a customer tell a booking website is secure?",
+          "options": [
+            "the address starts with https and a padlock is shown",
+            "the website has bright colours",
+            "the website has many adverts",
+            "the page loads slowly"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Customers can book at any time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of online booking for customers?",
+          "options": [
+            "bookings can be made 24 hours a day",
+            "there is always a queue",
+            "they must visit the office",
+            "they cannot see seat plans"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking systems handle many users at once.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a booking system do while a customer is paying for a seat?",
+          "options": [
+            "temporarily locks the seat so it cannot be sold to someone else",
+            "releases the seat to everyone",
+            "deletes the seat",
+            "prints the ticket immediately"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online booking can cost jobs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of online booking for society?",
+          "options": [
+            "fewer jobs in ticket offices and travel agents",
+            "more people queue at counters",
+            "tickets cost more to print",
+            "fewer people use the internet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some customers need help.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which customers may find online booking difficult?",
+          "options": [
+            "people without internet access or computer skills",
+            "people with smartphones",
+            "people who travel often",
+            "people who like choosing seats"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking fees are common online.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might online booking cost more than expected?",
+          "options": [
+            "booking fees may be added at checkout",
+            "websites cannot show prices",
+            "card payments are free",
+            "e-tickets are printed"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Confirmation emails are sent after booking.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item would appear in a booking confirmation email?",
+          "options": [
+            "a booking reference number",
+            "the customer’s card PIN",
+            "the website’s password",
+            "the seat plan of another event"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the seat availability table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Row",
+          "Seat 1",
+          "Seat 2",
+          "Seat 3",
+          "Seat 4",
+          "Seat 5"
+        ],
+        "rows": [
+          [
+            "A",
+            "Booked",
+            "Booked",
+            "Free",
+            "Free",
+            "Booked"
+          ],
+          [
+            "B",
+            "Free",
+            "Booked",
+            "Booked",
+            "Booked",
+            "Booked"
+          ],
+          [
+            "C",
+            "Free",
+            "Free",
+            "Free",
+            "Booked",
+            "Free"
+          ]
+        ],
+        "caption": "Seat availability for one cinema screening"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which row has the most booked seats?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "all rows are equal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A customer books a concert ticket online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the steps she would follow. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Search/select the concert and date."
+            },
+            {
+              "code": "B1",
+              "text": "Choose seats from the plan."
+            },
+            {
+              "code": "B1",
+              "text": "Enter personal details."
+            },
+            {
+              "code": "B1",
+              "text": "Pay by card."
+            },
+            {
+              "code": "B1",
+              "text": "Receive confirmation/e-ticket."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A booking system stops two people booking the same seat.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When a seat is selected it is temporarily locked/held."
+            },
+            {
+              "code": "B1",
+              "text": "Once paid it is marked as booked and shown as unavailable to everyone else."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "An airline sells tickets online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of online booking for the airline. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer staff/lower costs."
+            },
+            {
+              "code": "B1",
+              "text": "Sales 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Reach worldwide customers."
+            },
+            {
+              "code": "B1",
+              "text": "Collect customer data."
+            },
+            {
+              "code": "B1",
+              "text": "Less paperwork."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Online booking has risks for customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of online booking for customers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Risk of fraud/fake websites."
+            },
+            {
+              "code": "B1",
+              "text": "Need internet/device."
+            },
+            {
+              "code": "B1",
+              "text": "Booking fees."
+            },
+            {
+              "code": "B1",
+              "text": "No personal advice."
+            },
+            {
+              "code": "B1",
+              "text": "Mistakes harder to fix."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A train company offers cheaper tickets online than at the station.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Online sales need fewer staff/ticket offices, so costs are lower."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper prices encourage customers to book online."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A hotel uses an online booking system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two items of data the system stores about each booking. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Guest name."
+            },
+            {
+              "code": "B1",
+              "text": "Contact details."
+            },
+            {
+              "code": "B1",
+              "text": "Dates of stay."
+            },
+            {
+              "code": "B1",
+              "text": "Room type/number."
+            },
+            {
+              "code": "B1",
+              "text": "Payment details."
+            },
+            {
+              "code": "B1",
+              "text": "Booking reference."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Customers often book sports tickets on phone apps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits of using an app. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Quick to use."
+            },
+            {
+              "code": "B1",
+              "text": "Saved details."
+            },
+            {
+              "code": "B1",
+              "text": "E-tickets stored on phone."
+            },
+            {
+              "code": "B1",
+              "text": "Notifications for new events."
+            },
+            {
+              "code": "B1",
+              "text": "Can book anywhere."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows seat availability for a cinema screening.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Row",
+          "Seat 1",
+          "Seat 2",
+          "Seat 3",
+          "Seat 4",
+          "Seat 5"
+        ],
+        "rows": [
+          [
+            "A",
+            "Booked",
+            "Booked",
+            "Free",
+            "Free",
+            "Booked"
+          ],
+          [
+            "B",
+            "Free",
+            "Booked",
+            "Booked",
+            "Booked",
+            "Booked"
+          ],
+          [
+            "C",
+            "Free",
+            "Free",
+            "Free",
+            "Booked",
+            "Free"
+          ]
+        ],
+        "caption": "Seat availability for one cinema screening"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many seats are free in total?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a couple cannot sit together in row B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only one seat (seat 1) is free in row B."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what the system does after a seat is booked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes its status to booked/unavailable so it cannot be sold again."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the steps of an online booking.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              70.5
+            ],
+            "s": "Search for",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              83.5
+            ],
+            "s": "event",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              70.5
+            ],
+            "s": "Choose",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              83.5
+            ],
+            "s": "seats",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Enter",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "details",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              70.5
+            ],
+            "s": "Pay",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              83.5
+            ],
+            "s": "securely",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              70.5
+            ],
+            "s": "E-ticket",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              83.5
+            ],
+            "s": "sent",
+            "size": "s"
+          }
+        ],
+        "alt": "Steps of an online booking: search, select, pay, confirm"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the customer enters details before paying.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the ticket/confirmation can be sent to them and the booking linked to them."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways the payment step can be made secure. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "HTTPS/encryption."
+            },
+            {
+              "code": "B1",
+              "text": "3-D Secure/one-time code."
+            },
+            {
+              "code": "B1",
+              "text": "Card security code."
+            },
+            {
+              "code": "B1",
+              "text": "Trusted payment service."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A travel agent is losing customers to online booking.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons customers prefer online booking. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cheaper."
+            },
+            {
+              "code": "B1",
+              "text": "Book any time."
+            },
+            {
+              "code": "B1",
+              "text": "Compare prices easily."
+            },
+            {
+              "code": "B1",
+              "text": "No travel to an office."
+            },
+            {
+              "code": "B1",
+              "text": "See availability instantly."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason some customers still use the travel agent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Personal advice/help; no internet; complex trips; trust"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A confirmation email is sent after booking.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two items of information it should contain. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Booking reference."
+            },
+            {
+              "code": "B1",
+              "text": "Event name/date/time."
+            },
+            {
+              "code": "B1",
+              "text": "Seat numbers."
+            },
+            {
+              "code": "B1",
+              "text": "Price paid."
+            },
+            {
+              "code": "B1",
+              "text": "Venue address."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the booking reference is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It uniquely identifies the booking for changes/queries/entry."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Online booking systems use databases.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a database is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To store and search events, seats and bookings quickly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens to the database when a booking is cancelled.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The seat status is changed back to free/available."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name one thing each person could book online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A traveller",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Flight/train/hotel"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A patient",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Doctor’s appointment"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A football fan",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Match ticket"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Customers can choose seats from an interactive seat plan.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of an interactive seat plan.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "See exactly where they will sit/choose seats together"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how booked seats are shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different colour/greyed out/cannot be selected"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A theatre’s booking website was copied by fraudsters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how customers could be tricked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A fake site looks real and steals card details/money without providing tickets."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways customers can check a site is genuine. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check the URL/spelling."
+            },
+            {
+              "code": "B1",
+              "text": "Https and padlock."
+            },
+            {
+              "code": "B1",
+              "text": "Book through official links."
+            },
+            {
+              "code": "B1",
+              "text": "Check reviews."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Doctors’ surgeries use online appointment booking.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits for patients. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Book any time."
+            },
+            {
+              "code": "B1",
+              "text": "See available slots."
+            },
+            {
+              "code": "B1",
+              "text": "No phone queues."
+            },
+            {
+              "code": "B1",
+              "text": "Reminders."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Elderly/without internet may struggle; urgent cases may need phone"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A booking system sends reminders before an event.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the reminder is sent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Email/text message/app notification"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one benefit to the venue.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer no-shows/customers arrive on time"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Popular concert tickets sell out within minutes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a virtual queue may be used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To control the number of users so the system does not crash."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one way the system limits ticket touts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Maximum tickets per customer/ID checks/names on tickets"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the seat availability table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Row",
+          "Seat 1",
+          "Seat 2",
+          "Seat 3",
+          "Seat 4",
+          "Seat 5"
+        ],
+        "rows": [
+          [
+            "A",
+            "Booked",
+            "Booked",
+            "Free",
+            "Free",
+            "Booked"
+          ],
+          [
+            "B",
+            "Free",
+            "Booked",
+            "Booked",
+            "Booked",
+            "Booked"
+          ],
+          [
+            "C",
+            "Free",
+            "Free",
+            "Free",
+            "Booked",
+            "Free"
+          ]
+        ],
+        "caption": "Seat availability for one cinema screening"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which seats are free in row A?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Seats 3 and 4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one extra piece of information the table could show.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Price of each seat/accessible seats/screen position"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online payments need card details.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which detail is checked to show the customer has the card?",
+          "options": [
+            "the three-digit security code",
+            "the customer’s email",
+            "the seat number",
+            "the booking date"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A booking system for a swimming pool limits numbers in each session.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the system prevents too many bookings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It stores the maximum number for each session."
+            },
+            {
+              "code": "B1",
+              "text": "When that number is reached, the session is shown as full and no more bookings are allowed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some airlines let customers check in online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what the customer receives.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A boarding pass (printed or on phone)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to the airline.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer check-in desks/staff; faster processing"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking systems are real-time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must a booking system be real-time?",
+          "options": [
+            "so seat availability is always up to date for every customer",
+            "so it can print slowly",
+            "so it works only at night",
+            "so it can store old data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking systems store customer data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should a booking site not store full card details unless needed?",
+          "options": [
+            "to reduce the harm if the site is hacked",
+            "card details take too much storage",
+            "customers prefer to retype them",
+            "it speeds up the site"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A cinema offers seats at different prices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the booking system calculates the total cost.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each selected seat has a stored price."
+            },
+            {
+              "code": "B1",
+              "text": "The system adds the prices (plus any booking fee) to give the total."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A holiday company lets customers book flights and hotels together.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage for customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Convenient/one payment/package discounts"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why both availabilities must be checked at the same time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the customer is not left with a flight but no hotel (or the reverse)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-051",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Booking can be done on many devices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device could be used to book tickets online?",
+          "options": [
+            "a smartphone",
+            "a printer",
+            "a speaker",
+            "a scanner"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

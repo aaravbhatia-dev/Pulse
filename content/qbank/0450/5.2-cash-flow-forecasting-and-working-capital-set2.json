@@ -1,0 +1,338 @@
+{
+  "subject": "0450",
+  "topicId": "0450-5.2",
+  "questions": [
+    {
+      "id": "0450-5.2-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Sunny Ices produced the cash-flow forecast shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "July ($)",
+          "August ($)",
+          "September ($)"
+        ],
+        "rows": [
+          [
+            "Cash inflows",
+            "12 000",
+            "9 000",
+            "15 000"
+          ],
+          [
+            "Cash outflows",
+            "10 500",
+            "11 500",
+            "12 000"
+          ],
+          [
+            "Net cash flow",
+            "1 500",
+            "X",
+            "3 000"
+          ],
+          [
+            "Opening balance",
+            "1 000",
+            "2 500",
+            "Y"
+          ],
+          [
+            "Closing balance",
+            "2 500",
+            "Y",
+            "Z"
+          ]
+        ],
+        "caption": "Cash-flow forecast for Sunny Ices"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the net cash flow X for August.",
+          "answer": -2500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9000 − 11 500"
+            },
+            {
+              "code": "A1",
+              "text": "−2500"
+            }
+          ],
+          "working": "9000 − 11 500 = −$2500"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the August closing balance Y.",
+          "answer": 0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2500 + (−2500)"
+            },
+            {
+              "code": "A1",
+              "text": "0"
+            }
+          ],
+          "working": "2500 − 2500 = $0"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "Calculate the September closing balance Z.",
+          "answer": 3000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0 + 3000"
+            },
+            {
+              "code": "A1",
+              "text": "3000"
+            }
+          ],
+          "working": "0 + 3000 = $3000"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a cash-flow forecast, how is the closing balance found?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the correct calculation.",
+          "options": [
+            "opening balance + net cash flow",
+            "cash inflows − opening balance",
+            "net cash flow − cash outflows",
+            "opening balance − cash inflows"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which of these is a cash outflow?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the outflow.",
+          "options": [
+            "paying wages",
+            "a bank loan received",
+            "cash sales",
+            "customers paying their debts"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A profitable business can still fail because of cash-flow problems.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Profit is not the same as cash — customers may pay late or sales are on credit."
+            },
+            {
+              "code": "B1",
+              "text": "If the business cannot pay wages, suppliers or loans when due, creditors may force it to close."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A toy shop expects a negative closing balance in October and November before high Christmas sales in December.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two ways the shop could improve its cash flow in October and November.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Arrange an overdraft to cover the shortfall."
+            },
+            {
+              "code": "B1",
+              "text": "Delay payments to suppliers / ask for longer trade credit."
+            },
+            {
+              "code": "B1",
+              "text": "Ask customers to pay sooner / offer discounts for cash."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce or delay spending, e.g. postpone buying equipment."
+            },
+            {
+              "code": "B1",
+              "text": "Sell unused assets."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the shop should prepare a cash-flow forecast.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To see when cash shortages may happen."
+            },
+            {
+              "code": "B1",
+              "text": "So it can arrange finance in advance / support a loan application."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define",
+        "Explain"
+      ],
+      "stem": "Working capital is important for day-to-day survival.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define working capital.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current assets minus current liabilities."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one problem of having too little working capital.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot pay short-term debts such as wages and suppliers on time."
+            },
+            {
+              "code": "B1",
+              "text": "Suppliers may stop supplying / business may fail."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one problem of having too much working capital.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Money tied up in idle cash or excess inventory."
+            },
+            {
+              "code": "B1",
+              "text": "It could have been used more profitably, e.g. investing in equipment."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-5.2-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In March a bakery has an opening cash balance of $3200. Cash inflows are $14 500 and cash outflows are $16 900.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the closing balance for March.",
+          "answer": 800,
+          "points": [
+            {
+              "code": "M1",
+              "text": "net cash flow 14 500 − 16 900 = −2400"
+            },
+            {
+              "code": "A1",
+              "text": "800"
+            }
+          ],
+          "working": "3200 − 2400 = $800"
+        }
+      ]
+    }
+  ]
+}

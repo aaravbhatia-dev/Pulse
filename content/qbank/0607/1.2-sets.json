@@ -1,0 +1,132 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.2",
+  "questions": [
+    {
+      "id": "0607-1.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A group of {{N}} students was surveyed. {{A}} study French, {{B}} study Spanish and {{both}} study both languages.",
+      "template": {
+        "vars": [
+          {
+            "name": "N",
+            "min": 36,
+            "max": 44,
+            "step": 1
+          },
+          {
+            "name": "A",
+            "min": 18,
+            "max": 22,
+            "step": 1
+          },
+          {
+            "name": "B",
+            "min": 14,
+            "max": 18,
+            "step": 1
+          },
+          {
+            "name": "both",
+            "min": 6,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "none",
+            "expr": "N - A - B + both"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many study neither language?",
+          "answer": "none",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{A}} + {{B}} − {{both}} in the union"
+            },
+            {
+              "code": "A1",
+              "text": "{{none}}"
+            }
+          ],
+          "working": "{{N}} − ({{A}} + {{B}} − {{both}}) = {{none}}"
+        }
+      ],
+      "explanation": "Draw a Venn diagram: put the overlap in first, then the rest of each circle, then the region outside."
+    },
+    {
+      "id": "0607-1.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In set notation, ∩ and ∪ have different meanings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does A ∩ B mean?",
+          "options": [
+            "the elements in both A and B",
+            "the elements in A or B or both",
+            "the elements in A but not B",
+            "the number of elements in B"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.2-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "ℰ = {1, 2, 3, …, 18}. P = {x : x is a factor of 18} and Q = {x : x is an odd number less than 10}.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List the elements of P ∩ Q.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{1, 3, 9}"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find n(P ∪ Q).",
+          "points": [
+            {
+              "code": "A1",
+              "text": "8  (P has 6 elements, Q has 5, 3 are shared)"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

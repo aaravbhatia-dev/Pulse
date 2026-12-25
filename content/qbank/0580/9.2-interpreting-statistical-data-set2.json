@@ -1,0 +1,336 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.2",
+  "questions": [
+    {
+      "id": "0580-9.2-002",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the number of visitors to a museum each day for a week.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "rows": [
+          [
+            "visitors",
+            "120",
+            "95",
+            "110",
+            "130",
+            "150",
+            "310",
+            "285"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "How many visitors were there in total?",
+          "answer": 1200,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1200"
+            }
+          ],
+          "working": "sum",
+          "sf": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one pattern in the data.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Far more visitors at the weekend."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A pie chart shows how 90 students travel to school. The bus sector has an angle of 120°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many students travel by bus?",
+          "options": [
+            "30",
+            "40",
+            "120",
+            "33"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Class A has mean test score 62 and range 40. Class B has mean 58 and range 18.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the two sets of results.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Class A did better on average (higher mean)."
+            },
+            {
+              "code": "A1",
+              "text": "Class B was more consistent (smaller range)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bar chart of sales has a vertical axis starting at 800 instead of 0.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the chart may be misleading.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Small differences look much larger than they are."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A stem-and-leaf diagram shows the marks of 15 students. Key: 4 | 7 means 47.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stem",
+          "leaves"
+        ],
+        "rows": [
+          [
+            "3",
+            "2 5 8"
+          ],
+          [
+            "4",
+            "1 3 3 7 9"
+          ],
+          [
+            "5",
+            "0 2 4 6"
+          ],
+          [
+            "6",
+            "1 5 8"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "answer": 49,
+          "points": [
+            {
+              "code": "A1",
+              "text": "49"
+            }
+          ],
+          "working": "8th value"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the range.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "A1",
+              "text": "36"
+            }
+          ],
+          "working": "68 − 32"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A data set has a value much larger than the others.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which average is most affected?",
+          "options": [
+            "mean",
+            "median",
+            "mode",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A composite bar chart shows the numbers of boys and girls in three clubs. Chess: boys 12, girls 8. Drama: boys 5, girls 15. Art: boys 9, girls 11.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "club",
+          "boys",
+          "girls"
+        ],
+        "rows": [
+          [
+            "Chess",
+            "12",
+            "8"
+          ],
+          [
+            "Drama",
+            "5",
+            "15"
+          ],
+          [
+            "Art",
+            "9",
+            "11"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which club has the greatest proportion of girls?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Drama (15 out of 20 = 75%)"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A line graph shows the temperature in a town every 2 hours. It rises from 12 °C at 06:00 to 24 °C at 14:00, then falls to 16 °C at 22:00.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the trend shown and state one limitation of reading values between points.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Temperature rises in the morning to a peak in the afternoon, then falls."
+            },
+            {
+              "code": "A1",
+              "text": "Values between points are only estimates; the line assumes steady change."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A pictogram uses one circle to represent 8 cars.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many cars are shown by 3½ circles?",
+          "options": [
+            "28",
+            "24",
+            "32",
+            "35"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

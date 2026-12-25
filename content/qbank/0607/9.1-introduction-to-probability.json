@@ -1,0 +1,55 @@
+{
+  "subject": "0607",
+  "topicId": "0607-9.1",
+  "questions": [
+    {
+      "id": "0607-9.1-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that a spinner lands on WIN is 0.35.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability it does not land on WIN.",
+          "answer": 0.65,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.65"
+            }
+          ],
+          "working": "1 − 0.35 = 0.65"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "One card is taken at random from a normal pack of 52 playing cards.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability that it is a king?",
+          "options": [
+            "1/13",
+            "1/52",
+            "1/4",
+            "4/13"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

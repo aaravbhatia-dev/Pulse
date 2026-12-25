@@ -1,0 +1,277 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.2",
+  "questions": [
+    {
+      "id": "0580-1.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ℰ = {1, 2, 3, 4, 5, 6, 7, 8}, A = {2, 4, 6, 8}.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which set is A′?",
+          "options": [
+            "{1, 3, 5, 7}",
+            "{2, 4, 6, 8}",
+            "{1, 2, 3, 4}",
+            "{ }"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A = {x : x is a multiple of 3, x < 20}.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find n(A).",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "3, 6, 9, 12, 15, 18"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The Venn diagram data show the numbers of students in a class who study Art (A) and Music (M).",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "region",
+          "A only",
+          "A ∩ M",
+          "M only",
+          "neither"
+        ],
+        "rows": [
+          [
+            "number",
+            "9",
+            "4",
+            "7",
+            "5"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "How many students are in the class?",
+          "answer": 25,
+          "points": [
+            {
+              "code": "A1",
+              "text": "25"
+            }
+          ],
+          "working": "9 + 4 + 7 + 5 = 25"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find n(A ∪ M).",
+          "answer": 20,
+          "points": [
+            {
+              "code": "A1",
+              "text": "20"
+            }
+          ],
+          "working": "9 + 4 + 7 = 20"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find n(A′).",
+          "answer": 12,
+          "points": [
+            {
+              "code": "A1",
+              "text": "12"
+            }
+          ],
+          "working": "7 + 5 = 12"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Shading is used on Venn diagrams.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which region is A ∩ B′?",
+          "options": [
+            "the part of A outside B",
+            "the overlap of A and B",
+            "the part of B outside A",
+            "everything outside A and B"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "{{N}} students were asked about clubs. {{S}} go to science club, {{D}} go to drama club and {{x}} go to neither.",
+      "template": {
+        "vars": [
+          {
+            "name": "S",
+            "min": 20,
+            "max": 25,
+            "step": 1
+          },
+          {
+            "name": "D",
+            "min": 15,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "x",
+            "min": 6,
+            "max": 9,
+            "step": 1
+          },
+          {
+            "name": "both",
+            "min": 4,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "N",
+            "expr": "S + D + x - both"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many students go to both clubs?",
+          "answer": "both",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{S}} + {{D}} − ({{N}} − {{x}})"
+            },
+            {
+              "code": "A1",
+              "text": "{{both}}"
+            }
+          ],
+          "working": "{{S}} + {{D}} − {{N}} + {{x}} = {{both}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "ℰ = {x : x is an integer, 1 ≤ x ≤ 12}, E = {even numbers}, F = {factors of 12}.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List the elements of E ∩ F.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{2, 4, 6, 12}"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List the elements of F′.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{5, 7, 8, 9, 10, 11}"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Set notation uses special symbols.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If A = {red, green, blue}, which statement is true?",
+          "options": [
+            "green ∈ A",
+            "yellow ∈ A",
+            "n(A) = 4",
+            "A = ∅"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

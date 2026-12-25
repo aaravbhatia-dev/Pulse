@@ -1,0 +1,2559 @@
+{
+  "subject": "0620",
+  "topicId": "0620-5.1",
+  "questions": [
+    {
+      "id": "0620-5.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some reactions transfer thermal energy to the surroundings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the temperature of the surroundings in such a reaction?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It drops to 0 °C."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a reaction pathway diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              40,
+              20
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              300,
+              200
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              14
+            ],
+            "s": "energy",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              216
+            ],
+            "s": "progress of reaction",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              90,
+              110,
+              90
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              150,
+              280,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 110 90 C 140 90, 140 40, 165 40 C 190 40, 190 150, 220 150"
+          },
+          {
+            "t": "text",
+            "p": [
+              85,
+              108
+            ],
+            "s": "reactants",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              144
+            ],
+            "s": "products",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              90,
+              75,
+              40
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              40,
+              160,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              64
+            ],
+            "s": "X",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              90,
+              290,
+              150
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              90,
+              296,
+              90
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              124.0
+            ],
+            "s": "Y",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Reaction pathway diagram: the products are lower in energy than the reactants. Arrow X shows the energy from reactants up to the peak; arrow Y shows the energy difference between reactants and products."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of reaction is shown?",
+          "options": [
+            "exothermic",
+            "endothermic",
+            "neither",
+            "a physical change only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a reaction pathway diagram for an endothermic reaction.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              40,
+              20
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              300,
+              200
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              14
+            ],
+            "s": "energy",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              216
+            ],
+            "s": "progress of reaction",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              150,
+              110,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              90,
+              280,
+              90
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 110 150 C 140 150, 140 40, 165 40 C 190 40, 190 90, 220 90"
+          },
+          {
+            "t": "text",
+            "p": [
+              85,
+              168
+            ],
+            "s": "reactants",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              84
+            ],
+            "s": "products",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              150,
+              75,
+              40
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              40,
+              160,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              64
+            ],
+            "s": "X",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              150,
+              290,
+              90
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              150,
+              296,
+              150
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              124.0
+            ],
+            "s": "Y",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Reaction pathway diagram: the products are higher in energy than the reactants. Arrow X shows the energy from reactants up to the peak; arrow Y shows the energy difference between reactants and products."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does arrow X represent?",
+          "options": [
+            "activation energy",
+            "enthalpy change",
+            "energy of products",
+            "energy of reactants"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows an exothermic reaction pathway.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              40,
+              20
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              300,
+              200
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              14
+            ],
+            "s": "energy",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              216
+            ],
+            "s": "progress of reaction",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              90,
+              110,
+              90
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              150,
+              280,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 110 90 C 140 90, 140 40, 165 40 C 190 40, 190 150, 220 150"
+          },
+          {
+            "t": "text",
+            "p": [
+              85,
+              108
+            ],
+            "s": "reactants",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              144
+            ],
+            "s": "products",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              90,
+              75,
+              40
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              40,
+              160,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              64
+            ],
+            "s": "X",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              90,
+              290,
+              150
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              90,
+              296,
+              90
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              124.0
+            ],
+            "s": "Y",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Reaction pathway diagram: the products are lower in energy than the reactants. Arrow X shows the energy from reactants up to the peak; arrow Y shows the energy difference between reactants and products."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the sign of the enthalpy change shown by arrow Y?",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "it depends on the temperature"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the temperature change when solids dissolve in water.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "NH₄NO₃",
+          "KCl",
+          "NaCl",
+          "CaCl₂",
+          "NaOH"
+        ],
+        "series": [
+          {
+            "values": [
+              -6.5,
+              -3.0,
+              -0.5,
+              8.0,
+              10.0
+            ]
+          }
+        ],
+        "xLabel": "solid dissolved",
+        "y": {
+          "label": "temperature change / °C",
+          "min": -8,
+          "max": 12,
+          "step": 2
+        },
+        "caption": "Temperature change when 5 g of each solid dissolves in 50 cm³ of water"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which solid dissolves endothermically to the greatest extent?",
+          "options": [
+            "NH₄NO₃",
+            "KCl",
+            "CaCl₂",
+            "NaOH"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Chemical reactions involve breaking and making bonds.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Bond breaking is endothermic and bond making is exothermic.",
+            "Bond breaking is exothermic and bond making is endothermic.",
+            "Both are exothermic.",
+            "Both are endothermic."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Several everyday processes are listed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is endothermic?",
+          "options": [
+            "photosynthesis",
+            "combustion of methane",
+            "respiration",
+            "neutralisation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a reaction, 2640 kJ is needed to break bonds and 3338 kJ is released when new bonds form.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the enthalpy change?",
+          "options": [
+            "−698 kJ/mol",
+            "+698 kJ/mol",
+            "−5978 kJ/mol",
+            "+5978 kJ/mol"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student adds magnesium to dilute acid in a test tube. The tube feels warm.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this show?",
+          "options": [
+            "The reaction is exothermic.",
+            "The reaction is endothermic.",
+            "No reaction occurred.",
+            "The magnesium melted."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Activation energy is the minimum energy needed for a reaction.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which reactions have an activation energy?",
+          "options": [
+            "both exothermic and endothermic reactions",
+            "only exothermic reactions",
+            "only endothermic reactions",
+            "only reactions with catalysts"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the temperature as acid is added to an alkali.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "volume of acid added / cm³",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "temperature / °C",
+          "min": 18,
+          "max": 30,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                19
+              ],
+              [
+                10,
+                22.2
+              ],
+              [
+                20,
+                25.4
+              ],
+              [
+                25,
+                27.0
+              ],
+              [
+                30,
+                26.4
+              ],
+              [
+                40,
+                24.8
+              ],
+              [
+                50,
+                23.4
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Temperature of 25 cm³ of sodium hydroxide as hydrochloric acid is added"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what volume of acid was the alkali exactly neutralised?",
+          "options": [
+            "25 cm³",
+            "10 cm³",
+            "40 cm³",
+            "50 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Thermal decomposition of calcium carbonate has ΔH = +178 kJ/mol.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the positive sign show?",
+          "options": [
+            "Energy is taken in from the surroundings.",
+            "Energy is given out to the surroundings.",
+            "The reaction is fast.",
+            "The products are more stable than the reactants."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hand warmers become hot when activated.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which type of reaction do they use?",
+          "options": [
+            "exothermic",
+            "endothermic",
+            "reversible only",
+            "electrolysis"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-024",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For the reaction H₂ + Br₂ → 2HBr, bond energies are H–H 436, Br–Br 193 and H–Br 366 kJ/mol.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is ΔH?",
+          "options": [
+            "−103 kJ/mol",
+            "+103 kJ/mol",
+            "−263 kJ/mol",
+            "+995 kJ/mol"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Reactions can be classified by their energy changes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define an exothermic reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A reaction that transfers thermal energy to the surroundings (temperature rises)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define an endothermic reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A reaction that takes in thermal energy from the surroundings (temperature falls)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a reaction pathway diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              40,
+              20
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              300,
+              200
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              14
+            ],
+            "s": "energy",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              216
+            ],
+            "s": "progress of reaction",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              90,
+              110,
+              90
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              150,
+              280,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 110 90 C 140 90, 140 40, 165 40 C 190 40, 190 150, 220 150"
+          },
+          {
+            "t": "text",
+            "p": [
+              85,
+              108
+            ],
+            "s": "reactants",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              144
+            ],
+            "s": "products",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              90,
+              75,
+              40
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              40,
+              160,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              64
+            ],
+            "s": "X",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              90,
+              290,
+              150
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              90,
+              296,
+              90
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              124.0
+            ],
+            "s": "Y",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Reaction pathway diagram: the products are lower in energy than the reactants. Arrow X shows the energy from reactants up to the peak; arrow Y shows the energy difference between reactants and products."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether the reaction is exothermic or endothermic and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exothermic."
+            },
+            {
+              "code": "B1",
+              "text": "Products have less energy than reactants."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the energy changes shown by X and Y.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X: activation energy."
+            },
+            {
+              "code": "B1",
+              "text": "Y: enthalpy change of reaction (ΔH)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a reaction pathway diagram for an endothermic reaction.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              40,
+              20
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              200,
+              300,
+              200
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              14
+            ],
+            "s": "energy",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              216
+            ],
+            "s": "progress of reaction",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              150,
+              110,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              90,
+              280,
+              90
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 110 150 C 140 150, 140 40, 165 40 C 190 40, 190 90, 220 90"
+          },
+          {
+            "t": "text",
+            "p": [
+              85,
+              168
+            ],
+            "s": "reactants",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              84
+            ],
+            "s": "products",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              150,
+              75,
+              40
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              40,
+              160,
+              40
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              64
+            ],
+            "s": "X",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              150,
+              290,
+              90
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              150,
+              296,
+              150
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              124.0
+            ],
+            "s": "Y",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Reaction pathway diagram: the products are higher in energy than the reactants. Arrow X shows the energy from reactants up to the peak; arrow Y shows the energy difference between reactants and products."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the diagram shows the reaction is endothermic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Products are at a higher energy level than reactants."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the sign of ΔH.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Positive."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the temperature changes when five solids dissolve in water.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "NH₄NO₃",
+          "KCl",
+          "NaCl",
+          "CaCl₂",
+          "NaOH"
+        ],
+        "series": [
+          {
+            "values": [
+              -6.5,
+              -3.0,
+              -0.5,
+              8.0,
+              10.0
+            ]
+          }
+        ],
+        "xLabel": "solid dissolved",
+        "y": {
+          "label": "temperature change / °C",
+          "min": -8,
+          "max": 12,
+          "step": 2
+        },
+        "caption": "Temperature change when 5 g of each solid dissolves in 50 cm³ of water"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the solids that dissolve exothermically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "CaCl₂ and NaOH."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest which solid would be best for a cold pack and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "NH₄NO₃ – largest temperature decrease."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-029",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O. Bond energies in kJ/mol: C–H 412, O=O 496, C=O 743, O–H 463.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy needed to break all the bonds in the reactants.",
+          "answer": 2640,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(4 × 412) + (2 × 496)"
+            },
+            {
+              "code": "A1",
+              "text": "2640 kJ"
+            }
+          ],
+          "working": "(4 × 412) + (2 × 496) = 2640 kJ",
+          "unit": "kJ"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy released when the bonds in the products form.",
+          "answer": 3338,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(2 × 743) + (4 × 463)"
+            },
+            {
+              "code": "A1",
+              "text": "3338 kJ"
+            }
+          ],
+          "working": "(2 × 743) + (4 × 463) = 3338 kJ",
+          "unit": "kJ"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate ΔH for the reaction.",
+          "answer": -698,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-698 kJ/mol"
+            }
+          ],
+          "working": "2640 − 3338 = -698 kJ/mol",
+          "unit": "kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-030",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Ammonia is made: N₂ + 3H₂ → 2NH₃. Bond energies in kJ/mol: N≡N 945, H–H 436, N–H 391.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate ΔH for the reaction.",
+          "answer": -93,
+          "points": [
+            {
+              "code": "M1",
+              "text": "bonds broken = 945 + (3 × 436) = 2253"
+            },
+            {
+              "code": "M1",
+              "text": "bonds made = 6 × 391 = 2346"
+            },
+            {
+              "code": "A1",
+              "text": "-93 kJ/mol"
+            }
+          ],
+          "working": "bonds broken = 945 + (3 × 436) = 2253, bonds made = 6 × 391 = 2346, 2253 − 2346 = -93 kJ/mol",
+          "unit": "kJ/mol"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether the reaction is exothermic or endothermic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exothermic."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Hydrogen burns: 2H₂ + O₂ → 2H₂O. Bond energies in kJ/mol: H–H 436, O=O 496, O–H 463.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate ΔH for the reaction.",
+          "answer": -484,
+          "points": [
+            {
+              "code": "M1",
+              "text": "broken = (2 × 436) + 496 = 1368"
+            },
+            {
+              "code": "M1",
+              "text": "made = 4 × 463 = 1852"
+            },
+            {
+              "code": "A1",
+              "text": "-484 kJ/mol"
+            }
+          ],
+          "working": "broken = (2 × 436) + 496 = 1368, made = 4 × 463 = 1852, 1368 − 1852 = -484 kJ/mol",
+          "unit": "kJ/mol"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain, in terms of bonds, why the reaction is exothermic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More energy is released forming bonds than is needed to break bonds."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Ethene reacts with hydrogen: C₂H₄ + H₂ → C₂H₆. Bond energies in kJ/mol: C=C 612, C–C 348, C–H 412, H–H 436.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate ΔH. (Only the bonds that change need to be considered.)",
+          "answer": -124,
+          "points": [
+            {
+              "code": "M1",
+              "text": "broken = 612 + 436 = 1048"
+            },
+            {
+              "code": "M1",
+              "text": "made = 348 + (2 × 412) = 1172"
+            },
+            {
+              "code": "A1",
+              "text": "-124 kJ/mol"
+            }
+          ],
+          "working": "broken = 612 + 436 = 1048, made = 348 + (2 × 412) = 1172, 1048 − 1172 = -124 kJ/mol",
+          "unit": "kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-033",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Hydrogen iodide decomposes: 2HI → H₂ + I₂. Bond energies in kJ/mol: H–I 299, H–H 436, I–I 151.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate ΔH.",
+          "answer": 11,
+          "points": [
+            {
+              "code": "M1",
+              "text": "broken = 2 × 299 = 598"
+            },
+            {
+              "code": "M1",
+              "text": "made = 436 + 151 = 587"
+            },
+            {
+              "code": "A1",
+              "text": "11 kJ/mol"
+            }
+          ],
+          "working": "broken = 2 × 299 = 598, made = 436 + 151 = 587, 598 − 587 = 11 kJ/mol",
+          "unit": "kJ/mol"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the sign shows about this reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Positive – endothermic."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Combustion of fuels is exothermic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a fuel must be lit before it burns, even though the reaction gives out energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is needed to start the reaction (to overcome the activation energy / break bonds)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one use of an exothermic reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heating homes / self-heating cans / hand warmers / cooking."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ammonium nitrate dissolving in water is used in instant cold packs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the temperature of the water and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature decreases."
+            },
+            {
+              "code": "B1",
+              "text": "Energy is taken in from the water (endothermic)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Calcium carbonate decomposes on heating; ΔH = +178 kJ/mol.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to draw a labelled reaction pathway diagram for this reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Products drawn higher than reactants."
+            },
+            {
+              "code": "B1",
+              "text": "Curve rising to a peak; activation energy labelled from reactants to peak."
+            },
+            {
+              "code": "B1",
+              "text": "ΔH labelled as upward arrow from reactants to products."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A catalyst lowers the activation energy of a reaction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the effect of a catalyst on ΔH.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No effect – ΔH stays the same."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the pathway diagram changes with a catalyst.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A lower peak (lower activation energy) with the same start and end levels."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Classify"
+      ],
+      "stem": "Several processes are listed: burning wood, melting ice, neutralisation, photosynthesis, respiration, thermal decomposition.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Classify each chemical reaction as exothermic or endothermic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exothermic: burning wood, neutralisation, respiration."
+            },
+            {
+              "code": "B1",
+              "text": "Endothermic: photosynthesis, thermal decomposition."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why melting ice is not included.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is a physical change, not a chemical reaction."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The enthalpy change of neutralisation is about −57 kJ/mol.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the negative sign means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is released to the surroundings (exothermic)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why many strong acid–alkali pairs give the same value.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The reaction is always H⁺ + OH⁻ → H₂O."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows the temperature of sodium hydroxide solution as hydrochloric acid is added.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "volume of acid added / cm³",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "temperature / °C",
+          "min": 18,
+          "max": 30,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                19
+              ],
+              [
+                10,
+                22.2
+              ],
+              [
+                20,
+                25.4
+              ],
+              [
+                25,
+                27.0
+              ],
+              [
+                30,
+                26.4
+              ],
+              [
+                40,
+                24.8
+              ],
+              [
+                50,
+                23.4
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Temperature of 25 cm³ of sodium hydroxide as hydrochloric acid is added"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the temperature rises at first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Neutralisation is exothermic; more acid reacts as it is added."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the temperature falls after 25 cm³.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All the alkali has reacted; extra acid is cooler and the mixture loses heat."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student measures the temperature change when zinc powder is added to copper(II) sulfate solution, using the apparatus shown.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              90,
+              70,
+              210,
+              190,
+              210,
+              190,
+              90
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              84,
+              80,
+              96,
+              200,
+              164,
+              200,
+              176,
+              80
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 88 120 L 96 198 L 164 198 L 172 120 Z",
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              80,
+              74,
+              100,
+              8
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              136,
+              20,
+              8,
+              160
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              140,
+              186,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              32,
+              140,
+              182
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              78
+            ],
+            "s": "lid",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              194,
+              132
+            ],
+            "s": "polystyrene",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              194,
+              148
+            ],
+            "s": "cup",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              214
+            ],
+            "s": "beaker",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Apparatus: a polystyrene cup with a lid, standing in a glass beaker for support, containing a reaction mixture; a thermometer passes through the lid into the liquid."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure 25 cm³ of solution into the cup and record the starting temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Add the zinc, stir, and record the highest temperature."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a polystyrene cup with a lid is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Polystyrene is an insulator and the lid reduces heat loss."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student adds four metals to copper(II) sulfate solution and records the temperature rise.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "metal",
+          "start temperature / °C",
+          "highest temperature / °C"
+        ],
+        "rows": [
+          [
+            "magnesium",
+            "20.0",
+            "45.5"
+          ],
+          [
+            "zinc",
+            "20.5",
+            "32.0"
+          ],
+          [
+            "iron",
+            "20.0",
+            "26.5"
+          ],
+          [
+            "silver",
+            "20.5",
+            "20.5"
+          ]
+        ],
+        "caption": "Displacement reactions"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Put the metals in order of reactivity, most reactive first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Magnesium, zinc, iron, silver."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why silver gives no temperature rise.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Silver is less reactive than copper so no displacement occurs."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the table of displacement results.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "metal",
+          "start temperature / °C",
+          "highest temperature / °C"
+        ],
+        "rows": [
+          [
+            "zinc",
+            "20.5",
+            "32.0"
+          ],
+          [
+            "iron",
+            "20.0",
+            "26.5"
+          ]
+        ],
+        "caption": "Selected results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the temperature rise for zinc.",
+          "answer": 11.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "11.5 °C"
+            }
+          ],
+          "working": "32.0 − 20.5 = 11.5 °C",
+          "unit": "°C"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one variable that must be controlled.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume/concentration of copper(II) sulfate / mass and particle size of metal."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "A student adds 5 cm³ portions of acid to 25 cm³ of alkali and records the temperature after each addition.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "volume of acid / cm³",
+          "0",
+          "5",
+          "10",
+          "15",
+          "20",
+          "30",
+          "35",
+          "40"
+        ],
+        "rows": [
+          [
+            "temperature / °C",
+            "19.0",
+            "20.6",
+            "22.2",
+            "23.8",
+            "25.4",
+            "26.4",
+            "25.6",
+            "24.8"
+          ]
+        ],
+        "caption": "Neutralisation temperatures"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot temperature against volume of acid and draw two straight lines of best fit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes with labels and units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Two straight lines crossing."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the graph to find the volume of acid needed for neutralisation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume where the lines cross (about 25 cm³)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student finds that the temperature rise in a reaction is lower than expected.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two sources of error.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heat lost to the surroundings."
+            },
+            {
+              "code": "B1",
+              "text": "Thermometer read before the maximum was reached / not stirred."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a lid and insulation / use a digital thermometer / stir continuously."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to find out whether dissolving potassium chloride is endothermic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure 50 cm³ of water into a polystyrene cup and record its temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Add a known mass of potassium chloride, stir and record the lowest temperature."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the expected result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The temperature decreases."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the results of a dissolving experiment.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "NH₄NO₃",
+          "KCl",
+          "NaCl",
+          "CaCl₂",
+          "NaOH"
+        ],
+        "series": [
+          {
+            "values": [
+              -6.5,
+              -3.0,
+              -0.5,
+              8.0,
+              10.0
+            ]
+          }
+        ],
+        "xLabel": "solid dissolved",
+        "y": {
+          "label": "temperature change / °C",
+          "min": -8,
+          "max": 12,
+          "step": 2
+        },
+        "caption": "Temperature change when 5 g of each solid dissolves in 50 cm³ of water"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the temperature change for calcium chloride.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "+8.0 °C (rise of 8 °C)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the results for sodium chloride are less reliable than the others.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The change is very small, close to the thermometer resolution."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the dissolving experiment, 5 g of each solid is added to 50 cm³ of water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: type of solid."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: temperature change."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-049",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student repeats a neutralisation experiment three times. The temperature rises are 6.5 °C, 6.8 °C and 9.9 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the anomalous result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9.9 °C."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the mean temperature rise, ignoring the anomaly.",
+          "answer": 6.65,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.65 °C"
+            }
+          ],
+          "working": "(6.5 + 6.8) ÷ 2 = 6.65 °C",
+          "unit": "°C"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Two students measure the temperature rise when the same reaction is done in a glass beaker and in a polystyrene cup.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict which gives the larger temperature rise and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Polystyrene cup."
+            },
+            {
+              "code": "B1",
+              "text": "Glass is a better conductor so more heat is lost."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a digital thermometer reading to 0.1 °C is better than one reading to 1 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Higher resolution – small changes measured more precisely."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

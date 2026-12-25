@@ -12,6 +12,7 @@ import { HYDRATION_GOAL, MOODS, STRESS_LABELS, WELLNESS_GOAL_POINTS } from '@/li
 import { cn } from '@/lib/cn';
 import { formatClock } from '@/lib/dates';
 import { useStudyFitData, type RecoveryRoutine } from '@/lib/state/studyfit-store';
+import { ReminderSettings } from './ReminderSettings';
 import { SleepTrend } from './SleepTrend';
 
 const TOOLS: { routine: RecoveryRoutine; title: string; detail: string; minutes: string; icon: typeof Eye; color: string }[] = [
@@ -153,8 +154,9 @@ export function WellnessPanel() {
             </Card>
           </div>
 
-          <div className="min-w-0 lg:col-span-7">
+          <div className="min-w-0 space-y-4 lg:col-span-7">
             <SleepTrend />
+            <ReminderSettings />
           </div>
           <div className="min-w-0 lg:col-span-5">
             <Card>

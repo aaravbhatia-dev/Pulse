@@ -1,0 +1,219 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.1",
+  "questions": [
+    {
+      "id": "0625-4.5.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bar magnet is dropped through a coil connected to a sensitive meter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the meter show?",
+          "options": [
+            "a reading one way as the magnet enters and the opposite way as it leaves",
+            "a steady reading the whole time",
+            "a reading only while the magnet is inside the coil and at rest",
+            "no reading, because the magnet is not touching the coil"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.1-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "A student holds a coil still and moves a magnet in and out of it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the condition needed for an e.m.f. to be induced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There must be relative movement between the magnet and the coil (a changing magnetic field linking the coil)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she could reverse the direction of the induced current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Move the magnet the other way (pull out instead of push in) / turn the magnet round."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens if she moves the coil instead and keeps the magnet still.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An e.m.f. is still induced, because there is still relative motion."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.1-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "When a magnet is pushed into a coil, the induced current makes the coil behave like a magnet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the rule that gives the direction of the induced e.m.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lenz’s law: the induced e.m.f. (current) opposes the change that produces it."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why work must be done to push the magnet into the coil when the coil is part of a complete circuit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The induced current makes a pole at the near end of the coil that repels the magnet."
+            },
+            {
+              "code": "B1",
+              "text": "So a force is needed to move the magnet; the work done is transferred to electrical energy."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.1-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A straight wire is moved through the magnetic field between two magnets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which direction must the wire move for the largest induced e.m.f.?",
+          "options": [
+            "at right angles to the field lines",
+            "parallel to the field lines",
+            "at 45° to the field lines",
+            "it makes no difference"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.1-010",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student drops a magnet through a coil from different heights and records the largest reading on a sensitive meter.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "drop height / cm",
+          "5",
+          "10",
+          "20",
+          "40"
+        ],
+        "rows": [
+          [
+            "maximum e.m.f. / mV",
+            "2.1",
+            "3.0",
+            "4.2",
+            "6.0"
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship shown by the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The greater the drop height, the larger the maximum induced e.m.f."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From a greater height the magnet moves faster through the coil."
+            },
+            {
+              "code": "B1",
+              "text": "The field linking the coil changes faster, so a bigger e.m.f. is induced."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the student repeats each drop three times.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check for anomalous readings and calculate an average (results vary because the magnet may not fall straight)."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

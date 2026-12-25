@@ -1,0 +1,82 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.5",
+  "questions": [
+    {
+      "id": "0580-1.5-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Four lists of numbers are shown.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which list is in order, smallest first?",
+          "options": [
+            "0.6, 2/3, 70%, 0.71",
+            "2/3, 0.6, 0.71, 70%",
+            "0.6, 70%, 2/3, 0.71",
+            "70%, 0.71, 0.6, 2/3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.5-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The symbols < and > compare two numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is true?",
+          "options": [
+            "−3 > −5",
+            "−3 < −5",
+            "0.5 < 0.45",
+            "2/5 > 0.5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.5-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Write these in order of size, starting with the smallest:  0.32   1/3   31%   0.35",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the four values in order.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "converts all to decimals"
+            },
+            {
+              "code": "A1",
+              "text": "31%, 0.32, 1/3, 0.35"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

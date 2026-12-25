@@ -1,0 +1,82 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.2",
+  "questions": [
+    {
+      "id": "0417-7.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A form asks for the day of the month a student was born.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check makes sure the value is between 1 and 31?",
+          "options": [
+            "a range check",
+            "a length check",
+            "a type check",
+            "a format check"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Data entered into a system is checked with validation and verification.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between validation and verification.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Validation checks that data is sensible and follows rules (for example, a range check)."
+            },
+            {
+              "code": "B1",
+              "text": "Verification checks that data has been copied or typed correctly (for example, double entry or a visual check)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A form needs the student’s date of birth in the format DD/MM/YYYY.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check tests that the date matches this pattern?",
+          "options": [
+            "a format check",
+            "a range check",
+            "a presence check",
+            "a check digit"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

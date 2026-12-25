@@ -1,0 +1,307 @@
+{
+  "subject": "0417",
+  "topicId": "0417-8.3",
+  "questions": [
+    {
+      "id": "0417-8.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Malicious code on a computer secretly changes the website addresses the user types, sending them to a fake bank website.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this called?",
+          "options": [
+            "pharming",
+            "phishing",
+            "smishing",
+            "spam"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A text message claims to be from a delivery company and asks the receiver to click a link and pay a fee.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this?",
+          "options": [
+            "smishing",
+            "pharming",
+            "hacking",
+            "a virus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Malware encrypts all the files on a company’s server and demands payment to unlock them.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of malware is this?",
+          "options": [
+            "ransomware",
+            "adware",
+            "a worm",
+            "a cookie"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A user receives an email that appears to be from her bank, asking her to confirm her password.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three signs that this email may be phishing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Generic greeting such as “Dear customer”."
+            },
+            {
+              "code": "B1",
+              "text": "Spelling or grammar mistakes."
+            },
+            {
+              "code": "B1",
+              "text": "Sender address does not match the bank."
+            },
+            {
+              "code": "B1",
+              "text": "Urgent tone / threats to close the account."
+            },
+            {
+              "code": "B1",
+              "text": "Asks for password or PIN."
+            },
+            {
+              "code": "B1",
+              "text": "Link goes to a different web address."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain",
+        "Give",
+        "Describe"
+      ],
+      "stem": "A company is worried about hacking.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what is meant by hacking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gaining unauthorised access to a computer system."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two possible effects of hacking on the company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data could be stolen."
+            },
+            {
+              "code": "B1",
+              "text": "Data could be deleted or changed."
+            },
+            {
+              "code": "B1",
+              "text": "Identity theft of customers."
+            },
+            {
+              "code": "B1",
+              "text": "Damage to reputation / fines."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three ways to protect against hacking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a firewall."
+            },
+            {
+              "code": "B1",
+              "text": "Strong passwords changed regularly."
+            },
+            {
+              "code": "B1",
+              "text": "Two-factor authentication."
+            },
+            {
+              "code": "B1",
+              "text": "Encrypt data."
+            },
+            {
+              "code": "B1",
+              "text": "Keep software updated."
+            },
+            {
+              "code": "B1",
+              "text": "Access levels."
+            }
+          ],
+          "label": "c",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "State"
+      ],
+      "stem": "Spyware and viruses are types of malware.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what spyware does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Monitors the user’s activity, e.g. key presses (key logging)."
+            },
+            {
+              "code": "B1",
+              "text": "Sends the data to a third party/criminal."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what a virus does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A program that copies itself / spreads."
+            },
+            {
+              "code": "B1",
+              "text": "Causes damage, e.g. deletes or corrupts files or slows the computer."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way to protect a computer against malware.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Install and update anti-malware/anti-virus software."
+            },
+            {
+              "code": "B1",
+              "text": "Do not open unknown attachments."
+            },
+            {
+              "code": "B1",
+              "text": "Only download from trusted sources."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-8.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Online shops use SSL/TLS to protect customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how SSL/TLS protects data sent to the shop.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It encrypts the data between the browser and the web server."
+            },
+            {
+              "code": "B1",
+              "text": "So if the data is intercepted it cannot be read."
+            },
+            {
+              "code": "B1",
+              "text": "It also checks the website is genuine using a digital certificate."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

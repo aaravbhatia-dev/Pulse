@@ -1,0 +1,257 @@
+{
+  "subject": "0417",
+  "topicId": "0417-2.2",
+  "questions": [
+    {
+      "id": "0417-2.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Each book in a library has a tag that can be read when a pile of books is placed on the desk, without lining each one up with a scanner.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technology is used?",
+          "options": [
+            "RFID",
+            "OMR",
+            "MICR",
+            "a QR code read by a webcam"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A teacher marks a pile of 200 multiple-choice answer sheets where students have shaded boxes in pencil.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method reads the answers automatically?",
+          "options": [
+            "optical mark recognition (OMR)",
+            "optical character recognition (OCR)",
+            "magnetic ink character recognition (MICR)",
+            "radio frequency identification (RFID)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A restaurant puts a square pattern on each table. Customers point their phone camera at it to open the menu website.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this pattern?",
+          "options": [
+            "a QR code",
+            "a magnetic stripe",
+            "an RFID tag",
+            "a check digit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Banks print account numbers along the bottom of cheques in a special ink.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method reads these numbers?",
+          "options": [
+            "MICR",
+            "OMR",
+            "OCR",
+            "a barcode reader"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A supermarket checkout uses a barcode reader.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two advantages of using a barcode reader instead of a cashier typing in product codes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster, so queues are shorter."
+            },
+            {
+              "code": "B1",
+              "text": "More accurate / fewer typing errors."
+            },
+            {
+              "code": "B1",
+              "text": "Stock levels can be updated automatically."
+            },
+            {
+              "code": "B1",
+              "text": "Less staff training is needed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Name",
+        "Give"
+      ],
+      "stem": "A company scans old paper invoices so that the text can be edited in a word processor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the technology that changes the scanned image into editable text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Optical character recognition (OCR)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits of using this technology instead of retyping the invoices.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Much faster."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer typing errors."
+            },
+            {
+              "code": "B1",
+              "text": "Saves staff costs."
+            },
+            {
+              "code": "B1",
+              "text": "Text becomes searchable."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one problem that might occur.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Handwriting or poor print may be misread."
+            },
+            {
+              "code": "B1",
+              "text": "Text must still be checked for errors."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-2.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "Contactless payment cards use radio frequency identification (RFID) and near field communication.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a customer pays using a contactless card.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The card is held close to the reader."
+            },
+            {
+              "code": "B1",
+              "text": "Data is transmitted by radio waves / NFC."
+            },
+            {
+              "code": "B1",
+              "text": "Payment is authorised without entering a PIN (for small amounts)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of contactless payment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: very fast / no PIN to type / less contact."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: a lost card can be used by someone else / spending limit / risk of the card being read without permission."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

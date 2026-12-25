@@ -1,0 +1,2089 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.3",
+  "questions": [
+    {
+      "id": "0580-6.3-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Learn the exact values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is sin 30°?",
+          "options": [
+            "1/2",
+            "√3/2",
+            "√2/2",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the 45° triangle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is cos 45°?",
+          "options": [
+            "1/√2",
+            "1/2",
+            "√3/2",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the equilateral triangle split in half.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              200,
+              270,
+              200,
+              170,
+              27
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              227.8,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              112.2,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              27,
+              170,
+              200
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              216
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              176,
+              125
+            ],
+            "s": "√3",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              182.0,
+              200.0,
+              182.0,
+              188.0,
+              170.0,
+              188.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              70,
+              200,
+              22,
+              0.0,
+              60.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              101.9,
+              185.6
+            ],
+            "s": "60°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              170,
+              27,
+              26,
+              240.0,
+              270.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              153.5,
+              92.5
+            ],
+            "s": "30°",
+            "size": "s"
+          }
+        ],
+        "alt": "Equilateral triangle of side 2 split by a vertical line into two right-angled triangles with angles 30° and 60°"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is tan 60°?",
+          "options": [
+            "√3",
+            "1/√3",
+            "1/2",
+            "√3/2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the 30-60-90 triangle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              200,
+              270,
+              200,
+              170,
+              27
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              227.8,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              112.2,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              27,
+              170,
+              200
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              216
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              176,
+              125
+            ],
+            "s": "√3",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              182.0,
+              200.0,
+              182.0,
+              188.0,
+              170.0,
+              188.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              70,
+              200,
+              22,
+              0.0,
+              60.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              101.9,
+              185.6
+            ],
+            "s": "60°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              170,
+              27,
+              26,
+              240.0,
+              270.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              153.5,
+              92.5
+            ],
+            "s": "30°",
+            "size": "s"
+          }
+        ],
+        "alt": "Equilateral triangle of side 2 split by a vertical line into two right-angled triangles with angles 30° and 60°"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is cos 30°?",
+          "options": [
+            "√3/2",
+            "1/2",
+            "1/√3",
+            "√2/2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "tan 45° comes from the isosceles right triangle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              50,
+              200,
+              210.0,
+              200,
+              50,
+              40.0
+            ],
+            "closed": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              50.0,
+              188.0,
+              62.0,
+              188.0,
+              62.0,
+              200.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              210.0,
+              200,
+              18,
+              135.0,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              169.1,
+              187.1
+            ],
+            "s": "45°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              130.0,
+              221.0
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136.4,
+              111.6
+            ],
+            "s": "√2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              41.0,
+              124.0
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Right-angled isosceles triangle with shorter sides 1 and hypotenuse √2; both acute angles 45°"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is tan 45°?",
+          "options": [
+            "1",
+            "√2",
+            "1/√2",
+            "0"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "sin 0° and cos 0° are the end values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is cos 0°?",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "undefined"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Combine exact values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is sin 60° × cos 30°?",
+          "options": [
+            "3/4",
+            "√3/2",
+            "1/2",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use sin² x + cos² x = 1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is sin² 45° + cos² 45°?",
+          "options": [
+            "1",
+            "1/2",
+            "2",
+            "√2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "sin 90° and cos 90° are end values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is sin 90°?",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "undefined"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use exact values to find a length.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A right triangle has hypotenuse 8 cm and an angle of 30°. What is the side opposite 30°?",
+          "options": [
+            "4 cm",
+            "4√3 cm",
+            "8√3 cm",
+            "16 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-021",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Without a calculator, find the value of 4 sin 30° + 2 cos 60°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the value.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 + 1"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "2 + 1 = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-022",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Without a calculator, find tan² 60°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Enter the value.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "(√3)² = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A ladder of length 6 m makes an angle of 60° with the ground.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find exactly how far the foot is from the wall.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 cos 60°"
+            },
+            {
+              "code": "A1",
+              "text": "3 m"
+            }
+          ],
+          "working": "6 cos 60° = 3 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the exact value of (sin 45°)² × 8.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the value.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 8"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "½ × 8 = 4"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A right-angled triangle has an angle of 45° and hypotenuse 10√2 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              50,
+              200,
+              210.0,
+              200,
+              50,
+              40.0
+            ],
+            "closed": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              50.0,
+              188.0,
+              62.0,
+              188.0,
+              62.0,
+              200.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              210.0,
+              200,
+              18,
+              135.0,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              169.1,
+              187.1
+            ],
+            "s": "45°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              130.0,
+              221.0
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136.4,
+              111.6
+            ],
+            "s": "√2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              41.0,
+              124.0
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Right-angled isosceles triangle with shorter sides 1 and hypotenuse √2; both acute angles 45°"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of each shorter side.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10√2 × 1/√2"
+            },
+            {
+              "code": "A1",
+              "text": "10 cm"
+            }
+          ],
+          "working": "10√2 × 1/√2 = 10 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "An equilateral triangle has side 6 cm. Its height is 6 sin 60°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the height as k√3; enter k.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 × √3/2"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "6 × √3/2 = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Use the equilateral triangle of side 2 to show that sin 30° = 1/2.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              200,
+              270,
+              200,
+              170,
+              27
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              227.8,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              112.2,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              27,
+              170,
+              200
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              216
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              176,
+              125
+            ],
+            "s": "√3",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              182.0,
+              200.0,
+              182.0,
+              188.0,
+              170.0,
+              188.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              70,
+              200,
+              22,
+              0.0,
+              60.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              101.9,
+              185.6
+            ],
+            "s": "60°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              170,
+              27,
+              26,
+              240.0,
+              270.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              153.5,
+              92.5
+            ],
+            "s": "30°",
+            "size": "s"
+          }
+        ],
+        "alt": "Equilateral triangle of side 2 split by a vertical line into two right-angled triangles with angles 30° and 60°"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the sides.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Halving gives a right triangle with hypotenuse 2 and side 1 opposite 30°."
+            },
+            {
+              "code": "B1",
+              "text": "sin 30° = 1/2"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Use Pythagoras to show that the height of the equilateral triangle of side 2 is √3.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              200,
+              270,
+              200,
+              170,
+              27
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              227.8,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              112.2,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              27,
+              170,
+              200
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              216
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              176,
+              125
+            ],
+            "s": "√3",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              182.0,
+              200.0,
+              182.0,
+              188.0,
+              170.0,
+              188.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              70,
+              200,
+              22,
+              0.0,
+              60.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              101.9,
+              185.6
+            ],
+            "s": "60°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              170,
+              27,
+              26,
+              240.0,
+              270.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              153.5,
+              92.5
+            ],
+            "s": "30°",
+            "size": "s"
+          }
+        ],
+        "alt": "Equilateral triangle of side 2 split by a vertical line into two right-angled triangles with angles 30° and 60°"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "h² + 1² = 2²"
+            },
+            {
+              "code": "B1",
+              "text": "h = √3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that cos² 30° − sin² 30° = cos 60°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use exact values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(√3/2)² − (1/2)² = 3/4 − 1/4 = 1/2"
+            },
+            {
+              "code": "B1",
+              "text": "cos 60° = 1/2 ✓"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a 30°–60°–90° set square, the longest edge is 12 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the exact lengths of the other two edges.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Opposite 60°: 12 sin 60° = 6√3 cm"
+            },
+            {
+              "code": "B1",
+              "text": "Adjacent: 12 cos 60° = 6 cm"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why tan 90° is undefined.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use sin and cos.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "tan 90° = sin 90° ÷ cos 90° = 1 ÷ 0."
+            },
+            {
+              "code": "B1",
+              "text": "Division by zero is undefined."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The equilateral triangle of side 2 is split into two 30°-60°-90° triangles.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              70,
+              200,
+              270,
+              200,
+              170,
+              27
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              227.8,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              112.2,
+              107.0
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              27,
+              170,
+              200
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              216
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              176,
+              125
+            ],
+            "s": "√3",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              182.0,
+              200.0,
+              182.0,
+              188.0,
+              170.0,
+              188.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              70,
+              200,
+              22,
+              0.0,
+              60.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              101.9,
+              185.6
+            ],
+            "s": "60°",
+            "size": "s"
+          },
+          {
+            "t": "arc",
+            "p": [
+              170,
+              27,
+              26,
+              240.0,
+              270.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              153.5,
+              92.5
+            ],
+            "s": "30°",
+            "size": "s"
+          }
+        ],
+        "alt": "Equilateral triangle of side 2 split by a vertical line into two right-angled triangles with angles 30° and 60°"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down sin 60° exactly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√3/2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down tan 30° exactly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/√3 = √3/3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down cos 60°.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The right-angled isosceles triangle has shorter sides 1.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              50,
+              200,
+              210.0,
+              200,
+              50,
+              40.0
+            ],
+            "closed": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              50.0,
+              188.0,
+              62.0,
+              188.0,
+              62.0,
+              200.0
+            ]
+          },
+          {
+            "t": "arc",
+            "p": [
+              210.0,
+              200,
+              18,
+              135.0,
+              180.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              169.1,
+              187.1
+            ],
+            "s": "45°",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              130.0,
+              221.0
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136.4,
+              111.6
+            ],
+            "s": "√2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              41.0,
+              124.0
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Right-angled isosceles triangle with shorter sides 1 and hypotenuse √2; both acute angles 45°"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the hypotenuse.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write sin 45° exactly with a rational denominator.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√2/2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Find the exact value of each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "sin 30° + cos 60°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "tan 45° − sin 90°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2 sin 60° cos 60°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√3/2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the exact length x in each case.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Hypotenuse 10, x opposite 30°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Adjacent 4 to an angle of 60°, x opposite",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4√3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Hypotenuse 6, x adjacent to 45°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3√2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Solve these equations for 0° ≤ x ≤ 90°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "sin x = √3/2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "tan x = 1/√3",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30°"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2 cos x = √2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45°"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A ramp makes an angle of 30° with the ground and is 3 m long.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its exact height.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1.5 m"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its exact horizontal length.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3√3)/2 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that tan 60° = sin 60° ÷ cos 60°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Work out sin 60° ÷ cos 60°.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(√3/2) ÷ (1/2) = √3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Compare with tan 60°.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "tan 60° = √3 ✓"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A rhombus has side 8 cm and an angle of 60°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length of the shorter diagonal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8 cm (equilateral triangles)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the exact length of the longer diagonal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8√3 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "An equilateral triangle has side a.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its height in terms of a.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(√3/2)a"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its area in terms of a.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(√3/4)a²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Order"
+      ],
+      "stem": "Put these in order, smallest first: sin 30°, cos 30°, tan 30°, tan 45°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write each exactly or as a decimal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.5, 0.866, 0.577, 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write them in order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "sin 30°, tan 30°, cos 30°, tan 45°"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "From a point 20 m from a building, the angle of elevation of the top is 60°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the exact height of the building.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20√3 m"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the exact distance from the point to the top.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "40 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A square has diagonal 10 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the exact side length using cos 45°.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10 cos 45° = 5√2 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its area.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Find the exact value.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "sin² 60°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "1 − cos² 30°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-045",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Recall exact values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which angle has sine equal to cosine?",
+          "options": [
+            "45°",
+            "30°",
+            "60°",
+            "90°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-046",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the exact value of 6 tan 30° × tan 60°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the value.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 × (1/√3) × √3"
+            },
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "6 × (1/√3) × √3 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has sides 2 cm and 3 cm with an included angle of 30°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its exact area.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Area = ½ × 2 × 3 × sin 30°"
+            },
+            {
+              "code": "B1",
+              "text": "= 1.5 cm²"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-048",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Recall tan 30°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is tan 30° written with a rational denominator?",
+          "options": [
+            "√3/3",
+            "√3",
+            "1/2",
+            "3/√3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-049",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the exact value of 2 cos² 45°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Enter the value.",
+          "answer": 1,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1"
+            }
+          ],
+          "working": "2 × ½ = 1"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.3-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that sin 30° + cos 60° = tan 45°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use exact values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/2 + 1/2 = 1"
+            },
+            {
+              "code": "B1",
+              "text": "tan 45° = 1 ✓"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

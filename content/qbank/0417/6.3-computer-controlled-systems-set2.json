@@ -1,0 +1,319 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.3",
+  "questions": [
+    {
+      "id": "0417-6.3-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A sensor in a computer-controlled greenhouse produces an analogue signal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device changes this signal so the computer can process it?",
+          "options": [
+            "an analogue-to-digital converter (ADC)",
+            "a digital-to-analogue converter (DAC)",
+            "a router",
+            "a switch"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a central heating system the user sets the required temperature to 21 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 21 °C called?",
+          "options": [
+            "the preset value",
+            "the actuator",
+            "the sensor reading",
+            "the check digit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Car manufacturers use robots on their production lines.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of using robots?",
+          "options": [
+            "high initial cost and job losses",
+            "they work 24 hours a day",
+            "they give consistent quality",
+            "they can work in hazardous areas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A burglar alarm detects people moving in a dark room.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sensor is most suitable?",
+          "options": [
+            "an infrared (passive infrared) sensor",
+            "a moisture sensor",
+            "a pH sensor",
+            "a temperature sensor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "A computer controls the temperature inside a greenhouse. It uses a temperature sensor, a heater and a motor that opens a window.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how the computer uses the sensor to keep the temperature between 22 °C and 26 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sensor continuously sends readings to the computer (via an ADC)."
+            },
+            {
+              "code": "B1",
+              "text": "The computer compares the reading with the preset values."
+            },
+            {
+              "code": "B1",
+              "text": "If the temperature is above 26 °C, the computer switches off the heater and sends a signal to the motor to open the window."
+            },
+            {
+              "code": "B1",
+              "text": "If it is below 22 °C, the computer switches on the heater and closes the window."
+            },
+            {
+              "code": "B1",
+              "text": "The process repeats continuously (feedback)."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using a computer to control the greenhouse.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Works 24/7 without staff."
+            },
+            {
+              "code": "B1",
+              "text": "Readings are more accurate/frequent."
+            },
+            {
+              "code": "B1",
+              "text": "Responds immediately to changes."
+            },
+            {
+              "code": "B1",
+              "text": "Can be monitored remotely."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-6.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "Smart traffic lights at a road junction are controlled by a computer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how sensors and the computer change the light timings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sensors (e.g. induction loops or cameras) detect cars waiting."
+            },
+            {
+              "code": "B1",
+              "text": "Data is sent to the computer and compared with stored values."
+            },
+            {
+              "code": "B1",
+              "text": "The computer changes how long each light stays green."
+            },
+            {
+              "code": "B1",
+              "text": "The process repeats continuously."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of smart traffic lights compared with fixed timings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less waiting time / shorter queues."
+            },
+            {
+              "code": "B1",
+              "text": "Less pollution from idling cars."
+            },
+            {
+              "code": "B1",
+              "text": "Can give priority to emergency vehicles."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A chocolate factory uses robots to wrap and pack chocolate bars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages to the factory owner of using robots.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work continuously without breaks."
+            },
+            {
+              "code": "B1",
+              "text": "Same quality every time."
+            },
+            {
+              "code": "B1",
+              "text": "Lower wage costs in the long term."
+            },
+            {
+              "code": "B1",
+              "text": "Faster production."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages to the factory owner.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Expensive to buy and maintain."
+            },
+            {
+              "code": "B1",
+              "text": "Cannot easily adapt to new tasks without reprogramming."
+            },
+            {
+              "code": "B1",
+              "text": "Production stops if a robot breaks down."
+            },
+            {
+              "code": "B1",
+              "text": "Staff need training to operate them."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Control systems use feedback.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is meant by feedback in a computer-controlled system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The output of the system affects the next input."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. a heater raises the temperature, which the sensor detects, so the computer then turns the heater off."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

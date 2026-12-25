@@ -1,7 +1,9 @@
 import { useMemo } from 'react';
 import { fillText } from '@/lib/qbank/template';
 import type { DiagramSpec, TableSpec, TemplateSpec } from '@/lib/qbank/types';
+import { BarChart, PieChart } from './Charts';
 import { CircuitDiagram } from './CircuitDiagram';
+import { Figure } from './Figure';
 import { Graph } from './Graph';
 import { MeterDiagram, ScaleDiagram } from './Meter';
 
@@ -53,5 +55,8 @@ export function Diagram({ spec, template, values, className }: { spec: DiagramSp
   if (filled.kind === 'graph') return <Graph spec={filled} className={className} />;
   if (filled.kind === 'meter') return <MeterDiagram spec={filled} className={className} />;
   if (filled.kind === 'scale') return <ScaleDiagram spec={filled} className={className} />;
+  if (filled.kind === 'figure') return <Figure spec={filled} className={className} />;
+  if (filled.kind === 'bar') return <BarChart spec={filled} className={className} />;
+  if (filled.kind === 'pie') return <PieChart spec={filled} className={className} />;
   return <DataTable spec={filled} className={className} />;
 }

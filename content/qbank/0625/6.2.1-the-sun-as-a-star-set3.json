@@ -1,0 +1,1448 @@
+{
+  "subject": "0625",
+  "topicId": "0625-6.2.1",
+  "questions": [
+    {
+      "id": "0625-6.2.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is a star.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of star is the Sun?",
+          "options": [
+            "a medium-sized star",
+            "a red supergiant",
+            "a white dwarf",
+            "a neutron star"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pie chart shows the composition of the Sun.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "hydrogen",
+            "value": 73
+          },
+          {
+            "label": "helium",
+            "value": 25
+          },
+          {
+            "label": "other elements",
+            "value": 2
+          }
+        ],
+        "show": "percent",
+        "caption": "Composition of the Sun by mass"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which element makes up most of the Sun?",
+          "options": [
+            "hydrogen",
+            "helium",
+            "oxygen",
+            "carbon"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun emits electromagnetic radiation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which regions is most of its energy radiated?",
+          "options": [
+            "infrared, visible and ultraviolet",
+            "radio and microwaves",
+            "X-rays and gamma rays",
+            "visible light only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the Sun’s radiation output.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "ultraviolet",
+          "visible",
+          "infrared",
+          "other"
+        ],
+        "series": [
+          {
+            "values": [
+              8,
+              43,
+              48,
+              1
+            ]
+          }
+        ],
+        "xLabel": "region of spectrum",
+        "y": {
+          "label": "percentage of Sun’s output",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "caption": "The Sun’s radiation output"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which region carries the largest share?",
+          "options": [
+            "infrared",
+            "visible",
+            "ultraviolet",
+            "other"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Stars release energy from their cores.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What process releases energy in a stable star such as the Sun?",
+          "options": [
+            "nuclear fusion of hydrogen into helium",
+            "nuclear fission of uranium",
+            "burning of hydrogen in oxygen",
+            "radioactive decay of carbon"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fusion in the Sun’s core needs extreme conditions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are very high temperatures needed?",
+          "options": [
+            "Nuclei must move fast enough to overcome their electrostatic repulsion.",
+            "To melt the hydrogen.",
+            "To make electrons join nuclei.",
+            "To stop the Sun collapsing."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table compares some stars.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "radius compared with Sun",
+          "surface temperature / K"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "0.15",
+            "3000"
+          ],
+          [
+            "Sun",
+            "1.0",
+            "5800"
+          ],
+          [
+            "Sirius A",
+            "1.7",
+            "9900"
+          ],
+          [
+            "Betelgeuse",
+            "760",
+            "3500"
+          ]
+        ],
+        "caption": "Some stars"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which star is largest?",
+          "options": [
+            "Betelgeuse",
+            "Sirius A",
+            "the Sun",
+            "Proxima Centauri"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is the nearest star to Earth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How long does sunlight take to reach Earth?",
+          "options": [
+            "about 8 minutes",
+            "about 8 seconds",
+            "about 8 hours",
+            "about 8 days"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In fusion, the mass of the products is less than the mass of the reactants.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the “lost” mass?",
+          "options": [
+            "It is converted into energy.",
+            "It is destroyed.",
+            "It becomes extra hydrogen.",
+            "It is stored as electrons."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Helium was discovered in the Sun before it was found on Earth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How was it detected?",
+          "options": [
+            "by analysing the spectrum of sunlight",
+            "by sending a probe to the Sun",
+            "by collecting solar wind on Earth",
+            "by measuring the Sun’s mass"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ultraviolet radiation from the Sun can be harmful.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What protects life on Earth from most of it?",
+          "options": [
+            "the ozone layer in the atmosphere",
+            "the Moon",
+            "the Earth’s magnetic field only",
+            "clouds of water vapour only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-022",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Sun is a star at the centre of the Solar System.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the Sun in terms of size and composition.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A medium-sized star."
+            },
+            {
+              "code": "B1",
+              "text": "Made mostly of hydrogen and helium."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the regions of the electromagnetic spectrum in which the Sun radiates most energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Infrared, visible and ultraviolet."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-023",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun releases energy from nuclear reactions in its core.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the process and the main reaction involved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nuclear fusion."
+            },
+            {
+              "code": "B1",
+              "text": "Hydrogen nuclei fuse to form helium nuclei."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the core of the Sun must be extremely hot.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nuclei are positively charged and repel each other."
+            },
+            {
+              "code": "B1",
+              "text": "Only at very high temperature do they move fast enough to collide and fuse."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The pie chart shows the composition of the Sun by mass.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "hydrogen",
+            "value": 73
+          },
+          {
+            "label": "helium",
+            "value": 25
+          },
+          {
+            "label": "other elements",
+            "value": 2
+          }
+        ],
+        "show": "percent",
+        "caption": "Composition of the Sun by mass"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage of the Sun that is not hydrogen.",
+          "answer": 27,
+          "points": [
+            {
+              "code": "A1",
+              "text": "27.0 %"
+            }
+          ],
+          "working": "100 − 73 = 27.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the composition of the core will change over billions of years.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The proportion of helium increases as hydrogen is fused into helium."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The bar chart shows the Sun’s radiation output in different regions.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "ultraviolet",
+          "visible",
+          "infrared",
+          "other"
+        ],
+        "series": [
+          {
+            "values": [
+              8,
+              43,
+              48,
+              1
+            ]
+          }
+        ],
+        "xLabel": "region of spectrum",
+        "y": {
+          "label": "percentage of Sun’s output",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "caption": "The Sun’s radiation output"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage of the output that is invisible to the eye.",
+          "answer": 57,
+          "points": [
+            {
+              "code": "A1",
+              "text": "57.0 %"
+            }
+          ],
+          "working": "8 + 48 + 1 = 57.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why life on Earth depends on the infrared and visible output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Infrared warms the Earth."
+            },
+            {
+              "code": "B1",
+              "text": "Visible light is used for photosynthesis and vision."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The table compares the Sun with other stars.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "radius compared with Sun",
+          "surface temperature / K"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "0.15",
+            "3000"
+          ],
+          [
+            "Sun",
+            "1.0",
+            "5800"
+          ],
+          [
+            "Sirius A",
+            "1.7",
+            "9900"
+          ],
+          [
+            "Betelgeuse",
+            "760",
+            "3500"
+          ]
+        ],
+        "caption": "Some stars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use the table to explain why the Sun is described as a medium-sized star.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some stars are much smaller (Proxima, 0.15) and some much larger (Betelgeuse, 760)."
+            },
+            {
+              "code": "B1",
+              "text": "The Sun is in between."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which star in the table is hottest.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sirius A."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sun is 1.5 × 10¹¹ m from Earth. Light travels at 3.0 × 10⁸ m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the time for light to travel from the Sun to the Earth.",
+          "answer": 500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.5 × 10¹¹ ÷ 3.0 × 10⁸"
+            },
+            {
+              "code": "A1",
+              "text": "500 s"
+            }
+          ],
+          "working": "1.5 × 10¹¹ ÷ 3.0 × 10⁸ = 500 s",
+          "unit": "s"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what this means when we look at the Sun.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "We see the Sun as it was about 8 minutes ago."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun is a stable star.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what keeps the Sun stable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The inward force of gravity is balanced by the outward pressure from the hot gas (from fusion energy)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what will happen when the hydrogen in the core runs low.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fusion in the core slows; the core contracts and heats, the outer layers expand."
+            },
+            {
+              "code": "B1",
+              "text": "The Sun becomes a red giant."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "The Sun provides the energy for almost all life on Earth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of energy transfer by which the Sun’s energy reaches the Earth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radiation (electromagnetic waves)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this energy can travel through space.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Electromagnetic waves do not need a medium."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "In the Sun’s core, four hydrogen nuclei eventually form one helium nucleus.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the mass and energy in this process.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The helium nucleus has slightly less mass than the four hydrogen nuclei."
+            },
+            {
+              "code": "B1",
+              "text": "The difference in mass is released as energy."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Sun creams protect against ultraviolet radiation from the Sun.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why protection from ultraviolet is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "UV can damage skin cells and DNA, causing sunburn and skin cancer."
+            },
+            {
+              "code": "B1",
+              "text": "It can also damage the eyes."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun appears much brighter than other stars, although many stars are larger and more luminous.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Sun is much closer to the Earth than any other star."
+            },
+            {
+              "code": "B1",
+              "text": "Brightness seen from Earth decreases with distance."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Nuclear fusion in the Sun is a source of energy for life on Earth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why fusion releases so much energy compared with chemical reactions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nuclear forces/energies are far greater than chemical bond energies."
+            },
+            {
+              "code": "B1",
+              "text": "A small loss of mass gives a very large amount of energy."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Solar panels and solar cells use energy from the Sun.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between a solar heating panel and a solar cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Solar heating panel: absorbs infrared to heat water."
+            },
+            {
+              "code": "B1",
+              "text": "Solar cell: converts light directly into electricity."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sun loses about 4.3 × 10⁹ kg of mass every second through fusion.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the mass lost in one day, in units of 10¹⁴ kg.",
+          "answer": 3.7152,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.3 × 10⁹ × 86 400"
+            },
+            {
+              "code": "A1",
+              "text": "3.7 × 10¹⁴ kg"
+            }
+          ],
+          "working": "4.3 × 10⁹ × 86 400 = 3.7 × 10¹⁴ kg",
+          "unit": "× 10¹⁴ kg"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this does not noticeably change the Sun.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Sun’s total mass is about 2 × 10³⁰ kg, vastly larger."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Astronomers study the spectrum of sunlight.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how dark lines in the Sun’s spectrum show which elements are present.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Elements in the Sun’s outer layers absorb particular wavelengths."
+            },
+            {
+              "code": "B1",
+              "text": "Each element has its own pattern of lines, like a fingerprint."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is described in several ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether the Sun is a planet, a star or a galaxy, and give a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A star."
+            },
+            {
+              "code": "B1",
+              "text": "It produces its own light and energy (by fusion)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Fusion happens in the Sun; fission happens in nuclear power stations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the two processes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fusion: light nuclei join (hydrogen to helium)."
+            },
+            {
+              "code": "B1",
+              "text": "Fission: heavy nuclei split (uranium into smaller nuclei); both release energy from a loss of mass."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Looking directly at the Sun can damage your eyes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Intense visible light and UV/infrared are focused onto the retina."
+            },
+            {
+              "code": "B1",
+              "text": "This can burn and permanently damage it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun has been shining steadily for about 4.6 billion years.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the Sun can shine for so long.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It has a huge mass of hydrogen fuel."
+            },
+            {
+              "code": "B1",
+              "text": "Fusion releases enormous energy from a small mass, so the fuel lasts billions of years."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare the heating effect of sunlight on different coloured surfaces.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place identical cans painted different colours, each with the same volume of water, in direct sunlight."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the temperature rise of each after a fixed time."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the starting temperature and position the same."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the temperature rise of water in cans left in sunlight.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "can colour",
+          "black",
+          "green",
+          "white",
+          "silver"
+        ],
+        "rows": [
+          [
+            "temperature rise in 30 min / °C",
+            "14",
+            "10",
+            "5",
+            "3"
+          ]
+        ],
+        "caption": "Cans in sunlight"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which colour absorbs the Sun’s radiation best.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Black."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dark matt surfaces are good absorbers of infrared and visible radiation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the angle of a solar cell to the Sun affects its output.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mount the solar cell on a hinged board with a protractor."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the output voltage/current at different angles to the Sun’s rays."
+            },
+            {
+              "code": "B1",
+              "text": "Take readings quickly so sunlight does not change; repeat."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the colour of a can affects heating in sunlight.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume of water."
+            },
+            {
+              "code": "B1",
+              "text": "Time in sunlight / starting temperature / position."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student’s results for heating cans in sunlight vary from day to day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to improve the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cloud cover and Sun angle change."
+            },
+            {
+              "code": "B1",
+              "text": "Test all cans at the same time side by side / use a lamp in the laboratory."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a prism to split sunlight and places a thermometer beyond the red end.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what she observes and what it shows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The temperature rises beyond the red end."
+            },
+            {
+              "code": "B1",
+              "text": "The Sun emits infrared radiation (invisible)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the output voltage of a solar cell at different times of day.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time",
+          "08:00",
+          "10:00",
+          "12:00",
+          "14:00",
+          "16:00"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "0.31",
+            "0.48",
+            "0.55",
+            "0.50",
+            "0.33"
+          ]
+        ],
+        "caption": "Solar cell output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the pattern and explain it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Output is highest around midday and lower in morning and evening."
+            },
+            {
+              "code": "B1",
+              "text": "The Sun is highest at midday, so more radiation falls on each square metre."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses UV-sensitive beads that change colour in sunlight.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State what the colour change shows and a precaution when outside.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ultraviolet radiation is present in sunlight."
+            },
+            {
+              "code": "B1",
+              "text": "Never look directly at the Sun / use sun protection."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes that the Sun’s output is greatest at noon because the solar cell reading is greatest then.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Evaluate this conclusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Sun’s output is constant; the reading changes because of the angle of the Sun and the path through the atmosphere."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better conclusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More solar radiation reaches the cell at noon because the Sun is highest."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.1-050",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A solar panel of area 2.0 m² receives 800 W per square metre and produces 300 W of electrical power.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the panel.",
+          "answer": 18.75,
+          "points": [
+            {
+              "code": "M1",
+              "text": "300 ÷ (800 × 2.0) × 100"
+            },
+            {
+              "code": "A1",
+              "text": "19 %"
+            }
+          ],
+          "working": "300 ÷ (800 × 2.0) × 100 = 19 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "subject": "0620",
+  "topicId": "0620-11.4",
+  "questions": [
+    {
+      "id": "0620-11.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Alkanes burn in a limited supply of air.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which toxic gas can form?",
+          "options": [
+            "carbon monoxide",
+            "carbon dioxide",
+            "oxygen",
+            "hydrogen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.4-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Butane, C₄H₁₀, is used as camping gas.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the balanced equation for the complete combustion of butane.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the stove must be used in a well-ventilated area.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In a limited supply of oxygen, incomplete combustion produces toxic carbon monoxide."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-11.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ethane reacts with chlorine in sunlight.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the type of reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "substitution (photochemical)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation for the formation of chloroethane.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C₂H₆ + Cl₂ → C₂H₅Cl + HCl"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the condition needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ultraviolet light"
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-11.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Alkanes are saturated hydrocarbons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does saturated mean?",
+          "options": [
+            "contains only single carbon–carbon bonds",
+            "contains a carbon–carbon double bond",
+            "dissolves in water",
+            "contains oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.4-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Predict"
+      ],
+      "stem": "The table shows the boiling points of some alkanes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "alkane",
+          "methane",
+          "ethane",
+          "propane",
+          "butane",
+          "pentane",
+          "hexane"
+        ],
+        "rows": [
+          [
+            "boiling point / °C",
+            "−162",
+            "−89",
+            "−42",
+            "−1",
+            "?",
+            "69"
+          ]
+        ],
+        "caption": "Boiling points of alkanes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend in boiling point.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boiling point increases as the number of carbon atoms increases."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the boiling point of pentane, C₅H₁₂.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "about 30–40 °C (actual 36 °C)"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which alkanes in the table are gases at 20 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "methane, ethane, propane and butane"
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-11.4-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Bromine water is shaken with hexane.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is seen?",
+          "options": [
+            "The bromine water stays orange.",
+            "The bromine water turns colourless.",
+            "A white precipitate forms.",
+            "Bubbles of gas form."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

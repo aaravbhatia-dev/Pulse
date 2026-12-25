@@ -1,0 +1,133 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.5",
+  "questions": [
+    {
+      "id": "0607-5.5-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Three angles of a quadrilateral are {{a}}°, {{b}}° and {{c}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 60,
+            "max": 110,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 70,
+            "max": 120,
+            "step": 1
+          },
+          {
+            "name": "c",
+            "min": 50,
+            "max": 100,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "360 - a - b - c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the fourth angle.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "360 − {{a}} − {{b}} − {{c}} = {{ans}}°",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.5-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Each exterior angle of a regular polygon is {{e}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "e",
+            "expr": "360 / n"
+          },
+          {
+            "name": "ans",
+            "expr": "n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many sides does the polygon have?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "360 ÷ {{e}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "360 ÷ {{e}} = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.5-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "A transversal crosses two parallel lines, making a C (or U) shape.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the two co-interior angles add up to?",
+          "options": [
+            "180°",
+            "90°",
+            "360°",
+            "they are equal"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

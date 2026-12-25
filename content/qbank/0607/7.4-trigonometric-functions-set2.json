@@ -1,0 +1,214 @@
+{
+  "subject": "0607",
+  "topicId": "0607-7.4",
+  "questions": [
+    {
+      "id": "0607-7.4-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve sin x = −0.6 for 0° ≤ x ≤ 360°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answers to 1 decimal place.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "sin⁻¹(−0.6) = −36.9°"
+            },
+            {
+              "code": "A1",
+              "text": "216.9° and 323.1°"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph of y = cos x for 0° ≤ x ≤ 360° is drawn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does it have its minimum value?",
+          "options": [
+            "x = 180°",
+            "x = 90°",
+            "x = 270°",
+            "x = 0°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve 4 cos x + 1 = 0 for 0° ≤ x ≤ 360°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answers to 1 decimal place.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "cos x = −0.25"
+            },
+            {
+              "code": "A1",
+              "text": "104.5° and 255.5°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-006",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "cos x = cos(360° − x).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If cos 70° = 0.342, which other angle between 0° and 360° has the same cosine?",
+          "options": [
+            "290°",
+            "110°",
+            "250°",
+            "20°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Think about the graph of y = cos x + 1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the maximum and minimum values of y.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "maximum 2, minimum 0"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve sin x = cos x for 0° ≤ x ≤ 360°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give all solutions.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "tan x = 1"
+            },
+            {
+              "code": "A1",
+              "text": "45° and 225°"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Graphs of sin and cos repeat.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "After how many degrees does y = sin x repeat?",
+          "options": [
+            "360°",
+            "180°",
+            "90°",
+            "270°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-7.4-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve 2 cos x = √3 for 0° ≤ x ≤ 360°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give exact answers.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "cos x = √3/2, reference angle 30°"
+            },
+            {
+              "code": "A1",
+              "text": "30° and 330°"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

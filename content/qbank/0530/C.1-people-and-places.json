@@ -1,0 +1,91 @@
+{
+  "subject": "0530",
+  "topicId": "0530-C.1",
+  "questions": [
+    {
+      "id": "0530-C.1-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Dónde vivo.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «Vivo en una ciudad costera»?",
+          "options": [
+            "I live in a town on the coast.",
+            "I live in a mountain village.",
+            "I live in the capital.",
+            "I live on a farm."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.1-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nValencia es una ciudad en el este de España, junto al mar Mediterráneo. Es famosa por la paella y por una fiesta de marzo, las Fallas, cuando se queman grandes figuras en las calles.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "¿Por qué es famosa Valencia? Da dos detalles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "la paella"
+            },
+            {
+              "code": "B1",
+              "text": "las Fallas / la fiesta de marzo"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0530-C.1-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 2,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Tu región.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe tu región en tres frases. Menciona algo que te gusta y algo que no te gusta.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "describe el lugar"
+            },
+            {
+              "code": "B1",
+              "text": "algo que te gusta"
+            },
+            {
+              "code": "B1",
+              "text": "algo que no te gusta"
+            }
+          ],
+          "model": "Vivo en Pune, en el oeste de la India. Me gustan los parques y la comida. No me gusta el ruido del tráfico.",
+          "lines": 6
+        }
+      ]
+    }
+  ]
+}

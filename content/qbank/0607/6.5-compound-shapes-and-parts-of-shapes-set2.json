@@ -1,0 +1,256 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.5",
+  "questions": [
+    {
+      "id": "0607-6.5-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A running track is a rectangle 100 m by 60 m with a semicircle on each 60 m end.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the total area enclosed by the track.",
+          "answer": 8827,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6000 + π × 30²"
+            },
+            {
+              "code": "A1",
+              "text": "8830 m²"
+            }
+          ],
+          "working": "6000 + 2827",
+          "unit": "m²",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A circular path 2 m wide surrounds a circular pond of radius 5 m.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the path.",
+          "answer": 75.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(7² − 5²)"
+            },
+            {
+              "code": "A1",
+              "text": "75.4 m²"
+            }
+          ],
+          "working": "24π",
+          "unit": "m²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A capsule is a cylinder of radius 2 cm and length 6 cm with a hemisphere on each end.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its total volume.",
+          "answer": 109,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cylinder 24π"
+            },
+            {
+              "code": "M1",
+              "text": "two hemispheres = sphere 32π/3"
+            },
+            {
+              "code": "A1",
+              "text": "109 cm³"
+            }
+          ],
+          "working": "(24 + 10.67)π = 108.9",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A badge is a semicircle of diameter 8 cm attached along the base of an isosceles triangle with height 6 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the badge.",
+          "answer": 49.1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "24 + ½π(4²)"
+            },
+            {
+              "code": "A1",
+              "text": "49.1 cm²"
+            }
+          ],
+          "working": "24 + 25.13",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bucket is a frustum: the full cone would have radius 20 cm and height 60 cm; the removed top cone has radius 10 cm and height 30 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the capacity of the bucket in litres.",
+          "answer": 22.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "large cone 8000π"
+            },
+            {
+              "code": "M1",
+              "text": "small cone 1000π"
+            },
+            {
+              "code": "A1",
+              "text": "22.0 litres"
+            }
+          ],
+          "working": "7000π = 21 991 cm³",
+          "unit": "litres"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A hollow cylinder has outer diameter 10 cm, inner diameter 8 cm and length 25 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the volume of material.",
+          "answer": 707,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(25 − 16) × 25"
+            },
+            {
+              "code": "A1",
+              "text": "707 cm³"
+            }
+          ],
+          "working": "225π = 706.9",
+          "unit": "cm³",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quarter circle has radius 6 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its perimeter.",
+          "answer": 21.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "¼ × 2π × 6 + 12"
+            },
+            {
+              "code": "A1",
+              "text": "21.4 cm"
+            }
+          ],
+          "working": "9.42 + 12",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cuboid tank with base 30 cm by 20 cm contains water. A stone is put in and the water rises by 1.5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the volume of the stone.",
+          "answer": 900,
+          "points": [
+            {
+              "code": "M1",
+              "text": "rise × base area"
+            },
+            {
+              "code": "A1",
+              "text": "900 cm³"
+            }
+          ],
+          "working": "30 × 20 × 1.5",
+          "unit": "cm³"
+        }
+      ]
+    }
+  ]
+}

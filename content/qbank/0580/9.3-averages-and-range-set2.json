@@ -1,0 +1,282 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.3",
+  "questions": [
+    {
+      "id": "0580-9.3-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are the scores of 8 golfers: 72, 68, 75, 70, 71, 69, 74, 77.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "answer": 71.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "71.5"
+            }
+          ],
+          "working": "(71 + 72) ÷ 2"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the range.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "77 − 68"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the number of children in 30 families.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "4",
+            "9",
+            "10",
+            "5",
+            "2"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the mean.",
+          "answer": 1.73,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σfx ÷ Σf"
+            },
+            {
+              "code": "A1",
+              "text": "1.73"
+            }
+          ],
+          "working": "52 ÷ 30"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Write down the median.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "15th and 16th values are 2"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "The table shows the time taken by 50 students to travel to school.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "8",
+            "20",
+            "15",
+            "7"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate an estimate of the mean.",
+          "answer": 19.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "uses midpoints"
+            },
+            {
+              "code": "M1",
+              "text": "Σfx ÷ Σf"
+            },
+            {
+              "code": "A1",
+              "text": "19.2"
+            }
+          ],
+          "working": "(40 + 300 + 375 + 245) ÷ 50 = 960 ÷ 50",
+          "unit": "min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the modal class.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "10 < t ≤ 20"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean of 6 numbers is 15. A seventh number is added and the mean becomes 16.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the seventh number.",
+          "answer": 22,
+          "points": [
+            {
+              "code": "M1",
+              "text": "7 × 16 − 6 × 15"
+            },
+            {
+              "code": "A1",
+              "text": "22"
+            }
+          ],
+          "working": "112 − 90"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "House prices in a street: $120k, $135k, $140k, $150k, $900k.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which average best represents a typical value, and why?",
+          "options": [
+            "median, because $900k is an outlier",
+            "mean, because it uses all values",
+            "mode, because it is most common",
+            "range, because it shows spread"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are 11 values in order: 3, 5, 6, 8, 9, 10, 12, 14, 15, 18, 21.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the lower quartile, upper quartile and interquartile range.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "LQ = 6, UQ = 15"
+            },
+            {
+              "code": "A1",
+              "text": "IQR = 9"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Four numbers have a mode of 6, a median of 7 and a mean of 8.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the numbers.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "6, 6, 8, 12"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2059 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.6",
+  "questions": [
+    {
+      "id": "0417-6.6-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Banks use many ICT systems.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device lets customers withdraw cash without visiting a bank counter?",
+          "options": [
+            "ATM",
+            "plotter",
+            "OMR reader",
+            "scanner"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the bank statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Date",
+          "Description",
+          "Paid out ($)",
+          "Paid in ($)",
+          "Balance ($)"
+        ],
+        "rows": [
+          [
+            "01/03",
+            "Opening balance",
+            "",
+            "",
+            "850.00"
+          ],
+          [
+            "02/03",
+            "Salary (BACS)",
+            "",
+            "1600.00",
+            "2450.00"
+          ],
+          [
+            "05/03",
+            "Rent (standing order)",
+            "700.00",
+            "",
+            "1750.00"
+          ],
+          [
+            "09/03",
+            "Supermarket (debit card)",
+            "82.40",
+            "",
+            "1667.60"
+          ],
+          [
+            "12/03",
+            "ATM withdrawal",
+            "100.00",
+            "",
+            "1567.60"
+          ]
+        ],
+        "caption": "Extract from a bank statement"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How was the salary paid into the account?",
+          "options": [
+            "by BACS electronic transfer",
+            "by cheque",
+            "in cash",
+            "by credit card"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the bank statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Date",
+          "Description",
+          "Paid out ($)",
+          "Paid in ($)",
+          "Balance ($)"
+        ],
+        "rows": [
+          [
+            "01/03",
+            "Opening balance",
+            "",
+            "",
+            "850.00"
+          ],
+          [
+            "02/03",
+            "Salary (BACS)",
+            "",
+            "1600.00",
+            "2450.00"
+          ],
+          [
+            "05/03",
+            "Rent (standing order)",
+            "700.00",
+            "",
+            "1750.00"
+          ],
+          [
+            "09/03",
+            "Supermarket (debit card)",
+            "82.40",
+            "",
+            "1667.60"
+          ],
+          [
+            "12/03",
+            "ATM withdrawal",
+            "100.00",
+            "",
+            "1567.60"
+          ]
+        ],
+        "caption": "Extract from a bank statement"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What was the balance after the supermarket payment?",
+          "options": [
+            "1667.60",
+            "1750.00",
+            "1567.60",
+            "2450.00"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the ATM diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 460,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              36.7,
+              70.5
+            ],
+            "s": "Insert",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              36.7,
+              83.5
+            ],
+            "s": "card",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              63.3,
+              73,
+              87.3,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              87.3,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              114.0,
+              70.5
+            ],
+            "s": "Enter",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              114.0,
+              83.5
+            ],
+            "s": "PIN",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140.7,
+              73,
+              164.7,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              164.7,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              191.3,
+              70.5
+            ],
+            "s": "PIN",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              191.3,
+              83.5
+            ],
+            "s": "checked",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              218.0,
+              73,
+              242.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              242.0,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              268.7,
+              70.5
+            ],
+            "s": "Choose",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268.7,
+              83.5
+            ],
+            "s": "amount",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              295.3,
+              73,
+              319.3,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              319.3,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346.0,
+              70.5
+            ],
+            "s": "Funds",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              346.0,
+              83.5
+            ],
+            "s": "checked",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              372.7,
+              73,
+              396.7,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              396.7,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              423.3,
+              70.5
+            ],
+            "s": "Cash",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              423.3,
+              83.5
+            ],
+            "s": "issued",
+            "size": "s"
+          }
+        ],
+        "alt": "ATM withdrawal steps: insert card, enter PIN, PIN checked, choose amount, balance checked, cash and card returned"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens immediately after the customer enters the PIN?",
+          "options": [
+            "the PIN is checked against the card",
+            "cash is issued",
+            "the amount is chosen",
+            "the card is kept"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Credit and debit cards work differently.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is true of a credit card?",
+          "options": [
+            "the customer borrows money and pays later",
+            "money leaves the account immediately",
+            "it can only be used at ATMs",
+            "it has no PIN"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Online banking needs strong security.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which security measure is used by online banks?",
+          "options": [
+            "two-factor authentication",
+            "publishing passwords",
+            "sending PINs by post every day",
+            "turning off encryption"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "EFT moves money electronically.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of EFT?",
+          "options": [
+            "paying a supplier by bank transfer",
+            "posting a cheque",
+            "handing over cash",
+            "writing an IOU"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cheques have special characters.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technology reads the account number at the bottom of a cheque?",
+          "options": [
+            "MICR",
+            "OMR",
+            "RFID",
+            "QR code"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Banks check whether there is enough money.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "During an ATM withdrawal, why is the account balance checked?",
+          "options": [
+            "to make sure the customer has enough funds or overdraft for the amount",
+            "to change the PIN",
+            "to print a new card",
+            "to update the ATM software"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Phone banking uses telephones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a customer usually prove identity in telephone banking?",
+          "options": [
+            "by giving security details such as parts of a passcode",
+            "by sending a photograph",
+            "by scanning a barcode",
+            "by visiting the branch"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mobile banking apps are popular.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a feature of a mobile banking app?",
+          "options": [
+            "viewing balances and making transfers",
+            "printing cash",
+            "replacing the ATM card permanently",
+            "opening the bank branch"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Banks use computers to process cheques.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is MICR used for cheques?",
+          "options": [
+            "magnetic ink characters can be read even if written over or stamped",
+            "it reads handwriting perfectly",
+            "it uses RFID",
+            "it reads shaded boxes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Card skimming is a type of fraud.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can customers protect themselves at an ATM?",
+          "options": [
+            "cover the keypad when entering the PIN",
+            "tell others their PIN",
+            "write the PIN on the card",
+            "leave the card in the machine"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the bank statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Date",
+          "Description",
+          "Paid out ($)",
+          "Paid in ($)",
+          "Balance ($)"
+        ],
+        "rows": [
+          [
+            "01/03",
+            "Opening balance",
+            "",
+            "",
+            "850.00"
+          ],
+          [
+            "02/03",
+            "Salary (BACS)",
+            "",
+            "1600.00",
+            "2450.00"
+          ],
+          [
+            "05/03",
+            "Rent (standing order)",
+            "700.00",
+            "",
+            "1750.00"
+          ],
+          [
+            "09/03",
+            "Supermarket (debit card)",
+            "82.40",
+            "",
+            "1667.60"
+          ],
+          [
+            "12/03",
+            "ATM withdrawal",
+            "100.00",
+            "",
+            "1567.60"
+          ]
+        ],
+        "caption": "Extract from a bank statement"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which payment is a standing order?",
+          "options": [
+            "rent",
+            "salary",
+            "supermarket",
+            "ATM withdrawal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Many people now bank online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of online banking for customers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bank 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "No travel/queues."
+            },
+            {
+              "code": "B1",
+              "text": "Check balance instantly."
+            },
+            {
+              "code": "B1",
+              "text": "Transfer money quickly."
+            },
+            {
+              "code": "B1",
+              "text": "Manage bills easily."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Banks have closed many branches.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two effects of this on customers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Elderly/people without internet find banking harder."
+            },
+            {
+              "code": "B1",
+              "text": "Longer travel to remaining branches."
+            },
+            {
+              "code": "B1",
+              "text": "Less face-to-face help."
+            },
+            {
+              "code": "B1",
+              "text": "More online fraud risk."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A business pays its staff by electronic transfer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two advantages for the business. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No cash to handle/safer."
+            },
+            {
+              "code": "B1",
+              "text": "Quicker."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper than cheques."
+            },
+            {
+              "code": "B1",
+              "text": "Automatic records."
+            },
+            {
+              "code": "B1",
+              "text": "Payments on the right date."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Chip and PIN cards are used in shops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the PIN is checked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The customer types the PIN on the keypad."
+            },
+            {
+              "code": "B1",
+              "text": "It is compared with the PIN stored on/linked to the chip; the transaction continues only if they match."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Debit and credit cards are both used for payments.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare how money is taken for each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Debit card: money is taken directly from the bank account."
+            },
+            {
+              "code": "B1",
+              "text": "Credit card: the bank lends the money and the customer repays later (interest may be charged)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Phishing emails target bank customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two signs that an email claiming to be from a bank is fake. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Asks for password/PIN."
+            },
+            {
+              "code": "B1",
+              "text": "Spelling/grammar errors."
+            },
+            {
+              "code": "B1",
+              "text": "Generic greeting."
+            },
+            {
+              "code": "B1",
+              "text": "Urgent threats."
+            },
+            {
+              "code": "B1",
+              "text": "Suspicious link/sender address."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Contactless payments have a limit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No PIN is needed, so a stolen card could be used."
+            },
+            {
+              "code": "B1",
+              "text": "The limit reduces how much a thief could spend."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table is an extract from a bank statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Date",
+          "Description",
+          "Paid out ($)",
+          "Paid in ($)",
+          "Balance ($)"
+        ],
+        "rows": [
+          [
+            "01/03",
+            "Opening balance",
+            "",
+            "",
+            "850.00"
+          ],
+          [
+            "02/03",
+            "Salary (BACS)",
+            "",
+            "1600.00",
+            "2450.00"
+          ],
+          [
+            "05/03",
+            "Rent (standing order)",
+            "700.00",
+            "",
+            "1750.00"
+          ],
+          [
+            "09/03",
+            "Supermarket (debit card)",
+            "82.40",
+            "",
+            "1667.60"
+          ],
+          [
+            "12/03",
+            "ATM withdrawal",
+            "100.00",
+            "",
+            "1567.60"
+          ]
+        ],
+        "caption": "Extract from a bank statement"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the total paid out from 01/03 to 12/03.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "882.40"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one advantage of being paid by BACS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Money arrives automatically/safely without cash or cheques"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the customer should check the statement regularly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To spot unauthorised/fraudulent payments quickly."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the steps of an ATM withdrawal.",
+      "diagram": {
+        "kind": "figure",
+        "w": 460,
+        "h": 130,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              36.7,
+              70.5
+            ],
+            "s": "Insert",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              36.7,
+              83.5
+            ],
+            "s": "card",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              63.3,
+              73,
+              87.3,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              87.3,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              114.0,
+              70.5
+            ],
+            "s": "Enter",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              114.0,
+              83.5
+            ],
+            "s": "PIN",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140.7,
+              73,
+              164.7,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              164.7,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              191.3,
+              70.5
+            ],
+            "s": "PIN",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              191.3,
+              83.5
+            ],
+            "s": "checked",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              218.0,
+              73,
+              242.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              242.0,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              268.7,
+              70.5
+            ],
+            "s": "Choose",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268.7,
+              83.5
+            ],
+            "s": "amount",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              295.3,
+              73,
+              319.3,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              319.3,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346.0,
+              70.5
+            ],
+            "s": "Funds",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              346.0,
+              83.5
+            ],
+            "s": "checked",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              372.7,
+              73,
+              396.7,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              396.7,
+              50,
+              53.3,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              423.3,
+              70.5
+            ],
+            "s": "Cash",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              423.3,
+              83.5
+            ],
+            "s": "issued",
+            "size": "s"
+          }
+        ],
+        "alt": "ATM withdrawal steps: insert card, enter PIN, PIN checked, choose amount, balance checked, cash and card returned"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens if the PIN is entered wrongly three times.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The card is retained/blocked."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what is checked at the “Funds checked” step.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "That the account has enough money/the daily limit is not exceeded."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens to the account after cash is issued.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The balance is reduced by the amount withdrawn."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bank introduces fingerprint login on its app.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages for customers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Quick."
+            },
+            {
+              "code": "B1",
+              "text": "No password to remember."
+            },
+            {
+              "code": "B1",
+              "text": "Harder for others to access."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one concern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Biometric data could be stolen/cannot be changed; fails if finger injured"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Banks use ATMs for more than cash withdrawals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three other services an ATM can provide. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check balance."
+            },
+            {
+              "code": "B1",
+              "text": "Mini statement."
+            },
+            {
+              "code": "B1",
+              "text": "Change PIN."
+            },
+            {
+              "code": "B1",
+              "text": "Deposit cash/cheques."
+            },
+            {
+              "code": "B1",
+              "text": "Pay bills."
+            },
+            {
+              "code": "B1",
+              "text": "Top up phone."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Card skimming is a type of fraud at ATMs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how skimming works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A hidden device copies card data and a camera/fake keypad records the PIN."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how chip technology reduces this risk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The chip is much harder to copy than the magnetic stripe."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the payment method.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Money taken straight from the account when paying in a shop",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Debit card"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A fixed amount paid to a landlord every month automatically",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Standing order"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Paying a friend instantly using a banking app",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Electronic transfer/EFT"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Banks process millions of cheques.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the input method used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "MICR"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of this method. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fast."
+            },
+            {
+              "code": "B1",
+              "text": "Accurate."
+            },
+            {
+              "code": "B1",
+              "text": "Hard to forge magnetic ink."
+            },
+            {
+              "code": "B1",
+              "text": "Can be read through stamps/writing."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A bank wants all customers to use internet banking.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages to the bank. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer branches/staff."
+            },
+            {
+              "code": "B1",
+              "text": "Lower costs."
+            },
+            {
+              "code": "B1",
+              "text": "Serve customers 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Collect data."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two problems for customers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No internet/skills."
+            },
+            {
+              "code": "B1",
+              "text": "Security fears."
+            },
+            {
+              "code": "B1",
+              "text": "No personal advice."
+            },
+            {
+              "code": "B1",
+              "text": "Fraud risk."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An online bank uses several security measures.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two of them. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Encryption/HTTPS."
+            },
+            {
+              "code": "B1",
+              "text": "Two-factor authentication."
+            },
+            {
+              "code": "B1",
+              "text": "Automatic log-out."
+            },
+            {
+              "code": "B1",
+              "text": "Asking for random characters of a password."
+            },
+            {
+              "code": "B1",
+              "text": "Fraud monitoring."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the bank logs users out after a few minutes of inactivity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So someone else cannot use an unattended computer to access the account."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Shops use EFTPOS terminals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens to the customer’s account when they pay.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The amount is deducted (or added to credit balance) after authorisation."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens to the shop’s account.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The amount is transferred into it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some banks use telephone banking with automated voices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a customer checks their balance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Calls the bank and enters account number/security details on the keypad."
+            },
+            {
+              "code": "B1",
+              "text": "Chooses the balance option from the menu and hears the balance."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Long menus; hard for complex problems; queues for a person"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the bank statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Date",
+          "Description",
+          "Paid out ($)",
+          "Paid in ($)",
+          "Balance ($)"
+        ],
+        "rows": [
+          [
+            "01/03",
+            "Opening balance",
+            "",
+            "",
+            "850.00"
+          ],
+          [
+            "02/03",
+            "Salary (BACS)",
+            "",
+            "1600.00",
+            "2450.00"
+          ],
+          [
+            "05/03",
+            "Rent (standing order)",
+            "700.00",
+            "",
+            "1750.00"
+          ],
+          [
+            "09/03",
+            "Supermarket (debit card)",
+            "82.40",
+            "",
+            "1667.60"
+          ],
+          [
+            "12/03",
+            "ATM withdrawal",
+            "100.00",
+            "",
+            "1567.60"
+          ]
+        ],
+        "caption": "Extract from a bank statement"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give the opening balance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "850.00"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the total paid in.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1600.00"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mobile payments use phones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technology lets a phone pay at a contactless terminal?",
+          "options": [
+            "NFC",
+            "MICR",
+            "OMR",
+            "a dot matrix printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Banks send one-time codes by text.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a one-time code protects an online payment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A code is sent to the customer’s registered phone."
+            },
+            {
+              "code": "B1",
+              "text": "The payment only goes through if the correct code is entered, so a thief needs the phone too."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Customers can deposit cheques using a phone app.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how this works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The customer photographs the cheque and the app reads/sends the details."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No need to visit a branch"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Banks use computers to calculate interest.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are bank interest calculations done by computer?",
+          "options": [
+            "they are fast and accurate for millions of accounts",
+            "staff cannot multiply",
+            "computers set interest rates by guessing",
+            "interest is never calculated"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Direct debits are used to pay bills.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage for the customer and one for the company being paid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customer: bills are paid automatically so none are missed."
+            },
+            {
+              "code": "B1",
+              "text": "Company: receives payment on time/fewer late payments."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A customer loses his debit card.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what he should do first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Contact the bank/freeze the card in the app"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is urgent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Someone could use it for contactless/online payments."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ATMs need a card and a code.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What must a customer enter at an ATM after inserting a card?",
+          "options": [
+            "a PIN",
+            "an email address",
+            "a barcode",
+            "a username"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.6-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Banks monitor accounts for unusual activity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this protects customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Payments that do not match normal patterns are flagged/blocked."
+            },
+            {
+              "code": "B1",
+              "text": "The customer is contacted to confirm before money is lost."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

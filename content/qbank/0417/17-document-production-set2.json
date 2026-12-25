@@ -1,0 +1,315 @@
+{
+  "subject": "0417",
+  "topicId": "0417-17",
+  "questions": [
+    {
+      "id": "0417-17-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A school sends a personalised letter to 300 parents, each including the child’s name and form.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature is used?",
+          "options": [
+            "mail merge",
+            "a section break",
+            "cropping",
+            "a pivot table"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a mail merge master document, what does «Surname» represent?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the correct meaning.",
+          "options": [
+            "a merge field replaced by data from the source file",
+            "a spelling error",
+            "a page break",
+            "a header style"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A table of contents updates its page numbers when the report changes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What must the headings use for this to work?",
+          "options": [
+            "heading styles",
+            "bold text only",
+            "a larger font only",
+            "centred alignment only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A dentist sends appointment reminder letters using mail merge. The patient data is in a spreadsheet with the fields Title, Surname, AppointmentDate and Postcode.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe the steps to produce the letters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Create the master letter."
+            },
+            {
+              "code": "B1",
+              "text": "Link to the spreadsheet as the data source."
+            },
+            {
+              "code": "B1",
+              "text": "Insert merge fields (Title, Surname, AppointmentDate) in the correct places."
+            },
+            {
+              "code": "B1",
+              "text": "Preview the merged letters."
+            },
+            {
+              "code": "B1",
+              "text": "Merge to a new document or the printer."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to produce letters only for patients whose postcode begins with “TR”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Filter/select recipients in the mail merge."
+            },
+            {
+              "code": "B1",
+              "text": "Set the condition Postcode begins with TR (or uses TR*)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-17-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give",
+        "Name"
+      ],
+      "stem": "Mail merge is used by many organisations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using mail merge.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves time — one master produces many letters."
+            },
+            {
+              "code": "B1",
+              "text": "Each letter is personalised."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer errors than typing each letter."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent layout."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two types of file that can be used as the data source.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Database table."
+            },
+            {
+              "code": "B1",
+              "text": "Spreadsheet."
+            },
+            {
+              "code": "B1",
+              "text": ".csv file."
+            },
+            {
+              "code": "B1",
+              "text": "Contacts list."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A 60-page handbook needs a table of contents.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how an automated table of contents is created.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply heading styles to all headings."
+            },
+            {
+              "code": "B1",
+              "text": "Insert the automatic table of contents."
+            },
+            {
+              "code": "B1",
+              "text": "It lists headings with page numbers."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an automated table of contents is better than typing one.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Updates automatically when pages change."
+            },
+            {
+              "code": "B1",
+              "text": "Saves time and avoids errors."
+            },
+            {
+              "code": "B1",
+              "text": "Entries can be hyperlinks to the sections."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A company keeps a template for all its invoices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits of using a template.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves time — layout already set up."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent house style for all invoices."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer errors / nothing is forgotten."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-17-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A letter contains an automated date field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage and one disadvantage of using an automated date field in a letter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: always shows today’s date without typing it."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: when the saved letter is opened later it shows the new date, not the date it was sent."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

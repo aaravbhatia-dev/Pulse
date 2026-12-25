@@ -1,269 +1,35 @@
 import type { SubjectCode } from '@/lib/types';
 
 /**
- * Starter decks that ship with StudyFit: original summaries written for StudyFit, labelled
- * "Starter deck — check against your textbook". Card keys are "starter:<deck id>:<index>", so
- * never reorder or delete cards in a published deck; add new cards at the end.
+ * Starter flashcards: one deck per syllabus topic, written for StudyFit (original summaries,
+ * not copied from any textbook or past paper). Each subject's cards live in <subject>.json as
+ * { "<topic number>": [[front, back, keyTerms?], …] } and load only when the library opens.
+ *
+ * Card keys are "starter:<topic id>:<index>", so never reorder or delete cards in a published
+ * topic: fix a card in place, or add new cards at the end.
  */
-export interface StarterCard {
-  front: string;
-  back: string;
-  keyTerms?: string[];
+export type StarterCardTuple = [front: string, back: string, keyTerms?: string[]];
+export type TopicCards = Record<string, StarterCardTuple[]>;
+
+type Loader = () => Promise<{ default: unknown }>;
+
+const LOADERS: Record<SubjectCode, Loader> = {
+  '0580': () => import('./0580.json'),
+  '0607': () => import('./0607.json'),
+  '0625': () => import('./0625.json'),
+  '0620': () => import('./0620.json'),
+  '0610': () => import('./0610.json'),
+  '0417': () => import('./0417.json'),
+  '0450': () => import('./0450.json'),
+  '0500': () => import('./0500.json'),
+  '0520': () => import('./0520.json'),
+  '0530': () => import('./0530.json'),
+};
+
+export async function loadStarterCards(subject: SubjectCode): Promise<TopicCards> {
+  const mod = await LOADERS[subject]();
+  return mod.default as TopicCards;
 }
 
-export interface StarterDeck {
-  id: string;
-  subject: SubjectCode;
-  title: string;
-  cards: StarterCard[];
-}
-
-const c = (front: string, back: string, keyTerms?: string[]): StarterCard => ({ front, back, keyTerms });
-
-export const STARTER_DECKS: StarterDeck[] = [
-  {
-    id: 'p-equations',
-    subject: '0625',
-    title: 'Physics equations',
-    cards: [
-      c('Speed', 'speed = distance ÷ time (v = s / t), in m/s', ['distance', 'time']),
-      c('Acceleration', 'a = change in velocity ÷ time taken (a = Δv / Δt), in m/s²', ['change in velocity', 'time']),
-      c('Density', 'ρ = mass ÷ volume (ρ = m / V), in kg/m³ or g/cm³', ['mass', 'volume']),
-      c('Weight', 'W = mg, where g ≈ 9.8 N/kg near the Earth’s surface', ['mass', 'g']),
-      c('Resultant force and acceleration', 'F = ma (force in N, mass in kg, acceleration in m/s²)', ['F = ma']),
-      c('Moment of a force', 'moment = force × perpendicular distance from the pivot, in N m', ['perpendicular distance', 'pivot']),
-      c('Momentum', 'p = mv, in kg m/s; impulse = FΔt = Δ(mv)', ['mass', 'velocity']),
-      c('Kinetic energy', 'Eₖ = ½mv², in J', ['½mv²']),
-      c('Change in gravitational potential energy', 'ΔEₚ = mgΔh, in J', ['mgΔh']),
-      c('Work done', 'W = Fd = ΔE (force × distance moved in the direction of the force)', ['force', 'distance']),
-      c('Power', 'P = W / t = ΔE / t, in W (J/s)', ['energy', 'time']),
-      c('Pressure', 'p = F / A in Pa; in a liquid, Δp = ρgΔh', ['force', 'area']),
-      c('Charge and current', 'Q = It (charge in C, current in A, time in s)', ['current', 'time']),
-      c('Resistance', 'R = V / I, in Ω', ['potential difference', 'current']),
-      c('Electrical power and energy', 'P = IV and E = IVt', ['current', 'voltage']),
-      c('Wave equation', 'v = fλ (speed = frequency × wavelength)', ['frequency', 'wavelength']),
-      c('Refractive index', 'n = sin i / sin r; critical angle: sin c = 1 / n', ['sin i', 'sin r']),
-      c('Transformer', 'Vp / Vs = Np / Ns; for 100% efficiency, IpVp = IsVs', ['turns']),
-    ],
-  },
-  {
-    id: 'p-command-words',
-    subject: '0625',
-    title: 'Command words',
-    cards: [
-      c('State', 'Give a short answer, with no explanation needed.', ['short answer']),
-      c('Describe', 'Say what something is like or what happens, step by step.', ['what happens']),
-      c('Explain', 'Give reasons: say why or how something happens.', ['why', 'how']),
-      c('Calculate', 'Work out a number from the data, showing your working.', ['working']),
-      c('Suggest', 'Apply what you know to a new situation; more than one answer may be accepted.', ['apply']),
-      c('Determine', 'Find a value from the information given, often from a graph or table.', ['from the data']),
-      c('Compare', 'Give similarities and differences between two things.', ['similarities', 'differences']),
-      c('Evaluate', 'Judge the evidence or method and reach a conclusion.', ['judge', 'conclusion']),
-      c('Sketch', 'Draw roughly, showing the key features and shape (labels if asked).', ['key features']),
-      c('Define', 'Give the precise meaning of a term.', ['precise meaning']),
-    ],
-  },
-  {
-    id: 'c-tests',
-    subject: '0620',
-    title: 'Tests for ions and gases',
-    cards: [
-      c('Test for hydrogen', 'A lighted splint gives a squeaky pop.', ['lighted splint', 'pop']),
-      c('Test for oxygen', 'A glowing splint relights.', ['glowing splint', 'relights']),
-      c('Test for carbon dioxide', 'Limewater turns milky.', ['limewater', 'milky']),
-      c('Test for ammonia', 'Damp red litmus paper turns blue.', ['red litmus', 'blue']),
-      c('Test for chlorine', 'Damp litmus paper is bleached.', ['bleached']),
-      c('Test for water', 'Anhydrous copper(II) sulfate turns from white to blue (or cobalt chloride paper turns blue to pink).', ['white to blue']),
-      c('Chloride ions', 'Acidify with dilute nitric acid, add aqueous silver nitrate: white precipitate.', ['silver nitrate', 'white']),
-      c('Bromide ions', 'Acidify with dilute nitric acid, add aqueous silver nitrate: cream precipitate.', ['cream']),
-      c('Iodide ions', 'Acidify with dilute nitric acid, add aqueous silver nitrate: yellow precipitate.', ['yellow']),
-      c('Sulfate ions', 'Acidify with dilute nitric acid, add aqueous barium nitrate: white precipitate.', ['barium nitrate', 'white']),
-      c('Carbonate ions', 'Add dilute acid: effervescence; the gas turns limewater milky.', ['effervescence', 'limewater']),
-      c('Copper(II) ions with NaOH', 'Light blue precipitate, insoluble in excess.', ['light blue']),
-      c('Iron(II) ions with NaOH', 'Green precipitate, insoluble in excess.', ['green']),
-      c('Iron(III) ions with NaOH', 'Red-brown precipitate, insoluble in excess.', ['red-brown']),
-      c('Flame test: lithium, sodium, potassium', 'Lithium red, sodium yellow, potassium lilac.', ['red', 'yellow', 'lilac']),
-    ],
-  },
-  {
-    id: 'c-definitions',
-    subject: '0620',
-    title: 'Chemistry definitions',
-    cards: [
-      c('Isotopes', 'Atoms of the same element with the same number of protons but different numbers of neutrons.', ['protons', 'neutrons']),
-      c('Relative atomic mass (Aᵣ)', 'The average mass of the isotopes of an element compared with 1/12 of the mass of a carbon-12 atom.', ['average', 'carbon-12']),
-      c('Mole', 'The amount of substance containing 6.02 × 10²³ particles (the Avogadro constant).', ['6.02 × 10²³']),
-      c('Ionic bond', 'The strong electrostatic attraction between oppositely charged ions.', ['electrostatic', 'oppositely charged']),
-      c('Covalent bond', 'A shared pair of electrons between two atoms.', ['shared pair']),
-      c('Oxidation', 'Gain of oxygen, loss of electrons, or an increase in oxidation number.', ['loss of electrons']),
-      c('Reduction', 'Loss of oxygen, gain of electrons, or a decrease in oxidation number.', ['gain of electrons']),
-      c('Exothermic reaction', 'Transfers thermal energy to the surroundings; the temperature rises.', ['to the surroundings']),
-      c('Catalyst', 'Speeds up a reaction and is unchanged at the end; lowers the activation energy.', ['unchanged', 'activation energy']),
-      c('Acid (Brønsted–Lowry)', 'A proton (H⁺) donor.', ['proton donor']),
-      c('Electrolysis', 'Decomposition of an ionic compound, molten or in solution, by an electric current.', ['ionic', 'electric current']),
-      c('Homologous series', 'Compounds with the same general formula and functional group and similar chemical properties.', ['general formula', 'functional group']),
-    ],
-  },
-  {
-    id: 'b-definitions',
-    subject: '0610',
-    title: 'Biology key definitions',
-    cards: [
-      c('Diffusion', 'Net movement of particles from a region of higher concentration to lower concentration, down a gradient, by random movement.', ['higher to lower', 'random']),
-      c('Osmosis', 'Net movement of water molecules from a dilute solution to a concentrated one through a partially permeable membrane.', ['water', 'partially permeable']),
-      c('Active transport', 'Movement of particles against a concentration gradient using energy from respiration.', ['against', 'respiration']),
-      c('Enzyme', 'A protein that acts as a biological catalyst, speeding up reactions without being changed.', ['protein', 'catalyst']),
-      c('Photosynthesis (word equation)', 'carbon dioxide + water → glucose + oxygen, using light energy absorbed by chlorophyll.', ['light', 'chlorophyll']),
-      c('Aerobic respiration (word equation)', 'glucose + oxygen → carbon dioxide + water, releasing energy.', ['glucose', 'oxygen']),
-      c('Homeostasis', 'Maintaining a constant internal environment.', ['constant internal']),
-      c('Gene', 'A length of DNA that codes for a protein.', ['DNA', 'protein']),
-      c('Allele', 'An alternative form of a gene.', ['alternative form']),
-      c('Mitosis', 'Nuclear division giving two genetically identical cells.', ['genetically identical']),
-      c('Meiosis', 'Reduction division giving genetically different gametes with half the chromosome number.', ['gametes', 'half']),
-      c('Transpiration', 'Loss of water vapour from leaves by evaporation from mesophyll cells and diffusion through the stomata.', ['water vapour', 'stomata']),
-      c('Natural selection', 'Organisms with better-adapted variations survive, reproduce and pass on their alleles.', ['variation', 'survive', 'reproduce']),
-      c('Trophic level', 'The position of an organism in a food chain.', ['food chain']),
-    ],
-  },
-  {
-    id: 'm-formulas',
-    subject: '0580',
-    title: 'Maths formulas',
-    cards: [
-      c('Area of a trapezium', '½(a + b)h', ['½(a + b)h']),
-      c('Circumference and area of a circle', 'C = 2πr, A = πr²', ['2πr', 'πr²']),
-      c('Arc length and sector area', 'arc = (θ/360) × 2πr; sector = (θ/360) × πr²', ['θ/360']),
-      c('Volume of a cylinder', 'πr²h', ['πr²h']),
-      c('Volume of a cone and a sphere', 'cone = ⅓πr²h; sphere = ⁴⁄₃πr³', ['⅓πr²h', '⁴⁄₃πr³']),
-      c('Pythagoras’ theorem', 'a² + b² = c², where c is the hypotenuse', ['hypotenuse']),
-      c('SOH CAH TOA', 'sin = opp/hyp, cos = adj/hyp, tan = opp/adj', ['opp', 'adj', 'hyp']),
-      c('Sine rule', 'a / sin A = b / sin B = c / sin C', ['sin A']),
-      c('Cosine rule', 'a² = b² + c² − 2bc cos A', ['2bc cos A']),
-      c('Area of a triangle (trig)', '½ab sin C', ['½ab sin C']),
-      c('Quadratic formula', 'x = (−b ± √(b² − 4ac)) / 2a', ['b² − 4ac']),
-      c('Gradient of a line', '(y₂ − y₁) / (x₂ − x₁); parallel lines have equal gradients, perpendicular gradients multiply to −1', ['rise over run', '−1']),
-      c('Compound interest', 'A = P(1 + r/100)ⁿ', ['(1 + r/100)ⁿ']),
-      c('Probability of not A', 'P(not A) = 1 − P(A)', ['1 − P(A)']),
-    ],
-  },
-  {
-    id: 'im-formulas',
-    subject: '0607',
-    title: 'International Maths essentials',
-    cards: [
-      c('Laws of indices', 'aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ', ['add', 'subtract', 'multiply']),
-      c('Logarithms', 'y = aˣ ⇔ x = logₐ y; log(ab) = log a + log b', ['logₐ']),
-      c('Vertex of y = a(x − h)² + k', 'The turning point is (h, k).', ['(h, k)']),
-      c('Transforming f(x)', 'f(x) + a moves up a; f(x + a) moves left a; af(x) stretches vertically by a; f(ax) stretches horizontally by 1/a.', ['translation', 'stretch']),
-      c('Asymptote of y = 1/x', 'x = 0 and y = 0.', ['x = 0', 'y = 0']),
-      c('Midpoint of two points', '((x₁ + x₂)/2, (y₁ + y₂)/2)', ['average']),
-      c('Length between two points', '√((x₂ − x₁)² + (y₂ − y₁)²)', ['Pythagoras']),
-      c('Exponential growth', 'y = a × bˣ with b > 1 (decay when 0 < b < 1)', ['b > 1']),
-      c('Interquartile range', 'Upper quartile − lower quartile', ['quartile']),
-      c('Mean from a frequency table', 'Σfx ÷ Σf', ['Σfx']),
-    ],
-  },
-  {
-    id: 'ict-terms',
-    subject: '0417',
-    title: 'ICT key terms',
-    cards: [
-      c('RAM', 'Volatile main memory holding the data and programs in use; lost when power is off.', ['volatile']),
-      c('ROM', 'Non-volatile memory holding the start-up instructions (BIOS); cannot normally be changed.', ['non-volatile', 'start-up']),
-      c('Phishing', 'Fake emails or messages that trick people into giving personal data or clicking a malicious link.', ['fake', 'personal data']),
-      c('Encryption', 'Scrambling data with a key so it is unreadable if intercepted.', ['key', 'unreadable']),
-      c('Firewall', 'Hardware or software that monitors and filters traffic between a network and the internet.', ['filters traffic']),
-      c('Validation', 'An automatic check that data entered is sensible and allowed (e.g. range, type, presence).', ['sensible', 'range check']),
-      c('Verification', 'Checking that data has been copied or entered accurately (e.g. double entry, visual check).', ['accurately', 'double entry']),
-      c('Primary key', 'A field that uniquely identifies each record in a database table.', ['uniquely identifies']),
-      c('LAN and WAN', 'LAN covers a small area such as a school; WAN covers a large geographical area.', ['small area', 'large area']),
-      c('Cloud storage', 'Storing files on remote servers accessed over the internet.', ['remote servers']),
-      c('Two-factor authentication', 'Logging in with two different types of proof, e.g. a password plus a code sent to a phone.', ['two types']),
-      c('Absolute cell reference', 'A reference such as $B$2 that does not change when the formula is copied.', ['$B$2']),
-    ],
-  },
-  {
-    id: 'bus-terms',
-    subject: '0450',
-    title: 'Business key terms',
-    cards: [
-      c('Opportunity cost', 'The next best alternative given up when a choice is made.', ['next best alternative']),
-      c('Profit', 'Total revenue − total costs.', ['revenue', 'costs']),
-      c('Break-even output', 'Fixed costs ÷ (selling price − variable cost per unit).', ['contribution per unit']),
-      c('Gross profit margin', '(Gross profit ÷ revenue) × 100.', ['gross profit', 'revenue']),
-      c('Current ratio', 'Current assets ÷ current liabilities.', ['liquidity']),
-      c('Limited liability', 'Owners can lose only the money they invested if the business fails.', ['only what they invested']),
-      c('Market segmentation', 'Dividing a market into groups of customers with similar needs.', ['groups', 'similar needs']),
-      c('Marketing mix (4Ps)', 'Product, price, place and promotion.', ['product', 'price', 'place', 'promotion']),
-      c('Economies of scale', 'Falling average costs as a business grows larger.', ['average costs']),
-      c('Stakeholder', 'Any person or group with an interest in a business’s activities.', ['interest']),
-      c('Cash flow forecast', 'An estimate of future cash inflows and outflows over a period.', ['inflows', 'outflows']),
-      c('Motivation (Maslow)', 'Needs in order: physiological, safety, social, esteem, self-actualisation.', ['hierarchy']),
-    ],
-  },
-  {
-    id: 'eng-devices',
-    subject: '0500',
-    title: 'Language devices and effects',
-    cards: [
-      c('Metaphor', 'Describing something as if it were something else; creates a vivid, direct comparison.', ['as if it were']),
-      c('Simile', 'A comparison using “like” or “as”; helps the reader picture an idea.', ['like', 'as']),
-      c('Personification', 'Giving human qualities to something non-human; can make a setting feel alive or threatening.', ['human qualities']),
-      c('Sibilance', 'Repeated “s” sounds; can suggest softness, secrecy or menace.', ['repeated s']),
-      c('Juxtaposition', 'Placing contrasting ideas side by side to highlight the difference.', ['contrast']),
-      c('Rhetorical question', 'A question asked for effect, not answered; engages and persuades the reader.', ['for effect']),
-      c('Triplet (rule of three)', 'A list of three for emphasis and rhythm.', ['three', 'emphasis']),
-      c('Short sentence', 'Creates tension, impact or a sudden pause.', ['tension', 'impact']),
-      c('Hyperbole', 'Deliberate exaggeration for emphasis or humour.', ['exaggeration']),
-      c('Pathetic fallacy', 'Weather or setting reflecting a mood or emotion.', ['weather', 'mood']),
-      c('Effect vocabulary', 'Words to explain effect: evokes, conveys, suggests, emphasises, foreshadows, reinforces.', ['conveys', 'suggests']),
-      c('Summary writing', 'Select relevant points, use your own words, avoid examples and stay within the word limit.', ['own words', 'word limit']),
-    ],
-  },
-  {
-    id: 'fr-core',
-    subject: '0520',
-    title: 'French core vocabulary',
-    cards: [
-      c('the weekend', 'le week-end'),
-      c('I would like…', 'je voudrais…'),
-      c('the town centre', 'le centre-ville'),
-      c('the environment', 'l’environnement (m)'),
-      c('to recycle', 'recycler'),
-      c('a part-time job', 'un petit boulot'),
-      c('in my opinion', 'à mon avis'),
-      c('last year', 'l’année dernière'),
-      c('next summer', 'l’été prochain'),
-      c('I went (past tense)', 'je suis allé(e)'),
-      c('I will go (future)', 'j’irai'),
-      c('because', 'parce que / car'),
-      c('however', 'cependant'),
-      c('healthy food', 'la nourriture saine'),
-      c('the school uniform', 'l’uniforme scolaire (m)'),
-    ],
-  },
-  {
-    id: 'es-core',
-    subject: '0530',
-    title: 'Spanish core vocabulary',
-    cards: [
-      c('the weekend', 'el fin de semana'),
-      c('I would like…', 'me gustaría…'),
-      c('the town centre', 'el centro de la ciudad'),
-      c('the environment', 'el medio ambiente'),
-      c('to recycle', 'reciclar'),
-      c('a part-time job', 'un trabajo a tiempo parcial'),
-      c('in my opinion', 'en mi opinión'),
-      c('last year', 'el año pasado'),
-      c('next summer', 'el verano que viene'),
-      c('I went (preterite)', 'fui'),
-      c('I am going to go', 'voy a ir'),
-      c('because', 'porque'),
-      c('however', 'sin embargo'),
-      c('healthy food', 'la comida sana'),
-      c('the school uniform', 'el uniforme escolar'),
-    ],
-  },
-];
-
-export const starterCardKey = (deckId: string, index: number): string => `starter:${deckId}:${index}`;
+export const starterDeckKey = (topicId: string): string => `starter:${topicId}`;
+export const starterCardKey = (topicId: string, index: number): string => `starter:${topicId}:${index}`;

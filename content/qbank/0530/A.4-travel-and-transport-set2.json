@@ -1,0 +1,264 @@
+{
+  "subject": "0530",
+  "topicId": "0530-A.4",
+  "questions": [
+    {
+      "id": "0530-A.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "En la estación: «El tren con destino a Valencia lleva veinte minutos de retraso.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Cuál es el problema?",
+          "options": [
+            "the train is 20 minutes late",
+            "the train is cancelled",
+            "the train leaves in 20 minutes",
+            "the train is full"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Un señor dice: «Tome la segunda calle a la izquierda y luego siga todo recto.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Cuál es la dirección?",
+          "options": [
+            "second street on the left, then straight on",
+            "second street on the right, then turn left",
+            "first street on the left, then straight on",
+            "go back, then turn right"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Elige la preposición correcta: «Voy al instituto ______ pie.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué palabra completa la frase?",
+          "options": [
+            "a",
+            "en",
+            "por",
+            "con"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nPara ir al instituto, Lucas coge el autobús a las siete y veinte. El viaje dura veinticinco minutos. Cuando hace buen tiempo, prefiere ir en bici porque es más rápido y más barato.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿A qué hora coge Lucas el autobús?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a las siete y veinte"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuánto dura el viaje en autobús?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "veinticinco minutos"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "¿Por qué prefiere la bici? (dos razones)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "más rápido"
+            },
+            {
+              "code": "B1",
+              "text": "más barato"
+            }
+          ],
+          "lines": 2,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-008",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el anuncio.\n\nAnuncio: El vuelo IB 3170 con destino a Buenos Aires saldrá por la puerta 12 a las 16:05. Se ruega a los pasajeros que facturen el equipaje dos horas antes de la salida.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuál es el destino del vuelo?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Buenos Aires"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Por qué puerta sale el vuelo?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "la puerta 12"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuándo hay que facturar el equipaje?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "dos horas antes de la salida"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Estás en Madrid y buscas la estación.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Escribe una pregunta para pedir direcciones y una pregunta sobre la hora del próximo tren a Toledo.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "pregunta por el camino (¿Dónde está la estación? / ¿Para ir a la estación?)"
+            },
+            {
+              "code": "B1",
+              "text": "pregunta la hora del próximo tren a Toledo"
+            }
+          ],
+          "model": "Perdone, ¿dónde está la estación, por favor? ¿A qué hora sale el próximo tren a Toledo?",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-010",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nEl fin de semana pasado, la familia García fue a la playa en coche. Había muchos atascos y el viaje duró cinco horas en lugar de tres. La próxima vez van a ir en tren.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cómo fue la familia a la playa?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "en coche"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Por qué fue largo el viaje?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "había muchos atascos"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cómo van a viajar la próxima vez?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "en tren"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    }
+  ]
+}

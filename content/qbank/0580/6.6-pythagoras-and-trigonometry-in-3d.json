@@ -1,0 +1,66 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.6",
+  "questions": [
+    {
+      "id": "0580-6.6-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cuboid measures 8 cm by 6 cm by 5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the length of a diagonal joining opposite corners of the cuboid.",
+          "answer": 11.18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(8² + 6² + 5²)"
+            },
+            {
+              "code": "A1",
+              "text": "11.2"
+            }
+          ],
+          "working": "√125 = 11.2 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cuboid measures 8 cm by 6 cm by 5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the angle between the long diagonal of the cuboid and its base.",
+          "answer": 26.565,
+          "points": [
+            {
+              "code": "M1",
+              "text": "base diagonal √(8² + 6²) = 10"
+            },
+            {
+              "code": "A1",
+              "text": "26.6"
+            }
+          ],
+          "working": "tan θ = 5 ÷ 10, θ = 26.6°",
+          "unit": "°"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1974 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.4",
+  "questions": [
+    {
+      "id": "0580-9.4-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read the bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many students travel by bus?",
+          "options": [
+            "22",
+            "14",
+            "9",
+            "25"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the total from a bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many students are in the survey?",
+          "options": [
+            "60",
+            "50",
+            "22",
+            "70"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a pie chart, the angles total 360°.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Football",
+            "value": 120
+          },
+          {
+            "label": "Basketball",
+            "value": 75
+          },
+          {
+            "label": "Tennis",
+            "value": 45
+          },
+          {
+            "label": "Swimming",
+            "value": 120
+          }
+        ],
+        "show": "value",
+        "caption": "Favourite sports (angles in degrees)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What fraction of the students chose tennis?",
+          "options": [
+            "1/8",
+            "45/100",
+            "1/4",
+            "1/9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare sectors in the pie chart.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Football",
+            "value": 120
+          },
+          {
+            "label": "Basketball",
+            "value": 75
+          },
+          {
+            "label": "Tennis",
+            "value": 45
+          },
+          {
+            "label": "Swimming",
+            "value": 120
+          }
+        ],
+        "show": "value",
+        "caption": "Favourite sports (angles in degrees)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two sports were equally popular?",
+          "options": [
+            "Football and swimming",
+            "Football and basketball",
+            "Tennis and swimming",
+            "Basketball and tennis"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stem-and-leaf diagram.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Stem",
+          "Leaf"
+        ],
+        "rows": [
+          [
+            "2",
+            "3 5 8"
+          ],
+          [
+            "3",
+            "0 2 4 4 7 9"
+          ],
+          [
+            "4",
+            "1 3 6 8"
+          ],
+          [
+            "5",
+            "2 5"
+          ]
+        ],
+        "caption": "Stem-and-leaf diagram of ages. Key: 3 | 2 means 32"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the median age?",
+          "options": [
+            "37",
+            "34",
+            "36",
+            "41"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The range uses the smallest and largest values.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Stem",
+          "Leaf"
+        ],
+        "rows": [
+          [
+            "2",
+            "3 5 8"
+          ],
+          [
+            "3",
+            "0 2 4 4 7 9"
+          ],
+          [
+            "4",
+            "1 3 6 8"
+          ],
+          [
+            "5",
+            "2 5"
+          ]
+        ],
+        "caption": "Stem-and-leaf diagram of ages. Key: 3 | 2 means 32"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the range of the ages?",
+          "options": [
+            "32",
+            "30",
+            "55",
+            "22"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare the bars in a dual bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "series": [
+          {
+            "values": [
+              12,
+              15,
+              9,
+              14
+            ],
+            "label": "Ali"
+          },
+          {
+            "values": [
+              10,
+              18,
+              11,
+              16
+            ],
+            "label": "Bea"
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Hours of TV",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "caption": "Hours of TV watched by Ali and Bea"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which day did Bea watch 3 hours more TV than Ali?",
+          "options": [
+            "Tuesday",
+            "Monday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A frequency polygon joins the midpoints of classes.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (kg)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Frequency",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                45,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "Frequency polygon"
+          }
+        ],
+        "caption": "Frequency polygon of the masses of 50 dogs"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which class has the highest frequency?",
+          "options": [
+            "20–30 kg",
+            "10–20 kg",
+            "30–40 kg",
+            "40–50 kg"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pie chart angle = frequency ÷ total × 360°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a survey of 40 people, 10 chose red. What angle represents red?",
+          "options": [
+            "90°",
+            "10°",
+            "36°",
+            "40°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A pictogram needs a key.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "One symbol represents 4 people. How many people do 3½ symbols represent?",
+          "options": [
+            "14",
+            "12",
+            "16",
+            "7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the bar chart of travel methods.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "What percentage of students walk, to 3 s.f.?",
+          "answer": 23.333333333333332,
+          "points": [
+            {
+              "code": "M1",
+              "text": "14 ÷ 60 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "23.3 %"
+            }
+          ],
+          "working": "14 ÷ 60 × 100 = 23.3 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The pie chart shows favourite sports. 24 students chose tennis.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Football",
+            "value": 120
+          },
+          {
+            "label": "Basketball",
+            "value": 75
+          },
+          {
+            "label": "Tennis",
+            "value": 45
+          },
+          {
+            "label": "Swimming",
+            "value": 120
+          }
+        ],
+        "show": "value",
+        "caption": "Favourite sports (angles in degrees)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many students were surveyed?",
+          "answer": 192,
+          "points": [
+            {
+              "code": "M1",
+              "text": "45° ↔ 24, so 360° ↔ 192"
+            },
+            {
+              "code": "A1",
+              "text": "192"
+            }
+          ],
+          "working": "45° ↔ 24, so 360° ↔ 192 = 192"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A pie chart is drawn for 60 students using the bar chart data.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle for the bus sector.",
+          "answer": 132,
+          "points": [
+            {
+              "code": "M1",
+              "text": "22 ÷ 60 × 360"
+            },
+            {
+              "code": "A1",
+              "text": "132 °"
+            }
+          ],
+          "working": "22 ÷ 60 × 360 = 132 °",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the stem-and-leaf diagram of ages.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Stem",
+          "Leaf"
+        ],
+        "rows": [
+          [
+            "2",
+            "3 5 8"
+          ],
+          [
+            "3",
+            "0 2 4 4 7 9"
+          ],
+          [
+            "4",
+            "1 3 6 8"
+          ],
+          [
+            "5",
+            "2 5"
+          ]
+        ],
+        "caption": "Stem-and-leaf diagram of ages. Key: 3 | 2 means 32"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many people are 40 or older?",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "4 + 2 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the dual bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "series": [
+          {
+            "values": [
+              12,
+              15,
+              9,
+              14
+            ],
+            "label": "Ali"
+          },
+          {
+            "values": [
+              10,
+              18,
+              11,
+              16
+            ],
+            "label": "Bea"
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Hours of TV",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "caption": "Hours of TV watched by Ali and Bea"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the total hours of TV watched by Bea over the four days.",
+          "answer": 55,
+          "points": [
+            {
+              "code": "A1",
+              "text": "55 hours"
+            }
+          ],
+          "working": "10 + 18 + 11 + 16 = 55 hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the frequency polygon of dog masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (kg)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Frequency",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                45,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "Frequency polygon"
+          }
+        ],
+        "caption": "Frequency polygon of the masses of 50 dogs"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many dogs have a mass of at least 30 kg?",
+          "answer": 17,
+          "points": [
+            {
+              "code": "A1",
+              "text": "17"
+            }
+          ],
+          "working": "12 + 5 = 17"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Use the dual bar chart to compare the TV watched by Ali and Bea.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "series": [
+          {
+            "values": [
+              12,
+              15,
+              9,
+              14
+            ],
+            "label": "Ali"
+          },
+          {
+            "values": [
+              10,
+              18,
+              11,
+              16
+            ],
+            "label": "Bea"
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Hours of TV",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "caption": "Hours of TV watched by Ali and Bea"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Make two comparisons.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bea watched more in total (55 h vs 50 h)."
+            },
+            {
+              "code": "B1",
+              "text": "Ali watched more on Monday; Bea more on the other days."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why a pie chart is not suitable for showing how temperature changes over a day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a better diagram.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A pie chart shows parts of a whole, not change over time."
+            },
+            {
+              "code": "B1",
+              "text": "A line graph is better."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Describe how to draw a pie chart for 36 people where 15 chose red, 12 blue and 9 green.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the angles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each person is 10°."
+            },
+            {
+              "code": "B1",
+              "text": "Red 150°, blue 120°, green 90°."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows how 60 students travel to school.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which is the modal method?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bus"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What fraction of students cycle?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6/60 = 1/10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the angle for \"walk\" in a pie chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "84°"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The stem-and-leaf diagram shows the ages of 15 people.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Stem",
+          "Leaf"
+        ],
+        "rows": [
+          [
+            "2",
+            "3 5 8"
+          ],
+          [
+            "3",
+            "0 2 4 4 7 9"
+          ],
+          [
+            "4",
+            "1 3 6 8"
+          ],
+          [
+            "5",
+            "2 5"
+          ]
+        ],
+        "caption": "Stem-and-leaf diagram of ages. Key: 3 | 2 means 32"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the youngest age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "23"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "37"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mode.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "34"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pie chart shows favourite sports. 30 students chose basketball.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Football",
+            "value": 120
+          },
+          {
+            "label": "Basketball",
+            "value": 75
+          },
+          {
+            "label": "Tennis",
+            "value": 45
+          },
+          {
+            "label": "Swimming",
+            "value": 120
+          }
+        ],
+        "show": "value",
+        "caption": "Favourite sports (angles in degrees)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students does 1° represent?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students chose football?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "48"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The frequency polygon shows the masses of 50 dogs.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (kg)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Frequency",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                45,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "Frequency polygon"
+          }
+        ],
+        "caption": "Frequency polygon of the masses of 50 dogs"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many dogs have a mass between 20 and 30 kg?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "18"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the mean mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(20 + 165 + 450 + 420 + 225) ÷ 50 = 25.6 kg"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Ages of 12 people: 31, 45, 27, 38, 42, 29, 35, 47, 33, 40, 26, 39.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the ordered stem-and-leaf diagram.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2 | 6 7 9; 3 | 1 3 5 8 9; 4 | 0 2 5 7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(35 + 38) ÷ 2 = 36.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-035",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "Use the dual bar chart of TV watched.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "series": [
+          {
+            "values": [
+              12,
+              15,
+              9,
+              14
+            ],
+            "label": "Ali"
+          },
+          {
+            "values": [
+              10,
+              18,
+              11,
+              16
+            ],
+            "label": "Bea"
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Hours of TV",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "caption": "Hours of TV watched by Ali and Bea"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many hours did Ali watch on Wednesday?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Who watched more on Thursday?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bea"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a survey of 72 students, the favourite fruit is apple 20, banana 16, orange 24, other 12.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the angle for each sector.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "100°, 80°, 120°, 60°"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which fruit has the largest sector?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Orange"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two pie charts show the music tastes of 90 boys and 180 girls. The pop sector is 120° in both.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many boys chose pop?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many girls chose pop?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is the same number of boys and girls choosing pop? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No: same fraction but different totals."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A back-to-back stem-and-leaf diagram compares two classes’ test marks. Class A has median 54 and range 38; class B has median 61 and range 22.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class did better on average?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class B"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class had more consistent marks?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class B"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Choose"
+      ],
+      "stem": "Choose the best diagram for each data set.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The proportions of a budget spent on different items",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pie chart"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Monthly rainfall over a year",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bar chart or line graph"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A pictogram shows cars sold: Mon 3 symbols, Tue 2½, Wed 4. Each symbol is 6 cars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many cars were sold on Tuesday?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many were sold in total?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "57"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A pie chart of 120 people has a sector of 105° for \"car\".",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many people travel by car?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "35"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What percentage is this, to 3 s.f.?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "29.2%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Frequencies for masses (kg): 0–10: 3, 10–20: 8, 20–30: 12, 30–40: 7.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the points to plot for a frequency polygon.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(5, 3), (15, 8), (25, 12), (35, 7)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the modal class.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20–30 kg"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Line graphs show change over time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which diagram is best for showing a baby’s mass each month?",
+          "options": [
+            "Line graph",
+            "Pie chart",
+            "Pictogram",
+            "Stem-and-leaf diagram"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-044",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A pie chart has sectors of 90°, 150° and x°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find x.",
+          "answer": 120,
+          "points": [
+            {
+              "code": "A1",
+              "text": "120 °"
+            }
+          ],
+          "working": "360 − 240 = 120 °",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Criticise"
+      ],
+      "stem": "A pie chart has sectors labelled 40%, 35% and 30%.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The percentages add up to 105%."
+            },
+            {
+              "code": "B1",
+              "text": "A pie chart must total 100% (360°)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Composite bar charts show parts of each total.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does each full bar show in a composite bar chart?",
+          "options": [
+            "The total for that category",
+            "Only the largest part",
+            "The mean",
+            "The difference between parts"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A pie chart shows 240 people. The angle for \"bus\" is 75°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many people travel by bus?",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "75/360 × 240"
+            },
+            {
+              "code": "A1",
+              "text": "50"
+            }
+          ],
+          "working": "75/360 × 240 = 50"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the stem-and-leaf diagram of ages.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Stem",
+          "Leaf"
+        ],
+        "rows": [
+          [
+            "2",
+            "3 5 8"
+          ],
+          [
+            "3",
+            "0 2 4 4 7 9"
+          ],
+          [
+            "4",
+            "1 3 6 8"
+          ],
+          [
+            "5",
+            "2 5"
+          ]
+        ],
+        "caption": "Stem-and-leaf diagram of ages. Key: 3 | 2 means 32"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the mean age, to 3 s.f.",
+          "answer": 37.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σ ages ÷ 15 = 567 ÷ 15"
+            },
+            {
+              "code": "A1",
+              "text": "37.8"
+            }
+          ],
+          "working": "Σ ages ÷ 15 = 567 ÷ 15 = 37.8"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-049",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Use the frequency polygon of dog masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (kg)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Frequency",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                45,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "Frequency polygon"
+          }
+        ],
+        "caption": "Frequency polygon of the masses of 50 dogs"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the shape of the distribution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most dogs are in the middle classes (peak at 20–30 kg)."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer dogs are very light or very heavy."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the bar chart of how students travel to school.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle",
+          "Train"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              22,
+              9,
+              6,
+              9
+            ]
+          }
+        ],
+        "xLabel": "Method of travel",
+        "y": {
+          "label": "Number of students",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "How students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many more students travel by bus than by car?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What percentage travel by train?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

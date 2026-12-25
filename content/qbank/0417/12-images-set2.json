@@ -1,0 +1,232 @@
+{
+  "subject": "0417",
+  "topicId": "0417-12",
+  "questions": [
+    {
+      "id": "0417-12-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A logo is 4 cm wide and 3 cm tall. It is resized to 8 cm wide with the aspect ratio kept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the new height?",
+          "options": [
+            "6 cm",
+            "3 cm",
+            "8 cm",
+            "4 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A photo of a beach has an unwanted rubbish bin at its left edge.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool removes the bin without changing the size of the rest of the picture?",
+          "options": [
+            "crop",
+            "resize",
+            "reflect",
+            "rotate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An image needs text to flow closely around its outline in a newsletter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which text-wrapping option should be chosen?",
+          "options": [
+            "tight",
+            "in line with text",
+            "behind text",
+            "top and bottom"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student resized a photo of the school by dragging only its right-hand edge.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what has gone wrong and how it should be done.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The aspect ratio was not kept, so the image is stretched/distorted."
+            },
+            {
+              "code": "B1",
+              "text": "Resize using a corner handle or lock the aspect ratio / set height and width in proportion."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A travel company’s brochure needs an image of a mountain placed in the top-right corner of page 1. The image must be exactly 7 cm wide, must not be distorted and must have text wrapped around it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to resize the image to exactly 7 cm wide without distorting it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the image size/format settings."
+            },
+            {
+              "code": "B1",
+              "text": "Lock the aspect ratio."
+            },
+            {
+              "code": "B1",
+              "text": "Enter a width of 7 cm so the height changes automatically."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to position the image and wrap the text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set text wrapping to square/tight."
+            },
+            {
+              "code": "B1",
+              "text": "Use the position settings to align it to the top and right margins (or drag it to the corner)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain",
+        "Describe"
+      ],
+      "stem": "Image-editing software can change an image in several ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between rotating and reflecting an image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rotating turns the image around by an angle, e.g. 90°."
+            },
+            {
+              "code": "B1",
+              "text": "Reflecting/flipping produces a mirror image horizontally or vertically."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how adjusting brightness and contrast changes an image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Brightness makes the whole image lighter or darker."
+            },
+            {
+              "code": "B1",
+              "text": "Contrast changes the difference between light and dark areas."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A designer reduces the colour depth of an image from 24-bit to 8-bit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of doing this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: smaller file size / loads faster on a web page."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: fewer colours so the image quality is lower / banding."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

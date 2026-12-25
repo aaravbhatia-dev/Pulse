@@ -1,0 +1,282 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.3",
+  "questions": [
+    {
+      "id": "0607-6.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A coin has radius {{d}} mm.",
+      "template": {
+        "vars": [
+          {
+            "name": "d",
+            "min": 8,
+            "max": 15,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "3.14159265 * d^2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of one face of the coin.",
+          "answer": "A",
+          "points": [
+            {
+              "code": "M1",
+              "text": "πr²"
+            },
+            {
+              "code": "A1",
+              "text": "{{A}}"
+            }
+          ],
+          "working": "π × {{d}}² = {{A}}",
+          "unit": "mm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bicycle wheel has circumference 210 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the diameter of the wheel.",
+          "answer": 66.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "d = 210/π"
+            },
+            {
+              "code": "A1",
+              "text": "66.8 cm"
+            }
+          ],
+          "working": "210 ÷ π = 66.85",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A slice of pizza is a sector with radius {{r}} cm and angle {{t}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 6,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 30,
+            "max": 150,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "3.14159265 * r^2 * t / 360"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the slice.",
+          "answer": "A",
+          "points": [
+            {
+              "code": "M1",
+              "text": "θ/360 × πr²"
+            },
+            {
+              "code": "A1",
+              "text": "{{A}}"
+            }
+          ],
+          "working": "{{t}}/360 × π × {{r}}² = {{A}}",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A fan-shaped card is a sector with radius 12 cm and angle 100°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the perimeter of the card.",
+          "answer": 44.9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "arc = 100/360 × 2π × 12 = 20.94"
+            },
+            {
+              "code": "A1",
+              "text": "44.9 cm"
+            }
+          ],
+          "working": "20.94 + 24",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "An arc of length 5π cm is cut from a circle of radius 9 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle of the sector.",
+          "answer": 100,
+          "points": [
+            {
+              "code": "M1",
+              "text": "θ/360 × 18π = 5π"
+            },
+            {
+              "code": "A1",
+              "text": "100°"
+            }
+          ],
+          "working": "θ = 100",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Exact answers use π.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area of a circle of diameter 10 cm, in terms of π?",
+          "options": [
+            "25π cm²",
+            "100π cm²",
+            "10π cm²",
+            "20π cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A chord subtends an angle of 120° at the centre of a circle of radius 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the minor segment.",
+          "answer": 61.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "sector 100π/3 = 104.7"
+            },
+            {
+              "code": "M1",
+              "text": "triangle ½ × 100 × sin 120° = 43.3"
+            },
+            {
+              "code": "A1",
+              "text": "61.4 cm²"
+            }
+          ],
+          "working": "104.72 − 43.30",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A circular running track has radius 32 m. A runner completes 5 laps.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far does the runner travel in km?",
+          "answer": 1.01,
+          "points": [
+            {
+              "code": "M1",
+              "text": "one lap 64π m"
+            },
+            {
+              "code": "A1",
+              "text": "1.01 km"
+            }
+          ],
+          "working": "5 × 201.06 m = 1005 m",
+          "unit": "km"
+        }
+      ]
+    }
+  ]
+}

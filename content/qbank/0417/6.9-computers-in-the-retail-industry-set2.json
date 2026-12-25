@@ -1,0 +1,309 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.9",
+  "questions": [
+    {
+      "id": "0417-6.9-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "At a supermarket checkout a tin of beans is scanned.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the stock file?",
+          "options": [
+            "the stock level for that item is reduced by one",
+            "a new barcode is printed",
+            "the price is doubled",
+            "nothing changes until the end of the year"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A shop’s stock of milk falls below the reorder level.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does an automatic stock control system do?",
+          "options": [
+            "sends an order to the supplier automatically",
+            "deletes the milk record",
+            "prints a receipt for the customer",
+            "switches off the fridge"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A customer pays for a coffee by tapping her phone on the card reader.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technology is used?",
+          "options": [
+            "NFC/contactless",
+            "MICR",
+            "OMR",
+            "a magnetic tape"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A shop gives customers a card that collects points every time they buy something.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does the shop mainly benefit?",
+          "options": [
+            "it collects data on what customers buy so it can target offers",
+            "it makes card payments faster",
+            "it stops shoplifting",
+            "it reduces the price of all items"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A customer pays using chip and PIN at an EFTPOS terminal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe the steps involved in checking and authorising the payment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Card inserted into the terminal and chip read."
+            },
+            {
+              "code": "B1",
+              "text": "Customer enters PIN which is checked with the chip."
+            },
+            {
+              "code": "B1",
+              "text": "Terminal contacts the customer’s bank."
+            },
+            {
+              "code": "B1",
+              "text": "Bank checks the account has enough funds / card is valid."
+            },
+            {
+              "code": "B1",
+              "text": "Payment authorised and money transferred; receipt printed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give",
+        "Describe"
+      ],
+      "stem": "An electronics retailer sells online as well as in its shops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of internet shopping for the retailer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Can sell to customers anywhere / larger market."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer shops and staff needed / lower costs."
+            },
+            {
+              "code": "B1",
+              "text": "Open 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Collects data on customers."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of internet shopping for customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot see or try the goods before buying."
+            },
+            {
+              "code": "B1",
+              "text": "Delivery delays or costs."
+            },
+            {
+              "code": "B1",
+              "text": "Risk of fraud / data theft."
+            },
+            {
+              "code": "B1",
+              "text": "Returning goods is harder."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one effect of internet shopping on town centres.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shops close because of lower sales, leading to empty high streets and job losses."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "A clothes shop uses an EPOS terminal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what EPOS stands for.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Electronic point of sale."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two tasks an EPOS terminal carries out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reads the barcode and looks up the price and description."
+            },
+            {
+              "code": "B1",
+              "text": "Updates stock levels."
+            },
+            {
+              "code": "B1",
+              "text": "Calculates the total bill."
+            },
+            {
+              "code": "B1",
+              "text": "Prints a receipt."
+            },
+            {
+              "code": "B1",
+              "text": "Records sales data for reports."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.9-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Customers can shop online 24 hours a day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of internet shopping for people with disabilities.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No need to travel to the shop."
+            },
+            {
+              "code": "B1",
+              "text": "Goods are delivered to the door."
+            },
+            {
+              "code": "B1",
+              "text": "Can use accessibility tools such as screen readers."
+            },
+            {
+              "code": "B1",
+              "text": "Can shop at their own pace."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

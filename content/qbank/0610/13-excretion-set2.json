@@ -1,0 +1,204 @@
+{
+  "subject": "0610",
+  "topicId": "0610-13",
+  "questions": [
+    {
+      "id": "0610-13-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Urine passes from the kidneys to the outside of the body.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the correct order of structures?",
+          "options": [
+            "kidney, ureter, bladder, urethra",
+            "kidney, urethra, bladder, ureter",
+            "kidney, bladder, ureter, urethra",
+            "ureter, kidney, bladder, urethra"
+          ],
+          "key": 0,
+          "fixedOrder": true
+        }
+      ]
+    },
+    {
+      "id": "0610-13-007",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare",
+        "Explain"
+      ],
+      "stem": "The table shows the concentrations of some substances in blood plasma, in the filtrate in the Bowman's capsule and in urine.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "substance",
+          "plasma / g per dm³",
+          "filtrate / g per dm³",
+          "urine / g per dm³"
+        ],
+        "rows": [
+          [
+            "protein",
+            "80",
+            "0",
+            "0"
+          ],
+          [
+            "glucose",
+            "1.0",
+            "1.0",
+            "0"
+          ],
+          [
+            "urea",
+            "0.3",
+            "0.3",
+            "20"
+          ],
+          [
+            "salts",
+            "7.2",
+            "7.2",
+            "15"
+          ]
+        ],
+        "caption": "Composition of fluids"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why protein is not present in the filtrate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Protein molecules are too large to pass through the walls of the glomerulus."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why glucose is in the filtrate but not in urine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Glucose is small enough to be filtered."
+            },
+            {
+              "code": "B1",
+              "text": "All of it is reabsorbed (selective reabsorption) into the blood in the tubule."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the concentration of urea is much higher in urine than in the filtrate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Much of the water is reabsorbed, but urea is not (or little is), so it becomes concentrated."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0610-13-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "On a hot day, a person produces a small volume of dark yellow urine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More water is lost in sweat."
+            },
+            {
+              "code": "B1",
+              "text": "The kidneys reabsorb more water, so less, more concentrated urine is produced."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-13-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student eats a meal very rich in protein. The next day, the concentration of urea in her urine is higher than usual.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain this observation, naming the process and the organ involved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Excess amino acids from the protein cannot be stored."
+            },
+            {
+              "code": "B1",
+              "text": "Deamination in the liver removes their nitrogen-containing part, forming urea."
+            },
+            {
+              "code": "B1",
+              "text": "The urea is carried by the blood to the kidneys and excreted in urine."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-13-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Several organs remove excretory products.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which organ excretes urea, excess water and excess salts?",
+          "options": [
+            "kidneys",
+            "lungs",
+            "liver",
+            "large intestine"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

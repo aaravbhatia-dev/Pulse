@@ -1,0 +1,167 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.13",
+  "questions": [
+    {
+      "id": "0580-1.13-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A gym membership costs ${{x}}. The price increases by {{p}}%.",
+      "template": {
+        "vars": [
+          {
+            "name": "x",
+            "min": 40,
+            "max": 400,
+            "step": 4
+          },
+          {
+            "name": "p",
+            "min": 5,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "x * (1 + p / 100)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the new price.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "× 1.{{p}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{x}} × (1 + {{p}}/100) = {{ans}}",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0580-1.13-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "After a {{p}}% increase, a concert ticket costs ${{y:5}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "o",
+            "min": 40,
+            "max": 200,
+            "step": 4
+          },
+          {
+            "name": "p",
+            "min": 5,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "y",
+            "expr": "o * (1 + p / 100)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the original price.",
+          "answer": "o",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{y:5}} ÷ (1 + {{p}}/100)"
+            },
+            {
+              "code": "A1",
+              "text": "{{o}}"
+            }
+          ],
+          "working": "original = {{o}}",
+          "sf": 4
+        }
+      ],
+      "explanation": "Reverse percentage: divide by the multiplier. Never take the percentage of the new price."
+    },
+    {
+      "id": "0580-1.13-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A plant grew from {{a}} cm to {{b}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 20,
+            "max": 80,
+            "step": 4
+          },
+          {
+            "name": "inc",
+            "min": 2,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "b",
+            "expr": "a + inc"
+          },
+          {
+            "name": "ans",
+            "expr": "inc / a * 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage increase.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "change ÷ original × 100"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{inc}} ÷ {{a}} × 100 = {{ans}}%",
+          "unit": "%"
+        }
+      ]
+    }
+  ]
+}

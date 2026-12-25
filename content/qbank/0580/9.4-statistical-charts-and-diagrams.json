@@ -1,0 +1,60 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.4",
+  "questions": [
+    {
+      "id": "0580-9.4-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a survey of 72 students, 18 chose football as their favourite sport. The results are shown in a pie chart.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the angle of the football sector.",
+          "answer": 90,
+          "points": [
+            {
+              "code": "M1",
+              "text": "18/72 × 360"
+            },
+            {
+              "code": "A1",
+              "text": "90"
+            }
+          ],
+          "working": "18 ÷ 72 × 360 = 90°",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Choose"
+      ],
+      "stem": "A student wants to show how the temperature changed over one day.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which diagram is most suitable?",
+          "options": [
+            "a line graph",
+            "a pie chart",
+            "a pictogram",
+            "a Venn diagram"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

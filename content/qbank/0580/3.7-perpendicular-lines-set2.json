@@ -1,0 +1,227 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.7",
+  "questions": [
+    {
+      "id": "0580-3.7-003",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Perpendicular gradients multiply to −1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to y = 4x − 1?",
+          "options": [
+            "y = −¼x + 3",
+            "y = 4x + 1",
+            "y = −4x",
+            "y = ¼x − 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line perpendicular to y = 2x + 5 that passes through (4, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answer in the form y = mx + c.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient −½"
+            },
+            {
+              "code": "A1",
+              "text": "y = −½x + 3"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "P is (−2, 4) and Q is (6, 0).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the equation of the perpendicular bisector of PQ.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "midpoint (2, 2), gradient PQ = −½"
+            },
+            {
+              "code": "A1",
+              "text": "y = 2x − 2"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the lines 2x + 3y = 6 and 3x − 2y = 1 are perpendicular.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradients −⅔ and 3/2"
+            },
+            {
+              "code": "A1",
+              "text": "product is −1, so perpendicular"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The lines y = kx + 3 and y = −⅓x + 1 are perpendicular.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find k.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "k × −⅓ = −1"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "k = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "A(1, 2), B(3, 6) and C(7, 4) are the vertices of a triangle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show that the triangle has a right angle at B.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradients 2 and −½"
+            },
+            {
+              "code": "A1",
+              "text": "product −1, so perpendicular"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A horizontal line is drawn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to y = 3?",
+          "options": [
+            "x = −1",
+            "y = −3",
+            "y = 3x",
+            "y = x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.7-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line L has equation y = ½x + 1. A line perpendicular to L passes through (2, 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find the point where the two lines meet.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = −2x + 6"
+            },
+            {
+              "code": "M1",
+              "text": "½x + 1 = −2x + 6"
+            },
+            {
+              "code": "A1",
+              "text": "(2, 2)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "subject": "0607",
+  "topicId": "0607-7.6",
+  "questions": [
+    {
+      "id": "0607-7.6-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A room is {{l}} m long, {{w}} m wide and {{h}} m high.",
+      "template": {
+        "vars": [
+          {
+            "name": "l",
+            "min": 6,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "w",
+            "min": 4,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "d",
+            "expr": "sqrt(l^2 + w^2 + h^2)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance from one bottom corner to the opposite top corner.",
+          "answer": "d",
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(l² + w² + h²)"
+            },
+            {
+              "code": "A1",
+              "text": "{{d}}"
+            }
+          ],
+          "working": "√({{l}}² + {{w}}² + {{h}}²) = {{d}}",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cube has edges of 6 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle between a space diagonal and the base.",
+          "answer": 35.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "base diagonal 6√2 = 8.49"
+            },
+            {
+              "code": "A1",
+              "text": "35.3°"
+            }
+          ],
+          "working": "tan⁻¹(6/8.49)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A pyramid has a rectangular base 8 cm by 6 cm. Its apex is 7 cm above the centre of the base.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of a sloping edge.",
+          "answer": 8.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "half-diagonal 5"
+            },
+            {
+              "code": "A1",
+              "text": "8.60 cm"
+            }
+          ],
+          "working": "√(25 + 49)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A vertical mast 20 m tall stands at point A. Point B is 30 m east of A and point C is 40 m north of B.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle of elevation of the top of the mast from C.",
+          "answer": 21.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "horizontal distance 50 m"
+            },
+            {
+              "code": "A1",
+              "text": "21.8°"
+            }
+          ],
+          "working": "tan⁻¹(20/50)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cuboid has base PQRS with T above P and V above R.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which angle is between PV and the base?",
+          "options": [
+            "VPR",
+            "VPQ",
+            "PVR",
+            "VRP"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cone has vertical height 9 cm and base radius 4 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle between the slant edge and the base.",
+          "answer": 66.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tan θ = 9/4"
+            },
+            {
+              "code": "A1",
+              "text": "66.0°"
+            }
+          ],
+          "working": "tan⁻¹(2.25)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cuboid is 12 cm by 5 cm by 4 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of the diagonal of the 12 cm by 5 cm face.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "A1",
+              "text": "13 cm"
+            }
+          ],
+          "working": "√(144 + 25)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In a 3D trigonometry problem you need a right-angled triangle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to find the angle between a sloping edge of a pyramid and its base.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Find the horizontal distance from the foot of the edge to the centre of the base (half-diagonal)."
+            },
+            {
+              "code": "A1",
+              "text": "Use tan (height ÷ horizontal distance) in the right-angled triangle formed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

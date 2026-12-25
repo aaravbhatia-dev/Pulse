@@ -1,0 +1,275 @@
+{
+  "subject": "0610",
+  "topicId": "0610-19.1",
+  "questions": [
+    {
+      "id": "0610-19.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy flows through ecosystems.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the principal source of energy for most ecosystems?",
+          "options": [
+            "the Sun",
+            "the soil",
+            "decomposers",
+            "water"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy is lost at each step of a food chain.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which form is most energy lost?",
+          "options": [
+            "heat from respiration",
+            "light",
+            "sound",
+            "chemical energy in producers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-005",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "The table shows the energy in each trophic level of a food chain.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "trophic level",
+          "energy / kJ per m² per year"
+        ],
+        "rows": [
+          [
+            "producers",
+            "20 000"
+          ],
+          [
+            "primary consumers",
+            "2 000"
+          ],
+          [
+            "secondary consumers",
+            "180"
+          ],
+          [
+            "tertiary consumers",
+            "15"
+          ]
+        ],
+        "caption": "Energy in a food chain"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage of energy transferred from producers to primary consumers.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2000 ÷ 20 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "10%"
+            }
+          ],
+          "working": "2000 ÷ 20 000 × 100 = 10%",
+          "unit": "%"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage transferred from primary to secondary consumers.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "180 ÷ 2000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "9%"
+            }
+          ],
+          "working": "180 ÷ 2000 × 100 = 9%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why so little energy is passed on at each stage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is lost as heat in respiration."
+            },
+            {
+              "code": "B1",
+              "text": "Some material is not eaten or is lost in faeces and urine."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Food chains rarely have more than four or five trophic levels.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is lost at each level, so only a small fraction is passed on."
+            },
+            {
+              "code": "B1",
+              "text": "After a few levels there is not enough energy to support another population."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "It is more energy-efficient for humans to eat crops than to eat animals fed on crops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is lost at each trophic level."
+            },
+            {
+              "code": "B1",
+              "text": "Eating crops directly removes one trophic level, so more of the original energy reaches humans and more people can be fed per area."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy enters food chains through producers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do producers transfer light energy into chemical energy?",
+          "options": [
+            "photosynthesis",
+            "respiration",
+            "decomposition",
+            "transpiration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy and nutrients move through ecosystems differently.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Nutrients are recycled, but energy is not.",
+            "Energy is recycled, but nutrients are not.",
+            "Both are recycled.",
+            "Neither is recycled."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.1-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Birds and mammals pass on a smaller percentage of their energy to the next trophic level than insects do.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They use more energy to maintain a constant body temperature.",
+            "They photosynthesise less.",
+            "They have exoskeletons.",
+            "They do not respire."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

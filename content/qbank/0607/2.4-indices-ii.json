@@ -1,0 +1,89 @@
+{
+  "subject": "0607",
+  "topicId": "0607-2.4",
+  "questions": [
+    {
+      "id": "0607-2.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Divide 15a⁶b² by 5a²b.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the result?",
+          "options": [
+            "3a⁴b",
+            "10a⁴b",
+            "3a³b²",
+            "3a⁸b³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.4-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Evaluate 16 raised to the power −3/4. Give your answer as a decimal.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show each step.",
+          "answer": 0.125,
+          "points": [
+            {
+              "code": "M1",
+              "text": "fourth root of 16 is 2"
+            },
+            {
+              "code": "A1",
+              "text": "0.125"
+            }
+          ],
+          "working": "1/2³ = 1/8 = 0.125"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.4-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find",
+        "Solve"
+      ],
+      "stem": "Solve the exponential equation 3^(x + 1) = 81.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Write 81 as a power of 3 first.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "81 = 3⁴ so x + 1 = 4"
+            },
+            {
+              "code": "A1",
+              "text": "x = 3"
+            }
+          ],
+          "working": "x + 1 = 4, x = 3"
+        }
+      ]
+    }
+  ]
+}

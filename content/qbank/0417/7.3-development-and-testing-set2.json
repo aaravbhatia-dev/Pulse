@@ -1,0 +1,307 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.3",
+  "questions": [
+    {
+      "id": "0417-7.3-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A field accepts whole numbers from 1 to 100. A tester enters 100.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of test data is this?",
+          "options": [
+            "extreme",
+            "normal",
+            "abnormal",
+            "live"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A field accepts exam marks from 0 to 60. A tester enters “sixty”.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of test data is this?",
+          "options": [
+            "abnormal (erroneous)",
+            "extreme",
+            "normal",
+            "boundary-valid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "After testing with prepared data, a company tests its new payroll system with real employee data from last month.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this real data called?",
+          "options": [
+            "live data",
+            "extreme data",
+            "abnormal data",
+            "dummy data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A test result does not match the expected result.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What should the developer do next?",
+          "options": [
+            "correct the error and run the test again",
+            "delete the test plan",
+            "ignore it and implement the system",
+            "change the expected result to match"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Complete",
+        "Explain"
+      ],
+      "stem": "A field called Quantity must accept whole numbers from 1 to 50.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Type of test data",
+          "Test data",
+          "Expected result"
+        ],
+        "rows": [
+          [
+            "Normal",
+            "",
+            ""
+          ],
+          [
+            "Extreme",
+            "",
+            ""
+          ],
+          [
+            "Abnormal",
+            "",
+            ""
+          ]
+        ],
+        "caption": "Test plan for Quantity"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Complete the test plan by giving one item of test data for each type and the expected result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Normal: e.g. 25 — accepted."
+            },
+            {
+              "code": "B1",
+              "text": "Extreme: 1 or 50 — accepted."
+            },
+            {
+              "code": "B1",
+              "text": "Abnormal: e.g. 0, 51, -3 or “ten” — rejected with an error message."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why extreme data is tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check the boundaries of the range are set correctly."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. that ≤ and ≥ have been used, not < and >."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-7.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "A new online shop system is being tested before it goes live.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "State what is included in a test plan.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "What is being tested."
+            },
+            {
+              "code": "B1",
+              "text": "The test data."
+            },
+            {
+              "code": "B1",
+              "text": "The type of test data."
+            },
+            {
+              "code": "B1",
+              "text": "The expected result."
+            },
+            {
+              "code": "B1",
+              "text": "The actual result."
+            },
+            {
+              "code": "B1",
+              "text": "Any action needed."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why each module is tested before the whole system is tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Errors can be found and fixed in each part more easily."
+            },
+            {
+              "code": "B1",
+              "text": "Then testing the whole system checks the modules work together."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A field DateOfBirth for a primary school must accept children born from 2015 to 2021.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give one example each of normal, extreme and abnormal test data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Normal: e.g. 12/06/2018."
+            },
+            {
+              "code": "B1",
+              "text": "Extreme: 01/01/2015 or 31/12/2021."
+            },
+            {
+              "code": "B1",
+              "text": "Abnormal: e.g. 15/04/2010 or 30/02/2018 or text."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Developers test a system with normal, abnormal and extreme data and then with live data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why testing with live data is still needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Checks the system works with real data and real volumes."
+            },
+            {
+              "code": "B1",
+              "text": "May reveal errors not found with test data."
+            },
+            {
+              "code": "B1",
+              "text": "Shows it works in the real environment / with real users."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

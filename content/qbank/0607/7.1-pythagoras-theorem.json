@@ -1,0 +1,82 @@
+{
+  "subject": "0607",
+  "topicId": "0607-7.1",
+  "questions": [
+    {
+      "id": "0607-7.1-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ladder {{L}} m long leans against a vertical wall. Its foot is {{f}} m from the wall.",
+      "template": {
+        "vars": [
+          {
+            "name": "L",
+            "min": 4,
+            "max": 8,
+            "step": 0.5
+          },
+          {
+            "name": "f",
+            "min": 1,
+            "max": 2.5,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "sqrt(L * L - f * f)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far up the wall does the ladder reach?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{L}}² − {{f}}²"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "√({{L}}² − {{f}}²) = {{ans}} m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A triangle has sides 8 cm, 15 cm and 17 cm.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What can you say about it?",
+          "options": [
+            "it is right-angled, because 8² + 15² = 17²",
+            "it is equilateral",
+            "it is obtuse-angled",
+            "it cannot exist"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

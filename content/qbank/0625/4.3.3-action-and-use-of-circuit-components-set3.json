@@ -1,0 +1,1880 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.3",
+  "questions": [
+    {
+      "id": "0625-4.3.3-105",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A potential divider is made from two resistors in series.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is the supply p.d. shared?",
+          "options": [
+            "in the ratio of the resistances",
+            "equally, whatever the resistances",
+            "all across the smaller resistor",
+            "in the inverse ratio of the resistances"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-106",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a potential divider.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "2.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "4.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "12 V"
+          }
+        ],
+        "caption": "A potential divider"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the reading on V₂?",
+          "options": [
+            "8.0 V",
+            "4.0 V",
+            "6.0 V",
+            "12 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-107",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For a constant current, the p.d. across a conductor depends on its resistance.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "The larger the resistance, the larger the p.d.",
+            "The larger the resistance, the smaller the p.d.",
+            "The p.d. does not depend on resistance.",
+            "The p.d. is always zero."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the resistance of an LDR in different conditions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "resistance of LDR / kΩ"
+        ],
+        "rows": [
+          [
+            "bright sunlight",
+            "0.5"
+          ],
+          [
+            "room light",
+            "5"
+          ],
+          [
+            "dim",
+            "20"
+          ],
+          [
+            "dark",
+            "200"
+          ]
+        ],
+        "caption": "LDR resistance"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which condition is the resistance highest?",
+          "options": [
+            "dark",
+            "bright sunlight",
+            "room light",
+            "dim"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows an LDR in a potential divider.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R",
+            "value": "10 kΩ"
+          },
+          {
+            "parallel": [
+              {
+                "el": "ldr",
+                "label": "LDR"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Light-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to V_out when it gets darker?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It becomes negative."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a thermistor in a potential divider.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R",
+                "value": "5.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          },
+          {
+            "el": "thermistor",
+            "label": "T"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Temperature-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to V_out when the thermistor is heated?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It falls to zero."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-111",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows how the resistance of a thermistor changes with temperature.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "0",
+          "20",
+          "40",
+          "60",
+          "80"
+        ],
+        "rows": [
+          [
+            "resistance / kΩ",
+            "30",
+            "12",
+            "5.0",
+            "2.4",
+            "1.3"
+          ]
+        ],
+        "caption": "Thermistor resistance"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its resistance at 40 °C?",
+          "options": [
+            "5.0 kΩ",
+            "12 kΩ",
+            "2.4 kΩ",
+            "30 kΩ"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-112",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a lamp controlled by a variable resistor P.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "variable-resistor",
+            "label": "P"
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "A lamp controlled by a variable resistor"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the voltmeter reading when P’s resistance is increased?",
+          "options": [
+            "It decreases, as more of the p.d. is across P.",
+            "It increases.",
+            "It stays at 6.0 V.",
+            "It becomes zero immediately."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-113",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Two resistors form a potential divider: R₁ = 3.0 kΩ and R₂ = 1.0 kΩ across 8.0 V.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the p.d. across R₂?",
+          "options": [
+            "2.0 V",
+            "6.0 V",
+            "4.0 V",
+            "8.0 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-114",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a potential divider, V₁/V₂ = R₁/R₂.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If V₁ = 9.0 V, V₂ = 3.0 V and R₂ = 2.0 kΩ, what is R₁?",
+          "options": [
+            "6.0 kΩ",
+            "0.67 kΩ",
+            "1.5 kΩ",
+            "18 kΩ"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-115",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Street lights switch on automatically at dusk.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sensor is used?",
+          "options": [
+            "an LDR",
+            "a thermistor",
+            "a fuse",
+            "a diode"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-116",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A fire alarm switches on when the temperature rises.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which input component is most suitable?",
+          "options": [
+            "a thermistor",
+            "an LDR",
+            "a fixed resistor",
+            "a lamp"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-117",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a light-sensing circuit, a relay switches on a lamp.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a relay used?",
+          "options": [
+            "A small current from the sensor circuit can switch a large current in the lamp circuit.",
+            "It increases the resistance of the LDR.",
+            "It stores charge.",
+            "It converts a.c. to d.c."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-118",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A variable potential divider is sometimes called a potentiometer.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does it provide?",
+          "options": [
+            "a variable output p.d.",
+            "a fixed current only",
+            "a magnetic field",
+            "a variable frequency"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-119",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "The diagram shows a potential divider made of R₁ = 2.0 kΩ and R₂ = 4.0 kΩ across a 12 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "2.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "4.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "12 V"
+          }
+        ],
+        "caption": "A potential divider"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across R₁.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 × 2.0 ÷ 6.0"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 V"
+            }
+          ],
+          "working": "12 × 2.0 ÷ 6.0 = 4.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the p.d. across R₂.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8.0 V"
+            }
+          ],
+          "working": "12 − 4.0 = 8.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why R₂ has the larger share of the p.d.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same current flows through both."
+            },
+            {
+              "code": "B1",
+              "text": "R₂ has the larger resistance, and V = IR."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-120",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a potential divider containing an LDR.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R",
+            "value": "10 kΩ"
+          },
+          {
+            "parallel": [
+              {
+                "el": "ldr",
+                "label": "LDR"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Light-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the resistance of the LDR changes as it gets darker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why V_out increases as it gets darker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The LDR’s share of the total resistance increases."
+            },
+            {
+              "code": "B1",
+              "text": "So it takes a larger share of the 6.0 V supply."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a use for this circuit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Switching on street lights / security lights at night."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-121",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a potential divider containing a thermistor T and a fixed resistor R. V_out is across R.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R",
+                "value": "5.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          },
+          {
+            "el": "thermistor",
+            "label": "T"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Temperature-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how V_out changes as the temperature rises.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "T’s resistance decreases."
+            },
+            {
+              "code": "B1",
+              "text": "So R takes a larger share of the supply p.d.; V_out increases."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the circuit could be used in a fire alarm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When V_out rises above a set value it switches on a buzzer/bell (via a transistor or relay)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-122",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An LDR is connected in series with a 10 kΩ resistor across a 6.0 V supply, as shown. The LDR’s resistance in room light is 5.0 kΩ.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R",
+            "value": "10 kΩ"
+          },
+          {
+            "parallel": [
+              {
+                "el": "ldr",
+                "label": "LDR"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Light-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate V_out across the LDR in room light.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 × 5 ÷ 15"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 V"
+            }
+          ],
+          "working": "6.0 × 5 ÷ 15 = 2.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate V_out in the dark when the LDR’s resistance is 200 kΩ.",
+          "answer": 5.714285714285714,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 × 200 ÷ 210"
+            },
+            {
+              "code": "A1",
+              "text": "5.7 V"
+            }
+          ],
+          "working": "6.0 × 200 ÷ 210 = 5.7 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-123",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use",
+        "Calculate"
+      ],
+      "stem": "The table shows the resistance of a thermistor at different temperatures. It is connected in series with a 5.0 kΩ resistor across a 9.0 V supply; V_out is the p.d. across the resistor.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "0",
+          "20",
+          "40",
+          "60",
+          "80"
+        ],
+        "rows": [
+          [
+            "resistance / kΩ",
+            "30",
+            "12",
+            "5.0",
+            "2.4",
+            "1.3"
+          ]
+        ],
+        "caption": "Thermistor resistance"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate V_out at 20 °C.",
+          "answer": 2.6470588235294117,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.0 × 5.0 ÷ (5.0 + 12)"
+            },
+            {
+              "code": "A1",
+              "text": "2.6 V"
+            }
+          ],
+          "working": "9.0 × 5.0 ÷ (5.0 + 12) = 2.6 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate V_out at 60 °C.",
+          "answer": 6.081081081081081,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.0 × 5.0 ÷ (5.0 + 2.4)"
+            },
+            {
+              "code": "A1",
+              "text": "6.1 V"
+            }
+          ],
+          "working": "9.0 × 5.0 ÷ (5.0 + 2.4) = 6.1 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-124",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a lamp controlled by a variable resistor P.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "variable-resistor",
+            "label": "P"
+          },
+          {
+            "parallel": [
+              {
+                "el": "lamp"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "A lamp controlled by a variable resistor"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the brightness of the lamp changes as the resistance of P is decreased.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamp gets brighter."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain this in terms of how the p.d. is shared.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P takes a smaller share of the 6.0 V."
+            },
+            {
+              "code": "B1",
+              "text": "So the p.d. across the lamp (and current) increases."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-125",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the resistance of an LDR in different conditions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "resistance of LDR / kΩ"
+        ],
+        "rows": [
+          [
+            "bright sunlight",
+            "0.5"
+          ],
+          [
+            "room light",
+            "5"
+          ],
+          [
+            "dim",
+            "20"
+          ],
+          [
+            "dark",
+            "200"
+          ]
+        ],
+        "caption": "LDR resistance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship between light intensity and the resistance of the LDR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As light intensity increases, the resistance decreases."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current through the LDR in room light when connected directly across a 1.5 V cell, in mA.",
+          "answer": 0.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.5 ÷ 5000 = 0.0003 A"
+            },
+            {
+              "code": "A1",
+              "text": "0.30 mA"
+            }
+          ],
+          "working": "1.5 ÷ 5000 = 0.0003 A = 0.30 mA",
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-126",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "LDRs and thermistors are input sensors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the condition that changes the resistance of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LDR: light intensity."
+            },
+            {
+              "code": "B1",
+              "text": "Thermistor: temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-127",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Two resistors of 6.0 kΩ and 2.0 kΩ form a potential divider across a 16 V supply.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across the 2.0 kΩ resistor.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "16 × 2 ÷ 8"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 V"
+            }
+          ],
+          "working": "16 × 2 ÷ 8 = 4.0 V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current through the divider in mA.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "16 ÷ 8000 = 0.002 A"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 mA"
+            }
+          ],
+          "working": "16 ÷ 8000 = 0.002 A = 2.0 mA",
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-128",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A potential divider can be used to give a variable output p.d.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a variable resistor (potentiometer) with a sliding contact gives a variable output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The slider divides the resistance track into two parts."
+            },
+            {
+              "code": "B1",
+              "text": "Moving it changes the ratio of the two parts, changing the output p.d."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-129",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Design"
+      ],
+      "stem": "A greenhouse heater must switch on when it gets cold.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe a suitable potential divider circuit and explain how it works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A thermistor in series with a fixed resistor, with the output taken across the thermistor."
+            },
+            {
+              "code": "B1",
+              "text": "When it is cold the thermistor’s resistance rises, so the output p.d. rises and switches on the heater via a relay."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-130",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Automatic night lights contain an LDR.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "resistance of LDR / kΩ"
+        ],
+        "rows": [
+          [
+            "bright sunlight",
+            "0.5"
+          ],
+          [
+            "room light",
+            "5"
+          ],
+          [
+            "dim",
+            "20"
+          ],
+          [
+            "dark",
+            "200"
+          ]
+        ],
+        "caption": "LDR resistance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the LDR’s resistance changes from day to night.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In the dark less light falls on it, so fewer charge carriers are released / its resistance rises."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the value of a fixed resistor that would make the circuit most sensitive in dim light, using the LDR table.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 20 kΩ (similar to the LDR’s resistance in dim light)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-131",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A potential divider has V₁ = 3.0 V across R₁ and V₂ = 9.0 V across R₂ = 6.0 kΩ.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate R₁.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "R₁ = R₂ × V₁ ÷ V₂ = 6.0 × 3 ÷ 9"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 kΩ"
+            }
+          ],
+          "working": "R₁ = R₂ × V₁ ÷ V₂ = 6.0 × 3 ÷ 9 = 2.0 kΩ",
+          "unit": "kΩ"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-132",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants a circuit that gives an output of between 0 V and 6.0 V from a 6.0 V battery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a potential divider can do this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect a potentiometer across the battery."
+            },
+            {
+              "code": "B1",
+              "text": "Take the output between one end and the slider; moving the slider varies the output from 0 to 6.0 V."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.3-133",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the output of an LDR potential divider depends on light intensity.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R",
+            "value": "10 kΩ"
+          },
+          {
+            "parallel": [
+              {
+                "el": "ldr",
+                "label": "LDR"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Light-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up the LDR in series with a fixed resistor and supply, with a voltmeter across the LDR."
+            },
+            {
+              "code": "B1",
+              "text": "Place a lamp at different distances in a darkened room."
+            },
+            {
+              "code": "B1",
+              "text": "Record V_out at each distance; keep the supply and resistor the same."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-134",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "The table shows V_out across an LDR at different distances from a lamp.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance / cm",
+          "10",
+          "20",
+          "30",
+          "40",
+          "60"
+        ],
+        "rows": [
+          [
+            "V_out / V",
+            "0.8",
+            "1.9",
+            "2.8",
+            "3.4",
+            "4.1"
+          ]
+        ],
+        "caption": "LDR potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot V_out against distance and draw a smooth curve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "V_out increases with distance, levelling off."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-135",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a thermistor potential divider as a thermometer.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R",
+                "value": "5.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V_out"
+              }
+            ]
+          },
+          {
+            "el": "thermistor",
+            "label": "T"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "9.0 V"
+          }
+        ],
+        "caption": "Temperature-sensing potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she could calibrate it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place the thermistor in water with an accurate thermometer."
+            },
+            {
+              "code": "B1",
+              "text": "Record V_out at several known temperatures and draw a calibration graph."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-136",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the resistance of a thermistor at different temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "0",
+          "20",
+          "40",
+          "60",
+          "80"
+        ],
+        "rows": [
+          [
+            "resistance / kΩ",
+            "30",
+            "12",
+            "5.0",
+            "2.4",
+            "1.3"
+          ]
+        ],
+        "caption": "Thermistor resistance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Resistance decreases as temperature increases, by smaller amounts at higher temperatures."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the table to estimate the resistance at 50 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 3.5 kΩ (accept 3–4 kΩ)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-137",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses voltmeters to measure the p.d.s in a potential divider.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "2.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₁"
+              }
+            ]
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "4.0 kΩ"
+              },
+              {
+                "el": "voltmeter",
+                "label": "V₂"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "12 V"
+          }
+        ],
+        "caption": "A potential divider"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the readings on V₁ and V₂ should be related to the supply.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "V₁ + V₂ = supply p.d. (12 V)."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-138",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to show that the p.d.s in a potential divider are in the ratio of the resistances.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use pairs of known resistors in series across a supply."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the p.d. across each with a voltmeter."
+            },
+            {
+              "code": "B1",
+              "text": "Compare V₁/V₂ with R₁/R₂ for several pairs."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-139",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Record",
+        "Calculate"
+      ],
+      "stem": "The table shows the p.d.s across two resistors in a potential divider.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pair",
+          "R₁ / kΩ",
+          "R₂ / kΩ",
+          "V₁ / V",
+          "V₂ / V"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.0",
+            "2.0",
+            "2.0",
+            "4.0"
+          ],
+          [
+            "2",
+            "3.0",
+            "1.0",
+            "4.5",
+            "1.5"
+          ]
+        ],
+        "caption": "Potential divider readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Calculate V₁/V₂ and R₁/R₂ for each pair and comment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pair 1: 2.0/4.0 = 0.5 and 1.0/2.0 = 0.5; pair 2: 4.5/1.5 = 3 and 3.0/1.0 = 3."
+            },
+            {
+              "code": "B1",
+              "text": "The ratios are equal, confirming V₁/V₂ = R₁/R₂."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-140",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student’s LDR readings change when people walk past the bench.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to improve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shadows change the light reaching the LDR."
+            },
+            {
+              "code": "B1",
+              "text": "Shield the LDR in a box / work in a darkened room."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-141",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the thermistor experiment, a student varies the temperature of the water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the dependent variable and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dependent: resistance (or V_out)."
+            },
+            {
+              "code": "B1",
+              "text": "Control: supply p.d. / same thermistor / same fixed resistor."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-142",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student finds her thermistor readings at 40 °C differ between heating and cooling.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The thermistor lags behind the water temperature (not in thermal equilibrium)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to improve the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heat slowly, stir and wait for steady readings at each temperature."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-143",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a potentiometer to vary the p.d. across a lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the readings change as the slider moves from one end to the other.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The p.d. across the lamp varies smoothly from 0 to the full supply p.d."
+            },
+            {
+              "code": "B1",
+              "text": "The lamp goes from off to fully bright."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.3-144",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student measures the resistance of an LDR with a multimeter in a bright room and gets a reading that keeps changing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons and an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changing light (shadows, flickering lights)."
+            },
+            {
+              "code": "B1",
+              "text": "Poor connections; hold the LDR in a fixed position and shield it."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

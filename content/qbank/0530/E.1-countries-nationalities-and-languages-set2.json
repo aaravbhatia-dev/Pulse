@@ -1,0 +1,224 @@
+{
+  "subject": "0530",
+  "topicId": "0530-E.1",
+  "questions": [
+    {
+      "id": "0530-E.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«Hablo tres idiomas: inglés, hindi y español.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Cuántos idiomas habla?",
+          "options": [
+            "three",
+            "two",
+            "four",
+            "one"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«Ella es alemana.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Cuál es su nacionalidad?",
+          "options": [
+            "German",
+            "English",
+            "Spanish",
+            "Dutch"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Elige la forma correcta: «Mi prima es ______.» (My cousin is French.)",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué palabra completa la frase?",
+          "options": [
+            "francesa",
+            "francés",
+            "Francia",
+            "franceses"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nMe llamo Diego. Nací en México, pero vivo en España desde los diez años. En casa hablo español con mis padres y en el instituto también estudio inglés y francés. Me gustaría aprender japonés.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Dónde nació Diego?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "en México"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Qué idiomas estudia en el instituto?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "inglés y francés"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Qué idioma le gustaría aprender?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "japonés"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-008",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nEl español se habla en más de veinte países, por ejemplo en Argentina, Chile, Perú y Cuba. Es una lengua útil para viajar y para encontrar trabajo en empresas internacionales.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Nombra dos países donde se habla español.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Argentina / Chile"
+            },
+            {
+              "code": "B1",
+              "text": "Perú / Cuba"
+            }
+          ],
+          "lines": 2,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Por qué es útil el español? (una razón)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "para viajar / para encontrar trabajo en empresas internacionales"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Escribes a un amigo por correspondencia.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Escribe dos frases: los idiomas que hablas y un país que te gustaría visitar y por qué.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "idiomas que habla"
+            },
+            {
+              "code": "B1",
+              "text": "país + razón"
+            }
+          ],
+          "model": "Hablo inglés, maratí y un poco de español. Me gustaría visitar Japón porque la cultura es fascinante.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0530-E.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«Pasan las vacaciones en Estados Unidos.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Dónde pasan las vacaciones?",
+          "options": [
+            "in the United States",
+            "in the United Kingdom",
+            "in the Netherlands",
+            "in the United Arab Emirates"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.4",
+  "questions": [
+    {
+      "id": "0625-5.2.4-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Determine"
+      ],
+      "stem": "The table shows how the corrected count rate from a sample changes over time.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / h",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "rows": [
+          [
+            "corrected count rate / counts/min",
+            "800",
+            "400",
+            "200",
+            "100",
+            "50"
+          ]
+        ],
+        "caption": "Decay of a sample"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Use the table to determine the half-life of the sample.",
+          "answer": 2.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "800 → 400 takes 2.0 h"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 h"
+            }
+          ],
+          "working": "count rate halves every 2.0 hours",
+          "unit": "h"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Predict the corrected count rate after 10 hours.",
+          "answer": 25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "five half-lives"
+            },
+            {
+              "code": "A1",
+              "text": "25 counts/min"
+            }
+          ],
+          "working": "800 ÷ 2⁵ = 25",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the measured values do not fit the pattern exactly in a real experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radioactive decay is random, so counts fluctuate."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain",
+        "Suggest"
+      ],
+      "stem": "Radioactive isotopes are chosen for different uses based on their half-life and the radiation they emit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a suitable half-life and type of radiation for a smoke detector source. Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Long half-life (years), so it does not need replacing."
+            },
+            {
+              "code": "B1",
+              "text": "Alpha: ionises air strongly but has a short range, so it is safe outside the detector."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a medical tracer should have a half-life of a few hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Long enough to complete the scan, short enough that the patient’s dose is small and it does not stay radioactive."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample of a radioactive isotope has a half-life of 15 years.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What fraction of the original nuclei remain undecayed after 60 years?",
+          "options": [
+            "1/16",
+            "1/4",
+            "1/8",
+            "1/60"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "60 years is four half-lives: ½ × ½ × ½ × ½ = 1/16."
+    }
+  ]
+}

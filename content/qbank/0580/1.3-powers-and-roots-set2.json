@@ -1,0 +1,220 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.3",
+  "questions": [
+    {
+      "id": "0580-1.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Work out the value without a calculator.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is √144 + ∛27?",
+          "options": [
+            "15",
+            "21",
+            "12",
+            "9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use a calculator to work out {{a}}² × ∛{{b}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 2.4,
+            "max": 4.8,
+            "step": 0.1
+          },
+          {
+            "name": "b",
+            "min": 30,
+            "max": 90,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "a^2 * b^(1/3)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Give your answer correct to 3 significant figures.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{r}}"
+            }
+          ],
+          "working": "{{a}}² × ∛{{b}} = {{r}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "√70 lies between two consecutive whole numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two?",
+          "options": [
+            "8 and 9",
+            "7 and 8",
+            "9 and 10",
+            "35 and 36"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A farmer fences a square paddock covering {{A}} square metres.",
+      "template": {
+        "vars": [
+          {
+            "name": "A",
+            "min": 400,
+            "max": 900,
+            "step": 100
+          }
+        ],
+        "derived": [
+          {
+            "name": "s",
+            "expr": "sqrt(A)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Work out the side length of the paddock.",
+          "answer": "s",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{s}} m"
+            }
+          ],
+          "working": "√{{A}} = {{s}} m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Negative numbers can be raised to powers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is (−3)³?",
+          "options": [
+            "−27",
+            "27",
+            "−9",
+            "9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Without using a calculator, find the square root of 6.25 and multiply it by two cubed.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Write down the root and the power before multiplying.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2.5 × 8"
+            },
+            {
+              "code": "A1",
+              "text": "20"
+            }
+          ],
+          "working": "√6.25 = 2.5; 2.5 × 8 = 20"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Square numbers and cube numbers are special numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which number is both a square number and a cube number?",
+          "options": [
+            "64",
+            "16",
+            "27",
+            "36"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.4",
+  "questions": [
+    {
+      "id": "0607-10.4-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are the times (minutes) for 7 runners: 34, 29, 41, 37, 30, 33, 38.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "answer": 34,
+          "points": [
+            {
+              "code": "A1",
+              "text": "34"
+            }
+          ],
+          "working": "4th value in order",
+          "unit": "minutes"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the range.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "A1",
+              "text": "12"
+            }
+          ],
+          "working": "41 − 29",
+          "unit": "minutes"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows how many books 40 students read last month.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "3",
+            "8",
+            "12",
+            "9",
+            "5",
+            "3"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the mean.",
+          "answer": 2.35,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σfx ÷ Σf"
+            },
+            {
+              "code": "A1",
+              "text": "2.35"
+            }
+          ],
+          "working": "94 ÷ 40"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Write down the median.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "20th and 21st values are 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "The table shows the heights of 40 seedlings.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "height h (cm)",
+          "0 < h ≤ 4",
+          "4 < h ≤ 8",
+          "8 < h ≤ 12",
+          "12 < h ≤ 16"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "5",
+            "12",
+            "16",
+            "7"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate an estimate of the mean.",
+          "answer": 8.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "uses midpoints"
+            },
+            {
+              "code": "M1",
+              "text": "Σfx ÷ Σf"
+            },
+            {
+              "code": "A1",
+              "text": "8.5"
+            }
+          ],
+          "working": "(10 + 72 + 160 + 98) ÷ 40 = 340 ÷ 40",
+          "unit": "cm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the modal class.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "8 < h ≤ 12"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean mass of 9 parcels is 4.2 kg. One parcel of 6 kg is removed.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the new mean mass.",
+          "answer": 3.98,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(9 × 4.2 − 6) ÷ 8"
+            },
+            {
+              "code": "A1",
+              "text": "3.98 kg"
+            }
+          ],
+          "working": "31.8 ÷ 8 = 3.975",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Salaries in a small company include one very high salary.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which average best represents a typical value, and why?",
+          "options": [
+            "median, because it is not affected by the very high salary",
+            "mean, because it is the largest",
+            "mode, because all salaries are different",
+            "range"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are the scores of 9 players in order: 12, 15, 17, 18, 20, 22, 25, 27, 30.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the lower quartile, upper quartile and interquartile range.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "LQ = 16, UQ = 26"
+            },
+            {
+              "code": "A1",
+              "text": "IQR = 10"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Three positive whole numbers have a mean of 5, a median of 5 and a range of 6.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the numbers.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "2, 5, 8"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

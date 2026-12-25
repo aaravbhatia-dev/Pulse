@@ -1,0 +1,389 @@
+{
+  "subject": "0625",
+  "topicId": "0625-3.4",
+  "questions": [
+    {
+      "id": "0625-3.4-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Compare"
+      ],
+      "stem": "Two sound waves, P and Q, are displayed on an oscilloscope with the same settings. The graph shows both traces.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / ms",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "y": {
+          "label": "displacement (arbitrary units)",
+          "min": -4,
+          "max": 4,
+          "step": 1
+        },
+        "series": [
+          {
+            "name": "P",
+            "style": "curve",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.25,
+                1.15
+              ],
+              [
+                0.5,
+                2.12
+              ],
+              [
+                0.75,
+                2.77
+              ],
+              [
+                1.0,
+                3.0
+              ],
+              [
+                1.25,
+                2.77
+              ],
+              [
+                1.5,
+                2.12
+              ],
+              [
+                1.75,
+                1.15
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                2.25,
+                -1.15
+              ],
+              [
+                2.5,
+                -2.12
+              ],
+              [
+                2.75,
+                -2.77
+              ],
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                3.25,
+                -2.77
+              ],
+              [
+                3.5,
+                -2.12
+              ],
+              [
+                3.75,
+                -1.15
+              ],
+              [
+                4.0,
+                -0.0
+              ],
+              [
+                4.25,
+                1.15
+              ],
+              [
+                4.5,
+                2.12
+              ],
+              [
+                4.75,
+                2.77
+              ],
+              [
+                5.0,
+                3.0
+              ],
+              [
+                5.25,
+                2.77
+              ],
+              [
+                5.5,
+                2.12
+              ],
+              [
+                5.75,
+                1.15
+              ],
+              [
+                6.0,
+                0.0
+              ],
+              [
+                6.25,
+                -1.15
+              ],
+              [
+                6.5,
+                -2.12
+              ],
+              [
+                6.75,
+                -2.77
+              ],
+              [
+                7.0,
+                -3.0
+              ],
+              [
+                7.25,
+                -2.77
+              ],
+              [
+                7.5,
+                -2.12
+              ],
+              [
+                7.75,
+                -1.15
+              ],
+              [
+                8.0,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "name": "Q",
+            "style": "curve",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.25,
+                1.06
+              ],
+              [
+                0.5,
+                1.5
+              ],
+              [
+                0.75,
+                1.06
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.25,
+                -1.06
+              ],
+              [
+                1.5,
+                -1.5
+              ],
+              [
+                1.75,
+                -1.06
+              ],
+              [
+                2.0,
+                -0.0
+              ],
+              [
+                2.25,
+                1.06
+              ],
+              [
+                2.5,
+                1.5
+              ],
+              [
+                2.75,
+                1.06
+              ],
+              [
+                3.0,
+                0.0
+              ],
+              [
+                3.25,
+                -1.06
+              ],
+              [
+                3.5,
+                -1.5
+              ],
+              [
+                3.75,
+                -1.06
+              ],
+              [
+                4.0,
+                -0.0
+              ],
+              [
+                4.25,
+                1.06
+              ],
+              [
+                4.5,
+                1.5
+              ],
+              [
+                4.75,
+                1.06
+              ],
+              [
+                5.0,
+                0.0
+              ],
+              [
+                5.25,
+                -1.06
+              ],
+              [
+                5.5,
+                -1.5
+              ],
+              [
+                5.75,
+                -1.06
+              ],
+              [
+                6.0,
+                -0.0
+              ],
+              [
+                6.25,
+                1.06
+              ],
+              [
+                6.5,
+                1.5
+              ],
+              [
+                6.75,
+                1.06
+              ],
+              [
+                7.0,
+                0.0
+              ],
+              [
+                7.25,
+                -1.06
+              ],
+              [
+                7.5,
+                -1.5
+              ],
+              [
+                7.75,
+                -1.06
+              ],
+              [
+                8.0,
+                -0.0
+              ]
+            ]
+          }
+        ],
+        "caption": "Oscilloscope traces"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the loudness and pitch of the two sounds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P is louder (larger amplitude)."
+            },
+            {
+              "code": "B1",
+              "text": "Q has a higher pitch (higher frequency: more waves in the same time)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The time axis is in milliseconds. Use trace Q to calculate its frequency.",
+          "answer": 500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "period = 2 ms"
+            },
+            {
+              "code": "A1",
+              "text": "500 Hz"
+            }
+          ],
+          "working": "f = 1 ÷ 0.002 s = 500 Hz",
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "id": "0625-3.4-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A sound wave travels through air as a series of compressions and rarefactions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is meant by a compression and a rarefaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Compression: a region where the air particles are closer together (higher pressure)."
+            },
+            {
+              "code": "B1",
+              "text": "Rarefaction: a region where particles are further apart (lower pressure)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why sound cannot travel through a vacuum.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sound is a vibration passed on by particles; a vacuum has no particles."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

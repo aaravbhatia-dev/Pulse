@@ -1,0 +1,62 @@
+{
+  "subject": "0417",
+  "topicId": "0417-17",
+  "questions": [
+    {
+      "id": "0417-17-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A school sends the same letter to every parent, with each parent’s name added.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature combines the letter with a list of names?",
+          "options": [
+            "mail merge",
+            "track changes",
+            "macros",
+            "find and replace"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-17-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A mail merge is used to produce personalised letters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the main steps of a mail merge.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Create the master letter."
+            },
+            {
+              "code": "B1",
+              "text": "Link it to a data source such as a spreadsheet or database."
+            },
+            {
+              "code": "B1",
+              "text": "Insert merge fields, then merge to produce a letter for each record."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

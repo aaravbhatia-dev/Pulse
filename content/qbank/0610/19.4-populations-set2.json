@@ -1,0 +1,259 @@
+{
+  "subject": "0610",
+  "topicId": "0610-19.4",
+  "questions": [
+    {
+      "id": "0610-19.4-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Yeast is grown in a flask of sugar solution. The number of yeast cells is counted every 2 hours.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / h",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "number of yeast cells (millions per cm³)",
+          "min": 0,
+          "max": 120,
+          "step": 20
+        },
+        "series": [
+          {
+            "style": "curve",
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                15
+              ],
+              [
+                8,
+                40
+              ],
+              [
+                10,
+                80
+              ],
+              [
+                12,
+                100
+              ],
+              [
+                16,
+                104
+              ],
+              [
+                20,
+                105
+              ],
+              [
+                24,
+                104
+              ]
+            ]
+          }
+        ],
+        "caption": "Yeast population growth"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name the phases of growth shown between 0–4 h, 4–12 h and 12–20 h.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0–4 h: lag phase"
+            },
+            {
+              "code": "B1",
+              "text": "4–12 h: exponential (log) phase"
+            },
+            {
+              "code": "B1",
+              "text": "12–20 h: stationary phase"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the population stops increasing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Limiting factors: sugar (food) runs out and toxic waste (ethanol) builds up, so death rate equals birth rate."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what would happen to the population after 30 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would decrease (death phase) as food runs out completely and waste accumulates."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ecologists study groups of organisms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a population?",
+          "options": [
+            "a group of organisms of one species living in the same area at the same time",
+            "all the different species in an area",
+            "the community and its environment",
+            "the place where an organism lives"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Population size depends on several factors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three factors that affect the rate of population growth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "food supply"
+            },
+            {
+              "code": "B1",
+              "text": "predation"
+            },
+            {
+              "code": "B1",
+              "text": "disease / competition"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The human population has increased rapidly over the last 250 years.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main reason?",
+          "options": [
+            "better medicine, sanitation and food supply have reduced death rates",
+            "birth rates have fallen",
+            "there is less competition for food",
+            "predation of humans has increased"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Populations of a predator (lynx) and its prey (hare) rise and fall in cycles, with the lynx peaks after the hare peaks.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the predator population peaks after the prey population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When prey are plentiful, more predators survive and reproduce, so predators increase after prey increase."
+            },
+            {
+              "code": "B1",
+              "text": "More predators eat more prey, so prey decrease; then predators decrease from lack of food."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An ecosystem includes living and non-living things.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a community?",
+          "options": [
+            "all the populations of different species in an ecosystem",
+            "one species in an area",
+            "the non-living parts of an ecosystem",
+            "a group of organisms that can interbreed"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

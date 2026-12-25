@@ -1,0 +1,250 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.6",
+  "questions": [
+    {
+      "id": "0607-5.6-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "PA is a tangent to a circle with centre O. Angle AOP = 58°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle APO.",
+          "answer": 32,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tangent ⟂ radius: 90°"
+            },
+            {
+              "code": "A1",
+              "text": "32°"
+            }
+          ],
+          "working": "180 − 90 − 58",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "PQRS is a cyclic quadrilateral. Angle QRS = {{a}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 65,
+            "max": 125,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "180 - a"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle QPS.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "M1",
+              "text": "opposite angles of a cyclic quadrilateral add to 180°"
+            },
+            {
+              "code": "A1",
+              "text": "{{r}}°"
+            }
+          ],
+          "working": "180 − {{a}}",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "O is the centre of a circle. Angle PQR at the circumference is 47°, on arc PR.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle POR at the centre.",
+          "answer": 94,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle at centre = 2 × angle at circumference"
+            },
+            {
+              "code": "A1",
+              "text": "94°"
+            }
+          ],
+          "working": "47 × 2",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Angles ADB and ACB are in the same segment of a circle. Angle ACB = 41°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is angle ADB?",
+          "options": [
+            "41°",
+            "82°",
+            "139°",
+            "49°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The tangent at P makes an angle of 64° with the chord PQ. R is on the circle in the alternate segment.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find angle PRQ and give a reason.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "64°"
+            },
+            {
+              "code": "A1",
+              "text": "alternate segment theorem"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a circle with centre O, chord PQ subtends an angle POQ = 104° at the centre.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle OPQ.",
+          "answer": 38,
+          "points": [
+            {
+              "code": "M1",
+              "text": "isosceles triangle (radii equal)"
+            },
+            {
+              "code": "A1",
+              "text": "38°"
+            }
+          ],
+          "working": "(180 − 104) ÷ 2",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In cyclic quadrilateral PQRS, PR is a diameter. Angle QPR = 40° and angle RPS = 30°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find angle QRS, giving reasons.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle QPS = 70°"
+            },
+            {
+              "code": "A1",
+              "text": "QRS = 180 − 70 = 110°"
+            },
+            {
+              "code": "A1",
+              "text": "opposite angles of a cyclic quadrilateral add to 180°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-5.6-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A radius meets a tangent at the point of contact.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the angle?",
+          "options": [
+            "90°",
+            "180°",
+            "45°",
+            "60°"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

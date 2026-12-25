@@ -1,0 +1,293 @@
+{
+  "subject": "0450",
+  "topicId": "0450-5.5",
+  "questions": [
+    {
+      "id": "0450-5.5-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "FreshBake had revenue of $400 000, gross profit of $160 000 and profit of $48 000 last year.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the gross profit margin.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "M1",
+              "text": "160 000 ÷ 400 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "40%"
+            }
+          ],
+          "working": "160 000 ÷ 400 000 × 100 = 40%",
+          "unit": "%"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the profit margin.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "48 000 ÷ 400 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "12%"
+            }
+          ],
+          "working": "48 000 ÷ 400 000 × 100 = 12%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.5-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A retailer has current assets of $60 000, including inventory of $24 000. Its current liabilities are $40 000.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current ratio.",
+          "answer": 1.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "60 000 ÷ 40 000"
+            },
+            {
+              "code": "A1",
+              "text": "1.5"
+            }
+          ],
+          "working": "60 000 ÷ 40 000 = 1.5"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the acid test ratio.",
+          "answer": 0.9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(60 000 − 24 000) ÷ 40 000"
+            },
+            {
+              "code": "A1",
+              "text": "0.9"
+            }
+          ],
+          "working": "36 000 ÷ 40 000 = 0.9"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.5-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Harbour Logistics, a shipping firm, reported annual profit of $90 000 using long-term finance (capital employed) worth $600 000.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Work out the ROCE for Harbour Logistics as a percentage.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "90 000 ÷ 600 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "15%"
+            }
+          ],
+          "working": "90 000 ÷ 600 000 × 100 = 15%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.5-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A business has an acid test ratio of 0.5.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this suggest?",
+          "options": [
+            "it may struggle to pay its short-term debts without selling inventory",
+            "it is highly profitable",
+            "it has too much cash",
+            "its gross profit margin is 50%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.5-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The table compares two years of results for ClearView Opticians.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "2025",
+          "2026"
+        ],
+        "rows": [
+          [
+            "Revenue ($)",
+            "200 000",
+            "260 000"
+          ],
+          [
+            "Profit ($)",
+            "30 000",
+            "26 000"
+          ],
+          [
+            "Profit margin (%)",
+            "15",
+            "10"
+          ]
+        ],
+        "caption": "ClearView Opticians results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Using the data, explain whether ClearView’s profitability improved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Profit margin fell from 15% to 10%."
+            },
+            {
+              "code": "B1",
+              "text": "Although revenue rose, profit grew more slowly than revenue (expenses increased), so profitability worsened."
+            },
+            {
+              "code": "B1",
+              "text": "Develops point 1 with a reason or consequence for the business (e.g. using “so” or “because”)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one limitation of using these ratios to judge ClearView’s performance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only two years of past data."
+            },
+            {
+              "code": "B1",
+              "text": "Does not compare with competitors."
+            },
+            {
+              "code": "B1",
+              "text": "Ignores non-financial factors such as customer satisfaction."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-5.5-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Liquidity and profitability are both used to analyse accounts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between liquidity and profitability.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Liquidity is the ability to pay short-term debts."
+            },
+            {
+              "code": "B1",
+              "text": "Profitability is how well the business turns sales/capital into profit."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two ways a business could improve its current ratio.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increase cash, e.g. by selling unused non-current assets."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce current liabilities by repaying the overdraft with a long-term loan."
+            },
+            {
+              "code": "B1",
+              "text": "Retain more profit as cash."
+            },
+            {
+              "code": "B1",
+              "text": "Develops point 1 with a reason or consequence for the business (e.g. using “so” or “because”)."
+            }
+          ],
+          "label": "b",
+          "lines": 5
+        }
+      ]
+    }
+  ]
+}

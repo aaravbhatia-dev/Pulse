@@ -1,0 +1,237 @@
+{
+  "subject": "0520",
+  "topicId": "0520-C.1",
+  "questions": [
+    {
+      "id": "0520-C.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "« J’habite dans un petit village à la campagne. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Où habite cette personne ?",
+          "options": [
+            "in a small village in the countryside",
+            "in a big city",
+            "at the seaside",
+            "in the suburbs"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "« Il n’y a pas de cinéma dans ma ville. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Que dit cette personne ?",
+          "options": [
+            "there is no cinema in her town",
+            "there is a big cinema in her town",
+            "the cinema is closed today",
+            "she does not like the cinema"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "« Marseille se trouve dans le sud de la France, au bord de la mer. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Où est Marseille ?",
+          "options": [
+            "in the south of France, by the sea",
+            "in the north of France, in the mountains",
+            "in the east of France, near Germany",
+            "in the west, on a river"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nAnnecy est une jolie ville dans les Alpes. Il y a un grand lac où on peut se baigner en été et faire du bateau. En hiver, beaucoup de touristes viennent pour faire du ski dans les montagnes près de la ville.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Où se trouve Annecy ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "dans les Alpes"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Que peut-on faire sur le lac en été ? (une activité)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "se baigner / faire du bateau"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Pourquoi les touristes viennent-ils en hiver ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "pour faire du ski"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-008",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 2,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nJ’aime vivre en ville parce qu’il y a beaucoup de choses à faire et les transports sont pratiques. Mais c’est bruyant et l’air est pollué. Plus tard, je voudrais habiter à la campagne, dans une maison avec un grand jardin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Donnez un avantage de la ville.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "beaucoup de choses à faire / les transports sont pratiques"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Donnez un inconvénient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "c’est bruyant / l’air est pollué"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Où voudrait-elle habiter plus tard ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "à la campagne (dans une maison avec un grand jardin)"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 2,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "Votre correspondant veut savoir où vous habitez.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Écrivez trois phrases sur votre ville ou village : où il se trouve, ce qu’il y a et votre opinion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "situation (ma ville se trouve…)"
+            },
+            {
+              "code": "B1",
+              "text": "il y a / il n’y a pas de…"
+            },
+            {
+              "code": "B1",
+              "text": "opinion avec une raison"
+            }
+          ],
+          "model": "J’habite à Mumbai, une grande ville dans l’ouest de l’Inde. Il y a des plages, des marchés et beaucoup de restaurants. J’aime ma ville parce qu’elle est animée, mais il y a trop de circulation.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0520-C.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "« Mes voisins sont très sympas. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Qui est sympa ?",
+          "options": [
+            "the neighbours",
+            "the teachers",
+            "the cousins",
+            "the tourists"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

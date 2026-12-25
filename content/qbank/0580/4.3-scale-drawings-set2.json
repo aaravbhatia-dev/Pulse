@@ -1,0 +1,217 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.3",
+  "questions": [
+    {
+      "id": "0580-4.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A ship sails due west.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What bearing is it sailing on?",
+          "options": [
+            "270°",
+            "090°",
+            "180°",
+            "360°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The bearing of B from A is 125°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the bearing of A from B.",
+          "answer": 305,
+          "points": [
+            {
+              "code": "A1",
+              "text": "305°"
+            }
+          ],
+          "working": "125 + 180 = 305",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A scale drawing of a classroom uses 1 : 50. The classroom is 9 m long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How long is it on the drawing, in cm?",
+          "answer": 18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "900 ÷ 50"
+            },
+            {
+              "code": "A1",
+              "text": "18 cm"
+            }
+          ],
+          "working": "900 cm ÷ 50 = 18 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "On a map with scale 1 : 200 000, two villages are 7.5 cm apart.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the real distance in km.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "7.5 × 200 000 = 1 500 000 cm"
+            },
+            {
+              "code": "A1",
+              "text": "15 km"
+            }
+          ],
+          "working": "1 500 000 cm = 15 km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A boat sails 12 km on a bearing of 090° and then 5 km on a bearing of 000°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find its distance from the start.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(12² + 5²)"
+            },
+            {
+              "code": "A1",
+              "text": "13 km"
+            }
+          ],
+          "working": "√169 = 13",
+          "unit": "km"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the bearing of the start from the boat.",
+          "answer": 247,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tan⁻¹(5/12) = 22.6°"
+            },
+            {
+              "code": "A1",
+              "text": "247° (accept 247–248)"
+            }
+          ],
+          "working": "270 − 22.6 = 247.4°",
+          "unit": "°",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A plane flies from P on a bearing of 230°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which direction is this closest to?",
+          "options": [
+            "south-west",
+            "south-east",
+            "north-west",
+            "north-east"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The bearing of a lighthouse from a ship is 040°. The ship is due south of a port, and the lighthouse is due east of the port.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the bearing of the ship from the lighthouse.",
+          "answer": 220,
+          "points": [
+            {
+              "code": "A1",
+              "text": "220°"
+            }
+          ],
+          "working": "040 + 180",
+          "unit": "°"
+        }
+      ]
+    }
+  ]
+}

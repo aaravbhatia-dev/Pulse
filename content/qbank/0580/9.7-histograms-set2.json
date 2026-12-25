@@ -1,0 +1,311 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.7",
+  "questions": [
+    {
+      "id": "0580-9.7-003",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the ages of 100 people at a concert.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "age a (years)",
+          "10 < a ≤ 20",
+          "20 < a ≤ 25",
+          "25 < a ≤ 30",
+          "30 < a ≤ 50"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "20",
+            "30",
+            "25",
+            "25"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the frequency density for each class.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "2, 6, 5, 1.25"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A histogram bar for 40 < x ≤ 70 has a frequency density of 1.8.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the frequency.",
+          "answer": 54,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.8 × 30"
+            },
+            {
+              "code": "A1",
+              "text": "54"
+            }
+          ],
+          "working": "= 54"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a histogram, frequency is represented by…",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the correct answer.",
+          "options": [
+            "the area of each bar",
+            "the height of each bar",
+            "the width of each bar",
+            "the midpoint of each bar"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "A histogram has a bar for 20 < t ≤ 40 with frequency density 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate how many values lie between 30 and 40.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3 × 10"
+            },
+            {
+              "code": "A1",
+              "text": "30"
+            }
+          ],
+          "working": "area of part of the bar"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-007",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A histogram shows the times taken to finish a race. The bars are: 0 < t ≤ 10, FD 1.5; 10 < t ≤ 15, FD 4; 15 < t ≤ 20, FD 6; 20 < t ≤ 40, FD 0.75.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 15",
+          "15 < t ≤ 20",
+          "20 < t ≤ 40"
+        ],
+        "rows": [
+          [
+            "frequency density",
+            "1.5",
+            "4",
+            "6",
+            "0.75"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the total number of runners.",
+          "answer": 80,
+          "points": [
+            {
+              "code": "M1",
+              "text": "15 + 20 + 30 + 15"
+            },
+            {
+              "code": "A1",
+              "text": "80"
+            }
+          ],
+          "working": "sum of areas"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Estimate how many runners took more than 18 minutes.",
+          "answer": 27,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 × 6 + 15"
+            },
+            {
+              "code": "A1",
+              "text": "27"
+            }
+          ],
+          "working": "12 + 15 = 27"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student draws a histogram with unequal class widths but uses frequency on the vertical axis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is misleading and how to correct it.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Wider classes look bigger than they should."
+            },
+            {
+              "code": "A1",
+              "text": "Use frequency density (frequency ÷ class width) on the vertical axis."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a histogram, the bar for 5 < x ≤ 10 is 3 cm tall and represents 15 people. The bar for 10 < x ≤ 20 is 2 cm tall.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many people does the second bar represent?",
+          "answer": 20,
+          "points": [
+            {
+              "code": "M1",
+              "text": "first bar area 3 × 5 = 15 represents 15 people"
+            },
+            {
+              "code": "A1",
+              "text": "20"
+            }
+          ],
+          "working": "second bar area 2 × 10 = 20, so 20 people"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-010",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "The table gives the masses of 50 parcels.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass m (kg)",
+          "0 < m ≤ 2",
+          "2 < m ≤ 3",
+          "3 < m ≤ 5",
+          "5 < m ≤ 10"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "8",
+            "12",
+            "20",
+            "10"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the frequency densities.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "4, 12, 10, 2"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class has the tallest bar?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "2 < m ≤ 3"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

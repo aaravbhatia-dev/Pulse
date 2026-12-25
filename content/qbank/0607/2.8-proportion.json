@@ -1,0 +1,121 @@
+{
+  "subject": "0607",
+  "topicId": "0607-2.8",
+  "questions": [
+    {
+      "id": "0607-2.8-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "p is inversely proportional to q. When q = {{q1}}, p = {{p1}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "q1",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "c",
+            "min": 60,
+            "max": 240,
+            "step": 60
+          },
+          {
+            "name": "q2",
+            "min": 2,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "p1",
+            "expr": "c / q1"
+          },
+          {
+            "name": "ans",
+            "expr": "c / q2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find p when q = {{q2}}.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "pq = {{c}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "p = {{c}} ÷ {{q2}} = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The time T seconds for one swing of a pendulum is proportional to the square root of its length L metres. T = 2 when L = 1.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find T when L = 2.25.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "T = k√L, k = 2"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "2 × 1.5 = 3 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "y is inversely proportional to x.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to y when x is doubled?",
+          "options": [
+            "it halves",
+            "it doubles",
+            "it is divided by 4",
+            "it stays the same"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

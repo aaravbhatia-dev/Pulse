@@ -1,0 +1,256 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.5",
+  "questions": [
+    {
+      "id": "0580-5.5-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A square of side 10 cm has a quarter circle of radius 10 cm drawn inside it from one corner.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the square outside the quarter circle.",
+          "answer": 21.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "100 − 25π"
+            },
+            {
+              "code": "A1",
+              "text": "21.5 cm²"
+            }
+          ],
+          "working": "100 − 78.54",
+          "unit": "cm²",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A washer is a circle of radius 1.5 cm with a hole of radius 0.5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the washer.",
+          "answer": 6.28,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(1.5² − 0.5²)"
+            },
+            {
+              "code": "A1",
+              "text": "6.28 cm²"
+            }
+          ],
+          "working": "2π",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A toy is a cone of radius 3 cm and height 4 cm on top of a hemisphere of radius 3 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its total volume.",
+          "answer": 94.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cone 12π"
+            },
+            {
+              "code": "M1",
+              "text": "hemisphere 18π"
+            },
+            {
+              "code": "A1",
+              "text": "94.2 cm³"
+            }
+          ],
+          "working": "30π = 94.25",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A window is a rectangle 1.2 m wide and 1.5 m high with a semicircle on top.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the total area of glass.",
+          "answer": 2.37,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.8 + ½π(0.6²)"
+            },
+            {
+              "code": "A1",
+              "text": "2.37 m²"
+            }
+          ],
+          "working": "1.8 + 0.565",
+          "unit": "m²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A frustum is made by removing a cone of height 6 cm and radius 3 cm from the top of a cone of height 12 cm and radius 6 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the volume of the frustum.",
+          "answer": 396,
+          "points": [
+            {
+              "code": "M1",
+              "text": "large cone 144π"
+            },
+            {
+              "code": "M1",
+              "text": "small cone 18π"
+            },
+            {
+              "code": "A1",
+              "text": "396 cm³"
+            }
+          ],
+          "working": "126π = 395.8",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A metal pipe is 2 m long. Its outer radius is 3 cm and inner radius is 2.5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the volume of metal in cm³.",
+          "answer": 1728,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(9 − 6.25) × 200"
+            },
+            {
+              "code": "A1",
+              "text": "1730 cm³"
+            }
+          ],
+          "working": "550π = 1727.9",
+          "unit": "cm³",
+          "tolerance": 0.01
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A semicircle has a perimeter (curved part plus diameter) of 36 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its radius.",
+          "answer": 7.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "πr + 2r = 36"
+            },
+            {
+              "code": "A1",
+              "text": "7.00 cm"
+            }
+          ],
+          "working": "r = 36 ÷ 5.142",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cylinder of radius 5 cm contains water to a depth of 8 cm. A metal ball of radius 3 cm is dropped in and is completely covered.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the new depth of the water.",
+          "answer": 9.44,
+          "points": [
+            {
+              "code": "M1",
+              "text": "ball volume 36π"
+            },
+            {
+              "code": "A1",
+              "text": "9.44 cm"
+            }
+          ],
+          "working": "rise = 36π ÷ 25π = 1.44",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

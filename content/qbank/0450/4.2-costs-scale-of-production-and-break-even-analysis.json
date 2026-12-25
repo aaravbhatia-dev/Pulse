@@ -1,0 +1,149 @@
+{
+  "subject": "0450",
+  "topicId": "0450-4.2",
+  "questions": [
+    {
+      "id": "0450-4.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A firm has fixed costs of ${{F}} per month. It sells each item for ${{P}} and the variable cost of each item is ${{V}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 4,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "n",
+            "min": 100,
+            "max": 2000,
+            "step": 100
+          },
+          {
+            "name": "P",
+            "min": 20,
+            "max": 40,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "F",
+            "expr": "c * n"
+          },
+          {
+            "name": "V",
+            "expr": "P - c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the break-even level of output.",
+          "answer": "n",
+          "points": [
+            {
+              "code": "M1",
+              "text": "contribution per unit = {{P}} − {{V}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{n}}"
+            }
+          ],
+          "working": "{{F}} ÷ ({{P}} − {{V}}) = {{n}} units",
+          "unit": "units",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A business has fixed costs of $5000. The variable cost is $3 per unit. It makes 2000 units.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its total cost.",
+          "answer": 11000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "variable cost 2000 × 3 = 6000"
+            },
+            {
+              "code": "A1",
+              "text": "11 000"
+            }
+          ],
+          "working": "5000 + 6000 = $11 000",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A business breaks even at 800 units. It plans to sell 1200 units.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the margin of safety.",
+          "answer": 400,
+          "points": [
+            {
+              "code": "A1",
+              "text": "400"
+            }
+          ],
+          "working": "1200 − 800 = 400 units",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0450-4.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Large firms often have lower average costs than small firms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of an economy of scale?",
+          "options": [
+            "buying materials in bulk at a discount",
+            "poor communication between departments",
+            "low staff morale",
+            "slow decision-making"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

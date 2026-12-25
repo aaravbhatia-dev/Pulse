@@ -1,0 +1,1814 @@
+{
+  "subject": "0417",
+  "topicId": "0417-20.2",
+  "questions": [
+    {
+      "id": "0417-20.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Spreadsheets can sort data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does sorting Price in ascending order do?",
+          "options": [
+            "puts the cheapest car first",
+            "puts the most expensive car first",
+            "deletes the cheapest car",
+            "hides cars over $10 000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the cars spreadsheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A filter shows rows where Fuel = \"Petrol\" AND Price < 15 000. How many rows are shown?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the cars spreadsheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The data is sorted by Make ascending, then Price descending. Which model is first?",
+          "options": [
+            "Puma",
+            "Focus",
+            "Niro",
+            "Corolla"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Filters hide rows.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to rows that do not match a filter?",
+          "options": [
+            "they are hidden but not deleted",
+            "they are deleted permanently",
+            "they move to another sheet",
+            "they are highlighted red"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Whole rows must be sorted together.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must all columns be selected when sorting?",
+          "options": [
+            "so each record stays together",
+            "so the file is smaller",
+            "so formulas are deleted",
+            "so the chart updates"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Filters can use wildcards.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which filter shows models beginning with P?",
+          "options": [
+            "begins with P (P*)",
+            "equals P",
+            "ends with P",
+            "greater than P"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ROUND changes the stored value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Cell A1 contains 3.456. What value does =ROUND(A1,2) store?",
+          "options": [
+            "3.46",
+            "3.45",
+            "3.5",
+            "3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Search and replace edits data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature changes every “Petrol” to “Gasoline” in a sheet?",
+          "options": [
+            "find and replace",
+            "sort",
+            "filter",
+            "freeze panes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "OR filters widen results.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A filter uses Fuel = \"Hybrid\" OR Fuel = \"Electric\". Which models are shown from the cars data?",
+          "options": [
+            "Yaris, Corolla and Niro",
+            "Yaris and Corolla only",
+            "Niro only",
+            "Focus, Puma and Picanto"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Number formatting does not change the stored value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A cell holds 2.678 formatted to 1 decimal place. What value is used in calculations?",
+          "options": [
+            "2.678",
+            "2.7",
+            "2.6",
+            "3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Custom sorts can use several levels.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why would a list be sorted by Surname then by First name?",
+          "options": [
+            "people with the same surname appear in first-name order",
+            "it removes duplicates",
+            "it hides surnames",
+            "it changes the data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Filters can use number ranges.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which filter finds cars from 2020 to 2022 inclusive?",
+          "options": [
+            "Year >= 2020 AND Year <= 2022",
+            "Year > 2020 OR Year < 2022",
+            "Year = 2020 AND Year = 2022",
+            "Year < 2020"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the cars spreadsheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which make appears most often in the cars data?",
+          "options": [
+            "Toyota, Ford and Kia appear equally often",
+            "Toyota only",
+            "Ford only",
+            "Kia only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A spreadsheet lists 400 cars for sale.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to show only electric cars.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply a filter (AutoFilter) to the headings."
+            },
+            {
+              "code": "B1",
+              "text": "Choose Fuel = Electric from the Fuel column’s filter list."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A user sorts only the Price column.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the problem this causes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prices move but the rest of each row does not."
+            },
+            {
+              "code": "B1",
+              "text": "Prices are now matched with the wrong cars (data corrupted)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Data can be sorted on more than one column.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to sort by Make then by Year.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the data and open custom sort."
+            },
+            {
+              "code": "B1",
+              "text": "Add Make as the first level and Year as the second level."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "ROUND and formatting both affect decimal places.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this difference matters in totals.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Formatting only changes the display; the full value is still used."
+            },
+            {
+              "code": "B1",
+              "text": "Totals of formatted numbers may appear not to add up; ROUND changes the stored values."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An advanced filter extracts records to another area of the sheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage over a normal filter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Complex criteria (AND/OR across columns) can be used."
+            },
+            {
+              "code": "B1",
+              "text": "The results are copied to a new area while the original data stays visible."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Search tools are used in large sheets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to find all cells containing “Kia”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use Find (Ctrl+F) and type Kia."
+            },
+            {
+              "code": "B1",
+              "text": "Choose Find All to list every matching cell."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A “what if” question is investigated using a model.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a spreadsheet answers a “what if” question.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Change an input value in the model."
+            },
+            {
+              "code": "B1",
+              "text": "Formulas recalculate automatically to show the effect on outputs."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The spreadsheet lists cars for sale.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the filter criteria to show Toyota cars under $16 000.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Make = Toyota AND Price < 16000"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the model(s) shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yaris"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the model that appears last when sorted by Year ascending.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Niro"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A dealer analyses the cars data.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the value returned by =AVERAGEIF(E2:E7,\"Petrol\",D2:D7).",
+          "answer": 12633.33,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(11 200 + 17 800 + 8 900) ÷ 3"
+            },
+            {
+              "code": "A1",
+              "text": "12 633.33 $"
+            }
+          ],
+          "working": "(11 200 + 17 800 + 8 900) ÷ 3 = 12 633.33 $",
+          "unit": "$"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a formula to count the cars made in 2022 or later.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "=COUNTIF(C2:C7,\">=2022\")"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "State the value returned.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "Corolla, Niro, Puma = 3"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A list of 500 members contains duplicate rows.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to remove the duplicates.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the data and use remove duplicates (choosing key columns)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a backup should be made first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rows deleted wrongly cannot be recovered otherwise."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Filters can be cleared.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to show all rows again.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear the filter/select all in the filter list."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why hidden rows should be checked before printing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data may be missing from the printout."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For the Price column, give the filter for each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Cars cheaper than $10 000",
+          "points": [
+            {
+              "code": "B1",
+              "text": "< 10000"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Cars at least $20 000",
+          "points": [
+            {
+              "code": "B1",
+              "text": ">= 20000"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Cars between $10 000 and $15 000 inclusive",
+          "points": [
+            {
+              "code": "B1",
+              "text": ">= 10000 AND <= 15000"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A spreadsheet shows exam marks. The teacher wants the top ten students listed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to do this using sorting.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sort by Mark descending; the first ten rows are the top ten."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to do this using a filter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Number filter → Top 10 items."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "INT is used in a spreadsheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the value of =INT(7.9).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one use of INT.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Whole years of age; whole boxes needed; number of complete items"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A filter uses “contains” on the Model column.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the filter to find models containing “or”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text filter → contains → or (*or*)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the model(s) found in the cars data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Corolla"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A manager sorts sales data but the totals row ends up in the middle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The totals row was included in the sort range."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to avoid this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select only the data rows/leave a blank row before totals."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A sheet of 2000 rows is filtered by Region and Month.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how two filters combine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only rows matching both conditions are shown (AND)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to show the filtered total of Sales.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use SUBTOTAL(9, range) which ignores hidden rows."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Data can be validated before manipulation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why validation helps later sorting and filtering.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent values (e.g. spellings) are grouped/filtered correctly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of inconsistent data that would cause problems.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "“Ford”, “ford” and “Frod”"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sorting text and numbers differs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A column of codes stored as text is sorted: 1, 10, 2, 20. Why?",
+          "options": [
+            "text is sorted character by character",
+            "numbers always sort this way",
+            "the sort was descending",
+            "the codes are dates"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Freeze panes is useful with large data sets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how freeze panes helps when manipulating data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Headings stay visible while scrolling."
+            },
+            {
+              "code": "B1",
+              "text": "Users can see which column is which when sorting/filtering."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the cars spreadsheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the rows shown by a filter Fuel = \"Petrol\".",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rows 3, 6 and 7 (Focus, Puma, Picanto)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the total price of the Kia cars.",
+          "answer": 33200,
+          "points": [
+            {
+              "code": "A1",
+              "text": "33 200 $"
+            }
+          ],
+          "working": "24 300 + 8 900 = 33 200 $",
+          "unit": "$"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Filters show subsets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main purpose of a filter?",
+          "options": [
+            "to show only rows that meet criteria",
+            "to delete data",
+            "to add a chart",
+            "to print"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Data is extracted to a new sheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason to extract a subset of data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Report/analysis on one group; share only relevant data"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Filter then copy visible cells to a new sheet/advanced filter copy to"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data can be sorted by colour or custom lists.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which custom sort would put months in calendar order?",
+          "options": [
+            "a custom list January to December",
+            "A to Z",
+            "Z to A",
+            "largest to smallest"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A filter is applied to a Date column.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to show only rows from March 2025.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the Date column filter."
+            },
+            {
+              "code": "B1",
+              "text": "Choose date filter → between 01/03/2025 and 31/03/2025 (or select March 2025)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-049",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The dealer wants the cars listed from newest to oldest.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "1",
+            "Make",
+            "Model",
+            "Year",
+            "Price ($)",
+            "Fuel"
+          ],
+          [
+            "2",
+            "Toyota",
+            "Yaris",
+            "2021",
+            "14 500",
+            "Hybrid"
+          ],
+          [
+            "3",
+            "Ford",
+            "Focus",
+            "2019",
+            "11 200",
+            "Petrol"
+          ],
+          [
+            "4",
+            "Toyota",
+            "Corolla",
+            "2022",
+            "19 900",
+            "Hybrid"
+          ],
+          [
+            "5",
+            "Kia",
+            "Niro",
+            "2023",
+            "24 300",
+            "Electric"
+          ],
+          [
+            "6",
+            "Ford",
+            "Puma",
+            "2022",
+            "17 800",
+            "Petrol"
+          ],
+          [
+            "7",
+            "Kia",
+            "Picanto",
+            "2020",
+            "8 900",
+            "Petrol"
+          ]
+        ],
+        "caption": "Cars for sale"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the sort column and order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Year, descending"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the model that would appear first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Niro"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sort orders data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which order puts the oldest year first?",
+          "options": [
+            "ascending",
+            "descending",
+            "random",
+            "filtered"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

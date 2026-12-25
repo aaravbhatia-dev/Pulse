@@ -1,0 +1,1797 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.2",
+  "questions": [
+    {
+      "id": "0417-7.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Design is the second stage of the systems life cycle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is designed during the design stage?",
+          "options": [
+            "file structures, input forms, outputs and validation",
+            "the questionnaire for staff",
+            "the final evaluation report",
+            "the changeover date only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the file structure.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Field name",
+          "Data type",
+          "Field length",
+          "Example"
+        ],
+        "rows": [
+          [
+            "MemberID",
+            "Text",
+            "6",
+            "GY0451"
+          ],
+          [
+            "Surname",
+            "Text",
+            "30",
+            "Mensah"
+          ],
+          [
+            "DateJoined",
+            "Date",
+            "",
+            "14/09/2025"
+          ],
+          [
+            "MonthlyFee",
+            "Currency",
+            "",
+            "25.00"
+          ],
+          [
+            "Student",
+            "Boolean",
+            "1",
+            "Y"
+          ]
+        ],
+        "caption": "File structure for a gym membership database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the most suitable data type for MonthlyFee?",
+          "options": [
+            "Currency",
+            "Text",
+            "Boolean",
+            "Date"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the file structure.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Field name",
+          "Data type",
+          "Field length",
+          "Example"
+        ],
+        "rows": [
+          [
+            "MemberID",
+            "Text",
+            "6",
+            "GY0451"
+          ],
+          [
+            "Surname",
+            "Text",
+            "30",
+            "Mensah"
+          ],
+          [
+            "DateJoined",
+            "Date",
+            "",
+            "14/09/2025"
+          ],
+          [
+            "MonthlyFee",
+            "Currency",
+            "",
+            "25.00"
+          ],
+          [
+            "Student",
+            "Boolean",
+            "1",
+            "Y"
+          ]
+        ],
+        "caption": "File structure for a gym membership database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which field should be the key field?",
+          "options": [
+            "MemberID",
+            "Surname",
+            "DateJoined",
+            "Student"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Validation checks data is reasonable.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check makes sure a field is not left empty?",
+          "options": [
+            "presence check",
+            "range check",
+            "length check",
+            "check digit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A form accepts ages from 0 to 120. A user types 250 and it is rejected.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check rejected it?",
+          "options": [
+            "range check",
+            "presence check",
+            "format check",
+            "length check"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Verification checks data is copied correctly.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a method of verification?",
+          "options": [
+            "double data entry",
+            "range check",
+            "type check",
+            "format check"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Check digits detect errors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is a check digit commonly used?",
+          "options": [
+            "the last digit of a barcode or ISBN",
+            "the first letter of a surname",
+            "a date field",
+            "a Boolean field"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data types decide what can be stored.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data type should be used for a yes/no field?",
+          "options": [
+            "Boolean",
+            "Text",
+            "Date",
+            "Currency"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Validation cannot guarantee accuracy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A date of birth of 12/05/2010 is entered as 21/05/2010. Why might validation not catch it?",
+          "options": [
+            "the wrong date is still a valid, reasonable date",
+            "validation only checks text",
+            "dates cannot be validated",
+            "validation always catches errors"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Telephone numbers contain digits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are telephone numbers usually stored as text?",
+          "options": [
+            "they may start with 0 or contain spaces and are not used in calculations",
+            "text uses less memory than numbers",
+            "numbers cannot be stored in databases",
+            "text is always faster"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Input forms should be well designed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature makes an input form easier to use?",
+          "options": [
+            "clear labels and drop-down lists for set choices",
+            "very small text",
+            "no instructions",
+            "random field order"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Visual verification is a simple method.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is visual verification?",
+          "options": [
+            "comparing the data entered on screen with the original document",
+            "entering data twice",
+            "using a check digit",
+            "checking the value is in a range"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the input form.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              210
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              32
+            ],
+            "s": "New member",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              68
+            ],
+            "s": "Member ID",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              52,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              100
+            ],
+            "s": "Surname",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              84,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              132
+            ],
+            "s": "Date joined",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              116,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              164
+            ],
+            "s": "Monthly fee ($)",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              148,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              196
+            ],
+            "s": "Student",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              184,
+              16,
+              16
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              210,
+              182,
+              55,
+              24
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              237,
+              198
+            ],
+            "s": "Save",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275,
+              182,
+              55,
+              24
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              302,
+              198
+            ],
+            "s": "Clear",
+            "size": "s"
+          }
+        ],
+        "alt": "An on-screen input form for new gym members with boxes for member ID, surname, date joined, monthly fee, a student tick box and Save and Clear buttons"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which input method would be best for the Student field on the form?",
+          "options": [
+            "a tick box",
+            "a long text box",
+            "a password box",
+            "a drop-down list of 100 items"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A booking form will not submit until the customer’s surname box is filled in.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which check is being used?",
+          "options": [
+            "presence",
+            "range",
+            "type",
+            "length"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Validation and verification are both used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between validation and verification.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Validation is an automatic check that data is reasonable/follows rules."
+            },
+            {
+              "code": "B1",
+              "text": "Verification checks data has been copied/entered accurately from the source."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A database stores students’ exam marks out of 100.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two validation checks for the mark field. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check: 0–100."
+            },
+            {
+              "code": "B1",
+              "text": "Type check: whole number."
+            },
+            {
+              "code": "B1",
+              "text": "Presence check: must be entered."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Double data entry is used when entering bank details.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how double data entry works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The data is entered twice (by the same or different people)."
+            },
+            {
+              "code": "B1",
+              "text": "The computer compares the two entries and flags any differences."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "An input form is designed for a hotel booking system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three features of a good input form. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear title and labels."
+            },
+            {
+              "code": "B1",
+              "text": "Logical order."
+            },
+            {
+              "code": "B1",
+              "text": "Drop-down lists/option buttons."
+            },
+            {
+              "code": "B1",
+              "text": "Help text."
+            },
+            {
+              "code": "B1",
+              "text": "Enough space for data."
+            },
+            {
+              "code": "B1",
+              "text": "Validation messages."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent layout."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A format check is used on product codes such as AB1234.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a format check works and why it is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It checks each character matches the pattern (two letters then four digits)."
+            },
+            {
+              "code": "B1",
+              "text": "Codes with the wrong pattern are rejected before being stored, reducing errors."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Outputs must also be designed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two things to consider when designing a printed report. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Layout/headings."
+            },
+            {
+              "code": "B1",
+              "text": "Fields to include."
+            },
+            {
+              "code": "B1",
+              "text": "Sorting/grouping."
+            },
+            {
+              "code": "B1",
+              "text": "Font size/readability."
+            },
+            {
+              "code": "B1",
+              "text": "Page numbers/date."
+            },
+            {
+              "code": "B1",
+              "text": "Totals."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A length check is used for a field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one field where a length check is suitable and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. phone number/ID code must have an exact number of characters."
+            },
+            {
+              "code": "B1",
+              "text": "Entries that are too long/short are rejected as errors."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the file structure for a gym membership database.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Field name",
+          "Data type",
+          "Field length",
+          "Example"
+        ],
+        "rows": [
+          [
+            "MemberID",
+            "Text",
+            "6",
+            "GY0451"
+          ],
+          [
+            "Surname",
+            "Text",
+            "30",
+            "Mensah"
+          ],
+          [
+            "DateJoined",
+            "Date",
+            "",
+            "14/09/2025"
+          ],
+          [
+            "MonthlyFee",
+            "Currency",
+            "",
+            "25.00"
+          ],
+          [
+            "Student",
+            "Boolean",
+            "1",
+            "Y"
+          ]
+        ],
+        "caption": "File structure for a gym membership database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why MemberID is stored as text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It contains letters as well as digits."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a validation check for MonthlyFee.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check, e.g. between 10 and 100/presence check/type check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one extra field the gym should store.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phone number; email; date of birth; address; emergency contact"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows an input form for new gym members.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              210
+            ],
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              190,
+              32
+            ],
+            "s": "New member",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              68
+            ],
+            "s": "Member ID",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              52,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              100
+            ],
+            "s": "Surname",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              84,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              132
+            ],
+            "s": "Date joined",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              116,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              164
+            ],
+            "s": "Monthly fee ($)",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              148,
+              200,
+              22
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              196
+            ],
+            "s": "Student",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              130,
+              184,
+              16,
+              16
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              210,
+              182,
+              55,
+              24
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              237,
+              198
+            ],
+            "s": "Save",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275,
+              182,
+              55,
+              24
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              302,
+              198
+            ],
+            "s": "Clear",
+            "size": "s"
+          }
+        ],
+        "alt": "An on-screen input form for new gym members with boxes for member ID, surname, date joined, monthly fee, a student tick box and Save and Clear buttons"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement to the form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Drop-down/date picker for date; help text; example formats; required field markers; Cancel button"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what should happen when Save is clicked with the surname blank.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A presence check fails; an error message asks the user to enter the surname."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one purpose of the Clear button.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Empties all fields so a new member can be entered"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Validation checks are designed for an online order form.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the check that makes sure an email contains “@”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Format check (or character check)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the check for a quantity between 1 and 20.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why validation cannot stop a customer typing the wrong house number.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A wrong number can still be valid/reasonable; validation only checks rules, not correctness."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Check digits are used on ISBNs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a check digit is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is calculated from the other digits and added to the end; on input it is recalculated and compared."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one error a check digit can detect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Transposed digits; a wrong digit entered"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A designer chooses data types for a library database.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a data type for BookTitle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a data type for DueDate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Date"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a data type for OnLoan.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boolean"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the validation check for each rule.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Age must be 11 to 18",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Postcode must be entered",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Presence check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "PIN must have exactly 4 digits",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Length check"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Compare visual verification and double data entry.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of visual verification.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Quick/cheap/no extra typing"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of double data entry.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More reliable/computer spots differences"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A hospital records patients’ heights in centimetres.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest suitable validation checks. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check (e.g. 30–250)."
+            },
+            {
+              "code": "B1",
+              "text": "Type check (number)."
+            },
+            {
+              "code": "B1",
+              "text": "Presence check."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why verification is also needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A height inside the range could still be typed wrongly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Screen layouts are designed before development.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two items a screen design should show. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Position of fields/labels."
+            },
+            {
+              "code": "B1",
+              "text": "Buttons."
+            },
+            {
+              "code": "B1",
+              "text": "Colours/fonts."
+            },
+            {
+              "code": "B1",
+              "text": "Instructions."
+            },
+            {
+              "code": "B1",
+              "text": "Navigation."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why users should see the design before it is built.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes are cheaper/easier at design stage; ensures it meets their needs."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Field lengths are set in the design.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the field length matters for a Surname field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Must be long enough for long names but not waste storage."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a suitable length.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 30–40 characters"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A type check is used on a quantity field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what a type check does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Checks the data is the correct type, e.g. a whole number."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of invalid data it would reject.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "“ten”/3.5/abc"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An online shop validates each field on its checkout page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the check that rejects a postcode written as 12345 when letters and digits are expected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Format check"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the check that rejects 2.5 in a whole-number quantity box.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Type check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Drop-down lists restrict input.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does a drop-down list reduce errors?",
+          "options": [
+            "users can only choose from valid options",
+            "it hides all fields",
+            "it makes typing faster",
+            "it removes the need for a database"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A designer plans the outputs of a stock system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two outputs that should be designed. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reorder report/list of low stock."
+            },
+            {
+              "code": "B1",
+              "text": "Sales report."
+            },
+            {
+              "code": "B1",
+              "text": "Invoices."
+            },
+            {
+              "code": "B1",
+              "text": "Screen showing stock levels."
+            },
+            {
+              "code": "B1",
+              "text": "Charts."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Character checks are a type of validation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a character check.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Checks that only allowed characters (e.g. letters only) are entered."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a field where it is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Surname (no digits)/phone (digits only)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Format checks match patterns.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which value would pass a format check for a date written as DD/MM/YYYY?",
+          "options": [
+            "05/11/2024",
+            "5-11-24",
+            "2024/11/05",
+            "November 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Primary keys identify records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must a key field be unique?",
+          "options": [
+            "so each record can be identified without confusion",
+            "so it can be left blank",
+            "so it can be calculated",
+            "so it uses less storage"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A designer plans a printed invoice.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two items that must appear on the invoice. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customer name/address."
+            },
+            {
+              "code": "B1",
+              "text": "Invoice number/date."
+            },
+            {
+              "code": "B1",
+              "text": "Items, quantities and prices."
+            },
+            {
+              "code": "B1",
+              "text": "Total/VAT."
+            },
+            {
+              "code": "B1",
+              "text": "Company details."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Verification is used when an address is typed from a paper form.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one verification method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Visual check against the form/double entry"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why validation alone is not enough here.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A mistyped address can still pass validation rules."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

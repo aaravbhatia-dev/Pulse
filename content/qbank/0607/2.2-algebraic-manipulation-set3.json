@@ -1,0 +1,1565 @@
+{
+  "subject": "0607",
+  "topicId": "0607-2.2",
+  "questions": [
+    {
+      "id": "0607-2.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Multiply every term in the bracket.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 4(3x − 2) expanded?",
+          "options": [
+            "12x − 8",
+            "12x − 2",
+            "7x − 6",
+            "12x + 8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Take out the highest common factor.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 6x + 15 fully factorised?",
+          "options": [
+            "3(2x + 5)",
+            "6(x + 15)",
+            "3(2x + 15)",
+            "2(3x + 7.5)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A negative outside a bracket changes the signs inside.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 5 − 2(x − 4) simplified?",
+          "options": [
+            "13 − 2x",
+            "−3 − 2x",
+            "3 − 2x",
+            "13 + 2x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expand both brackets, then collect like terms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 3(x + 2) + 2(x − 5)?",
+          "options": [
+            "5x − 4",
+            "5x + 16",
+            "5x − 3",
+            "6x − 4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use FOIL or a grid to expand two brackets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is (x + 3)(x + 4)?",
+          "options": [
+            "x² + 7x + 12",
+            "x² + 12x + 7",
+            "x² + 7x + 7",
+            "2x + 7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a rectangle split into four parts.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              40,
+              280,
+              40,
+              280,
+              180,
+              40,
+              180
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              30
+            ],
+            "s": "x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              30
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              95
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              165
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              40,
+              200,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              140,
+              280,
+              140
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              95
+            ],
+            "s": "x²",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              95
+            ],
+            "s": "5x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              165
+            ],
+            "s": "2x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              165
+            ],
+            "s": "10",
+            "size": "s"
+          }
+        ],
+        "alt": "Large rectangle split into four parts: top edge x then 5, side edge x then 2"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which expansion does it show?",
+          "options": [
+            "(x + 5)(x + 2) = x² + 7x + 10",
+            "(x + 5)(x + 2) = x² + 10x + 7",
+            "(x + 5)(x + 2) = x² + 10",
+            "(x + 5)(x + 2) = 2x + 7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Look for two numbers that multiply to the constant and add to the coefficient of x.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is x² − x − 12 factorised?",
+          "options": [
+            "(x − 4)(x + 3)",
+            "(x + 4)(x − 3)",
+            "(x − 6)(x + 2)",
+            "(x − 12)(x + 1)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Recognise the difference of two squares.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 9x² − 25 factorised?",
+          "options": [
+            "(3x − 5)(3x + 5)",
+            "(9x − 5)(x + 5)",
+            "(3x − 5)²",
+            "(3x − 25)(3x + 1)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Factorise a quadratic with a leading coefficient other than 1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 2x² + 7x + 3 factorised?",
+          "options": [
+            "(2x + 1)(x + 3)",
+            "(2x + 3)(x + 1)",
+            "(2x + 7)(x + 3)",
+            "(x + 1)(x + 3)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Square the bracket by multiplying it by itself.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is (2x − 3)² expanded?",
+          "options": [
+            "4x² − 12x + 9",
+            "4x² + 9",
+            "4x² − 6x + 9",
+            "2x² − 12x + 9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Factorise using a common factor that includes a letter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 4x² − 10x fully factorised?",
+          "options": [
+            "2x(2x − 5)",
+            "x(4x − 10)",
+            "2(2x² − 5x)",
+            "4x(x − 10)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Complete the square.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is x² + 6x + 2 written in the form (x + a)² + b?",
+          "options": [
+            "(x + 3)² − 7",
+            "(x + 3)² + 2",
+            "(x + 6)² − 34",
+            "(x + 3)² − 11"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Expand and simplify 2(3a + 4) − 3(a − 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6a + 8 − 3a + 6"
+            },
+            {
+              "code": "B1",
+              "text": "= 3a + 14"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise completely 12xy − 18y².",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show the common factor you took out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "HCF is 6y"
+            },
+            {
+              "code": "B1",
+              "text": "6y(2x − 3y)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Multiply out the brackets in (x − 6)(x + 2) and collect like terms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the result as a quadratic expression.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 2x − 6x − 12"
+            },
+            {
+              "code": "B1",
+              "text": "= x² − 4x − 12"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-026",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise x² + 9x + 20.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how you chose the numbers in each bracket.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4 × 5 = 20 and 4 + 5 = 9"
+            },
+            {
+              "code": "B1",
+              "text": "(x + 4)(x + 5)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise 3x² − 10x − 8.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show how you found your factors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ac = −24: −12 and 2"
+            },
+            {
+              "code": "B1",
+              "text": "(3x + 2)(x − 4)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Three brackets can be expanded two at a time.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Expand (x + 2)(x − 1)(x + 3) fully, giving a cubic expression.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x² + x − 2)(x + 3)"
+            },
+            {
+              "code": "B1",
+              "text": "= x³ + 4x² + x − 6"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Kofi says (x + 4)² = x² + 16.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain his mistake and write the correct expansion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "He forgot the middle terms 4x + 4x."
+            },
+            {
+              "code": "B1",
+              "text": "x² + 8x + 16"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that (n + 1)² − (n − 1)² = 4n for all n.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "n² + 2n + 1 − (n² − 2n + 1)"
+            },
+            {
+              "code": "B1",
+              "text": "= 4n"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Use the difference of two squares to work out 103² − 97² without a calculator.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(103 − 97)(103 + 97)"
+            },
+            {
+              "code": "B1",
+              "text": "= 6 × 200 = 1200"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-032",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a rectangle with sides (x + 5) and (x + 2) split into four parts.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              40,
+              40,
+              280,
+              40,
+              280,
+              180,
+              40,
+              180
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              30
+            ],
+            "s": "x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              30
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              95
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              165
+            ],
+            "s": "2",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              40,
+              200,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              140,
+              280,
+              140
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              95
+            ],
+            "s": "x²",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              95
+            ],
+            "s": "5x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              165
+            ],
+            "s": "2x",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              165
+            ],
+            "s": "10",
+            "size": "s"
+          }
+        ],
+        "alt": "Large rectangle split into four parts: top edge x then 5, side edge x then 2"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an expression for the area of each part.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x², 5x, 2x, 10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Hence expand (x + 5)(x + 2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 7x + 10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the total area when x = 3.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "A1",
+              "text": "40"
+            }
+          ],
+          "working": "8 × 5 = 40"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Expand and simplify.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "5(2y − 3)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10y − 15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x(x + 7)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 7x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "4(p + 2) − (p − 1)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3p + 9"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise completely.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "8a − 20",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4(2a − 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² + 5x",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x(x + 5)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "15m²n + 10mn²",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5mn(3m + 2n)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise each quadratic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² − 8x + 15",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 3)(x − 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² + 2x − 24",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x + 6)(x − 4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² − 49",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 7)(x + 7)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Complete"
+      ],
+      "stem": "Write each expression in the form (x + p)² + q.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² + 8x + 5",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x + 4)² − 11"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x² − 10x + 30",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 5)² + 5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use part (b) to write down the minimum value of x² − 10x + 30.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 (when x = 5)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "A square has side (x + 3) cm. A rectangle has sides (x + 5) cm and (x + 1) cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an expanded expression for the area of the square.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 6x + 9"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an expanded expression for the area of the rectangle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 6x + 5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the square always has the larger area.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The difference is 4 cm² for every x."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise completely.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2x² − 18",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2(x − 3)(x + 3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "6x² + x − 2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3x + 2)(2x − 1)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "ax + ay + bx + by",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(a + b)(x + y)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Simplify each expression by collecting like terms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "7m − 3n + 2m + 5n",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9m + 2n"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "4x² + 3x − x² − 5x",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3x² − 2x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Prove"
+      ],
+      "stem": "Algebra can prove number facts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the product of two consecutive integers n and n + 1 in expanded form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "n² + n"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the sum of three consecutive integers is always a multiple of 3.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Expand and simplify each product.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(x + 7)(x − 3)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 4x − 21"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(2x + 1)(x + 4)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2x² + 9x + 4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-042",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The area of a rectangle is x² + 11x + 28.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Factorise x² + 11x + 28.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x + 4)(x + 7)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write expressions for the length and width of the rectangle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x + 7 and x + 4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the perimeter when x = 2.",
+          "answer": 26,
+          "points": [
+            {
+              "code": "A1",
+              "text": "26"
+            }
+          ],
+          "working": "2(9 + 6) = 26"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Expand and simplify.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(3x − 2)(2x + 5)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6x² + 11x − 10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(x − 4)²",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² − 8x + 16"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(5 − x)(5 + x)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25 − x²"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Ella factorised 9x + 6 as 3(3x + 6).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain her mistake.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 × 6 = 18, not 6; she did not divide 6 by 3."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the correct factorisation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3(3x + 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The expression x² − 4x − 21 gives the area of a rectangle in cm².",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Factorise x² − 4x − 21.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 7)(x + 3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why x must be greater than 7.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The side x − 7 must be positive."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expand a single bracket with a letter outside.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 3x(2x − 5)?",
+          "options": [
+            "6x² − 15x",
+            "6x − 15x",
+            "5x² − 15x",
+            "6x² − 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-047",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "x² + bx + 18 factorises as (x + 3)(x + c).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the value of b.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "c = 6, b = 3 + 6"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "c = 6, b = 3 + 6 = 9"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Look for the HCF of the numbers and the letters.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 9a²b − 6ab² fully factorised?",
+          "options": [
+            "3ab(3a − 2b)",
+            "3a(3ab − 2b²)",
+            "ab(9a − 6b)",
+            "3(3a²b − 2ab²)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-049",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "x² − 14x + k can be written as (x − 7)² for one value of k.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find k.",
+          "answer": 49,
+          "points": [
+            {
+              "code": "A1",
+              "text": "49"
+            }
+          ],
+          "working": "(x − 7)² = x² − 14x + 49 = 49"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "A cuboid has length 2x, width 3 and height (x + 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an expanded expression for its volume.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6x² + 24x"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Factorise your expression fully.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6x(x + 4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

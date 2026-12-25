@@ -1,0 +1,239 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.3",
+  "questions": [
+    {
+      "id": "0580-3.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the gradient of the straight line joining (−3, 8) and (5, −4).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": -1.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(−4 − 8) ÷ (5 + 3)"
+            },
+            {
+              "code": "A1",
+              "text": "−1.5"
+            }
+          ],
+          "working": "−12 ÷ 8 = −1.5"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The gradient tells you how steep a line is.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is the steepest?",
+          "options": [
+            "y = −5x + 1",
+            "y = 3x + 7",
+            "y = 4x",
+            "y = ½x − 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line through (1, 3) and (4, k) has gradient 2.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find k.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(k − 3)/3 = 2"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "k − 3 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A ramp rises 1.2 m over a horizontal distance of 8 m.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient?",
+          "options": [
+            "0.15",
+            "6.67",
+            "1.2",
+            "9.6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The points A(0, 2), B(3, 8) and C(5, 12) are plotted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use gradients to show that A, B and C lie on the same straight line.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient AB = 2, gradient BC = 2"
+            },
+            {
+              "code": "A1",
+              "text": "Same gradient and B is common, so collinear."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lines can be horizontal or vertical.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of the line y = 7?",
+          "options": [
+            "0",
+            "7",
+            "undefined",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line passes through (0, {{c}}) and ({{a}}, 0).",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          },
+          {
+            "name": "a",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "m",
+            "expr": "-c / a"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the gradient.",
+          "answer": "m",
+          "points": [
+            {
+              "code": "M1",
+              "text": "−{{c}} ÷ {{a}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{m}}"
+            }
+          ],
+          "working": "(0 − {{c}}) ÷ ({{a}} − 0) = {{m}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A graph of distance (km) against time (h) is a straight line with gradient 65.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does the gradient represent in this context?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "the speed: 65 km/h"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

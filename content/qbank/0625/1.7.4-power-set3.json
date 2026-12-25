@@ -1,0 +1,2197 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.4",
+  "questions": [
+    {
+      "id": "0625-1.7.4-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Power describes how quickly energy is transferred.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation is correct?",
+          "options": [
+            "power = energy transferred ÷ time taken",
+            "power = energy × time",
+            "power = force × distance",
+            "power = time ÷ energy"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A lamp transfers 600 J in 10 s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its power?",
+          "options": [
+            "60 W",
+            "6000 W",
+            "0.017 W",
+            "610 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The unit of power is the watt.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 1 watt equal to?",
+          "options": [
+            "1 joule per second",
+            "1 joule × second",
+            "1 newton per metre",
+            "1 newton × second"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 2.0 kW kettle is switched on for 3 minutes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy does it transfer?",
+          "options": [
+            "360 000 J",
+            "6000 J",
+            "6.0 J",
+            "360 J"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "2000 W × 180 s = 360 000 J."
+    },
+    {
+      "id": "0625-1.7.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The graph shows energy transferred by two appliances.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "energy transferred / kJ",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                100
+              ]
+            ],
+            "style": "line",
+            "label": "kettle"
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "heater"
+          }
+        ],
+        "caption": "Energy transferred by two appliances"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the power of the kettle?",
+          "options": [
+            "2.0 kW",
+            "100 kW",
+            "0.50 kW",
+            "5.0 kW"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Gradient = 100 kJ ÷ 50 s = 2.0 kW."
+    },
+    {
+      "id": "0625-1.7.4-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two students of equal weight climb the same stairs. Student A takes less time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "A does the same work but develops more power.",
+            "A does more work and develops more power.",
+            "A does less work and the same power.",
+            "They develop the same power."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the power ratings of some appliances.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "kettle",
+          "toaster",
+          "TV",
+          "phone charger",
+          "LED lamp"
+        ],
+        "series": [
+          {
+            "values": [
+              2.2,
+              1.0,
+              0.12,
+              0.01,
+              0.008
+            ]
+          }
+        ],
+        "xLabel": "appliance",
+        "y": {
+          "label": "power / kW",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.5
+        },
+        "caption": "Power ratings of appliances"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which appliance transfers the most energy in one hour?",
+          "options": [
+            "kettle",
+            "toaster",
+            "TV",
+            "LED lamp"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A motor of power 500 W lifts a load through 10 m. The useful work done is 4000 J and the motor is 100% efficient.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How long does the lift take?",
+          "options": [
+            "8.0 s",
+            "0.125 s",
+            "20 s",
+            "50 s"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A microwave oven has a power of 800 W.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy does it transfer in 1 minute?",
+          "options": [
+            "48 000 J",
+            "800 J",
+            "13 J",
+            "4800 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A motor lifts a 300 N load through 4.0 m in 6.0 s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its useful power output?",
+          "options": [
+            "200 W",
+            "7200 W",
+            "50 W",
+            "450 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car engine provides a driving force of 2000 N while the car moves at a steady 25 m/s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the useful power of the engine?",
+          "options": [
+            "50 kW",
+            "80 W",
+            "2025 W",
+            "12.5 kW"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "P = Fv = 2000 × 25 = 50 000 W."
+    },
+    {
+      "id": "0625-1.7.4-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An appliance has an input power of 1200 W and an efficiency of 75%.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its useful output power?",
+          "options": [
+            "900 W",
+            "1600 W",
+            "300 W",
+            "1125 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The stair-climbing results for three students are shown in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "student",
+          "mass / kg",
+          "height of stairs / m",
+          "time / s"
+        ],
+        "rows": [
+          [
+            "A",
+            "50",
+            "3.0",
+            "6.0"
+          ],
+          [
+            "B",
+            "60",
+            "3.0",
+            "9.0"
+          ],
+          [
+            "C",
+            "45",
+            "3.0",
+            "4.5"
+          ]
+        ],
+        "caption": "Stair-climbing results"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which student developed the greatest power?",
+          "options": [
+            "C",
+            "A",
+            "B",
+            "They are all the same."
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Power = mgh ÷ t: A 245 W, B 196 W, C 294 W."
+    },
+    {
+      "id": "0625-1.7.4-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Large powers are measured in kilowatts or megawatts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many watts is 3.5 MW?",
+          "options": [
+            "3 500 000 W",
+            "3500 W",
+            "350 W",
+            "0.0035 W"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-025",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A 60 W lamp and a 10 W LED give the same light output.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If both are used for the same time, how much more energy does the 60 W lamp transfer?",
+          "options": [
+            "6 times as much",
+            "50 times as much",
+            "1/6 as much",
+            "the same"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "Calculate"
+      ],
+      "stem": "An electric heater transfers 90 000 J of energy in 60 s.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate of energy transfer / work done per unit time."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the power of the heater.",
+          "answer": 1500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "90 000 ÷ 60"
+            },
+            {
+              "code": "A1",
+              "text": "1500 W"
+            }
+          ],
+          "working": "90 000 ÷ 60 = 1500 W",
+          "unit": "W"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Describe"
+      ],
+      "stem": "The diagram shows a student running up a flight of stairs of vertical height h = 3.2 m. Her weight is 550 N and she takes 4.0 s.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              10,
+              180,
+              310,
+              180
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              80,
+              180,
+              80,
+              158,
+              108,
+              158,
+              108,
+              136,
+              136,
+              136,
+              136,
+              114,
+              164,
+              114,
+              164,
+              92,
+              192,
+              92,
+              192,
+              70,
+              220,
+              70,
+              220,
+              48,
+              248,
+              48,
+              248,
+              180
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              272,
+              48,
+              272,
+              180
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "text",
+            "p": [
+              282,
+              118
+            ],
+            "s": "h",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              248,
+              48,
+              292,
+              48
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              134,
+              7
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              141,
+              48,
+              162
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              40,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              58,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              38,
+              158
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              60,
+              140
+            ]
+          }
+        ],
+        "alt": "A student about to run up a flight of stairs; the vertical height of the stairs is marked h."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the work she does against gravity.",
+          "answer": 1760,
+          "points": [
+            {
+              "code": "M1",
+              "text": "550 × 3.2"
+            },
+            {
+              "code": "A1",
+              "text": "1760 J"
+            }
+          ],
+          "working": "550 × 3.2 = 1760 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate her useful power.",
+          "answer": 440,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1760 ÷ 4.0"
+            },
+            {
+              "code": "A1",
+              "text": "440 W"
+            }
+          ],
+          "working": "1760 ÷ 4.0 = 440 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why her actual power output is greater than this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is also transferred to thermal stores in her body / kinetic energy / work against friction."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use",
+        "Compare"
+      ],
+      "stem": "The graph shows the energy transferred by a kettle and a heater.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / s",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "energy transferred / kJ",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                100
+              ]
+            ],
+            "style": "line",
+            "label": "kettle"
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "heater"
+          }
+        ],
+        "caption": "Energy transferred by two appliances"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Use the graph to find the power of the heater.",
+          "answer": 0.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "40 kJ ÷ 50 s"
+            },
+            {
+              "code": "A1",
+              "text": "0.80 kW"
+            }
+          ],
+          "working": "40 kJ ÷ 50 s = 0.80 kW",
+          "unit": "kW"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the graph shows that the kettle has the greater power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Its line is steeper (larger gradient)."
+            },
+            {
+              "code": "B1",
+              "text": "So it transfers more energy per second."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-029",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 2.2 kW kettle takes 2.5 minutes to boil some water.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred by the kettle.",
+          "answer": 330000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2200 × 150"
+            },
+            {
+              "code": "A1",
+              "text": "330 000 J"
+            }
+          ],
+          "working": "2200 × 150 = 330 000 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "A 1.5 kW kettle transfers the same energy. Calculate the time it takes.",
+          "answer": 220,
+          "points": [
+            {
+              "code": "M1",
+              "text": "330 000 ÷ 1500"
+            },
+            {
+              "code": "A1",
+              "text": "220 s"
+            }
+          ],
+          "working": "330 000 ÷ 1500 = 220 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Interpret"
+      ],
+      "stem": "The table shows the stair-climbing results for three students.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "student",
+          "mass / kg",
+          "height of stairs / m",
+          "time / s"
+        ],
+        "rows": [
+          [
+            "A",
+            "50",
+            "3.0",
+            "6.0"
+          ],
+          [
+            "B",
+            "60",
+            "3.0",
+            "9.0"
+          ],
+          [
+            "C",
+            "45",
+            "3.0",
+            "4.5"
+          ]
+        ],
+        "caption": "Stair-climbing results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate the useful power of student A. g = 9.8 N/kg.",
+          "answer": 245.00000000000003,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(50 × 9.8 × 3.0) ÷ 6.0"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "245 W"
+            }
+          ],
+          "working": "(50 × 9.8 × 3.0) ÷ 6.0 = 245 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why student C can be more powerful than A despite being lighter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C takes much less time."
+            },
+            {
+              "code": "B1",
+              "text": "Power depends on both work done and time; C’s shorter time more than makes up for the smaller weight."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric motor lifts a load of mass 120 kg through 15 m in 30 s. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful power output.",
+          "answer": 588.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(120 × 9.8 × 15) ÷ 30"
+            },
+            {
+              "code": "A1",
+              "text": "590 W"
+            }
+          ],
+          "working": "(120 × 9.8 × 15) ÷ 30 = 590 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The input power is 900 W. Calculate the efficiency.",
+          "answer": 65.33333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "588 ÷ 900 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "65 %"
+            }
+          ],
+          "working": "588 ÷ 900 × 100 = 65 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A cyclist travels at a steady 8.0 m/s against total resistive forces of 25 N.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful power she develops.",
+          "answer": 200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "P = Fv = 25 × 8.0"
+            },
+            {
+              "code": "A1",
+              "text": "200 W"
+            }
+          ],
+          "working": "P = Fv = 25 × 8.0 = 200 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why she needs no resultant force to keep a steady speed, yet must still supply power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Her driving force equals the resistive force, so resultant force is zero."
+            },
+            {
+              "code": "B1",
+              "text": "But the driving force still moves through a distance, doing work against resistance each second."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The bar chart shows the power ratings of some household appliances.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "kettle",
+          "toaster",
+          "TV",
+          "phone charger",
+          "LED lamp"
+        ],
+        "series": [
+          {
+            "values": [
+              2.2,
+              1.0,
+              0.12,
+              0.01,
+              0.008
+            ]
+          }
+        ],
+        "xLabel": "appliance",
+        "y": {
+          "label": "power / kW",
+          "min": 0,
+          "max": 2.5,
+          "step": 0.5
+        },
+        "caption": "Power ratings of appliances"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred by the toaster in 4 minutes.",
+          "answer": 240000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1000 W × 240 s"
+            },
+            {
+              "code": "A1",
+              "text": "240 000 J"
+            }
+          ],
+          "working": "1000 W × 240 s = 240 000 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why leaving a phone charger plugged in costs much less than leaving a TV on.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The charger has a much lower power (10 W vs 120 W)."
+            },
+            {
+              "code": "B1",
+              "text": "So it transfers much less energy each second."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-034",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A crane motor has a useful power of 12 kW.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the work it does in 20 s.",
+          "answer": 240000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 000 × 20"
+            },
+            {
+              "code": "A1",
+              "text": "240 000 J"
+            }
+          ],
+          "working": "12 000 × 20 = 240 000 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the height through which it lifts a 6000 N load in this time.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "M1",
+              "text": "240 000 ÷ 6000"
+            },
+            {
+              "code": "A1",
+              "text": "40.0 m"
+            }
+          ],
+          "working": "240 000 ÷ 6000 = 40.0 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A lamp has an input power of 40 W and an efficiency of 15%.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful (light) power output.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.15 × 40"
+            },
+            {
+              "code": "A1",
+              "text": "6.0 W"
+            }
+          ],
+          "working": "0.15 × 40 = 6.0 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy wasted in 1 hour.",
+          "answer": 122400,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(40 − 6) × 3600"
+            },
+            {
+              "code": "A1",
+              "text": "122 000 J"
+            }
+          ],
+          "working": "(40 − 6) × 3600 = 122 000 J",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-036",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "State",
+        "Convert"
+      ],
+      "stem": "Power stations have very large power outputs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the meaning of the prefixes kilo and mega.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "kilo = × 1000 (10³)."
+            },
+            {
+              "code": "B1",
+              "text": "mega = × 1 000 000 (10⁶)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "A power station produces 1.8 GW. State this in watts.",
+          "answer": 1800000000.0,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1 800 000 000 W"
+            }
+          ],
+          "working": "1.8 × 10⁹ = 1 800 000 000 W",
+          "unit": "W"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-037",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A pump lifts 50 kg of water every second through a height of 8.0 m. The pump is 70% efficient. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful power output.",
+          "answer": 3920.0000000000005,
+          "points": [
+            {
+              "code": "M1",
+              "text": "50 × 9.8 × 8.0 per second"
+            },
+            {
+              "code": "A1",
+              "text": "3900 W"
+            }
+          ],
+          "working": "50 × 9.8 × 8.0 per second = 3900 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the input power.",
+          "answer": 5600.000000000001,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3920 ÷ 0.70"
+            },
+            {
+              "code": "A1",
+              "text": "5600 W"
+            }
+          ],
+          "working": "3920 ÷ 0.70 = 5600 W",
+          "unit": "W"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A weightlifter lifts a bar slowly. Later she lifts the same bar through the same height quickly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the work done and the power in the two lifts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The work done is the same (same weight, same height)."
+            },
+            {
+              "code": "B1",
+              "text": "The power is greater for the quick lift (same work in less time)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-039",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car engine has a useful power output of 45 kW. The car travels at a constant 30 m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the driving force.",
+          "answer": 1500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "45 000 ÷ 30"
+            },
+            {
+              "code": "A1",
+              "text": "1500 N"
+            }
+          ],
+          "working": "45 000 ÷ 30 = 1500 N",
+          "unit": "N"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the size of the total resistive force and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1500 N."
+            },
+            {
+              "code": "B1",
+              "text": "The speed is constant, so the forces are balanced."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Compare"
+      ],
+      "stem": "A 60 W filament lamp and an 8 W LED lamp are each used for 5 hours a day.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred by the filament lamp each day in kWh.",
+          "answer": 0.3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.060 kW × 5 h"
+            },
+            {
+              "code": "A1",
+              "text": "0.30 kWh"
+            }
+          ],
+          "working": "0.060 kW × 5 h = 0.30 kWh",
+          "unit": "kWh"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy saved each day by using the LED instead, in kWh.",
+          "answer": 0.26,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(0.060 − 0.008) × 5"
+            },
+            {
+              "code": "A1",
+              "text": "0.26 kWh"
+            }
+          ],
+          "working": "(0.060 − 0.008) × 5 = 0.26 kWh",
+          "unit": "kWh"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.4-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Calculate"
+      ],
+      "stem": "A student wants to find her useful power when she runs up a flight of stairs, as shown.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              10,
+              180,
+              310,
+              180
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              80,
+              180,
+              80,
+              158,
+              108,
+              158,
+              108,
+              136,
+              136,
+              136,
+              136,
+              114,
+              164,
+              114,
+              164,
+              92,
+              192,
+              92,
+              192,
+              70,
+              220,
+              70,
+              220,
+              48,
+              248,
+              48,
+              248,
+              180
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              272,
+              48,
+              272,
+              180
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "text",
+            "p": [
+              282,
+              118
+            ],
+            "s": "h",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              248,
+              48,
+              292,
+              48
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              134,
+              7
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              141,
+              48,
+              162
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              40,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              58,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              38,
+              158
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              60,
+              140
+            ]
+          }
+        ],
+        "alt": "A student about to run up a flight of stairs; the vertical height of the stairs is marked h."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the measurements she needs and the instruments used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Her mass with bathroom scales (weight = mg)."
+            },
+            {
+              "code": "B1",
+              "text": "Vertical height of the stairs with a metre rule/tape (one step × number of steps)."
+            },
+            {
+              "code": "B1",
+              "text": "Time with a stop-watch."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how she calculates her power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Power = (weight × height) ÷ time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "In the stair-climbing experiment, a friend uses a stop-watch to time the student.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              10,
+              180,
+              310,
+              180
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              80,
+              180,
+              80,
+              158,
+              108,
+              158,
+              108,
+              136,
+              136,
+              136,
+              136,
+              114,
+              164,
+              114,
+              164,
+              92,
+              192,
+              92,
+              192,
+              70,
+              220,
+              70,
+              220,
+              48,
+              248,
+              48,
+              248,
+              180
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              272,
+              48,
+              272,
+              180
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "text",
+            "p": [
+              282,
+              118
+            ],
+            "s": "h",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              248,
+              48,
+              292,
+              48
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              134,
+              7
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              141,
+              48,
+              162
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              40,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              162,
+              58,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              38,
+              158
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              48,
+              148,
+              60,
+              140
+            ]
+          }
+        ],
+        "alt": "A student about to run up a flight of stairs; the vertical height of the stairs is marked h."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two ways to make the timing more accurate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat several times and average."
+            },
+            {
+              "code": "B1",
+              "text": "Use a longer flight of stairs / light gates at the start and finish / practise starting and stopping on clear signals."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Evaluate"
+      ],
+      "stem": "The table shows stair-climbing results. g = 9.8 N/kg.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "student",
+          "mass / kg",
+          "height of stairs / m",
+          "time / s"
+        ],
+        "rows": [
+          [
+            "A",
+            "50",
+            "3.0",
+            "6.0"
+          ],
+          [
+            "B",
+            "60",
+            "3.0",
+            "9.0"
+          ],
+          [
+            "C",
+            "45",
+            "3.0",
+            "4.5"
+          ]
+        ],
+        "caption": "Stair-climbing results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the power of student B.",
+          "answer": 196.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(60 × 9.8 × 3.0) ÷ 9.0"
+            },
+            {
+              "code": "A1",
+              "text": "200 W"
+            }
+          ],
+          "working": "(60 × 9.8 × 3.0) ÷ 9.0 = 200 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why measuring the length of the stairs instead of the vertical height would give a wrong result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work against gravity depends only on vertical height."
+            },
+            {
+              "code": "B1",
+              "text": "Using the sloping length would give too large a value for the work done and power."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to measure the useful output power of a small electric motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the motor to wind a string and lift a known mass."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the height lifted with a metre rule and the time with a stop-watch."
+            },
+            {
+              "code": "B1",
+              "text": "Power = mgh ÷ t; repeat for several masses."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Deduce"
+      ],
+      "stem": "A student measures the energy transferred by an immersion heater at intervals using a joulemeter.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / s",
+          "0",
+          "60",
+          "120",
+          "180",
+          "240",
+          "300"
+        ],
+        "rows": [
+          [
+            "energy / J",
+            "0",
+            "2900",
+            "5750",
+            "8650",
+            "11 500",
+            "14 400"
+          ]
+        ],
+        "caption": "Joulemeter readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot energy against time and draw the best-fit line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through the origin."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Use the gradient to find the power of the heater.",
+          "answer": 48,
+          "points": [
+            {
+              "code": "M1",
+              "text": "14 400 J ÷ 300 s"
+            },
+            {
+              "code": "A1",
+              "text": "48.0 W"
+            }
+          ],
+          "working": "14 400 J ÷ 300 s = 48.0 W",
+          "unit": "W"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student compares the power of different students running up the same stairs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State one quantity that must be kept the same and one that is measured for each student.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same stairs (same height)."
+            },
+            {
+              "code": "B1",
+              "text": "Measured: mass/weight and time of each student."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-047",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan",
+        "Calculate"
+      ],
+      "stem": "A student measures the power of a kettle by heating water. She records the reading on a joulemeter before and after 120 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "The readings are 12 400 J and 268 400 J. Calculate the power.",
+          "answer": 2133.3333333333335,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(268 400 − 12 400) ÷ 120"
+            },
+            {
+              "code": "A1",
+              "text": "2130 W"
+            }
+          ],
+          "working": "(268 400 − 12 400) ÷ 120 = 2130 W",
+          "unit": "W"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the power printed on the kettle may be slightly different.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Variation in the mains voltage / meter accuracy / manufacturer’s tolerance."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student finds the power of a toy car motor by timing how long it takes to pull a mass up a slope.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the student should measure the vertical height rather than the length of the slope.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Useful work is done against gravity: weight × vertical height."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one source of energy wastage in this experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Friction in the motor/wheels/slope (or sound, thermal energy in the motor)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Two students measure the power of the same student running up the stairs. One gets 420 W; the other gets 560 W.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reaction time errors in starting/stopping the stop-watch."
+            },
+            {
+              "code": "B1",
+              "text": "Different heights measured / the student ran at different speeds each time."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the reliability could be improved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Take repeat readings and calculate a mean; use the same timer."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.4-050",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student of mass 55 kg steps onto a 0.40 m high bench and down again 20 times in 50 s. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the total work done stepping up.",
+          "answer": 4312.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "55 × 9.8 × 0.40 × 20"
+            },
+            {
+              "code": "A1",
+              "text": "4300 J"
+            }
+          ],
+          "working": "55 × 9.8 × 0.40 × 20 = 4300 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate her average useful power.",
+          "answer": 86.24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4312 ÷ 50"
+            },
+            {
+              "code": "A1",
+              "text": "86 W"
+            }
+          ],
+          "working": "4312 ÷ 50 = 86 W",
+          "unit": "W"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

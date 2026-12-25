@@ -1,0 +1,227 @@
+{
+  "subject": "0607",
+  "topicId": "0607-4.6",
+  "questions": [
+    {
+      "id": "0607-4.6-003",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the gradient of a perpendicular line.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A line has gradient −⅖. What is the gradient of a line perpendicular to it?",
+          "options": [
+            "5/2",
+            "−5/2",
+            "2/5",
+            "−2/5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line M passes through (−3, 2) and is perpendicular to 3x − y = 4. Find its equation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answer in the form y = mx + c.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient −⅓"
+            },
+            {
+              "code": "A1",
+              "text": "y = −⅓x + 1"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "C is (1, 7) and D is (5, −1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the equation of the perpendicular bisector of CD.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "midpoint (3, 3), gradient CD = −2"
+            },
+            {
+              "code": "A1",
+              "text": "y = ½x + 1.5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Decide whether y = 5x − 2 and x + 5y = 10 are perpendicular. Explain.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradients 5 and −⅕"
+            },
+            {
+              "code": "A1",
+              "text": "product is −1, so perpendicular"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line through (0, 1) and (4, t) is perpendicular to y = −2x + 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find t.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient must be ½"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "(t − 1)/4 = ½ → t = 3"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "The points P(0, 3), Q(2, 7) and R(6, 5) form a triangle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show that angle PQR is a right angle.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradients 2 and −½"
+            },
+            {
+              "code": "A1",
+              "text": "product −1, so perpendicular"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The line x = 4 is drawn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to it?",
+          "options": [
+            "y = 4",
+            "x = −4",
+            "y = 4x",
+            "y = −x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line perpendicular to y = 3x passes through (6, 0).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find where the two lines intersect.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = −⅓x + 2"
+            },
+            {
+              "code": "M1",
+              "text": "3x = −⅓x + 2"
+            },
+            {
+              "code": "A1",
+              "text": "(0.6, 1.8)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

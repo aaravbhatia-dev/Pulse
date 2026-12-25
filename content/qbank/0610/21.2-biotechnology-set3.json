@@ -1,0 +1,4218 @@
+{
+  "subject": "0610",
+  "topicId": "0610-21.2",
+  "questions": [
+    {
+      "id": "0610-21.2-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows an industrial fermenter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An industrial fermenter. P: motor turning a stirrer. Q: paddles of the stirrer. R: sterile air pumped in at the bottom. S: water jacket around the vessel. T: probes measuring temperature and pH. U: inlet for nutrients. V: tap to remove the product."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the function of S?",
+          "options": [
+            "to keep the temperature constant",
+            "to add nutrients",
+            "to stir the mixture",
+            "to remove carbon dioxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows an industrial fermenter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of a fermenter with lettered parts: P motor, Q stirrer paddles, R air inlet, S cooling-water jacket, T temperature and pH probes, U nutrient inlet, V outlet for product."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is sterile air pumped in at R?",
+          "options": [
+            "to supply oxygen for aerobic respiration of the microorganisms",
+            "to cool the fermenter",
+            "to remove the product",
+            "to kill the microorganisms"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the effect of pectinase on apple juice production.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pectinase added / cm³",
+          "0",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of juice collected in 10 min / cm³",
+            "6",
+            "14",
+            "21",
+            "24",
+            "25"
+          ]
+        ],
+        "caption": "Effect of pectinase on juice from 100 g of apple pulp"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much extra juice was collected with 1.0 cm³ of pectinase compared with none?",
+          "options": [
+            "15 cm³",
+            "21 cm³",
+            "6 cm³",
+            "7 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows stain removal by two washing powders at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what temperature does the biological powder work best?",
+          "options": [
+            "40 °C",
+            "30 °C",
+            "60 °C",
+            "70 °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows stain removal by two washing powders at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the biological powder remove less stain at 70 °C?",
+          "options": [
+            "The enzymes are denatured.",
+            "The enzymes work faster.",
+            "There is more stain.",
+            "The powder dissolves less."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows ethanol produced by yeast in a fermenter.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 48,
+          "step": 8
+        },
+        "y": {
+          "label": "ethanol concentration / %",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                24,
+                8
+              ],
+              [
+                32,
+                11
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                48,
+                12
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ethanol produced by yeast in a fermenter of sugar cane juice."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does ethanol concentration stop increasing after 40 hours?",
+          "options": [
+            "The sugar runs out or ethanol concentration becomes toxic to the yeast.",
+            "The yeast starts photosynthesising.",
+            "Oxygen is added.",
+            "The temperature falls to 0 °C."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows glucose in milk after adding lactase.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time after adding lactase / min",
+          "0",
+          "10",
+          "20",
+          "30"
+        ],
+        "rows": [
+          [
+            "glucose concentration in milk / arbitrary units",
+            "0",
+            "3",
+            "5",
+            "6"
+          ]
+        ],
+        "caption": "Lactase added to milk at 30 °C"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does glucose concentration increase?",
+          "options": [
+            "Lactase breaks down lactose into glucose and galactose.",
+            "Lactase makes glucose from protein.",
+            "Milk bacteria make glucose.",
+            "Lactase converts fat into glucose."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Yeast is used in food production.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is yeast used in bread-making?",
+          "options": [
+            "It produces carbon dioxide that makes the dough rise.",
+            "It produces lactic acid.",
+            "It adds vitamins only.",
+            "It makes the bread sweeter."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Yeast can be used to make biofuel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which biofuel is produced by yeast?",
+          "options": [
+            "ethanol",
+            "methane",
+            "petrol",
+            "hydrogen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pectinase is used in fruit juice production.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does pectinase increase the volume of juice?",
+          "options": [
+            "It breaks down pectin in cell walls, releasing more juice.",
+            "It adds water.",
+            "It makes cells divide.",
+            "It turns sugar into juice."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Biological washing powders contain enzymes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do they work well at low temperatures?",
+          "options": [
+            "Enzymes digest stains at moderate temperatures, saving energy.",
+            "Enzymes work only above 90 °C.",
+            "They contain no enzymes.",
+            "Low temperatures denature stains."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Penicillin is made in fermenters.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the pH monitored?",
+          "options": [
+            "Enzymes of the fungus work best at a particular pH.",
+            "To add colour.",
+            "To kill the fungus.",
+            "To increase oxygen."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-023",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows an industrial fermenter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An industrial fermenter. P: motor turning a stirrer. Q: paddles of the stirrer. R: sterile air pumped in at the bottom. S: water jacket around the vessel. T: probes measuring temperature and pH. U: inlet for nutrients. V: tap to remove the product."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why each of these is controlled: temperature, pH and oxygen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature: optimum for enzymes / prevents denaturing."
+            },
+            {
+              "code": "B1",
+              "text": "pH: optimum for enzymes."
+            },
+            {
+              "code": "B1",
+              "text": "Oxygen: needed for aerobic respiration."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the function of the stirrer P and Q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mixes microorganisms with nutrients and oxygen / keeps temperature even."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-024",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows an industrial fermenter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Diagram of a fermenter with lettered parts: P motor, Q stirrer paddles, R air inlet, S cooling-water jacket, T temperature and pH probes, U nutrient inlet, V outlet for product."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the fermenter must be sterilised before use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Other microorganisms would compete / contaminate the product."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why water flows through the jacket.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Respiration releases heat; cooling water keeps the temperature at the optimum."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the effect of pectinase on juice from 100 g of apple pulp.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pectinase added / cm³",
+          "0",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of juice collected in 10 min / cm³",
+            "6",
+            "14",
+            "21",
+            "24",
+            "25"
+          ]
+        ],
+        "caption": "Effect of pectinase on juice from 100 g of apple pulp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of pectinase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More pectinase gives more juice."
+            },
+            {
+              "code": "B1",
+              "text": "Levels off above about 1.5 cm³."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how pectinase increases juice volume.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It breaks down pectin in plant cell walls, releasing juice from cells."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the volume levels off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All the pectin has been broken down / another factor is limiting."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows stain removal by biological and non-biological washing powders.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the two powders.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Biological powder removes more stain at low/moderate temperatures (up to about 50 °C)."
+            },
+            {
+              "code": "B1",
+              "text": "Non-biological powder works better at high temperatures."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why biological powders are better for the environment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work at lower temperatures, so less energy is used for heating."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows ethanol produced by yeast in a fermenter.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 48,
+          "step": 8
+        },
+        "y": {
+          "label": "ethanol concentration / %",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                24,
+                8
+              ],
+              [
+                32,
+                11
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                48,
+                12
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ethanol produced by yeast in a fermenter of sugar cane juice."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how ethanol concentration changes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases slowly at first, then rapidly, levelling off at 12% after 40 hours."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the fermenter is kept free of oxygen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast respires anaerobically, producing ethanol."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ethanol is described as a biofuel.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is made from plant material (renewable) and can be burned as a fuel."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-028",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows glucose in milk after adding lactase.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time after adding lactase / min",
+          "0",
+          "10",
+          "20",
+          "30"
+        ],
+        "rows": [
+          [
+            "glucose concentration in milk / arbitrary units",
+            "0",
+            "3",
+            "5",
+            "6"
+          ]
+        ],
+        "caption": "Lactase added to milk at 30 °C"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how lactase is used to make lactose-free milk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lactase is added to milk and breaks down lactose into glucose and galactose."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why lactose-free milk is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "For people who are lactose intolerant."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Yeast is used to make bread.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the role of yeast in bread-making.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast respires anaerobically, producing carbon dioxide."
+            },
+            {
+              "code": "B1",
+              "text": "Gas bubbles make the dough rise."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Yeast is used to produce biofuel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how yeast is used to produce biofuel.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast ferments sugar (e.g. from sugar cane/maize) anaerobically."
+            },
+            {
+              "code": "B1",
+              "text": "Ethanol is produced and separated by distillation."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Penicillin is made in large fermenters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how conditions inside the fermenter are controlled.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature controlled by a water jacket."
+            },
+            {
+              "code": "B1",
+              "text": "pH monitored by probes and adjusted."
+            },
+            {
+              "code": "B1",
+              "text": "Sterile air supplies oxygen; nutrients added; stirred."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Enzymes are used in industry.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using enzymes in industry.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work at lower temperatures (save energy)."
+            },
+            {
+              "code": "B1",
+              "text": "Specific / speed up reactions / biodegradable."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Biological washing powders contain proteases.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of stain removed by protease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Protein stains (e.g. blood, egg)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Waste products are removed from fermenters.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An industrial fermenter. P: motor turning a stirrer. Q: paddles of the stirrer. R: sterile air pumped in at the bottom. S: water jacket around the vessel. T: probes measuring temperature and pH. U: inlet for nutrients. V: tap to remove the product."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why waste products must be removed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They may be toxic to the microorganisms / change pH."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one waste gas produced by aerobic microorganisms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carbon dioxide."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Fruit juice can be cloudy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why pectinase also makes juice clearer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Breaks down pectin that makes juice cloudy."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why pectinase is used at about 40 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Near the optimum temperature of the enzyme."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows ethanol produced by yeast in a fermenter.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 48,
+          "step": 8
+        },
+        "y": {
+          "label": "ethanol concentration / %",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                24,
+                8
+              ],
+              [
+                32,
+                11
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                48,
+                12
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ethanol produced by yeast in a fermenter of sugar cane juice."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of ethanol production between 16 and 32 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(11 − 4) ÷ 16 = 0.44% per hour."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the rate is slow in the first 8 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast population is small / adjusting (lag phase)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of pectinase volume on the volume of apple juice.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pectinase added / cm³",
+          "0",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of juice collected in 10 min / cm³",
+            "6",
+            "14",
+            "21",
+            "24",
+            "25"
+          ]
+        ],
+        "caption": "Effect of pectinase on juice from 100 g of apple pulp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add different volumes of pectinase to equal masses of apple pulp."
+            },
+            {
+              "code": "B1",
+              "text": "Incubate at 40 °C for the same time."
+            },
+            {
+              "code": "B1",
+              "text": "Filter and measure the volume of juice collected in 10 minutes."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mass of apple pulp."
+            },
+            {
+              "code": "B1",
+              "text": "Temperature / incubation time / filtering time."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the effect of pectinase on juice volume.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pectinase added / cm³",
+          "0",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of juice collected in 10 min / cm³",
+            "6",
+            "14",
+            "21",
+            "24",
+            "25"
+          ]
+        ],
+        "caption": "Effect of pectinase on juice from 100 g of apple pulp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a line graph of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the effect of pectinase on juice volume.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "pectinase added / cm³",
+          "0",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "rows": [
+          [
+            "volume of juice collected in 10 min / cm³",
+            "6",
+            "14",
+            "21",
+            "24",
+            "25"
+          ]
+        ],
+        "caption": "Effect of pectinase on juice from 100 g of apple pulp"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage increase in juice volume when 2.0 cm³ of pectinase is added.",
+          "answer": 317,
+          "points": [
+            {
+              "code": "M1",
+              "text": "25 − 6 = 19"
+            },
+            {
+              "code": "A1",
+              "text": "317 %"
+            }
+          ],
+          "working": "25 − 6 = 19, 19 ÷ 6 × 100 = 317 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student compares biological and non-biological washing powders on egg-stained cloth.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she could measure how much stain is removed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a colour chart/colorimeter or measure the area of stain remaining."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the control needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cloth washed in water only (no powder)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student tested each washing powder once at each temperature.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat and calculate means."
+            },
+            {
+              "code": "B1",
+              "text": "Use the same size stain and washing time each time."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Enzyme powders can cause allergies.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one precaution when handling washing powder enzymes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Avoid inhaling dust / wear gloves and eye protection."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The volume of bread dough with different amounts of yeast was measured after 1 hour.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass of yeast / g",
+          "0",
+          "2",
+          "4",
+          "6"
+        ],
+        "rows": [
+          [
+            "increase in dough volume / cm³",
+            "0",
+            "30",
+            "55",
+            "60"
+          ]
+        ],
+        "caption": "Yeast and dough"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the effect of yeast mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More yeast – larger increase in volume, levelling off at high mass."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More yeast respires, producing more carbon dioxide."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-044",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows glucose in milk after adding lactase.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time after adding lactase / min",
+          "0",
+          "10",
+          "20",
+          "30"
+        ],
+        "rows": [
+          [
+            "glucose concentration in milk / arbitrary units",
+            "0",
+            "3",
+            "5",
+            "6"
+          ]
+        ],
+        "caption": "Lactase added to milk at 30 °C"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the change in glucose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases quickly at first, then more slowly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the rate slows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less lactose remains (substrate used up)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student tests milk for glucose after adding lactase.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a test for glucose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use glucose test strips / Benedict’s test – heat; brick red if glucose present."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the result for milk without lactase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No glucose (strip stays the same / Benedict’s may show only lactose as reducing sugar)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the pectinase investigation, the apple pulp is all from the same apples.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different apples may contain different amounts of pectin/juice."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A fermenter of 50 000 dm³ produces ethanol at a final concentration of 12%.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / hours",
+          "min": 0,
+          "max": 48,
+          "step": 8
+        },
+        "y": {
+          "label": "ethanol concentration / %",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                24,
+                8
+              ],
+              [
+                32,
+                11
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                48,
+                12
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Ethanol produced by yeast in a fermenter of sugar cane juice."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the volume of ethanol produced in dm³.",
+          "answer": 6000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6000 dm³"
+            }
+          ],
+          "working": "12 ÷ 100 × 50 000 = 6000 dm³",
+          "unit": "dm³"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the ethanol is separated from the mixture.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distillation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows stain removal by two washing powders.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 70,
+          "step": 10
+        },
+        "y": {
+          "label": "stain removed / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                50
+              ],
+              [
+                30,
+                75
+              ],
+              [
+                40,
+                90
+              ],
+              [
+                50,
+                70
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                70,
+                10
+              ]
+            ],
+            "style": "curve",
+            "label": "biological powder"
+          },
+          {
+            "points": [
+              [
+                10,
+                20
+              ],
+              [
+                20,
+                28
+              ],
+              [
+                30,
+                35
+              ],
+              [
+                40,
+                42
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                60,
+                58
+              ],
+              [
+                70,
+                65
+              ]
+            ],
+            "style": "curve",
+            "label": "non-biological powder"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Read the stain removed by each powder at 30 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Biological 75%; non-biological 35%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate how many times more stain the biological powder removes at 30 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "75 ÷ 35 = 2.1 times."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-21.2-049",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows an industrial fermenter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 290,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 30 L 90 230 Q 90 260 120 260 L 220 260 Q 250 260 250 230 L 250 30 Z",
+            "fill": "water"
+          },
+          {
+            "t": "path",
+            "d": "M 104 40 L 104 226 Q 104 248 126 248 L 214 248 Q 236 248 236 226 L 236 40 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              4,
+              40,
+              20
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              24,
+              170,
+              200
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              106,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              146,
+              186,
+              48,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              40,
+              236,
+              140,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              236,
+              140,
+              226
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              132,
+              214,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              146,
+              196,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              126,
+              184,
+              4
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              152,
+              168,
+              4
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              10,
+              214,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              10,
+              226,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              10,
+              120,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              260,
+              170,
+              282
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              270,
+              16,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              220,
+              290,
+              220
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              50,
+              250,
+              50
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              14,
+              250,
+              8
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              12
+            ],
+            "s": "P",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              190,
+              300,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              304,
+              174
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              236,
+              40,
+              270
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              274
+            ],
+            "s": "R",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              97,
+              130,
+              40,
+              120
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              36,
+              124
+            ],
+            "s": "S",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              100,
+              310,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              314,
+              114
+            ],
+            "s": "T",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              30,
+              60,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              24
+            ],
+            "s": "U",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              276,
+              230,
+              280
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              234,
+              284
+            ],
+            "s": "V",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              224
+            ],
+            "s": "water out",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              54
+            ],
+            "s": "water in",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An industrial fermenter. P: motor turning a stirrer. Q: paddles of the stirrer. R: sterile air pumped in at the bottom. S: water jacket around the vessel. T: probes measuring temperature and pH. U: inlet for nutrients. V: tap to remove the product."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is measured by the probes labelled T?",
+          "options": [
+            "temperature and pH",
+            "oxygen and nitrogen",
+            "light and sound",
+            "mass and volume"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-21.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Mycoprotein is a meat substitute made from a fungus grown in fermenters.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one advantage of producing protein this way.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fast growth / less land needed / no animal welfare concerns."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why glucose is added to the fermenter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As a source of energy for respiration and growth of the fungus."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

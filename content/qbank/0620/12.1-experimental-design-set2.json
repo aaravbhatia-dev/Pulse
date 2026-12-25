@@ -1,0 +1,227 @@
+{
+  "subject": "0620",
+  "topicId": "0620-12.1",
+  "questions": [
+    {
+      "id": "0620-12.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student needs to add exactly 23.45 cm³ of acid to a flask.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which apparatus should she use?",
+          "options": [
+            "burette",
+            "measuring cylinder",
+            "beaker",
+            "gas syringe"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.1-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Read",
+        "Suggest"
+      ],
+      "stem": "A student times how long a reaction takes and measures the temperature of the mixture.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "rows": [
+          [
+            "time for cross to disappear / s",
+            "120",
+            "62",
+            "75",
+            "17",
+            "9"
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the apparatus used to measure each quantity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "time: stop-watch"
+            },
+            {
+              "code": "B1",
+              "text": "temperature: thermometer"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables in an experiment on the effect of temperature on reaction time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "independent: temperature"
+            },
+            {
+              "code": "B1",
+              "text": "dependent: time taken"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the anomalous result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The reading at 40 °C (75 s) does not fit the trend."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.1-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Salt dissolves in water to form salt solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Identify the solute, the solvent and the solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "solute: salt"
+            },
+            {
+              "code": "B1",
+              "text": "solvent: water"
+            },
+            {
+              "code": "B1",
+              "text": "solution: salt solution"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-12.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to find out how the concentration of hydrochloric acid affects the rate of its reaction with magnesium ribbon.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plan an experiment. State the variables, the measurements and how you would make it a fair test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Change the concentration of acid (independent variable)."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the volume of hydrogen with a gas syringe at regular time intervals, or the time for the magnesium to disappear (dependent variable)."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the same volume of acid, length/mass of magnesium and temperature (control variables)."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat each concentration and calculate a mean."
+            }
+          ],
+          "lines": 7
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student collects carbon dioxide over water in an upturned measuring cylinder.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might the measured volume be lower than the true volume?",
+          "options": [
+            "Some carbon dioxide dissolves in the water.",
+            "Water vapour is added to the gas.",
+            "The gas expands.",
+            "The cylinder is too accurate."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A substance does not dissolve in water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is it described as?",
+          "options": [
+            "insoluble",
+            "saturated",
+            "soluble",
+            "a solvent"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

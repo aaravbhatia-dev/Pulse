@@ -1,0 +1,250 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.4",
+  "questions": [
+    {
+      "id": "0580-3.4-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Calculate the distance between P(−2, 3) and Q(4, 11).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(6² + 8²)"
+            },
+            {
+              "code": "A1",
+              "text": "10"
+            }
+          ],
+          "working": "√100 = 10",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the midpoint of A(−6, 2) and B(4, −8).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the coordinates.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(−1, −3)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "M(2, 5) is the midpoint of AB. A is (−1, 9).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the coordinates of B.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(5, 1)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A circle has centre (1, 2) and passes through (4, 6).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the radius of the circle.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(3² + 4²)"
+            },
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "√25 = 5",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Calculate the distance between ({{x1}}, 1) and ({{x2}}, 5).",
+      "template": {
+        "vars": [
+          {
+            "name": "x1",
+            "min": -3,
+            "max": 0,
+            "step": 1
+          },
+          {
+            "name": "x2",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "L",
+            "expr": "sqrt((x2 - x1)^2 + 16)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Give your answer correct to 3 significant figures.",
+          "answer": "L",
+          "points": [
+            {
+              "code": "M1",
+              "text": "Pythagoras with the differences"
+            },
+            {
+              "code": "A1",
+              "text": "{{L}}"
+            }
+          ],
+          "working": "length = {{L}}",
+          "unit": "units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "A(1, 1), B(5, 4) and C(8, 0) are three points.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Show that triangle ABC is isosceles.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "AB = √(16 + 9) = 5"
+            },
+            {
+              "code": "M1",
+              "text": "BC = √(9 + 16) = 5"
+            },
+            {
+              "code": "A1",
+              "text": "two sides equal"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The distance between two points on a horizontal line is easy to find.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the distance from (−3, 4) to (6, 4)?",
+          "options": [
+            "9",
+            "3",
+            "8",
+            "√(9 + 0)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.4-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The distance from (2, k) to (5, 1) is 5 units.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the two possible values of k.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "9 + (k − 1)² = 25"
+            },
+            {
+              "code": "A1",
+              "text": "k = 5 or k = −3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

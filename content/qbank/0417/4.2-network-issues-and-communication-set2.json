@@ -1,0 +1,292 @@
+{
+  "subject": "0417",
+  "topicId": "0417-4.2",
+  "questions": [
+    {
+      "id": "0417-4.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An online shop asks for a password and then texts a six-digit code to the customer’s phone before they can log in.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this security method called?",
+          "options": [
+            "two-factor authentication",
+            "biometrics",
+            "encryption",
+            "a firewall"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A company wants to stop unauthorised internet traffic reaching the computers on its network.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which should be installed between the network and the internet?",
+          "options": [
+            "a firewall",
+            "a device driver",
+            "a compiler",
+            "a plotter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which of these passwords is the strongest?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the strongest password.",
+          "options": [
+            "T7#mVq!2pLx9",
+            "password123",
+            "Sarah2009",
+            "qwerty"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A law firm sends confidential documents over the internet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how encryption protects these documents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The data is scrambled using a key."
+            },
+            {
+              "code": "B1",
+              "text": "If it is intercepted it cannot be understood."
+            },
+            {
+              "code": "B1",
+              "text": "Only the recipient with the correct key can decrypt it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Name",
+        "Give"
+      ],
+      "stem": "An international company holds weekly meetings using video conferencing instead of flying managers to head office.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two items of hardware needed for video conferencing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Webcam."
+            },
+            {
+              "code": "B1",
+              "text": "Microphone."
+            },
+            {
+              "code": "B1",
+              "text": "Speakers or headset."
+            },
+            {
+              "code": "B1",
+              "text": "Large monitor or screen."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of video conferencing for the company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves travel costs."
+            },
+            {
+              "code": "B1",
+              "text": "Saves travel time."
+            },
+            {
+              "code": "B1",
+              "text": "Meetings can be arranged at short notice."
+            },
+            {
+              "code": "B1",
+              "text": "Less stress / safer than travelling."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Time zone differences."
+            },
+            {
+              "code": "B1",
+              "text": "Poor internet connection causes lag or dropped calls."
+            },
+            {
+              "code": "B1",
+              "text": "Cost of equipment."
+            },
+            {
+              "code": "B1",
+              "text": "Less personal / harder to read body language."
+            },
+            {
+              "code": "B1",
+              "text": "Security of the call."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Mobile phones can be unlocked using a fingerprint instead of a password.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using biometric methods.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot be forgotten or lost."
+            },
+            {
+              "code": "B1",
+              "text": "Hard to copy or guess."
+            },
+            {
+              "code": "B1",
+              "text": "Quick to use."
+            },
+            {
+              "code": "B1",
+              "text": "Unique to each person."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of using biometric methods.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A cut or dirty finger may not be recognised."
+            },
+            {
+              "code": "B1",
+              "text": "Biometric data could be stolen and cannot be changed."
+            },
+            {
+              "code": "B1",
+              "text": "Privacy concerns."
+            },
+            {
+              "code": "B1",
+              "text": "More expensive hardware."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Some teams use audio conferencing, others use web conferencing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one difference between audio conferencing and web conferencing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Audio conferencing uses voice only (phone or internet)."
+            },
+            {
+              "code": "B1",
+              "text": "Web conferencing uses a browser and can include video, screen sharing and chat."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

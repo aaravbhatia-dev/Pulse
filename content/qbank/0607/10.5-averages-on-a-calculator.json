@@ -1,0 +1,104 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.5",
+  "questions": [
+    {
+      "id": "0607-10.5-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Five plants have heights 12.4 cm, 15.1 cm, 13.8 cm, 16.0 cm and 14.2 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Use the statistics mode on your calculator to find the mean height.",
+          "answer": 14.3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "14.3"
+            }
+          ],
+          "working": "71.5 ÷ 5 = 14.3 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.5-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are eight values: 2, 4, 4, 4, 5, 5, 7, 9.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Use your calculator to find the population standard deviation (σ).",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "mean 5, variance 4, σ = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.5-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The table shows how many pets 25 students own.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of pets",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "3",
+            "7",
+            "8",
+            "5",
+            "2"
+          ]
+        ],
+        "caption": "Pets owned by 25 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the data as a frequency list on your calculator and find the mean.",
+          "answer": 2.84,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2.84"
+            }
+          ],
+          "working": "71 ÷ 25 = 2.84"
+        }
+      ]
+    }
+  ]
+}

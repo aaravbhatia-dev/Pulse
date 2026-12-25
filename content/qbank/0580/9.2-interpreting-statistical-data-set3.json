@@ -1,0 +1,1930 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.2",
+  "questions": [
+    {
+      "id": "0580-9.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read the bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which day were the most sandwiches sold?",
+          "options": [
+            "Friday",
+            "Thursday",
+            "Monday",
+            "Tuesday"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the two-way table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the value of p?",
+          "options": [
+            "14",
+            "15",
+            "11",
+            "26"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the totals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is q?",
+          "options": [
+            "21",
+            "14",
+            "7",
+            "24"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare categories in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sport is most popular with girls?",
+          "options": [
+            "Tennis",
+            "Football",
+            "Swimming",
+            "They are equal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a total from a bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many sandwiches were sold from Monday to Friday?",
+          "options": [
+            "150",
+            "42",
+            "140",
+            "160"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a difference.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many more sandwiches were sold on Thursday than on Wednesday?",
+          "options": [
+            "18",
+            "36",
+            "12",
+            "54"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a fraction of a total.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What fraction of the students chose football?",
+          "options": [
+            "7/16",
+            "35/40",
+            "24/80",
+            "1/2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A misleading graph may not start at zero.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why can a bar chart with a vertical axis starting at 20 be misleading?",
+          "options": [
+            "Differences between bars look bigger than they are",
+            "It shows more data",
+            "The bars are wider",
+            "It changes the data values"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare two groups.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage of boys chose tennis?",
+          "options": [
+            "22.5%",
+            "9%",
+            "37.5%",
+            "11.25%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Draw conclusions carefully.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which conclusion is supported by the bar chart?",
+          "options": [
+            "Sales generally increased towards the end of the week",
+            "Sales were the same every day",
+            "Wednesday had the most sales",
+            "Sales fell every day"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the two-way table of favourite sports.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many girls chose swimming?",
+          "answer": 14,
+          "points": [
+            {
+              "code": "A1",
+              "text": "14"
+            }
+          ],
+          "working": "40 − 11 − 15 = 14"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the bar chart of sandwich sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the mean number of sandwiches sold per day.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "M1",
+              "text": "150 ÷ 5"
+            },
+            {
+              "code": "A1",
+              "text": "30"
+            }
+          ],
+          "working": "150 ÷ 5 = 30"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the bar chart of sandwich sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Sandwiches cost $3.50. Find the total takings for the week.",
+          "answer": 525,
+          "points": [
+            {
+              "code": "M1",
+              "text": "150 × 3.50"
+            },
+            {
+              "code": "A1",
+              "text": "525 $"
+            }
+          ],
+          "working": "150 × 3.50 = 525 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the two-way table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "What percentage of all the students chose tennis?",
+          "answer": 30,
+          "points": [
+            {
+              "code": "A1",
+              "text": "30 %"
+            }
+          ],
+          "working": "24 ÷ 80 × 100 = 30 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the percentage increase in sales from Monday to Friday.",
+          "answer": 75,
+          "points": [
+            {
+              "code": "M1",
+              "text": "18 ÷ 24 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "75 %"
+            }
+          ],
+          "working": "18 ÷ 24 × 100 = 75 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Use the two-way table to compare the sports chosen by boys and girls.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Make two comparisons.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More boys than girls chose football (24 vs 11)."
+            },
+            {
+              "code": "B1",
+              "text": "More girls chose tennis and swimming."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A newspaper says \"Sales doubled on Friday!\" using the bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Is this claim correct? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Friday 42 is not double Thursday 36."
+            },
+            {
+              "code": "B1",
+              "text": "It is about double Wednesday (18 × 2 = 36 < 42), so the claim is misleading."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A graph showing house prices uses pictures of houses that get bigger in every direction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is misleading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Doubling the height also doubles the width."
+            },
+            {
+              "code": "B1",
+              "text": "The area looks four times bigger, exaggerating the change."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-029",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The two-way table shows the favourite sport of 80 students.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p and q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "p = 14, q = 21"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students did not choose football?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A girl is picked at random. Find P(she chose tennis).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15/40 = 3/8"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows sandwiches sold in a café.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the range of daily sales.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "24"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "On how many days were more than 25 sold?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a reason why sales were higher on Friday.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. more office workers buy lunch before the weekend."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Complete"
+      ],
+      "stem": "A two-way table shows 50 people: 22 are adults. 15 adults and 9 children wear glasses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many children are there?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "28"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many people do not wear glasses?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "26"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What fraction of children wear glasses?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9/28"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A line graph shows the temperature rising from 8 °C at 06 00 to 19 °C at 14 00 and falling to 12 °C at 20 00.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What was the maximum temperature?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "19 °C"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "By how much did it fall from 14 00 to 20 00?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7 °C"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Class A’s test scores have mean 64 and range 30. Class B’s have mean 58 and range 12.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class did better on average?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class A"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class was more consistent? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class B: smaller range."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "Use the bar chart of sandwich sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many sandwiches were sold on Tuesday?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "On which day were fewest sold?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wednesday"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A pictogram uses one circle for 8 books. Ali read 3½ circles and Bea read 5 circles.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many books did Ali read?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "28"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many more books did Bea read?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Criticise"
+      ],
+      "stem": "A company graph shows profits of $2.1m, $2.2m and $2.4m with a vertical axis from $2.0m to $2.5m.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What impression does the graph give?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "That profits rose sharply."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the actual percentage increase from the first to the last year, to 3 s.f.?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "14.3%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In a two-way table of 120 students, 70 have a phone, 45 of whom are in Year 11. 20 of the students without a phone are in Year 11.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students are in Year 11?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "65"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students have no phone?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A survey shows that 60% of 50 students in School X walk, and 40% of 200 students in School Y walk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students walk in each school?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X: 30; Y: 80"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why \"more students walk at School X\" is misleading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A higher percentage walk at X, but more students walk at Y."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A timetable shows trains at 07 15, 07 40, 08 05 and 08 30.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How often do the trains run?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Every 25 minutes"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "When is the next train after 08 30?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "08 55"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two shops’ weekly sales: Shop A 120, 135, 110, 150; Shop B 130, 128, 131, 129.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean sales of each shop.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: 128.75; B: 129.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which shop has more consistent sales? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shop B: range 3 compared with 40."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "A conversion table gives 1 inch = 2.54 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Convert 12 inches to cm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30.48 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Convert 50 cm to inches, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "19.7 inches"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interpret a percentage from a table.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a table, 18 out of 60 people chose blue. What percentage is this?",
+          "options": [
+            "30%",
+            "18%",
+            "60%",
+            "42%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-043",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a survey, 3/8 of 240 people chose pizza.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many chose pizza?",
+          "answer": 90,
+          "points": [
+            {
+              "code": "A1",
+              "text": "90"
+            }
+          ],
+          "working": "240 ÷ 8 × 3 = 90"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A graph has no labels on its axes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is a problem and what should be added.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The reader cannot tell what the values represent."
+            },
+            {
+              "code": "B1",
+              "text": "Add axis titles, units and a scale."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare using percentages, not raw numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In club P, 12 of 40 members are juniors; in club Q, 15 of 60. Which club has the higher proportion of juniors?",
+          "options": [
+            "P (30%)",
+            "Q (25%)",
+            "They are equal",
+            "Q, because 15 > 12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Football is far more popular with the boys in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "Football",
+          "Tennis",
+          "Swimming",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Boys",
+            "24",
+            "9",
+            "7",
+            "40"
+          ],
+          [
+            "Girls",
+            "11",
+            "15",
+            "p",
+            "40"
+          ],
+          [
+            "Total",
+            "35",
+            "24",
+            "q",
+            "80"
+          ]
+        ],
+        "caption": "Favourite sport of 80 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "By how many students does the boys’ football total exceed the girls’?",
+          "answer": 13,
+          "points": [
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "24 − 11 = 13"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the bar chart of sandwich sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "series": [
+          {
+            "values": [
+              24,
+              30,
+              18,
+              36,
+              42
+            ]
+          }
+        ],
+        "xLabel": "Day",
+        "y": {
+          "label": "Number of sandwiches sold",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Sandwiches sold in a café"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "What fraction of the week’s sales were on Friday? Enter it as a decimal.",
+          "answer": 0.28,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.280"
+            }
+          ],
+          "working": "42 ÷ 150 = 0.280"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A survey found that 80% of people who bought a phone were satisfied. The survey asked 10 people.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why this result may not be reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sample is very small."
+            },
+            {
+              "code": "B1",
+              "text": "It may not be random/representative."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A table shows the number of hours of sunshine: Mon 6, Tue 8, Wed 3, Thu 7, Fri 9, Sat 11, Sun 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total hours of sunshine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "49"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean per day.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many days had more than the mean?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "In a test, the boys’ mean was 62% and the girls’ mean was 67%. There are 18 boys and 12 girls.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which group did better on average?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Girls"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean for the whole class.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1116 + 804) ÷ 30 = 64%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2149 @@
+{
+  "subject": "0417",
+  "topicId": "0417-4.1",
+  "questions": [
+    {
+      "id": "0417-4.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A router connects networks together.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device connects a home network to the internet?",
+          "options": [
+            "router",
+            "switch",
+            "monitor",
+            "scanner"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the network diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 430,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              25.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              44.0
+            ],
+            "s": "Computer 1",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              104.0
+            ],
+            "s": "Computer 2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              145.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              164.0
+            ],
+            "s": "Computer 3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              104.0
+            ],
+            "s": "Device A",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              155.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              174.0
+            ],
+            "s": "Printer",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275.0,
+              85.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              104.0
+            ],
+            "s": "Device B",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              357.0,
+              25.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              392,
+              44.0
+            ],
+            "s": "Internet",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              40,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              100,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              160,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              115.0,
+              200,
+              155.0
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240.0,
+              100,
+              275.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              345.0,
+              100,
+              357.0,
+              40
+            ]
+          }
+        ],
+        "alt": "A small office network: three computers and a printer connected to a switch, which connects to a router and the internet"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is device A most likely to be?",
+          "options": [
+            "switch",
+            "router",
+            "printer",
+            "modem only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the network diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 430,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              25.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              44.0
+            ],
+            "s": "Computer 1",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              104.0
+            ],
+            "s": "Computer 2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              145.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              164.0
+            ],
+            "s": "Computer 3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              104.0
+            ],
+            "s": "Device A",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              155.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              174.0
+            ],
+            "s": "Printer",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275.0,
+              85.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              104.0
+            ],
+            "s": "Device B",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              357.0,
+              25.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              392,
+              44.0
+            ],
+            "s": "Internet",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              40,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              100,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              160,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              115.0,
+              200,
+              155.0
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240.0,
+              100,
+              275.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              345.0,
+              100,
+              357.0,
+              40
+            ]
+          }
+        ],
+        "alt": "A small office network: three computers and a printer connected to a switch, which connects to a router and the internet"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Device B sends data between the office network and the internet. What is device B?",
+          "options": [
+            "router",
+            "switch",
+            "hub",
+            "printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A switch sends data only to the device it is meant for.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a switch differ from a hub?",
+          "options": [
+            "a switch sends data only to the intended device; a hub sends it to all devices",
+            "a switch connects to the internet; a hub does not",
+            "a hub is faster than a switch",
+            "a hub uses Bluetooth"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Every network device has a NIC.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a network interface card (NIC) provide?",
+          "options": [
+            "the connection between a device and the network",
+            "extra storage",
+            "a graphics display",
+            "a power supply"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Wi-Fi and Bluetooth are wireless.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which technology is best for connecting wireless earbuds to a phone?",
+          "options": [
+            "Bluetooth",
+            "Wi-Fi to a router",
+            "a wired LAN",
+            "a WAN"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Wi-Fi has a longer range than Bluetooth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of Wi-Fi over Bluetooth?",
+          "options": [
+            "longer range and faster data transfer",
+            "uses less power",
+            "needs no setup",
+            "only connects two devices"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The internet is a worldwide network.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the internet?",
+          "options": [
+            "a global network of interconnected networks",
+            "a collection of web pages only",
+            "a private company network",
+            "a type of software"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The World Wide Web is accessed using the internet.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about the World Wide Web is correct?",
+          "options": [
+            "it is a collection of web pages accessed over the internet",
+            "it is the hardware that makes up the internet",
+            "it is the same thing as email",
+            "it is a type of LAN"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An extranet gives limited outside access.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Who would most likely use a company’s extranet?",
+          "options": [
+            "approved suppliers and customers",
+            "only the company’s own staff on site",
+            "anyone on the internet",
+            "nobody outside the IT department"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cloud computing uses remote servers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of cloud computing?",
+          "options": [
+            "using an online word processor that saves to the internet",
+            "saving a file to a USB stick",
+            "printing on a local printer",
+            "playing a DVD"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "LANs cover small areas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is most likely a LAN?",
+          "options": [
+            "the network in one school building",
+            "the internet",
+            "a bank’s network linking branches in many countries",
+            "a mobile phone network across a country"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Networks share resources.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of networking computers?",
+          "options": [
+            "printers and files can be shared",
+            "viruses cannot spread",
+            "no passwords are needed",
+            "computers never fail"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A WLAN uses wireless access points.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a wireless access point do?",
+          "options": [
+            "lets wireless devices connect to a wired network",
+            "prints documents",
+            "stores backups",
+            "scans barcodes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A family has a router at home.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the role of a router.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It connects the home network (LAN) to the internet (WAN)."
+            },
+            {
+              "code": "B1",
+              "text": "It sends data packets to the correct device/network using addresses."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An office uses a switch to connect its computers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a switch sends data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It reads the destination (MAC) address of each packet."
+            },
+            {
+              "code": "B1",
+              "text": "It forwards the packet only to the device it is meant for."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Bluetooth and Wi-Fi are both wireless technologies.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one use of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bluetooth: earbuds/speakers/keyboard/phone to car."
+            },
+            {
+              "code": "B1",
+              "text": "Wi-Fi: connecting laptops/phones to the internet through a router."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school has an intranet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits of the intranet for the school. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Information is only available to staff/students."
+            },
+            {
+              "code": "B1",
+              "text": "Can share timetables/notices/resources."
+            },
+            {
+              "code": "B1",
+              "text": "More secure than the internet."
+            },
+            {
+              "code": "B1",
+              "text": "Content is controlled/relevant."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The internet and the World Wide Web are often confused.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The internet is the worldwide network of connected computers/hardware."
+            },
+            {
+              "code": "B1",
+              "text": "The WWW is the collection of web pages/resources accessed over the internet."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Networking computers has drawbacks.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of networking computers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Viruses/malware can spread."
+            },
+            {
+              "code": "B1",
+              "text": "Security risks/hacking."
+            },
+            {
+              "code": "B1",
+              "text": "Cost of hardware/setup."
+            },
+            {
+              "code": "B1",
+              "text": "If the server fails users cannot work."
+            },
+            {
+              "code": "B1",
+              "text": "Needs a network manager."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A wired network uses cables.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage and one disadvantage of a wired network over a wireless one.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: faster/more reliable/more secure."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: cables cost more/limit movement/trip hazard."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a small office network.",
+      "diagram": {
+        "kind": "figure",
+        "w": 430,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              25.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              44.0
+            ],
+            "s": "Computer 1",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              104.0
+            ],
+            "s": "Computer 2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              145.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              164.0
+            ],
+            "s": "Computer 3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              104.0
+            ],
+            "s": "Device A",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              155.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              174.0
+            ],
+            "s": "Printer",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275.0,
+              85.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              104.0
+            ],
+            "s": "Device B",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              357.0,
+              25.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              392,
+              44.0
+            ],
+            "s": "Internet",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              40,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              100,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              160,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              115.0,
+              200,
+              155.0
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240.0,
+              100,
+              275.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              345.0,
+              100,
+              357.0,
+              40
+            ]
+          }
+        ],
+        "alt": "A small office network: three computers and a printer connected to a switch, which connects to a router and the internet"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name device A.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Switch"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name device B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Router"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the printer is connected to device A rather than to each computer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So all computers can share one printer over the network."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "A company is choosing between a LAN and a WLAN for a new office.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of a WLAN. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No cables."
+            },
+            {
+              "code": "B1",
+              "text": "Users can move around."
+            },
+            {
+              "code": "B1",
+              "text": "Easy to add devices."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper to install."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of a WLAN. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slower."
+            },
+            {
+              "code": "B1",
+              "text": "Less secure."
+            },
+            {
+              "code": "B1",
+              "text": "Signal affected by walls/interference."
+            },
+            {
+              "code": "B1",
+              "text": "Limited range."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school uses cloud computing for students’ work.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages for students. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Access work from any device anywhere."
+            },
+            {
+              "code": "B1",
+              "text": "Automatic backup."
+            },
+            {
+              "code": "B1",
+              "text": "Easy sharing/collaboration."
+            },
+            {
+              "code": "B1",
+              "text": "No need for USB drives."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Needs internet; security/privacy concerns; may be slow"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Networks can be LANs or WANs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of a WAN.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The internet; a bank network linking branches; a company linking offices in different cities"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one difference between a LAN and a WAN.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A LAN covers a small area/one site; a WAN covers a large geographical area."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An intranet, an extranet and the internet are different.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Who can access an intranet?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only members of the organisation"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Who can access an extranet?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Members of the organisation plus approved outside users"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Who can access the internet?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Anyone with a connection"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the network device for each job.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Connects a LAN to the internet",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Router"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Connects several computers in one office and sends data to the right one",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Switch"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Lets a laptop connect wirelessly to the LAN",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wireless access point"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A café provides free Wi-Fi.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to the café.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Attracts customers who stay longer"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one risk to customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data could be intercepted/hackers on the same network"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Bluetooth is used to connect devices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how two devices connect using Bluetooth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are paired; they communicate wirelessly over short range using radio waves."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two limitations of Bluetooth. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Short range."
+            },
+            {
+              "code": "B1",
+              "text": "Slower data transfer."
+            },
+            {
+              "code": "B1",
+              "text": "Few devices at once."
+            },
+            {
+              "code": "B1",
+              "text": "Interference."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Cloud computing offers online software and storage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two examples of cloud services. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Online document editors."
+            },
+            {
+              "code": "B1",
+              "text": "Cloud storage."
+            },
+            {
+              "code": "B1",
+              "text": "Email."
+            },
+            {
+              "code": "B1",
+              "text": "Streaming."
+            },
+            {
+              "code": "B1",
+              "text": "Online backup."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one reason a business might use cloud computing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No need to buy/maintain servers; staff can work anywhere; scalable"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A home router often includes a wireless access point.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Phones/laptops can connect wirelessly without a separate device."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one way to make the home Wi-Fi more secure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Change the default password; use WPA2/WPA3 encryption; hide the network name"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school network allows students to log on to any computer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how a network makes this possible.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Files and user accounts are stored on a server, not on each computer."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to the school.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easier to back up/manage; students can use any computer"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the network diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 430,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              25.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              44.0
+            ],
+            "s": "Computer 1",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              104.0
+            ],
+            "s": "Computer 2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20.0,
+              145.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              60,
+              164.0
+            ],
+            "s": "Computer 3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              85.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              104.0
+            ],
+            "s": "Device A",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160.0,
+              155.0,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              174.0
+            ],
+            "s": "Printer",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              275.0,
+              85.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              104.0
+            ],
+            "s": "Device B",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              357.0,
+              25.0,
+              70,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              392,
+              44.0
+            ],
+            "s": "Internet",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              40,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              100,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100.0,
+              160,
+              160.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              115.0,
+              200,
+              155.0
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240.0,
+              100,
+              275.0,
+              100
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              345.0,
+              100,
+              357.0,
+              40
+            ]
+          }
+        ],
+        "alt": "A small office network: three computers and a printer connected to a switch, which connects to a router and the internet"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many computers are shown?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what would happen to internet access if device B failed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "None of the computers could access the internet (but could still share the printer)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Network devices need addresses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which address identifies a device’s network interface card?",
+          "options": [
+            "MAC address",
+            "email address",
+            "postal address",
+            "web address"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A printer is shared on a network.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two advantages of sharing one printer. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Saves money buying printers."
+            },
+            {
+              "code": "B1",
+              "text": "Less space."
+            },
+            {
+              "code": "B1",
+              "text": "Easier to maintain."
+            },
+            {
+              "code": "B1",
+              "text": "All users can print from their own computer."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Many households now have smart speakers, TVs and phones on one Wi-Fi network.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the network may become slow.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bandwidth is shared between many devices."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to improve it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Upgrade broadband/router; wired connection for some devices; Wi-Fi extender/mesh"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data travels across networks in packets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is data split into packets?",
+          "options": [
+            "packets can take different routes and be resent if lost",
+            "packets make files bigger",
+            "packets stop viruses",
+            "packets are only used on printers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A business connects its LAN to the internet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two benefits of internet access for the business. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Email with customers/suppliers."
+            },
+            {
+              "code": "B1",
+              "text": "Website/online sales."
+            },
+            {
+              "code": "B1",
+              "text": "Research."
+            },
+            {
+              "code": "B1",
+              "text": "Cloud services."
+            },
+            {
+              "code": "B1",
+              "text": "Video conferencing."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A college has buildings across a city linked together.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name this type of network.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "WAN (or MAN)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one way the buildings could be linked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Leased lines/fibre-optic cables/the internet via VPN/microwave links"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Networks can be wired or wireless.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of a wireless network?",
+          "options": [
+            "devices can be moved around freely",
+            "it is always faster than cable",
+            "it can never be hacked",
+            "it needs more cables"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-4.1-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hub and a switch are both used in LANs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why switches have mostly replaced hubs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A hub sends data to every device, creating unnecessary traffic/collisions."
+            },
+            {
+              "code": "B1",
+              "text": "A switch sends data only to the intended device, so the network is faster and more secure."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

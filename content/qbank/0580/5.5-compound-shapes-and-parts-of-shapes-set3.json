@@ -1,0 +1,2339 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.5",
+  "questions": [
+    {
+      "id": "0580-5.5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Split the shape into a rectangle and a semicircle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              110,
+              200,
+              100
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 60 110 A 100 100 0 0 1 260 110"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              226
+            ],
+            "s": "10 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268,
+              164
+            ],
+            "s": "6 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Shape made of a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the total area of the shape, to 3 s.f.?",
+          "options": [
+            "99.3 cm²",
+            "138.5 cm²",
+            "60 cm²",
+            "78.5 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Area of a ring = πR² − πr².",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              95
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              54
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              225,
+              110
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              130,
+              56
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              104
+            ],
+            "s": "7 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136,
+              88
+            ],
+            "s": "4 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Ring between two circles with the same centre: outer radius 7 cm, inner radius 4 cm"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area of the ring, to 3 s.f.?",
+          "options": [
+            "104 cm²",
+            "28.3 cm²",
+            "154 cm²",
+            "9.42 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Subtract the circle from the square.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              200,
+              200
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              120,
+              100
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              236
+            ],
+            "s": "10 cm",
+            "size": "s"
+          }
+        ],
+        "alt": "Square of side 10 cm with a circle of radius 5 cm drawn inside touching all four sides"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area outside the circle but inside the square, to 3 s.f.?",
+          "options": [
+            "21.5 cm²",
+            "78.5 cm²",
+            "100 cm²",
+            "31.4 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Segment area = sector area − triangle area.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              150,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 240 110 A 90 90 0 0 0 150 20 Z",
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              162.0,
+              110.0,
+              162.0,
+              98.0,
+              150.0,
+              98.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              124
+            ],
+            "s": "8 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              124
+            ],
+            "s": "O",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              114
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              12
+            ],
+            "s": "B",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Circle with centre O and radius 8 cm; chord AB makes an angle of 90° at O; the minor segment is shaded"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area of the shaded segment, to 3 s.f.?",
+          "options": [
+            "18.3 cm²",
+            "50.3 cm²",
+            "32 cm²",
+            "82.3 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Perimeter of a compound shape: add only the outside edges.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              110,
+              200,
+              100
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 60 110 A 100 100 0 0 1 260 110"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              226
+            ],
+            "s": "10 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268,
+              164
+            ],
+            "s": "6 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Shape made of a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the perimeter of the shape (rectangle with semicircle on top), to 3 s.f.?",
+          "options": [
+            "37.7 cm",
+            "47.7 cm",
+            "31.4 cm",
+            "53.7 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A frustum is a cone with its top cut off.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do you find the volume of a frustum?",
+          "options": [
+            "Volume of the large cone minus the volume of the small cone",
+            "Area of the base × height",
+            "Half the volume of the cone",
+            "Volume of a cylinder minus a cone"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Composite solids: add the parts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A cylinder of volume 200 cm³ has a cone of volume 50 cm³ on top. What is the total volume?",
+          "options": [
+            "250 cm³",
+            "150 cm³",
+            "10 000 cm³",
+            "200 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A hole removes volume.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A cube of edge 10 cm has a cylindrical hole of radius 2 cm drilled through it. What is the remaining volume, to 3 s.f.?",
+          "options": [
+            "874 cm³",
+            "1000 cm³",
+            "126 cm³",
+            "960 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A quarter circle is a quadrant.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What fraction of a circle’s area is a quadrant?",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "1/8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the right angle at the centre.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              150,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 240 110 A 90 90 0 0 0 150 20 Z",
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              162.0,
+              110.0,
+              162.0,
+              98.0,
+              150.0,
+              98.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              124
+            ],
+            "s": "8 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              124
+            ],
+            "s": "O",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              114
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              12
+            ],
+            "s": "B",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Circle with centre O and radius 8 cm; chord AB makes an angle of 90° at O; the minor segment is shaded"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the area of triangle OAB in the segment diagram?",
+          "options": [
+            "32 cm²",
+            "64 cm²",
+            "16 cm²",
+            "50.3 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The shape is a 10 cm by 6 cm rectangle with a semicircle on top.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              110,
+              200,
+              100
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 60 110 A 100 100 0 0 1 260 110"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              226
+            ],
+            "s": "10 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268,
+              164
+            ],
+            "s": "6 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Shape made of a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area, to 3 s.f.",
+          "answer": 99.26990816987242,
+          "points": [
+            {
+              "code": "M1",
+              "text": "60 + 12.5π"
+            },
+            {
+              "code": "A1",
+              "text": "99.3 cm²"
+            }
+          ],
+          "working": "60 + 12.5π = 99.3 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The ring has outer radius 7 cm and inner radius 4 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              95
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              54
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              225,
+              110
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              130,
+              56
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              104
+            ],
+            "s": "7 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136,
+              88
+            ],
+            "s": "4 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Ring between two circles with the same centre: outer radius 7 cm, inner radius 4 cm"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area, to 3 s.f.",
+          "answer": 103.67255756846318,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(49 − 16)"
+            },
+            {
+              "code": "A1",
+              "text": "104 cm²"
+            }
+          ],
+          "working": "π(49 − 16) = 104 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The minor segment is shaded in the circle of radius 8 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              150,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 240 110 A 90 90 0 0 0 150 20 Z",
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              162.0,
+              110.0,
+              162.0,
+              98.0,
+              150.0,
+              98.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              124
+            ],
+            "s": "8 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              124
+            ],
+            "s": "O",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              114
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              12
+            ],
+            "s": "B",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Circle with centre O and radius 8 cm; chord AB makes an angle of 90° at O; the minor segment is shaded"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find its area, to 3 s.f.",
+          "answer": 18.26548245743669,
+          "points": [
+            {
+              "code": "M1",
+              "text": "16π − 32"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "18.3 cm²"
+            }
+          ],
+          "working": "16π − 32 = 18.3 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cone of radius 6 cm and height 12 cm has the top 4 cm (a small similar cone) removed.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the volume of the remaining frustum, to 3 s.f.",
+          "answer": 435.63418129778466,
+          "points": [
+            {
+              "code": "M1",
+              "text": "144π − (16/3)π"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "436 cm³"
+            }
+          ],
+          "working": "144π − (16/3)π = 436 cm³",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A running track has two straights of 100 m and two semicircular ends of diameter 64 m.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of the inside edge, to 3 s.f.",
+          "answer": 401.06192982974676,
+          "points": [
+            {
+              "code": "M1",
+              "text": "200 + 64π"
+            },
+            {
+              "code": "A1",
+              "text": "401 m"
+            }
+          ],
+          "working": "200 + 64π = 401 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A pencil is a cylinder of radius 4 mm and length 150 mm with a cone of length 20 mm on the end.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find its total volume, to 3 s.f.",
+          "answer": 7874.925584998415,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2400π + 106.7π"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "7875 mm³"
+            }
+          ],
+          "working": "2400π + 106.7π = 7875 mm³",
+          "unit": "mm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A square of side 10 cm contains a circle touching all four sides.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              20,
+              200,
+              200
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              120,
+              100
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              236
+            ],
+            "s": "10 cm",
+            "size": "s"
+          }
+        ],
+        "alt": "Square of side 10 cm with a circle of radius 5 cm drawn inside touching all four sides"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the shaded area outside the circle, to 3 s.f.",
+          "answer": 21.46018366025517,
+          "points": [
+            {
+              "code": "M1",
+              "text": "100 − 25π"
+            },
+            {
+              "code": "A1",
+              "text": "21.5 cm²"
+            }
+          ],
+          "working": "100 − 25π = 21.5 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Describe how to find the perimeter of the shape made from a rectangle and a semicircle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              110,
+              200,
+              100
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 60 110 A 100 100 0 0 1 260 110"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              226
+            ],
+            "s": "10 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268,
+              164
+            ],
+            "s": "6 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Shape made of a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Say which edges to include.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Include the three straight sides of the rectangle (6 + 10 + 6)."
+            },
+            {
+              "code": "B1",
+              "text": "Add half the circumference of the circle of diameter 10 (5π)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the area of the shaded segment is 16(π − 2) cm².",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              150,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 240 110 A 90 90 0 0 0 150 20 Z",
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              162.0,
+              110.0,
+              162.0,
+              98.0,
+              150.0,
+              98.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              124
+            ],
+            "s": "8 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              124
+            ],
+            "s": "O",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              114
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              12
+            ],
+            "s": "B",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Circle with centre O and radius 8 cm; chord AB makes an angle of 90° at O; the minor segment is shaded"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use sector and triangle areas.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sector = ¼ × 64π = 16π; triangle = ½ × 8 × 8 = 32"
+            },
+            {
+              "code": "B1",
+              "text": "16π − 32 = 16(π − 2)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A solid is made from a hemisphere of radius 5 cm on top of a cylinder of radius 5 cm and height 8 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its total volume in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hemisphere ⅔π × 125 = 250π/3; cylinder 200π"
+            },
+            {
+              "code": "B1",
+              "text": "Total 850π/3 cm³"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-031",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The shape is a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              110,
+              200,
+              100
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 60 110 A 100 100 0 0 1 260 110"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              226
+            ],
+            "s": "10 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              268,
+              164
+            ],
+            "s": "6 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Shape made of a rectangle 10 cm by 6 cm with a semicircle of diameter 10 cm on top"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the area of the semicircle.",
+          "answer": 39.269908169872416,
+          "points": [
+            {
+              "code": "A1",
+              "text": "39.3 cm²"
+            }
+          ],
+          "working": "½ × π × 25 = 39.3 cm²",
+          "unit": "cm²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the total area.",
+          "answer": 99.26990816987242,
+          "points": [
+            {
+              "code": "A1",
+              "text": "99.3 cm²"
+            }
+          ],
+          "working": "60 + 39.27 = 99.3 cm²",
+          "unit": "cm²"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the perimeter.",
+          "answer": 37.70796326794897,
+          "points": [
+            {
+              "code": "A1",
+              "text": "37.7 cm"
+            }
+          ],
+          "working": "6 + 10 + 6 + 5π = 37.7 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In the circle with centre O and radius 8 cm, angle AOB = 90°.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              150,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              150,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              110,
+              150,
+              20
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 240 110 A 90 90 0 0 0 150 20 Z",
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              162.0,
+              110.0,
+              162.0,
+              98.0,
+              150.0,
+              98.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              195,
+              124
+            ],
+            "s": "8 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              124
+            ],
+            "s": "O",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              114
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              12
+            ],
+            "s": "B",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Circle with centre O and radius 8 cm; chord AB makes an angle of 90° at O; the minor segment is shaded"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of sector AOB in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "16π cm²"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of triangle AOB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "32 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length of chord AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8√2 = 11.3 cm"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A ring has outer radius 7 cm and inner radius 4 cm.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              95
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              110,
+              54
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              225,
+              110
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              110,
+              130,
+              56
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              104
+            ],
+            "s": "7 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              136,
+              88
+            ],
+            "s": "4 cm",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Ring between two circles with the same centre: outer radius 7 cm, inner radius 4 cm"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of the ring in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "33π cm²"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What percentage of the large circle is the ring?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "33/49 = 67.3%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-034",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A metal washer is a cylinder of radius 1.5 cm and thickness 0.2 cm with a central hole of radius 0.5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the volume of metal, to 3 s.f.",
+          "answer": 1.2566370614359172,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π(2.25 − 0.25) × 0.2"
+            },
+            {
+              "code": "A1",
+              "text": "1.26 cm³"
+            }
+          ],
+          "working": "π(2.25 − 0.25) × 0.2 = 1.26 cm³",
+          "unit": "cm³"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The metal has density 7.8 g/cm³. Find the mass to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9.80 g"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-035",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A window is a rectangle 1.2 m wide and 1.5 m tall with a semicircle on top.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the area of glass, to 3 s.f.",
+          "answer": 2.365486677646163,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.8 + 0.18π"
+            },
+            {
+              "code": "A1",
+              "text": "2.37 m²"
+            }
+          ],
+          "working": "1.8 + 0.18π = 2.37 m²",
+          "unit": "m²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the length of the frame around the outside, to 3 s.f.",
+          "answer": 6.084955592153876,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.08 m"
+            }
+          ],
+          "working": "1.2 + 1.5 + 1.5 + 0.6π = 6.08 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cylinder of radius 5 cm and height 12 cm has a cone of the same radius and height 12 cm removed from it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the remaining volume in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "300π − 100π = 200π cm³"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total surface area of the remaining solid in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Base 25π + curved 120π + cone 65π = 210π cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-037",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A badge is a circle of radius 3 cm with a square of side 2 cm cut out from the centre.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the area of the badge, to 3 s.f.",
+          "answer": 24.274333882308138,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24.3 cm²"
+            }
+          ],
+          "working": "9π − 4 = 24.3 cm²",
+          "unit": "cm²"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total length of all its edges, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6π + 8 = 26.8 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A solid toy is a cone of radius 4 cm and slant height 9 cm on a hemisphere of radius 4 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the curved surface area of the cone in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "36π cm²"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total surface area of the toy in terms of π.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "36π + 32π = 68π cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-039",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A garden is a rectangle 18 m by 12 m with a quarter-circle flower bed of radius 6 m in one corner.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the area of the flower bed, to 3 s.f.",
+          "answer": 28.274333882308138,
+          "points": [
+            {
+              "code": "A1",
+              "text": "28.3 m²"
+            }
+          ],
+          "working": "¼ × 36π = 28.3 m²",
+          "unit": "m²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the area of lawn, to 3 s.f.",
+          "answer": 187.72566611769187,
+          "points": [
+            {
+              "code": "A1",
+              "text": "188 m²"
+            }
+          ],
+          "working": "216 − 9π = 188 m²",
+          "unit": "m²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-040",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A trough is a prism whose cross-section is a semicircle of radius 20 cm. It is 1.5 m long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the cross-sectional area, to 3 s.f.",
+          "answer": 628.3185307179587,
+          "points": [
+            {
+              "code": "A1",
+              "text": "628 cm²"
+            }
+          ],
+          "working": "½ × 400π = 628 cm²",
+          "unit": "cm²"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the capacity in litres, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "200π × 150 = 94 200 cm³ = 94.2 litres"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A shape is made from two squares of sides 5 cm and 3 cm placed side by side.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total area.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "34 cm²"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the perimeter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 + 5 + 3 + 3 + 3 + 2 + 5 = 26 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A sector of radius 10 cm and angle 120° is folded to make a cone.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the arc length (which becomes the base circumference).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20π/3 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the radius of the cone’s base.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10/3 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the height of the cone to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(100 − 100/9) = 9.43 cm"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-043",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A path 2 m wide surrounds a circular pond of radius 5 m.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the outer radius of the path.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7 m"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the area of the path, to 3 s.f.",
+          "answer": 75.39822368615503,
+          "points": [
+            {
+              "code": "A1",
+              "text": "75.4 m²"
+            }
+          ],
+          "working": "π(49 − 25) = 75.4 m²",
+          "unit": "m²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the area of a semicircular end.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A shape is a 10 cm square with a semicircle of diameter 10 cm on one side. What is its area, to 3 s.f.?",
+          "options": [
+            "139 cm²",
+            "178 cm²",
+            "100 cm²",
+            "115.7 cm²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-045",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A hemisphere of radius 6 cm is cut from the top of a cylinder of radius 6 cm and height 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the remaining volume, to 3 s.f.",
+          "answer": 678.5840131753954,
+          "points": [
+            {
+              "code": "M1",
+              "text": "360π − 144π"
+            },
+            {
+              "code": "A1",
+              "text": "679 cm³"
+            }
+          ],
+          "working": "360π − 144π = 679 cm³",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An L-shaped prism has an L-shaped cross-section.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "An L-shaped cross-section has area 68 cm² and the prism is 5 cm long. What is its volume?",
+          "options": [
+            "340 cm³",
+            "73 cm³",
+            "136 cm³",
+            "680 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A shape is a rectangle 12 cm by 8 cm with a semicircle of diameter 8 cm cut out of one short side.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the remaining area, to 3 s.f.",
+          "answer": 70.86725877128166,
+          "points": [
+            {
+              "code": "M1",
+              "text": "96 − ½ × 16π"
+            },
+            {
+              "code": "A1",
+              "text": "70.9 cm²"
+            }
+          ],
+          "working": "96 − ½ × 16π = 70.9 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-048",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cylindrical glass of radius 4 cm holds water to a depth of 9 cm. A metal ball of radius 3 cm is dropped in.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find how far the water level rises.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ball volume ⁴⁄₃π × 27 = 36π"
+            },
+            {
+              "code": "B1",
+              "text": "Rise = 36π ÷ 16π = 2.25 cm"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A rectangular photo 15 cm by 10 cm has a border 2 cm wide around it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the outer dimensions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "19 cm by 14 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the area of the border.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "266 − 150 = 116 cm²"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A tunnel has a cross-section that is a rectangle 6 m wide and 3 m high with a semicircular roof of diameter 6 m. The tunnel is 200 m long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the cross-sectional area, to 3 s.f.",
+          "answer": 32.13716694115407,
+          "points": [
+            {
+              "code": "A1",
+              "text": "32.1 m²"
+            }
+          ],
+          "working": "18 + ½ × 9π = 32.1 m²",
+          "unit": "m²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the volume of the tunnel, to 3 s.f.",
+          "answer": 6427.433388230814,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6427 m³"
+            }
+          ],
+          "working": "32.14 × 200 = 6427 m³",
+          "unit": "m³"
+        }
+      ]
+    }
+  ]
+}

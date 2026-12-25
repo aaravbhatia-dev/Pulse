@@ -1,0 +1,1692 @@
+{
+  "subject": "0417",
+  "topicId": "0417-18.3",
+  "questions": [
+    {
+      "id": "0417-18.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Reports present data for printing.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where should the report title appear once at the start?",
+          "options": [
+            "report header",
+            "page footer",
+            "detail section",
+            "group footer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the report layout.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              15,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              34.0
+            ],
+            "s": "Report header: “Stock Report” and date",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              53,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              70.0
+            ],
+            "s": "Page header: Title | Genre | Price | Stock",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              87,
+              340,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              126.0
+            ],
+            "s": "Detail: one line per book",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              165,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              182.0
+            ],
+            "s": "Group footer: subtotal for each genre",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              199,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              216.0
+            ],
+            "s": "Report footer: grand total",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Layout of a database report: report header with title Stock Report and date, page header with column headings, detail rows, group footer with subtotal, and report footer with grand total"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which section is each book listed?",
+          "options": [
+            "detail",
+            "report header",
+            "page header",
+            "report footer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the report layout.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              15,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              34.0
+            ],
+            "s": "Report header: “Stock Report” and date",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              53,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              70.0
+            ],
+            "s": "Page header: Title | Genre | Price | Stock",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              87,
+              340,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              126.0
+            ],
+            "s": "Detail: one line per book",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              165,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              182.0
+            ],
+            "s": "Group footer: subtotal for each genre",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              199,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              216.0
+            ],
+            "s": "Report footer: grand total",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Layout of a database report: report header with title Stock Report and date, page header with column headings, detail rows, group footer with subtotal, and report footer with grand total"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where would the grand total of stock value be shown?",
+          "options": [
+            "report footer",
+            "page header",
+            "detail",
+            "report header"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Page headers repeat.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are column headings placed in the page header?",
+          "options": [
+            "so they appear at the top of every page",
+            "so they appear only once",
+            "so they appear at the end",
+            "so they are hidden"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Grouping organises reports.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature shows books under a heading for each genre?",
+          "options": [
+            "grouping by Genre",
+            "sorting by price only",
+            "a parameter query",
+            "a primary key"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Reports can be landscape.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A report has many fields and is cut off at the right edge. What should be done?",
+          "options": [
+            "change to landscape or reduce field widths",
+            "delete the report header",
+            "add more fields",
+            "use a smaller page size"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Numbers need consistent formats.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How should prices be shown in a report?",
+          "options": [
+            "as currency with 2 decimal places, right-aligned",
+            "as text, centred",
+            "with different decimal places",
+            "in a random order"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Reports are often based on queries.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a report often based on a query?",
+          "options": [
+            "so it shows only the records and fields needed",
+            "so it shows every table",
+            "so it can be edited by users",
+            "so it has no title"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Calculated controls show totals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which expression in a group footer shows the total stock for each genre?",
+          "options": [
+            "=Sum([Stock])",
+            "=Count([Title])",
+            "=[Stock]",
+            "=Avg([Price])"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Labels can be printed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which report type prints customer addresses on sticky labels?",
+          "options": [
+            "label report",
+            "tabular report",
+            "columnar form",
+            "chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Page numbers help long reports.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is “Page 1 of 4” usually placed in a report?",
+          "options": [
+            "page footer",
+            "detail",
+            "group header",
+            "report header only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data can be exported.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a report be exported as PDF?",
+          "options": [
+            "to share it so it looks the same on any device",
+            "to edit the data",
+            "to change the query",
+            "to add new records"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A sales report is grouped by region and must show the total sales after each region’s records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which section should the total be placed?",
+          "options": [
+            "group footer",
+            "page header",
+            "report header",
+            "detail"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A database report is printed for a manager.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two features of a well-presented report. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear title."
+            },
+            {
+              "code": "B1",
+              "text": "Column headings."
+            },
+            {
+              "code": "B1",
+              "text": "Sorted/grouped data."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent number formats."
+            },
+            {
+              "code": "B1",
+              "text": "Totals."
+            },
+            {
+              "code": "B1",
+              "text": "Page numbers/date."
+            },
+            {
+              "code": "B1",
+              "text": "Fits on page."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A charity report shows donors and amounts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to show the total of all donations.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a calculated text box in the report footer."
+            },
+            {
+              "code": "B1",
+              "text": "Use =Sum([Amount]) and format as currency."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A teacher must quickly find students on a printed list of 200 names.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the list should be printed in surname order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A particular student is easier to find."
+            },
+            {
+              "code": "B1",
+              "text": "The report looks organised/logical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Report sections each have a purpose.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the difference between the report header and the page header.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The report header appears once at the start of the report (e.g. title)."
+            },
+            {
+              "code": "B1",
+              "text": "The page header appears at the top of every page (e.g. column headings)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report shows prices with different numbers of decimal places.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the problem and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It looks inconsistent/is hard to compare."
+            },
+            {
+              "code": "B1",
+              "text": "Set the field format to currency with 2 decimal places and align right."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Data can be presented as a chart from a database.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage of including a chart in a report.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Trends/comparisons are easier to see."
+            },
+            {
+              "code": "B1",
+              "text": "Summarises large amounts of data visually."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Field widths in a report are adjusted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So all data is fully visible and not cut off."
+            },
+            {
+              "code": "B1",
+              "text": "So the report fits the page width neatly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the layout of a database report.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              15,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              34.0
+            ],
+            "s": "Report header: “Stock Report” and date",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              53,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              70.0
+            ],
+            "s": "Page header: Title | Genre | Price | Stock",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              87,
+              340,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              126.0
+            ],
+            "s": "Detail: one line per book",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              165,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              182.0
+            ],
+            "s": "Group footer: subtotal for each genre",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              199,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              216.0
+            ],
+            "s": "Report footer: grand total",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Layout of a database report: report header with title Stock Report and date, page header with column headings, detail rows, group footer with subtotal, and report footer with grand total"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what should appear in the page header.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Column headings for each field shown."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the expression for the group footer subtotal of Stock.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "=Sum([Stock])"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the date is in the report header.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows when the report was produced."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A report must list books grouped by Genre, sorted by Title within each group.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to set up the grouping and sorting. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a group on Genre."
+            },
+            {
+              "code": "B1",
+              "text": "Add a sort on Title ascending."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to show the number of books in each group.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "=Count([Title]) in the group footer"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report has blank pages printed between pages of data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a cause.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Report width is wider than the printable page width."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduce control/report width/margins or use landscape."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A manager wants a report showing only books worth reordering.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the report can show only these books.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Base the report on a query with the reorder criteria (e.g. Stock < 5)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a suitable report title.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Books to Reorder – [date]"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the report section.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Shows once at the end",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Report footer"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Shows at the top of every page",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Page header"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Shows one line per record",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Detail"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A label report prints names and addresses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to choose the label size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the label manufacturer/product number or enter custom dimensions."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the labels should be sorted by postcode.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easier/cheaper to post in postcode order."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Reports can include images.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one image that could be in a report header.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Company logo"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage of many images in a report.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large file/slow to print/uses ink"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Data is exported from a database to a spreadsheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason to export the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Further calculations/charts/what-if analysis"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name a suitable export format.",
+          "points": [
+            {
+              "code": "B1",
+              "text": ".xlsx/.csv"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A report lists 500 sales in one long table with no grouping or totals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why it is hard to use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hard to find patterns/totals for categories."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group by month/product."
+            },
+            {
+              "code": "B1",
+              "text": "Subtotals and grand total."
+            },
+            {
+              "code": "B1",
+              "text": "Sort."
+            },
+            {
+              "code": "B1",
+              "text": "Chart summary."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Conditional formatting can be used in a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of a useful rule for Stock.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Show Stock in red when it is 0/less than 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this helps the reader.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Important items stand out immediately."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Reports can be previewed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a report should be previewed before printing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check layout, page breaks and that data fits."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one problem preview might reveal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut-off fields/blank pages/wrong order"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Forms differ from reports.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main difference between a form and a report?",
+          "options": [
+            "forms are mainly for entering/viewing data on screen; reports are for presenting/printing",
+            "reports are for entering data",
+            "forms cannot show data",
+            "they are the same"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Reports should fit the page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to fit many fields on one page width. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Landscape orientation."
+            },
+            {
+              "code": "B1",
+              "text": "Smaller font."
+            },
+            {
+              "code": "B1",
+              "text": "Narrower columns."
+            },
+            {
+              "code": "B1",
+              "text": "Abbreviated headings."
+            },
+            {
+              "code": "B1",
+              "text": "Smaller margins."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the report layout diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              15,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              34.0
+            ],
+            "s": "Report header: “Stock Report” and date",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              53,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              70.0
+            ],
+            "s": "Page header: Title | Genre | Price | Stock",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              87,
+              340,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              126.0
+            ],
+            "s": "Detail: one line per book",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              165,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              182.0
+            ],
+            "s": "Group footer: subtotal for each genre",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              199,
+              340,
+              26
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              216.0
+            ],
+            "s": "Report footer: grand total",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Layout of a database report: report header with title Stock Report and date, page header with column headings, detail rows, group footer with subtotal, and report footer with grand total"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how many times the report header is printed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Once"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one item for a page footer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Page number/date printed"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Reports summarise data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item is most suitable for a report footer?",
+          "options": [
+            "grand totals",
+            "column headings",
+            "each record",
+            "the report title"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report shows a calculated field Total = Price × Quantity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain where the calculation can be done.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In the underlying query or as a calculated control in the report."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the Total is not stored in the table.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It can be calculated when needed; storing it risks inconsistency."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Report data can be summarised.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which report feature shows only totals for each group without listing every record?",
+          "options": [
+            "a summary report (hide the detail section)",
+            "a label report",
+            "a form",
+            "a parameter query"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report includes the date it was printed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Readers know how current the data is."
+            },
+            {
+              "code": "B1",
+              "text": "Different printed versions can be told apart."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A report must show prices to 2 decimal places with a $ sign.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to format the Price control.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set its format property to currency with 2 decimal places."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to align the prices.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Right-align the control."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.3-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Report headers appear once.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item belongs in the report header?",
+          "options": [
+            "the report title",
+            "each record",
+            "page numbers on every page",
+            "a subtotal for each group"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

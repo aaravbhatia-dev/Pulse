@@ -1,0 +1,307 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.5",
+  "questions": [
+    {
+      "id": "0580-9.5-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A scatter diagram compares the age of a car with its value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of correlation would you expect?",
+          "options": [
+            "negative",
+            "positive",
+            "none",
+            "perfect positive"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The scatter diagram shows the heights and arm spans of 10 students.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "height (cm)",
+          "min": 140,
+          "max": 190,
+          "step": 10
+        },
+        "y": {
+          "label": "arm span (cm)",
+          "min": 140,
+          "max": 190,
+          "step": 10
+        },
+        "series": [
+          {
+            "style": "points",
+            "points": [
+              [
+                145,
+                147
+              ],
+              [
+                150,
+                149
+              ],
+              [
+                155,
+                157
+              ],
+              [
+                158,
+                156
+              ],
+              [
+                162,
+                165
+              ],
+              [
+                165,
+                163
+              ],
+              [
+                170,
+                172
+              ],
+              [
+                174,
+                171
+              ],
+              [
+                178,
+                180
+              ],
+              [
+                185,
+                186
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the correlation.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "strong positive correlation"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Use a line of best fit to estimate the arm span of a student of height 168 cm.",
+          "answer": 168,
+          "points": [
+            {
+              "code": "A1",
+              "text": "about 168 cm (accept 165–171)"
+            }
+          ],
+          "working": "reading from the line of best fit",
+          "tolerance": 0.03
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A line of best fit is drawn for data with heights between 140 cm and 185 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why using it to estimate the arm span of someone 200 cm tall may be unreliable.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "This is extrapolation: the value is outside the range of the data, so the trend may not continue."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A study finds strong positive correlation between ice-cream sales and sunburn cases.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which conclusion is correct?",
+          "options": [
+            "Both are probably linked to hot sunny weather; one does not cause the other.",
+            "Ice cream causes sunburn.",
+            "Sunburn causes people to buy ice cream.",
+            "There is no relationship."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A scatter diagram shows the number of hours students spend gaming and their test scores. The points slope downwards but are widely spread.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the correlation and what it shows.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "weak negative correlation"
+            },
+            {
+              "code": "A1",
+              "text": "students who game more tend to score lower, but the relationship is not strong"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A point on a scatter diagram is far from all the other points.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this point called?",
+          "options": [
+            "an outlier",
+            "a mode",
+            "a mean",
+            "a quartile"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "For paired data, the mean of x is 6 and the mean of y is 40. A line of best fit passes through (2, 20).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the equation of the line of best fit.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "passes through (6, 40); gradient (40 − 20)/(6 − 2) = 5"
+            },
+            {
+              "code": "A1",
+              "text": "y = 5x + 10"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student plots the number of hours of revision against exam marks for 12 classmates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of correlation you would expect and explain why.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "positive: more revision tends to lead to higher marks"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.5-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Estimating a value within the range of the data is called interpolation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which estimate is the most reliable?",
+          "options": [
+            "an interpolation from strongly correlated data",
+            "an extrapolation from strongly correlated data",
+            "an interpolation from weakly correlated data",
+            "an extrapolation from weakly correlated data"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

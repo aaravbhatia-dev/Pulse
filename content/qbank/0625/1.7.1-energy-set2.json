@@ -1,0 +1,95 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.1",
+  "questions": [
+    {
+      "id": "0625-1.7.1-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A roller-coaster car of mass 400 kg starts from rest at the top of a slope {{h}} m high.",
+      "template": {
+        "vars": [
+          {
+            "name": "h",
+            "min": 15,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "gpe",
+            "expr": "400 * 9.8 * h"
+          },
+          {
+            "name": "vmax",
+            "expr": "sqrt(2 * 9.8 * h)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the gravitational potential energy lost as the car descends {{h}} m.",
+          "answer": "gpe",
+          "points": [
+            {
+              "code": "M1",
+              "text": "mgh"
+            },
+            {
+              "code": "A1",
+              "text": "{{gpe}} J"
+            }
+          ],
+          "working": "400 × 9.8 × {{h}} = {{gpe}} J",
+          "unit": "J",
+          "sf": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Assuming no energy is wasted, calculate the speed of the car at the bottom.",
+          "answer": "vmax",
+          "points": [
+            {
+              "code": "M1",
+              "text": "mgh = ½mv²"
+            },
+            {
+              "code": "A1",
+              "text": "{{vmax}} m/s"
+            }
+          ],
+          "working": "v = √(2 × 9.8 × {{h}}) = {{vmax}} m/s",
+          "unit": "m/s"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "The real speed at the bottom is lower. Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some energy is transferred to thermal energy by friction and air resistance (and sound)."
+            },
+            {
+              "code": "B1",
+              "text": "So less energy goes into the kinetic store."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

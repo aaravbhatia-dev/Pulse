@@ -1,0 +1,5919 @@
+{
+  "subject": "0610",
+  "topicId": "0610-8.3",
+  "questions": [
+    {
+      "id": "0610-8.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a potometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 232,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              70,
+              30,
+              70,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 32 50 A 18 7 0 1 0 68 50 A 18 7 0 1 0 32 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 72 62 A 18 7 0 1 0 108 62 A 18 7 0 1 0 72 62 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 30 84 A 18 7 0 1 0 66 84 A 18 7 0 1 0 30 84 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74 98 A 16 7 0 1 0 106 98 A 16 7 0 1 0 74 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              60,
+              118,
+              20,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              132,
+              16,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              30,
+              32,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              180,
+              70,
+              12,
+              102
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              118,
+              7
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              118,
+              198,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              172,
+              168,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              172,
+              12,
+              10
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              172,
+              120,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              352,
+              182,
+              10,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              334,
+              200,
+              48,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              334,
+              190,
+              334,
+              226,
+              382,
+              226,
+              382,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              300,
+              198
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              140,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              212
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              198,
+              160,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              198,
+              180,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              212
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              198,
+              200,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              198,
+              220,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              212
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              198,
+              240,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              198,
+              260,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              212
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              198,
+              280,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              198,
+              300,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              212
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              212
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74,
+              36,
+              110,
+              18
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              22
+            ],
+            "s": "leafy shoot",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              45,
+              240,
+              45
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              49
+            ],
+            "s": "reservoir",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              118,
+              240,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              114
+            ],
+            "s": "tap",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              236,
+              172,
+              252,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              154
+            ],
+            "s": "air bubble",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              330,
+              172,
+              340,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              336,
+              128
+            ],
+            "s": "capillary tube",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A potometer: a leafy shoot fitted into a rubber bung at the top of a water-filled tube. The tube joins a horizontal capillary tube containing an air bubble, with a scale beneath it. A reservoir with a tap joins the tube, and the end of the capillary dips into a beaker of water."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the movement of the air bubble measure?",
+          "options": [
+            "the rate of water uptake by the shoot",
+            "the rate of photosynthesis",
+            "the volume of oxygen released",
+            "the rate of respiration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a potometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 232,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              70,
+              30,
+              70,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 32 50 A 18 7 0 1 0 68 50 A 18 7 0 1 0 32 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 72 62 A 18 7 0 1 0 108 62 A 18 7 0 1 0 72 62 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 30 84 A 18 7 0 1 0 66 84 A 18 7 0 1 0 30 84 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74 98 A 16 7 0 1 0 106 98 A 16 7 0 1 0 74 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              60,
+              118,
+              20,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              132,
+              16,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              30,
+              32,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              180,
+              70,
+              12,
+              102
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              118,
+              7
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              118,
+              198,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              172,
+              168,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              172,
+              12,
+              10
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              172,
+              120,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              352,
+              182,
+              10,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              334,
+              200,
+              48,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              334,
+              190,
+              334,
+              226,
+              382,
+              226,
+              382,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              300,
+              198
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              140,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              212
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              198,
+              160,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              198,
+              180,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              212
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              198,
+              200,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              198,
+              220,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              212
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              198,
+              240,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              198,
+              260,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              212
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              198,
+              280,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              198,
+              300,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              212
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              212
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74,
+              36,
+              110,
+              18
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              22
+            ],
+            "s": "leafy shoot",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              45,
+              240,
+              45
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              49
+            ],
+            "s": "reservoir",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              118,
+              240,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              114
+            ],
+            "s": "tap",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              236,
+              172,
+              252,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              154
+            ],
+            "s": "air bubble",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              330,
+              172,
+              340,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              336,
+              128
+            ],
+            "s": "capillary tube",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A potometer: a leafy shoot fitted into a rubber bung at the top of a water-filled tube. The tube joins a horizontal capillary tube containing an air bubble, with a scale beneath it. A reservoir with a tap joins the tube, and the end of the capillary dips into a beaker of water."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the tap on the reservoir opened at the end of each reading?",
+          "options": [
+            "to push the air bubble back to the start of the scale",
+            "to let air into the shoot",
+            "to measure the volume of the shoot",
+            "to cool the shoot"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a section through a leaf.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              16,
+              320,
+              16
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              45,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              95,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              120,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              145,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              195,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              245,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              295,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              22,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              42,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              82,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              102,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              122,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              142,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              182,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              202,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              222,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              262,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              282,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              302,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              68
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 27 100 A 13 9 0 1 0 53 100 A 13 9 0 1 0 27 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 57 108 A 13 9 0 1 0 83 108 A 13 9 0 1 0 57 108 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 87 98 A 13 9 0 1 0 113 98 A 13 9 0 1 0 87 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 117 112 A 13 9 0 1 0 143 112 A 13 9 0 1 0 117 112 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 147 100 A 13 9 0 1 0 173 100 A 13 9 0 1 0 147 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 207 106 A 13 9 0 1 0 233 106 A 13 9 0 1 0 207 106 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 237 98 A 13 9 0 1 0 263 98 A 13 9 0 1 0 237 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 267 110 A 13 9 0 1 0 293 110 A 13 9 0 1 0 267 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 292 100 A 13 9 0 1 0 318 100 A 13 9 0 1 0 292 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              190,
+              108,
+              18
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              102,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              196,
+              114,
+              5
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              45,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              145,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              195,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              245,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              295,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 96 135 A 6 8 0 1 0 108 135 A 6 8 0 1 0 96 135 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 119 135 A 6 8 0 1 0 131 135 A 6 8 0 1 0 119 135 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              144,
+              320,
+              144
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              16,
+              350,
+              12
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              16
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              56,
+              350,
+              52
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              56
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              98,
+              350,
+              92
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              96
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              265,
+              116,
+              350,
+              116
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              120
+            ],
+            "s": "D",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              114,
+              136,
+              140,
+              156
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              160
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Cross-section of a leaf with five parts labelled: A the waxy cuticle, B the palisade mesophyll, C the spongy mesophyll, D an air space and E a stoma in the lower epidermis."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does water evaporate inside the leaf?",
+          "options": [
+            "from the surfaces of cells C into spaces D",
+            "from the cuticle A",
+            "from inside the xylem",
+            "from the stoma E only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two stomata, A and B.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 53.0 70 A 12 36 0 1 0 77.0 70 A 12 36 0 1 0 53.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 83.0 70 A 12 36 0 1 0 107.0 70 A 12 36 0 1 0 83.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74.0 70 A 6.0 26 0 1 0 86.0 70 A 6.0 26 0 1 0 74.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              130
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 207.0 70 A 12 36 0 1 0 231.0 70 A 12 36 0 1 0 207.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229.0 70 A 12 36 0 1 0 253.0 70 A 12 36 0 1 0 229.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 228.0 70 A 2.0 26 0 1 0 232.0 70 A 2.0 26 0 1 0 228.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              130
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              60,
+              140,
+              25
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              29
+            ],
+            "s": "guard cell",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Surface view of the lower epidermis of a leaf showing two stomata. Stoma A has curved guard cells with a wide gap between them; stoma B has straight guard cells with almost no gap."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which stoma loses more water vapour?",
+          "options": [
+            "A, because it is open",
+            "B, because it is closed",
+            "A and B lose the same amount",
+            "neither loses water vapour"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Four similar leaves were greased and left to dry. The bar chart shows the results.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "no grease",
+          "upper surface greased",
+          "lower surface greased",
+          "both surfaces greased"
+        ],
+        "series": [
+          {
+            "values": [
+              22,
+              19,
+              6,
+              2
+            ],
+            "label": "none"
+          }
+        ],
+        "xLabel": "leaf",
+        "y": {
+          "label": "loss in mass after 3 days / %",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "Four similar leaves hung up to dry; petroleum jelly (grease) blocks stomata."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the results show?",
+          "options": [
+            "Most stomata are on the lower surface.",
+            "Most stomata are on the upper surface.",
+            "Grease increases water loss.",
+            "Leaves lose no water through stomata."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the effect of temperature on the rate of transpiration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 40,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of transpiration / mm per min",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                20,
+                15
+              ],
+              [
+                25,
+                20
+              ],
+              [
+                30,
+                24
+              ],
+              [
+                35,
+                27
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the rate at 20 °C?",
+          "options": [
+            "15 mm per min",
+            "20 mm per min",
+            "11 mm per min",
+            "24 mm per min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the effect of humidity on transpiration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "relative humidity / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "y": {
+          "label": "rate of transpiration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                9
+              ],
+              [
+                30,
+                7.5
+              ],
+              [
+                50,
+                5.6
+              ],
+              [
+                70,
+                3.6
+              ],
+              [
+                90,
+                1.4
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the rate fall as humidity rises?",
+          "options": [
+            "The water vapour concentration gradient between leaf and air is smaller.",
+            "Stomata open wider.",
+            "Water evaporates faster.",
+            "The xylem becomes blocked."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows potometer readings at different wind speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "wind speed / m per s",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "distance moved by bubble in 5 min / mm",
+            "12",
+            "21",
+            "30",
+            "38",
+            "41"
+          ]
+        ],
+        "caption": "Potometer readings at different wind speeds"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Between which two wind speeds is the increase in distance smallest?",
+          "options": [
+            "3 and 4 m/s",
+            "0 and 1 m/s",
+            "1 and 2 m/s",
+            "2 and 3 m/s"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The scale shows the position of the air bubble in a potometer after 5 minutes.",
+      "diagram": {
+        "kind": "scale",
+        "label": "position of air bubble",
+        "unit": "mm",
+        "min": 0,
+        "max": 50,
+        "major": 10,
+        "minor": 2,
+        "value": 34,
+        "caption": "Bubble position after 5 minutes (it started at 0 mm)."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the rate of bubble movement?",
+          "options": [
+            "6.8 mm per min",
+            "34 mm per min",
+            "3.4 mm per min",
+            "170 mm per min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Water moves up the xylem in a continuous column.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What holds the water molecules together in the column?",
+          "options": [
+            "cohesion between water molecules",
+            "active transport",
+            "root pressure only",
+            "osmosis in the xylem"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A plant is moved from a still, cool room to a warm, windy place.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to its rate of transpiration?",
+          "options": [
+            "It increases.",
+            "It decreases.",
+            "It stays the same.",
+            "It stops."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Leaves have a large internal surface area and many air spaces.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does this affect transpiration?",
+          "options": [
+            "More water can evaporate into the air spaces.",
+            "Less water evaporates.",
+            "Stomata close.",
+            "Xylem carries less water."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a potometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 232,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              70,
+              30,
+              70,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 32 50 A 18 7 0 1 0 68 50 A 18 7 0 1 0 32 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 72 62 A 18 7 0 1 0 108 62 A 18 7 0 1 0 72 62 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 30 84 A 18 7 0 1 0 66 84 A 18 7 0 1 0 30 84 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74 98 A 16 7 0 1 0 106 98 A 16 7 0 1 0 74 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              60,
+              118,
+              20,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              132,
+              16,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              30,
+              32,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              180,
+              70,
+              12,
+              102
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              118,
+              7
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              118,
+              198,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              172,
+              168,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              172,
+              12,
+              10
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              172,
+              120,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              352,
+              182,
+              10,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              334,
+              200,
+              48,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              334,
+              190,
+              334,
+              226,
+              382,
+              226,
+              382,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              300,
+              198
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              140,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              212
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              198,
+              160,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              198,
+              180,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              212
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              198,
+              200,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              198,
+              220,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              212
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              198,
+              240,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              198,
+              260,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              212
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              198,
+              280,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              198,
+              300,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              212
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              212
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74,
+              36,
+              110,
+              18
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              22
+            ],
+            "s": "leafy shoot",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              45,
+              240,
+              45
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              49
+            ],
+            "s": "reservoir",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              118,
+              240,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              114
+            ],
+            "s": "tap",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              236,
+              172,
+              252,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              154
+            ],
+            "s": "air bubble",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              330,
+              172,
+              340,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              336,
+              128
+            ],
+            "s": "capillary tube",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A potometer: a leafy shoot fitted into a rubber bung at the top of a water-filled tube. The tube joins a horizontal capillary tube containing an air bubble, with a scale beneath it. A reservoir with a tap joins the tube, and the end of the capillary dips into a beaker of water."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the shoot must be cut and fitted under water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prevents air entering the xylem."
+            },
+            {
+              "code": "B1",
+              "text": "Air bubbles would block water movement."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the apparatus must be airtight.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So that the bubble only moves as water is taken up by the shoot."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a section through a leaf.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              16,
+              320,
+              16
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              45,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              95,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              120,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              145,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              195,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              245,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              295,
+              18,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              22,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              30,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              42,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              50,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              70,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              82,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              90,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              102,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              110,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              122,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              130,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              142,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              150,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              162,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              182,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              190,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              202,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              210,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              222,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              230,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              250,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              262,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              270,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              282,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              290,
+              68
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              302,
+              34,
+              16,
+              46
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              44
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              56
+            ]
+          },
+          {
+            "t": "dot",
+            "p": [
+              310,
+              68
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 27 100 A 13 9 0 1 0 53 100 A 13 9 0 1 0 27 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 57 108 A 13 9 0 1 0 83 108 A 13 9 0 1 0 57 108 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 87 98 A 13 9 0 1 0 113 98 A 13 9 0 1 0 87 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 117 112 A 13 9 0 1 0 143 112 A 13 9 0 1 0 117 112 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 147 100 A 13 9 0 1 0 173 100 A 13 9 0 1 0 147 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 207 106 A 13 9 0 1 0 233 106 A 13 9 0 1 0 207 106 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 237 98 A 13 9 0 1 0 263 98 A 13 9 0 1 0 237 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 267 110 A 13 9 0 1 0 293 110 A 13 9 0 1 0 267 110 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 292 100 A 13 9 0 1 0 318 100 A 13 9 0 1 0 292 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              190,
+              108,
+              18
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              102,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              196,
+              114,
+              5
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              45,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              145,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              195,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              245,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              295,
+              128,
+              25,
+              14
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 96 135 A 6 8 0 1 0 108 135 A 6 8 0 1 0 96 135 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 119 135 A 6 8 0 1 0 131 135 A 6 8 0 1 0 119 135 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              144,
+              320,
+              144
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              16,
+              350,
+              12
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              16
+            ],
+            "s": "A",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              56,
+              350,
+              52
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              56
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              98,
+              350,
+              92
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              96
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              265,
+              116,
+              350,
+              116
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              354,
+              120
+            ],
+            "s": "D",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              114,
+              136,
+              140,
+              156
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              160
+            ],
+            "s": "E",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Cross-section of a leaf with five parts labelled: A the waxy cuticle, B the palisade mesophyll, C the spongy mesophyll, D an air space and E a stoma in the lower epidermis."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name parts B, C and E.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B: palisade mesophyll."
+            },
+            {
+              "code": "B1",
+              "text": "C: spongy mesophyll."
+            },
+            {
+              "code": "B1",
+              "text": "E: stoma."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how water leaves the leaf.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water evaporates from mesophyll cell surfaces into air spaces."
+            },
+            {
+              "code": "B1",
+              "text": "Water vapour diffuses out through the stomata."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the loss in mass of four greased leaves.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "no grease",
+          "upper surface greased",
+          "lower surface greased",
+          "both surfaces greased"
+        ],
+        "series": [
+          {
+            "values": [
+              22,
+              19,
+              6,
+              2
+            ],
+            "label": "none"
+          }
+        ],
+        "xLabel": "leaf",
+        "y": {
+          "label": "loss in mass after 3 days / %",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "Four similar leaves hung up to dry; petroleum jelly (grease) blocks stomata."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the leaf with no grease lost most mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water vapour lost through stomata on both surfaces."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between the leaf with the upper surface greased and the leaf with the lower surface greased.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lower surface has more stomata."
+            },
+            {
+              "code": "B1",
+              "text": "Greasing the lower surface blocks most stomata, so less water is lost."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the leaf with both surfaces greased still lost a little mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some water lost through the cuticle / grease did not cover completely."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the effect of temperature on the rate of transpiration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 40,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of transpiration / mm per min",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                20,
+                15
+              ],
+              [
+                25,
+                20
+              ],
+              [
+                30,
+                24
+              ],
+              [
+                35,
+                27
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rate increases as temperature increases."
+            },
+            {
+              "code": "B1",
+              "text": "Quote: from 4 mm/min at 5 °C to 27 mm/min at 35 °C."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water molecules have more kinetic energy, so evaporation and diffusion are faster."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-027",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows the effect of humidity on the rate of transpiration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "relative humidity / %",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "y": {
+          "label": "rate of transpiration / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                9
+              ],
+              [
+                30,
+                7.5
+              ],
+              [
+                50,
+                5.6
+              ],
+              [
+                70,
+                3.6
+              ],
+              [
+                90,
+                1.4
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rate decreases as humidity increases."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air outside the leaf contains more water vapour."
+            },
+            {
+              "code": "B1",
+              "text": "Smaller concentration gradient, so slower diffusion of water vapour out of stomata."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows potometer readings at different wind speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "wind speed / m per s",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "distance moved by bubble in 5 min / mm",
+            "12",
+            "21",
+            "30",
+            "38",
+            "41"
+          ]
+        ],
+        "caption": "Potometer readings at different wind speeds"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of wind speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distance increases as wind speed increases."
+            },
+            {
+              "code": "B1",
+              "text": "Levels off at high wind speed (3–4 m/s)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why wind increases transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Moving air removes water vapour from around the leaf, keeping the gradient steep."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-029",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows transpiration and water uptake by a plant over 24 hours.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time of day / h",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "rate / g per hour",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                14,
+                11
+              ],
+              [
+                16,
+                9
+              ],
+              [
+                20,
+                3
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            "style": "curve",
+            "label": "transpiration"
+          },
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                1.6
+              ],
+              [
+                8,
+                2.6
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                16,
+                10
+              ],
+              [
+                20,
+                6
+              ],
+              [
+                24,
+                3
+              ]
+            ],
+            "style": "curve",
+            "label": "water uptake"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the rate of transpiration changes over the day.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Low at night, rises from about 06:00 to a peak at 14:00, then falls."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why water uptake lags behind transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Transpiration creates tension that pulls water up the xylem."
+            },
+            {
+              "code": "B1",
+              "text": "Water uptake from the soil follows/replaces water already lost."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why transpiration is greater than uptake around midday, and the effect on the plant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water lost faster than it is replaced."
+            },
+            {
+              "code": "B1",
+              "text": "Cells lose turgor / plant may wilt."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Water moves from the roots to the leaves through the xylem.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how transpiration causes water to move up the xylem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water evaporates from leaves and diffuses out of stomata."
+            },
+            {
+              "code": "B1",
+              "text": "This creates a tension (transpiration pull) in the xylem."
+            },
+            {
+              "code": "B1",
+              "text": "Water molecules are held together by cohesion, so the whole column is pulled up."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows stomata A and B.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 53.0 70 A 12 36 0 1 0 77.0 70 A 12 36 0 1 0 53.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 83.0 70 A 12 36 0 1 0 107.0 70 A 12 36 0 1 0 83.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74.0 70 A 6.0 26 0 1 0 86.0 70 A 6.0 26 0 1 0 74.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              130
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 207.0 70 A 12 36 0 1 0 231.0 70 A 12 36 0 1 0 207.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229.0 70 A 12 36 0 1 0 253.0 70 A 12 36 0 1 0 229.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 228.0 70 A 2.0 26 0 1 0 232.0 70 A 2.0 26 0 1 0 228.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              130
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              60,
+              140,
+              25
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              29
+            ],
+            "s": "guard cell",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Surface view of the lower epidermis of a leaf showing two stomata. Stoma A has curved guard cells with a wide gap between them; stoma B has straight guard cells with almost no gap."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the cells that surround each stoma.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Guard cells."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why stomata close on hot, dry days.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To reduce water loss by transpiration / prevent wilting."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants wilt when they lose more water than they take up.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how wilting happens.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cells lose water by osmosis and become flaccid."
+            },
+            {
+              "code": "B1",
+              "text": "Turgor pressure no longer supports the leaves and stem."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cacti live in deserts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two features of cacti that reduce transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Leaves reduced to spines (small surface area)."
+            },
+            {
+              "code": "B1",
+              "text": "Thick waxy cuticle / few stomata / stomata open at night."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Plants lose water from their leaves.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loss of water vapour from leaves (by evaporation and diffusion through stomata)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Transpiration has benefits for a plant.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits of transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pulls water and mineral ions up the xylem."
+            },
+            {
+              "code": "B1",
+              "text": "Cools the leaves by evaporation."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Stomata are open in the light.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why stomata being open in the light is a compromise for the plant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Needed for carbon dioxide to enter for photosynthesis."
+            },
+            {
+              "code": "B1",
+              "text": "But water vapour is lost through them."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The scale shows the position of an air bubble in a potometer after 5 minutes.",
+      "diagram": {
+        "kind": "scale",
+        "label": "position of air bubble",
+        "unit": "mm",
+        "min": 0,
+        "max": 50,
+        "major": 10,
+        "minor": 2,
+        "value": 34,
+        "caption": "Bubble position after 5 minutes (it started at 0 mm)."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Read the position of the bubble.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "34 mm."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the rate of bubble movement in mm per minute.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "34 ÷ 5 = 6.8 mm/min."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Gardeners often water plants in the evening and place cuttings in plastic bags.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a plastic bag helps a cutting with no roots survive.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air inside becomes humid."
+            },
+            {
+              "code": "B1",
+              "text": "Less transpiration, so the cutting does not wilt."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-8.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student uses a potometer to investigate the effect of wind speed on transpiration.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 232,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              70,
+              30,
+              70,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 32 50 A 18 7 0 1 0 68 50 A 18 7 0 1 0 32 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 72 62 A 18 7 0 1 0 108 62 A 18 7 0 1 0 72 62 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 30 84 A 18 7 0 1 0 66 84 A 18 7 0 1 0 30 84 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74 98 A 16 7 0 1 0 106 98 A 16 7 0 1 0 74 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              60,
+              118,
+              20,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              132,
+              16,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              30,
+              32,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              180,
+              70,
+              12,
+              102
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              118,
+              7
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              118,
+              198,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              172,
+              168,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              172,
+              12,
+              10
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              172,
+              120,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              352,
+              182,
+              10,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              334,
+              200,
+              48,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              334,
+              190,
+              334,
+              226,
+              382,
+              226,
+              382,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              300,
+              198
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              140,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              212
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              198,
+              160,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              198,
+              180,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              212
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              198,
+              200,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              198,
+              220,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              212
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              198,
+              240,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              198,
+              260,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              212
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              198,
+              280,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              198,
+              300,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              212
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              212
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74,
+              36,
+              110,
+              18
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              22
+            ],
+            "s": "leafy shoot",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              45,
+              240,
+              45
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              49
+            ],
+            "s": "reservoir",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              118,
+              240,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              114
+            ],
+            "s": "tap",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              236,
+              172,
+              252,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              154
+            ],
+            "s": "air bubble",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              330,
+              172,
+              340,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              336,
+              128
+            ],
+            "s": "capillary tube",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A potometer: a leafy shoot fitted into a rubber bung at the top of a water-filled tube. The tube joins a horizontal capillary tube containing an air bubble, with a scale beneath it. A reservoir with a tap joins the tube, and the end of the capillary dips into a beaker of water."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she would carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a fan at different distances/speed settings."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the distance the bubble moves in a fixed time."
+            },
+            {
+              "code": "B1",
+              "text": "Reset the bubble and repeat at each wind speed."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature / light intensity."
+            },
+            {
+              "code": "B1",
+              "text": "Same shoot / humidity."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows potometer readings at different wind speeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "wind speed / m per s",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "distance moved by bubble in 5 min / mm",
+            "12",
+            "21",
+            "30",
+            "38",
+            "41"
+          ]
+        ],
+        "caption": "Potometer readings at different wind speeds"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the rate of bubble movement at 2 m/s in mm per min.",
+          "answer": 6.0,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.0 mm/min"
+            }
+          ],
+          "working": "30 ÷ 5 = 6.0 mm/min",
+          "unit": "mm/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the increase is smaller between 3 and 4 m/s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Another factor limits the rate (e.g. stomata partly close / water supply)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Use the wind speed results to draw a graph.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "wind speed / m per s",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "distance moved by bubble in 5 min / mm",
+            "12",
+            "21",
+            "30",
+            "38",
+            "41"
+          ]
+        ],
+        "caption": "Potometer readings at different wind speeds"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot distance against wind speed and draw a smooth curve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correctly plotted."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve of best fit."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-042",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The capillary tube of a potometer has a radius of 0.5 mm. The bubble moves 40 mm in 10 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the volume of water taken up in mm³ (volume = π r² × distance).",
+          "answer": 31.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.14 × 0.5² × 40 = 31.4"
+            },
+            {
+              "code": "A1",
+              "text": "31.4 mm³"
+            }
+          ],
+          "working": "3.14 × 0.5² × 40 = 31.4 = 31.4 mm³",
+          "unit": "mm³"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the rate of water uptake in mm³ per minute.",
+          "answer": 3.14,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.14 mm³/min"
+            }
+          ],
+          "working": "31.4 ÷ 10 = 3.14 mm³/min",
+          "unit": "mm³/min"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A potometer measures water uptake, not transpiration.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 232,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              70,
+              30,
+              70,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 32 50 A 18 7 0 1 0 68 50 A 18 7 0 1 0 32 50 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 72 62 A 18 7 0 1 0 108 62 A 18 7 0 1 0 72 62 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 30 84 A 18 7 0 1 0 66 84 A 18 7 0 1 0 30 84 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74 98 A 16 7 0 1 0 106 98 A 16 7 0 1 0 74 98 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              60,
+              118,
+              20,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              132,
+              16,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              30,
+              32,
+              40
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              180,
+              70,
+              12,
+              102
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              118,
+              7
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              174,
+              118,
+              198,
+              118
+            ],
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              62,
+              172,
+              168,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              172,
+              12,
+              10
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              242,
+              172,
+              120,
+              10
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              352,
+              182,
+              10,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              334,
+              200,
+              48,
+              26
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              334,
+              190,
+              334,
+              226,
+              382,
+              226,
+              382,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              300,
+              198
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              198,
+              140,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              212
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              198,
+              160,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              198,
+              180,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              212
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              198,
+              200,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              198,
+              220,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              212
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              198,
+              240,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              198,
+              260,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              212
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              198,
+              280,
+              192
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              198,
+              300,
+              189
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              212
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              212
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74,
+              36,
+              110,
+              18
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              22
+            ],
+            "s": "leafy shoot",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              45,
+              240,
+              45
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              49
+            ],
+            "s": "reservoir",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              194,
+              118,
+              240,
+              110
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              244,
+              114
+            ],
+            "s": "tap",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              236,
+              172,
+              252,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              154
+            ],
+            "s": "air bubble",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              330,
+              172,
+              340,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              336,
+              128
+            ],
+            "s": "capillary tube",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A potometer: a leafy shoot fitted into a rubber bung at the top of a water-filled tube. The tube joins a horizontal capillary tube containing an air bubble, with a scale beneath it. A reservoir with a tap joins the tube, and the end of the capillary dips into a beaker of water."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why water uptake is not exactly equal to the rate of transpiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some water is used in photosynthesis / to keep cells turgid."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one source of error when using a potometer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air leaks / difficult to keep conditions constant / bubble position hard to read."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student investigates which surface of a leaf loses more water using petroleum jelly.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "no grease",
+          "upper surface greased",
+          "lower surface greased",
+          "both surfaces greased"
+        ],
+        "series": [
+          {
+            "values": [
+              22,
+              19,
+              6,
+              2
+            ],
+            "label": "none"
+          }
+        ],
+        "xLabel": "leaf",
+        "y": {
+          "label": "loss in mass after 3 days / %",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "caption": "Four similar leaves hung up to dry; petroleum jelly (grease) blocks stomata."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use four similar leaves; grease none, upper, lower and both surfaces."
+            },
+            {
+              "code": "B1",
+              "text": "Weigh each leaf at the start."
+            },
+            {
+              "code": "B1",
+              "text": "Hang them up for a few days and reweigh; calculate percentage loss."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-045",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A leaf had a mass of 2.50 g at the start and 1.95 g after 3 days.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage loss in mass.",
+          "answer": 22.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2.50 − 1.95 = 0.55"
+            },
+            {
+              "code": "A1",
+              "text": "22.0 %"
+            }
+          ],
+          "working": "2.50 − 1.95 = 0.55, 0.55 ÷ 2.50 × 100 = 22.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why percentage change is used instead of change in mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Leaves have different starting masses, so results can be compared fairly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses cobalt chloride paper to compare stomata on each leaf surface.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the colour change of cobalt chloride paper when water is present.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Blue to pink."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict which surface turns the paper pink faster and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lower surface – it has more stomata."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A plant in a pot on a balance is used to measure water loss.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / h",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "mass of plant and pot / g",
+            "452.0",
+            "450.5",
+            "449.0",
+            "447.5",
+            "446.0"
+          ]
+        ],
+        "caption": "Mass of potted plant"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of water loss in g per hour.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(452.0 − 446.0) ÷ 4 = 1.5 g/h."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the pot and soil are covered with a plastic bag.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So mass loss is only from the leaves (not evaporation from the soil)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-048",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "A student paints clear nail varnish on the lower surface of a leaf, peels it off and views it under a microscope.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 53.0 70 A 12 36 0 1 0 77.0 70 A 12 36 0 1 0 53.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 83.0 70 A 12 36 0 1 0 107.0 70 A 12 36 0 1 0 83.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 74.0 70 A 6.0 26 0 1 0 86.0 70 A 6.0 26 0 1 0 74.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              130
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 207.0 70 A 12 36 0 1 0 231.0 70 A 12 36 0 1 0 207.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229.0 70 A 12 36 0 1 0 253.0 70 A 12 36 0 1 0 229.0 70 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 228.0 70 A 2.0 26 0 1 0 232.0 70 A 2.0 26 0 1 0 228.0 70 Z"
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              130
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              60,
+              140,
+              25
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              29
+            ],
+            "s": "guard cell",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Surface view of the lower epidermis of a leaf showing two stomata. Stoma A has curved guard cells with a wide gap between them; stoma B has straight guard cells with almost no gap."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what she would see.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Outlines of epidermal cells and stomata with guard cells."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "She counts 24 stomata in a field of view of area 0.12 mm². Calculate the number of stomata per mm².",
+          "answer": 200,
+          "points": [
+            {
+              "code": "A1",
+              "text": "200 per mm²"
+            }
+          ],
+          "working": "24 ÷ 0.12 = 200 per mm²",
+          "unit": "per mm²"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-049",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student compares transpiration at 15 °C and 30 °C using a potometer and one reading each.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 40,
+          "step": 10
+        },
+        "y": {
+          "label": "rate of transpiration / mm per min",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                4
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                20,
+                15
+              ],
+              [
+                25,
+                20
+              ],
+              [
+                30,
+                24
+              ],
+              [
+                35,
+                27
+              ]
+            ],
+            "style": "line"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat readings at each temperature and calculate a mean."
+            },
+            {
+              "code": "B1",
+              "text": "Test more temperatures / control light and wind."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-8.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a potometer investigation of light intensity, the lamp is moved closer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a heat shield (beaker of water) is placed between the lamp and the shoot.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To stop temperature changing, so only light intensity varies."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

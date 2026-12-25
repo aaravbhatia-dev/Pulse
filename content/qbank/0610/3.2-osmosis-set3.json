@@ -1,0 +1,2376 @@
+{
+  "subject": "0610",
+  "topicId": "0610-3.2",
+  "questions": [
+    {
+      "id": "0610-3.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Osmosis is a special type of diffusion.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes osmosis?",
+          "options": [
+            "net movement of water through a partially permeable membrane from a dilute to a more concentrated solution",
+            "movement of sugar through a membrane",
+            "movement of water using energy",
+            "movement of salt from high to low concentration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows Visking tubing containing sucrose solution in water.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              130,
+              160,
+              110
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              50,
+              110,
+              50,
+              240,
+              210,
+              240,
+              210,
+              110
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 110 130 L 110 210 Q 130 230 150 210 L 150 130 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              126,
+              20,
+              8,
+              112
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              127,
+              60,
+              6,
+              72
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              100,
+              140,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              60,
+              140,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              104
+            ],
+            "s": "level at start",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              64
+            ],
+            "s": "level after 1 hour",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              220
+            ],
+            "s": "water",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A Visking tubing bag filled with concentrated sucrose solution, tied to a long capillary tube, stands in a beaker of distilled water. The liquid level in the capillary tube is marked at the start; after an hour it has risen."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the liquid rise in the capillary tube?",
+          "options": [
+            "Water moves into the tubing by osmosis.",
+            "Sucrose moves out of the tubing.",
+            "Water evaporates from the beaker.",
+            "Sucrose molecules expand."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows three plant cells after being placed in different solutions.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              34.0,
+              24.0,
+              92,
+              82
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              44,
+              34,
+              72,
+              62
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              134
+            ],
+            "s": "X",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              161.0,
+              26.0,
+              88,
+              78
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              173,
+              38,
+              64,
+              54
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              134
+            ],
+            "s": "Y",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 305 35 Q 330 28 355 38 Q 362 65 352 92 Q 330 100 308 90 Q 298 62 305 35 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 315 48 Q 330 44 344 50 Q 348 65 342 80 Q 330 86 318 80 Q 312 64 315 48 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              134
+            ],
+            "s": "Z",
+            "bold": true
+          }
+        ],
+        "alt": "Three plant cells seen under a microscope after being placed in different solutions. Cell X: the vacuole is large and the cytoplasm presses against the cell wall. Cell Y: the cell is slightly soft with the membrane just touching the wall. Cell Z: the cytoplasm and membrane have shrunk away from the cell wall."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which cell is plasmolysed?",
+          "options": [
+            "Z",
+            "X",
+            "Y",
+            "none of them"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows three plant cells.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              34.0,
+              24.0,
+              92,
+              82
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              44,
+              34,
+              72,
+              62
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              134
+            ],
+            "s": "X",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              161.0,
+              26.0,
+              88,
+              78
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              173,
+              38,
+              64,
+              54
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              134
+            ],
+            "s": "Y",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 305 35 Q 330 28 355 38 Q 362 65 352 92 Q 330 100 308 90 Q 298 62 305 35 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 315 48 Q 330 44 344 50 Q 348 65 342 80 Q 330 86 318 80 Q 312 64 315 48 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              134
+            ],
+            "s": "Z",
+            "bold": true
+          }
+        ],
+        "alt": "Three plant cells seen under a microscope after being placed in different solutions. Cell X: the vacuole is large and the cytoplasm presses against the cell wall. Cell Y: the cell is slightly soft with the membrane just touching the wall. Cell Z: the cytoplasm and membrane have shrunk away from the cell wall."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which cell was placed in distilled water?",
+          "options": [
+            "X",
+            "Y",
+            "Z",
+            "all of them"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the percentage change in mass of potato cylinders.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "sucrose concentration / mol/dm³",
+          "min": 0,
+          "max": 0.8,
+          "step": 0.1
+        },
+        "y": {
+          "label": "percentage change in mass / %",
+          "min": -14,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                12.0
+              ],
+              [
+                0.2,
+                4.8
+              ],
+              [
+                0.4,
+                -3.2
+              ],
+              [
+                0.6,
+                -8.0
+              ],
+              [
+                0.8,
+                -12.0
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Percentage change in mass of potato cylinders"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what concentration is there no net movement of water?",
+          "options": [
+            "about 0.3 mol/dm³",
+            "0.0 mol/dm³",
+            "0.6 mol/dm³",
+            "0.8 mol/dm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Animal cells have no cell wall.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to a red blood cell in distilled water?",
+          "options": [
+            "It swells and bursts.",
+            "It shrinks.",
+            "It becomes plasmolysed.",
+            "It becomes turgid and stays the same size."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Water moves by osmosis between solutions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about water potential is correct?",
+          "options": [
+            "Water moves from higher water potential to lower water potential.",
+            "Water moves from lower to higher water potential.",
+            "Pure water has the lowest water potential.",
+            "Concentrated solutions have high water potential."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Plants wilt on hot days.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Cells lose water and become flaccid.",
+            "Cells gain too much water.",
+            "Cells become turgid.",
+            "Cell walls dissolve."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Potato cylinders lose mass in 0.6 mol/dm³ sucrose solution.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "sucrose concentration / mol/dm³",
+          "min": 0,
+          "max": 0.8,
+          "step": 0.1
+        },
+        "y": {
+          "label": "percentage change in mass / %",
+          "min": -14,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                12.0
+              ],
+              [
+                0.2,
+                4.8
+              ],
+              [
+                0.4,
+                -3.2
+              ],
+              [
+                0.6,
+                -8.0
+              ],
+              [
+                0.8,
+                -12.0
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Percentage change in mass of potato cylinders"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this show?",
+          "options": [
+            "The solution is more concentrated than the potato cell sap.",
+            "The solution is more dilute than the cell sap.",
+            "Sucrose entered the potato.",
+            "The cells gained water."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Turgor pressure supports non-woody plants.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What causes turgor pressure?",
+          "options": [
+            "water entering the vacuole pushing the cytoplasm against the cell wall",
+            "cellulose being made",
+            "air in the vacuole",
+            "minerals stored in the cell wall"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Salt is spread on slugs in some gardens.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does this harm slugs?",
+          "options": [
+            "Water leaves their cells by osmosis.",
+            "Salt enters their cells by osmosis.",
+            "They absorb too much water.",
+            "Salt blocks their lungs."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-022",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define",
+        "Explain"
+      ],
+      "stem": "The diagram shows Visking tubing containing sucrose solution.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              130,
+              160,
+              110
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              50,
+              110,
+              50,
+              240,
+              210,
+              240,
+              210,
+              110
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 110 130 L 110 210 Q 130 230 150 210 L 150 130 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              126,
+              20,
+              8,
+              112
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              127,
+              60,
+              6,
+              72
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              100,
+              140,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              60,
+              140,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              104
+            ],
+            "s": "level at start",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              64
+            ],
+            "s": "level after 1 hour",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              220
+            ],
+            "s": "water",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A Visking tubing bag filled with concentrated sucrose solution, tied to a long capillary tube, stands in a beaker of distilled water. The liquid level in the capillary tube is marked at the start; after an hour it has risen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define osmosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The net movement of water molecules from a region of higher water concentration (dilute solution) to lower water concentration (concentrated solution) through a partially permeable membrane."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the level in the capillary tube rises.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the tubing by osmosis."
+            },
+            {
+              "code": "B1",
+              "text": "Sucrose molecules are too large to pass through the membrane."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the masses of potato cylinders before and after two hours in sucrose solutions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "sucrose concentration / mol/dm³",
+          "0.0",
+          "0.2",
+          "0.4",
+          "0.6",
+          "0.8"
+        ],
+        "rows": [
+          [
+            "mass at start / g",
+            "2.50",
+            "2.48",
+            "2.52",
+            "2.50",
+            "2.49"
+          ],
+          [
+            "mass after 2 h / g",
+            "2.80",
+            "2.60",
+            "2.44",
+            "2.30",
+            "2.19"
+          ]
+        ],
+        "caption": "Potato cylinders in sucrose solutions"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass in 0.0 mol/dm³ solution.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(2.80 − 2.50) ÷ 2.50 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "12 %"
+            }
+          ],
+          "working": "(2.80 − 2.50) ÷ 2.50 × 100 = 12 %",
+          "unit": "%"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass in 0.8 mol/dm³ solution.",
+          "answer": -12.048192771084347,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(2.19 − 2.49) ÷ 2.49 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "-12 %"
+            }
+          ],
+          "working": "(2.19 − 2.49) ÷ 2.49 × 100 = -12 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why percentage change is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The starting masses were different."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the percentage change in mass of potato cylinders.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "sucrose concentration / mol/dm³",
+          "min": 0,
+          "max": 0.8,
+          "step": 0.1
+        },
+        "y": {
+          "label": "percentage change in mass / %",
+          "min": -14,
+          "max": 14,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                12.0
+              ],
+              [
+                0.2,
+                4.8
+              ],
+              [
+                0.4,
+                -3.2
+              ],
+              [
+                0.6,
+                -8.0
+              ],
+              [
+                0.8,
+                -12.0
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Percentage change in mass of potato cylinders"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the concentration of the potato cell sap.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 0.3 mol/dm³ (where the line crosses 0%)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the gain in mass at 0.0 mol/dm³.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the cells by osmosis from the dilute solution."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows three plant cells.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              34.0,
+              24.0,
+              92,
+              82
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              44,
+              34,
+              72,
+              62
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              134
+            ],
+            "s": "X",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              161.0,
+              26.0,
+              88,
+              78
+            ],
+            "fill": "light",
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              173,
+              38,
+              64,
+              54
+            ],
+            "fill": "water",
+            "r": 8
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              134
+            ],
+            "s": "Y",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              20,
+              100,
+              90
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 305 35 Q 330 28 355 38 Q 362 65 352 92 Q 330 100 308 90 Q 298 62 305 35 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 315 48 Q 330 44 344 50 Q 348 65 342 80 Q 330 86 318 80 Q 312 64 315 48 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              134
+            ],
+            "s": "Z",
+            "bold": true
+          }
+        ],
+        "alt": "Three plant cells seen under a microscope after being placed in different solutions. Cell X: the vacuole is large and the cytoplasm presses against the cell wall. Cell Y: the cell is slightly soft with the membrane just touching the wall. Cell Z: the cytoplasm and membrane have shrunk away from the cell wall."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the appearance of cell Z.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cytoplasm and membrane have pulled away from the cell wall; vacuole is small."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the condition of cell Z and explain how it occurred.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plasmolysis."
+            },
+            {
+              "code": "B1",
+              "text": "Water left the cell by osmosis into a more concentrated solution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-026",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Turgor pressure keeps non-woody plants upright.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how turgor pressure develops.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the vacuole by osmosis."
+            },
+            {
+              "code": "B1",
+              "text": "The cell swells and pushes against the inelastic cell wall."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the cell does not burst.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cell wall resists further expansion."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Animal cells and plant cells behave differently in distilled water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare what happens to a red blood cell and a plant cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Red blood cell swells and bursts (no cell wall)."
+            },
+            {
+              "code": "B1",
+              "text": "Plant cell becomes turgid but does not burst (cell wall)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Limp lettuce leaves become crisp after being placed in cold water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the cells by osmosis."
+            },
+            {
+              "code": "B1",
+              "text": "Cells become turgid and the leaf becomes firm."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Water potential explains the direction of osmosis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why water moves from soil water into root hair cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Soil water has a higher water potential than the cell sap."
+            },
+            {
+              "code": "B1",
+              "text": "Water moves down a water potential gradient through the partially permeable membrane."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why adding too much fertiliser can make plants wilt.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Soil water becomes more concentrated (lower water potential) than cell sap, so water leaves the roots."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hospital drips contain salt solution with the same concentration as blood plasma.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why pure water is not used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water would enter red blood cells by osmosis and they could burst."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what would happen if the drip was too concentrated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water would leave the cells, which would shrink."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Fruit can be preserved in concentrated sugar solution (jam).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this stops bacteria growing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water leaves the bacteria by osmosis."
+            },
+            {
+              "code": "B1",
+              "text": "They become dehydrated and cannot reproduce."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Cell membranes are partially permeable.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what “partially permeable” means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Allows some molecules (e.g. water) to pass through but not others (e.g. sucrose)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A plant cell is placed in a solution with the same water potential as its cell sap.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why its mass does not change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water molecules move in and out at equal rates – no net movement."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the cell would look like.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slightly flaccid / membrane just touching the wall."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Freshwater fish live in water that is more dilute than their body fluids.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the direction of water movement across the gills.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Into the fish by osmosis."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the fish removes the excess water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Produces large amounts of dilute urine."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows Visking tubing containing sucrose solution.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              130,
+              160,
+              110
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              50,
+              110,
+              50,
+              240,
+              210,
+              240,
+              210,
+              110
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 110 130 L 110 210 Q 130 230 150 210 L 150 130 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              126,
+              20,
+              8,
+              112
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              127,
+              60,
+              6,
+              72
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              100,
+              140,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              60,
+              140,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              104
+            ],
+            "s": "level at start",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              64
+            ],
+            "s": "level after 1 hour",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              220
+            ],
+            "s": "water",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A Visking tubing bag filled with concentrated sucrose solution, tied to a long capillary tube, stands in a beaker of distilled water. The liquid level in the capillary tube is marked at the start; after an hour it has risen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict what would happen if the beaker contained sucrose solution more concentrated than that in the tubing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The level in the capillary tube would fall."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain your answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water moves out of the tubing by osmosis."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of sucrose concentration on potato tissue.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut equal-sized potato cylinders with a cork borer, blot dry and weigh."
+            },
+            {
+              "code": "B1",
+              "text": "Place one in each sucrose solution (0.0–0.8 mol/dm³) for the same time."
+            },
+            {
+              "code": "B1",
+              "text": "Remove, blot dry and reweigh; calculate percentage change in mass."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Size/surface area of cylinders."
+            },
+            {
+              "code": "B1",
+              "text": "Time / temperature / volume of solution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Use the potato results to draw a graph.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "concentration / mol/dm³",
+          "0.0",
+          "0.2",
+          "0.4",
+          "0.6",
+          "0.8"
+        ],
+        "rows": [
+          [
+            "percentage change in mass / %",
+            "+12.0",
+            "+4.8",
+            "−3.2",
+            "−8.0",
+            "−12.0"
+          ]
+        ],
+        "caption": "Percentage change"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot percentage change in mass against concentration and draw a line of best fit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units; negative values shown."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Line of best fit."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use your graph to estimate the concentration where there is no change in mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 0.3 mol/dm³."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student forgets to blot the potato cylinders dry before weighing them at the end.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect on the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Surface water adds mass, so the final masses are too high."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one other improvement to the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat each concentration three times and use the mean."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student sets up Visking tubing containing sucrose solution in a beaker of water.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              130,
+              160,
+              110
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              50,
+              110,
+              50,
+              240,
+              210,
+              240,
+              210,
+              110
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 110 130 L 110 210 Q 130 230 150 210 L 150 130 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              126,
+              20,
+              8,
+              112
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              127,
+              60,
+              6,
+              72
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              100,
+              140,
+              100
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              60,
+              140,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              104
+            ],
+            "s": "level at start",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              146,
+              64
+            ],
+            "s": "level after 1 hour",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              220
+            ],
+            "s": "water",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A Visking tubing bag filled with concentrated sucrose solution, tied to a long capillary tube, stands in a beaker of distilled water. The liquid level in the capillary tube is marked at the start; after an hour it has risen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she would measure the rate of osmosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Record the level in the capillary tube at regular time intervals."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the tubing is rinsed before being placed in the beaker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To remove any sucrose on the outside."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student records the height of liquid in a capillary tube attached to Visking tubing.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "rows": [
+          [
+            "height / mm",
+            "10",
+            "22",
+            "32",
+            "40",
+            "46"
+          ]
+        ],
+        "caption": "Capillary tube readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of rise over 20 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(46 − 10) ÷ 20 = 1.8 mm/min."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the rate slows down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sucrose solution becomes more dilute as water enters / concentration gradient falls."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student observes red onion epidermis in salt solution under a microscope.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what she sees.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The coloured cytoplasm/vacuole shrinks away from the cell wall."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she could make the cells recover.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Replace the salt solution with water (draw through with filter paper)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-042",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A potato cylinder has mass 3.20 g at the start and 2.88 g at the end.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass.",
+          "answer": -10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(2.88 − 3.20) ÷ 3.20 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "-10 %"
+            }
+          ],
+          "working": "(2.88 − 3.20) ÷ 3.20 × 100 = -10 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether the solution was more or less concentrated than the cell sap.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More concentrated."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the potato investigation, the student changes the sucrose concentration.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: sucrose concentration."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: (percentage) change in mass."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the length of potato strips after 30 minutes in salt solutions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "salt concentration / %",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "change in length / mm",
+            "+3",
+            "+1",
+            "−1",
+            "−3"
+          ]
+        ],
+        "caption": "Potato strip lengths"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Strips lengthen in dilute solutions and shorten in concentrated solutions."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why length is less sensitive than mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small changes in length are harder to measure accurately."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to use egg cells (eggs with the shell dissolved) to model osmosis in animal cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she could show water entering the egg.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Weigh the egg, place in distilled water, reweigh after a set time."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the result in concentrated syrup.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The egg loses mass (water leaves)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student uses potato cylinders from different potatoes for each concentration.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is a problem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different potatoes may have different cell sap concentrations."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut all cylinders from the same potato."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses a cork borer and scalpel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut on a tile, away from the body."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.2-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student places a slice of cucumber in concentrated salt solution for an hour.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does the slice change?",
+          "options": [
+            "It becomes soft and floppy as water leaves its cells.",
+            "It becomes firmer as water enters.",
+            "It gains mass.",
+            "Nothing changes."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Root hair cells absorb water from the soil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how water enters root hair cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "By osmosis from the dilute soil water into the more concentrated cell sap."
+            },
+            {
+              "code": "B1",
+              "text": "Through the partially permeable cell membrane."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.2-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student weighs raisins before and after soaking them in water for a day.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "raisin",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "mass before / g",
+            "0.52",
+            "0.48",
+            "0.55"
+          ],
+          [
+            "mass after / g",
+            "0.86",
+            "0.80",
+            "0.92"
+          ]
+        ],
+        "caption": "Raisin masses"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the raisins gain mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water enters the raisin cells by osmosis (cell contents more concentrated)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the percentage change is calculated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Raisins have different starting masses."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

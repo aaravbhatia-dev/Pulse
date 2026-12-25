@@ -1,0 +1,2014 @@
+{
+  "subject": "0610",
+  "topicId": "0610-15.1",
+  "questions": [
+    {
+      "id": "0610-15.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a water flea used to study the effect of drugs.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 60 Q 150 20 220 50 Q 260 90 230 150 Q 190 190 120 170 Q 70 150 80 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              80,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 157 70 A 18 10 0 1 0 193 70 A 18 10 0 1 0 157 70 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              70,
+              30,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              20,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              46,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              150,
+              280,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              175,
+              70,
+              210,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              24
+            ],
+            "s": "heart",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              92,
+              80,
+              60,
+              130
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              134
+            ],
+            "s": "eye",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A water flea (Daphnia) seen through a microscope. Its body is transparent, so the beating heart near the top of its back can be seen."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is Daphnia useful for this investigation?",
+          "options": [
+            "Its body is transparent, so its heart can be seen beating.",
+            "It has no heart.",
+            "It photosynthesises.",
+            "It is a mammal."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the effect of caffeine on Daphnia heart rate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "caffeine concentration / %",
+          "0",
+          "0.01",
+          "0.02",
+          "0.04",
+          "0.08"
+        ],
+        "rows": [
+          [
+            "mean heart rate of Daphnia / beats per min",
+            "210",
+            "232",
+            "251",
+            "275",
+            "296"
+          ]
+        ],
+        "caption": "Effect of caffeine on Daphnia heart rate"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What effect does caffeine have?",
+          "options": [
+            "It increases heart rate.",
+            "It decreases heart rate.",
+            "It has no effect.",
+            "It stops the heart."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the effect of caffeine on Daphnia heart rate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "caffeine concentration / %",
+          "0",
+          "0.01",
+          "0.02",
+          "0.04",
+          "0.08"
+        ],
+        "rows": [
+          [
+            "mean heart rate of Daphnia / beats per min",
+            "210",
+            "232",
+            "251",
+            "275",
+            "296"
+          ]
+        ],
+        "caption": "Effect of caffeine on Daphnia heart rate"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the percentage increase in heart rate from 0% to 0.08% caffeine?",
+          "options": [
+            "41%",
+            "86%",
+            "29%",
+            "141%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the results of a drug trial.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "group",
+          "number of patients",
+          "number whose headache went within 1 hour"
+        ],
+        "rows": [
+          [
+            "new painkiller",
+            "200",
+            "150"
+          ],
+          [
+            "placebo (tablet with no drug)",
+            "200",
+            "50"
+          ]
+        ],
+        "caption": "Results of a drug trial"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage of patients taking the new painkiller felt better within 1 hour?",
+          "options": [
+            "75%",
+            "50%",
+            "25%",
+            "150%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the results of a drug trial.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "group",
+          "number of patients",
+          "number whose headache went within 1 hour"
+        ],
+        "rows": [
+          [
+            "new painkiller",
+            "200",
+            "150"
+          ],
+          [
+            "placebo (tablet with no drug)",
+            "200",
+            "50"
+          ]
+        ],
+        "caption": "Results of a drug trial"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a placebo group included?",
+          "options": [
+            "to compare with the drug and show its real effect",
+            "to make more patients feel better",
+            "to test a second drug",
+            "to reduce the dose"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Drugs affect the body.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the best description of a drug?",
+          "options": [
+            "any substance taken into the body that modifies or affects chemical reactions in the body",
+            "any substance that kills bacteria",
+            "a substance only obtained from plants",
+            "any food that provides energy"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some drugs are medicinal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a medicinal drug?",
+          "options": [
+            "a painkiller such as paracetamol",
+            "caffeine in cola",
+            "nicotine in cigarettes",
+            "ethanol in beer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Antibiotics are medicinal drugs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are antibiotics used to treat?",
+          "options": [
+            "bacterial infections",
+            "viral infections such as flu",
+            "type 1 diabetes",
+            "broken bones"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Caffeine is a drug found in coffee and tea.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is caffeine described as a drug?",
+          "options": [
+            "It changes chemical reactions in the body, such as speeding up heart rate.",
+            "It is a medicine prescribed by doctors.",
+            "It kills bacteria.",
+            "It contains glucose."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A doctor tells a patient to take one tablet every 6 hours.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should the patient not take more than the stated dose?",
+          "options": [
+            "Too much of a drug can be harmful.",
+            "The drug will stop working forever.",
+            "The tablets will not dissolve.",
+            "More tablets always cure the illness faster."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Drugs are removed from the blood after use.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which organ breaks down most drugs?",
+          "options": [
+            "liver",
+            "stomach",
+            "lungs",
+            "heart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Insulin can be used as a medicinal drug.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which condition is it used to treat?",
+          "options": [
+            "type 1 diabetes",
+            "bacterial infection",
+            "headache",
+            "anaemia"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the effect of caffeine on Daphnia heart rate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "caffeine concentration / %",
+          "0",
+          "0.01",
+          "0.02",
+          "0.04",
+          "0.08"
+        ],
+        "rows": [
+          [
+            "mean heart rate of Daphnia / beats per min",
+            "210",
+            "232",
+            "251",
+            "275",
+            "296"
+          ]
+        ],
+        "caption": "Effect of caffeine on Daphnia heart rate"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of caffeine concentration on heart rate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heart rate increases as caffeine concentration increases."
+            },
+            {
+              "code": "B1",
+              "text": "From 210 to 296 beats per minute."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why caffeine is described as a drug.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It modifies chemical reactions/processes in the body (increases heart rate)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the results of a drug trial on headache patients.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "group",
+          "number of patients",
+          "number whose headache went within 1 hour"
+        ],
+        "rows": [
+          [
+            "new painkiller",
+            "200",
+            "150"
+          ],
+          [
+            "placebo (tablet with no drug)",
+            "200",
+            "50"
+          ]
+        ],
+        "caption": "Results of a drug trial"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Calculate the percentage of patients in each group whose headache went within 1 hour.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "New painkiller: 75%."
+            },
+            {
+              "code": "B1",
+              "text": "Placebo: 25%."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why some patients given the placebo felt better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They believed they had taken a drug (placebo effect) / headaches go away naturally."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why 200 patients were used in each group.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large sample makes results more reliable / reduces the effect of individual variation."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a water flea seen through a microscope.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 60 Q 150 20 220 50 Q 260 90 230 150 Q 190 190 120 170 Q 70 150 80 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              80,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 157 70 A 18 10 0 1 0 193 70 A 18 10 0 1 0 157 70 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              70,
+              30,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              20,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              46,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              150,
+              280,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              175,
+              70,
+              210,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              24
+            ],
+            "s": "heart",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              92,
+              80,
+              60,
+              130
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              134
+            ],
+            "s": "eye",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A water flea (Daphnia) seen through a microscope. Its body is transparent, so the beating heart near the top of its back can be seen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the heart rate of the water flea can be measured.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count the heartbeats under the microscope for a set time (e.g. 15 s) and multiply to get beats per minute."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why it is difficult to count accurately.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The heart beats very fast."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Many substances are described as drugs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define the term drug.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Any substance taken into the body that modifies or affects chemical reactions in the body."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of a medicinal drug.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Antibiotic / painkiller / insulin."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Doctors prescribe medicinal drugs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two types of medicinal drug and state what each is used for.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Antibiotics – treat bacterial infections."
+            },
+            {
+              "code": "B1",
+              "text": "Painkillers – relieve pain."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Medicines are sold with instructions about the dose.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why patients should follow the instructions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too much can harm the body (e.g. damage the liver)."
+            },
+            {
+              "code": "B1",
+              "text": "Too little may not be effective."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Paracetamol overdose can damage the liver.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why the liver is the organ most likely to be damaged.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The liver breaks down drugs."
+            },
+            {
+              "code": "B1",
+              "text": "High concentrations of drug or breakdown products are toxic to liver cells."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some people drink coffee to stay awake.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why drinking coffee late at night may affect sleep.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Caffeine is a stimulant that affects the nervous system."
+            },
+            {
+              "code": "B1",
+              "text": "It increases alertness / heart rate."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A drug trial compares a new medicine with a placebo.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what is meant by a placebo.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A tablet/treatment that looks the same but contains no drug."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why patients are not told which group they are in.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So their beliefs do not affect the results."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Antibiotics are medicinal drugs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why antibiotics are not used to treat colds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Colds are caused by viruses."
+            },
+            {
+              "code": "B1",
+              "text": "Antibiotics do not affect viruses."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Drugs change chemical reactions in the body.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way caffeine changes the body.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases heart rate / increases alertness."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some medicines must be taken as injections rather than tablets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why insulin cannot be taken as a tablet.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insulin is a protein."
+            },
+            {
+              "code": "B1",
+              "text": "It would be digested by proteases in the gut."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "New medicines are tested before being sold.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two things that are checked in a drug trial.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Whether the drug works (effectiveness)."
+            },
+            {
+              "code": "B1",
+              "text": "Whether it is safe / side effects / correct dose."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the effect of caffeine on Daphnia heart rate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "caffeine concentration / %",
+          "0",
+          "0.01",
+          "0.02",
+          "0.04",
+          "0.08"
+        ],
+        "rows": [
+          [
+            "mean heart rate of Daphnia / beats per min",
+            "210",
+            "232",
+            "251",
+            "275",
+            "296"
+          ]
+        ],
+        "caption": "Effect of caffeine on Daphnia heart rate"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the increase in heart rate between 0.04% and 0.08% caffeine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "296 − 275 = 21 beats per min."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the heart rate at 0.03% caffeine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 262–264 beats per min."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of caffeine concentration on the heart rate of Daphnia.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 60 Q 150 20 220 50 Q 260 90 230 150 Q 190 190 120 170 Q 70 150 80 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              80,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 157 70 A 18 10 0 1 0 193 70 A 18 10 0 1 0 157 70 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              70,
+              30,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              20,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              46,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              150,
+              280,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              175,
+              70,
+              210,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              24
+            ],
+            "s": "heart",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              92,
+              80,
+              60,
+              130
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              134
+            ],
+            "s": "eye",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A water flea (Daphnia) seen through a microscope. Its body is transparent, so the beating heart near the top of its back can be seen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place a Daphnia in a drop of pond water on a cavity slide and count heartbeats for 15 s under a microscope."
+            },
+            {
+              "code": "B1",
+              "text": "Replace the water with a caffeine solution and wait a set time, then count again."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat with different concentrations, using a new Daphnia each time."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature (light from microscope can heat the water)."
+            },
+            {
+              "code": "B1",
+              "text": "Size/age of Daphnia / time in solution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the effect of caffeine on Daphnia heart rate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "caffeine concentration / %",
+          "0",
+          "0.01",
+          "0.02",
+          "0.04",
+          "0.08"
+        ],
+        "rows": [
+          [
+            "mean heart rate of Daphnia / beats per min",
+            "210",
+            "232",
+            "251",
+            "275",
+            "296"
+          ]
+        ],
+        "caption": "Effect of caffeine on Daphnia heart rate"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a line graph of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Line or smooth curve of best fit."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-039",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student counted 54 heartbeats of a Daphnia in 15 seconds.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the heart rate in beats per minute.",
+          "answer": 216,
+          "points": [
+            {
+              "code": "A1",
+              "text": "216 beats/min"
+            }
+          ],
+          "working": "54 × 4 = 216 beats/min",
+          "unit": "beats/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the student repeats the count three times.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To calculate a mean and reduce the effect of counting errors."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Some people think using Daphnia in experiments is unethical.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to reduce harm to the Daphnia.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use as few as possible / return them to pond water afterwards / limit time under the lamp."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student used the same Daphnia for all caffeine concentrations, from highest to lowest.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is not a good method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Caffeine from earlier solutions may still affect the heart."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a new Daphnia for each concentration / test from lowest to highest with rinsing."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the results of a drug trial on headache patients.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "group",
+          "number of patients",
+          "number whose headache went within 1 hour"
+        ],
+        "rows": [
+          [
+            "new painkiller",
+            "200",
+            "150"
+          ],
+          [
+            "placebo (tablet with no drug)",
+            "200",
+            "50"
+          ]
+        ],
+        "caption": "Results of a drug trial"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate how many times more effective the painkiller was than the placebo.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "150 ÷ 50 = 3 times."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one further piece of information needed before the drug is approved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Side effects / long-term safety / best dose."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student makes up caffeine solutions from a 0.08% stock solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make 10 cm³ of 0.02% solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mix 2.5 cm³ of the stock solution with 7.5 cm³ of distilled water."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the apparatus used to measure the volumes accurately.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Graduated pipette / syringe."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Reaction times were measured before and after students drank a cola containing caffeine.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time",
+          "before drink",
+          "after cola with caffeine"
+        ],
+        "rows": [
+          [
+            "mean reaction time / s",
+            "0.25",
+            "0.22"
+          ]
+        ],
+        "caption": "Caffeine and reaction time"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean decrease in reaction time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.25 − 0.22 = 0.03 s."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a caffeine-free cola should also be tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check the sugar or the drink itself is not causing the effect (control)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "In a drug trial, patients took different doses of a medicine for high blood pressure.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "dose / mg",
+          "10",
+          "20",
+          "40"
+        ],
+        "rows": [
+          [
+            "mean fall in blood pressure / units",
+            "8",
+            "18",
+            "20"
+          ],
+          [
+            "patients with side effects / %",
+            "2",
+            "4",
+            "22"
+          ]
+        ],
+        "caption": "Dose trial"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the most suitable dose and explain your choice.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 mg – large fall in blood pressure with few side effects."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the 40 mg dose is not recommended.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only slightly more effective but many more side effects."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the Daphnia investigation, the student allows each Daphnia to settle for 2 minutes before counting.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heart rate may be raised by handling; settling gives a fair reading."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An adult dose of a medicine is 500 mg. A child’s dose is calculated as 10 mg per kg of body mass.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the dose for a child of mass 24 kg.",
+          "answer": 240,
+          "points": [
+            {
+              "code": "A1",
+              "text": "240 mg"
+            }
+          ],
+          "working": "10 × 24 = 240 mg",
+          "unit": "mg"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why children are given a smaller dose than adults.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smaller body mass, so the same dose would give a higher concentration in the blood."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student compares heart rate of Daphnia in pond water and in alcohol solution.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 60 Q 150 20 220 50 Q 260 90 230 150 Q 190 190 120 170 Q 70 150 80 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              80,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 157 70 A 18 10 0 1 0 193 70 A 18 10 0 1 0 157 70 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              70,
+              30,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              20,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              46,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              150,
+              280,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              175,
+              70,
+              210,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              24
+            ],
+            "s": "heart",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              92,
+              80,
+              60,
+              130
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              134
+            ],
+            "s": "eye",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A water flea (Daphnia) seen through a microscope. Its body is transparent, so the beating heart near the top of its back can be seen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the effect of alcohol and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heart rate decreases – alcohol is a depressant."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the control in this experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Daphnia in pond water only."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-15.1-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Aspirin and paracetamol are drugs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of medicinal drug are they?",
+          "options": [
+            "painkillers",
+            "antibiotics",
+            "hormones",
+            "vaccines"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-15.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a water flea seen through a microscope.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 90 60 Q 150 20 220 50 Q 260 90 230 150 Q 190 190 120 170 Q 70 150 80 100 Z",
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              80,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "path",
+            "d": "M 157 70 A 18 10 0 1 0 193 70 A 18 10 0 1 0 157 70 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              70,
+              30,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              20,
+              60
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              40,
+              46,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              230,
+              150,
+              280,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              175,
+              70,
+              210,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              214,
+              24
+            ],
+            "s": "heart",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              92,
+              80,
+              60,
+              130
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              134
+            ],
+            "s": "eye",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A water flea (Daphnia) seen through a microscope. Its body is transparent, so the beating heart near the top of its back can be seen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why the temperature of the water must be kept constant during the caffeine investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature also affects heart rate (enzyme activity)."
+            },
+            {
+              "code": "B1",
+              "text": "So only caffeine concentration affects the result."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

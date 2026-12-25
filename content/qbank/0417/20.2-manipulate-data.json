@@ -1,0 +1,79 @@
+{
+  "subject": "0417",
+  "topicId": "0417-20.2",
+  "questions": [
+    {
+      "id": "0417-20.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spreadsheet cell contains the formula =ROUND(17.456,1).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "What value does the cell display?",
+          "answer": 17.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "17.5"
+            }
+          ],
+          "working": "rounded to 1 decimal place"
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell E2 contains =VLOOKUP(D2,$A$2:$B$20,2,FALSE).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this formula do?",
+          "options": [
+            "finds the value of D2 in column A and returns the matching value from column B",
+            "adds the values in columns A and B",
+            "counts the cells in A2 to B20",
+            "sorts A2 to B20 by column B"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spreadsheet holds hundreds of rows of sales data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature shows only the rows where Region is “North”, without deleting the others?",
+          "options": [
+            "a filter",
+            "a sort",
+            "freezing panes",
+            "a chart"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1781 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.1",
+  "questions": [
+    {
+      "id": "0625-4.3.1-102",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp",
+            "label": "X"
+          },
+          {
+            "el": "resistor",
+            "label": "Y"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch",
+            "label": "Z",
+            "open": true
+          }
+        ],
+        "caption": "Circuit 1"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is component X?",
+          "options": [
+            "a lamp",
+            "a resistor",
+            "a fuse",
+            "a diode"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-103",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit with switch Z.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp",
+            "label": "X"
+          },
+          {
+            "el": "resistor",
+            "label": "Y"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch",
+            "label": "Z",
+            "open": true
+          }
+        ],
+        "caption": "Circuit 1"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does no current flow?",
+          "options": [
+            "The switch is open.",
+            "The resistor blocks all current.",
+            "The lamp is broken.",
+            "The battery is reversed."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-104",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit containing component P.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ldr",
+            "label": "P"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 2"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is component P?",
+          "options": [
+            "a light-dependent resistor (LDR)",
+            "a thermistor",
+            "a variable resistor",
+            "a diode"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-105",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit containing component T.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "thermistor",
+            "label": "T"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          }
+        ],
+        "caption": "Circuit 3"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is component T?",
+          "options": [
+            "a thermistor",
+            "an LDR",
+            "a fuse",
+            "a heater"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-106",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit containing component D.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "diode",
+            "label": "D"
+          },
+          {
+            "el": "lamp"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ],
+        "caption": "Circuit 4"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is component D?",
+          "options": [
+            "a diode",
+            "a light-emitting diode",
+            "a fuse",
+            "a resistor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-107",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit containing component L.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "led",
+            "label": "L"
+          },
+          {
+            "el": "resistor"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 5"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is component L?",
+          "options": [
+            "a light-emitting diode (LED)",
+            "a lamp",
+            "a diode",
+            "an LDR"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit with components M, V and F.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "motor",
+            "label": "M"
+          },
+          {
+            "el": "variable-resistor",
+            "label": "V"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "fuse",
+            "label": "F"
+          }
+        ],
+        "caption": "Circuit 6"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the purpose of component F?",
+          "options": [
+            "It melts if the current is too large, breaking the circuit.",
+            "It controls the speed of the motor.",
+            "It measures the current.",
+            "It stores charge."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit with components M and V.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "motor",
+            "label": "M"
+          },
+          {
+            "el": "variable-resistor",
+            "label": "V"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "fuse",
+            "label": "F"
+          }
+        ],
+        "caption": "Circuit 6"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens when the resistance of V is increased?",
+          "options": [
+            "The motor slows down.",
+            "The motor speeds up.",
+            "The fuse melts.",
+            "Nothing changes."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two lamps in parallel with a switch S₁ in the main circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "A"
+              },
+              {
+                "el": "lamp",
+                "label": "B"
+              }
+            ]
+          },
+          {
+            "el": "switch",
+            "label": "S₁"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Circuit 7"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens when S₁ is opened?",
+          "options": [
+            "Both lamps go out.",
+            "Only lamp A goes out.",
+            "Only lamp B goes out.",
+            "Both lamps stay lit."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-111",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp",
+            "label": "X"
+          },
+          {
+            "el": "resistor",
+            "label": "Y"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch",
+            "label": "Z",
+            "open": true
+          }
+        ],
+        "caption": "Circuit 1"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name components X, Y and Z.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X: lamp."
+            },
+            {
+              "code": "B1",
+              "text": "Y: (fixed) resistor."
+            },
+            {
+              "code": "B1",
+              "text": "Z: switch (open)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what must be done to make the lamp light.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Close the switch."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-112",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify",
+        "Describe"
+      ],
+      "stem": "The diagram shows a circuit containing component P.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ldr",
+            "label": "P"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 2"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name component P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light-dependent resistor (LDR)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens to the ammeter reading when a bright light shines on P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases (the LDR’s resistance decreases)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-113",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify",
+        "Describe"
+      ],
+      "stem": "The diagram shows a circuit containing component T.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "thermistor",
+            "label": "T"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          }
+        ],
+        "caption": "Circuit 3"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name component T.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermistor (NTC)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the voltmeter reading when T is warmed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases."
+            },
+            {
+              "code": "B1",
+              "text": "T’s resistance falls, so the current increases and the p.d. across R rises."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-114",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a circuit containing a diode D and a lamp.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "diode",
+            "label": "D"
+          },
+          {
+            "el": "lamp"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ],
+        "caption": "Circuit 4"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether the lamp lights and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It depends on the diode direction: if forward-biased the lamp lights; if reverse-biased it does not."
+            },
+            {
+              "code": "B1",
+              "text": "A diode only allows current in one direction."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens if the cell is reversed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamp changes from on to off (or off to on)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-115",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a circuit containing an LED and a resistor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "led",
+            "label": "L"
+          },
+          {
+            "el": "resistor"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 5"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name component L.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light-emitting diode (LED)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a resistor is connected in series with the LED.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To limit the current."
+            },
+            {
+              "code": "B1",
+              "text": "So the LED is not damaged by too large a current."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-116",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify",
+        "Explain"
+      ],
+      "stem": "The diagram shows a circuit with a motor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "motor",
+            "label": "M"
+          },
+          {
+            "el": "variable-resistor",
+            "label": "V"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "fuse",
+            "label": "F"
+          }
+        ],
+        "caption": "Circuit 6"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name components M, V and F.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "M: motor."
+            },
+            {
+              "code": "B1",
+              "text": "V: variable resistor."
+            },
+            {
+              "code": "B1",
+              "text": "F: fuse."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how V controls the motor speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changing V changes the resistance of the circuit, which changes the current through the motor."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-117",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student is asked to draw a circuit diagram for a torch that uses two cells, a switch and a lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the circuit diagram she should draw.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two cell symbols joined in series (long line to short line)."
+            },
+            {
+              "code": "B1",
+              "text": "In a single loop with a switch symbol and a lamp symbol, using straight lines for wires."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-118",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows two lamps in parallel with a switch in the main circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "A"
+              },
+              {
+                "el": "lamp",
+                "label": "B"
+              }
+            ]
+          },
+          {
+            "el": "switch",
+            "label": "S₁"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Circuit 7"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the circuit could be changed so that each lamp can be switched on and off separately.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Put a separate switch in each branch, in series with each lamp."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the ammeter measures.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The total current from the battery."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-119",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Circuit symbols represent components.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the difference between the symbols for a cell and a battery.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A cell is one long line and one short line."
+            },
+            {
+              "code": "B1",
+              "text": "A battery is two or more cells joined together."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-120",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit with component H.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "heater",
+            "label": "H"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 8"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name component H and state the energy transfer in it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heater."
+            },
+            {
+              "code": "B1",
+              "text": "Electrical energy → thermal (internal) energy."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-121",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Circuit diagrams use standard symbols rather than pictures.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are quick and easy to draw."
+            },
+            {
+              "code": "B1",
+              "text": "They are understood by everyone / show clearly how components are connected."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-122",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants a circuit in which a lamp gets brighter when it gets dark, using an LDR.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a circuit and explain how it works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a potential divider of a fixed resistor and the LDR, with the lamp controlled by the p.d. across the LDR (via a transistor/relay)."
+            },
+            {
+              "code": "B1",
+              "text": "In the dark the LDR’s resistance rises, so the p.d. across it rises and the lamp switches on."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-123",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some components have resistance that changes with conditions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the component whose resistance decreases when temperature increases, and the one whose resistance decreases when light intensity increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermistor."
+            },
+            {
+              "code": "B1",
+              "text": "LDR."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-124",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A potential divider is made from two resistors in series across a supply.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the output p.d. is taken from a potential divider.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Across one of the two resistors."
+            },
+            {
+              "code": "B1",
+              "text": "The supply p.d. is shared in the ratio of their resistances."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-125",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "Meters are shown by circles containing a letter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the meters shown by a circle containing A and a circle containing V.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: ammeter."
+            },
+            {
+              "code": "B1",
+              "text": "V: voltmeter."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-126",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A relay uses a small current to switch a larger current.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a relay works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A small current in the coil magnetises it (electromagnet)."
+            },
+            {
+              "code": "B1",
+              "text": "It attracts an iron armature which closes the switch contacts in the second circuit."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-127",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student builds circuit 1 with the switch closed but the lamp does not light.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp",
+            "label": "X"
+          },
+          {
+            "el": "resistor",
+            "label": "Y"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch",
+            "label": "Z",
+            "open": true
+          }
+        ],
+        "caption": "Circuit 1"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two possible faults.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamp filament is broken / lamp loose."
+            },
+            {
+              "code": "B1",
+              "text": "Flat battery / loose wire / broken connection."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-128",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "LEDs are used as indicator lights on electronic devices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They use very little power / are efficient."
+            },
+            {
+              "code": "B1",
+              "text": "They are long-lasting and only conduct in one direction (low voltage needed)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-129",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A variable resistor can be used to control the brightness of a lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the lamp’s brightness changes as the resistance of the variable resistor is increased, and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamp gets dimmer."
+            },
+            {
+              "code": "B1",
+              "text": "The total resistance increases so the current decreases."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.1-130",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student is given circuit 6 to build.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "motor",
+            "label": "M"
+          },
+          {
+            "el": "variable-resistor",
+            "label": "V"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "power-supply"
+          },
+          {
+            "el": "fuse",
+            "label": "F"
+          }
+        ],
+        "caption": "Circuit 6"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she should build and check the circuit safely.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect components in a loop following the diagram, with the supply switched off."
+            },
+            {
+              "code": "B1",
+              "text": "Check connections, set the variable resistor to maximum resistance, then switch on."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-131",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the light intensity affects the resistance of an LDR.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ldr",
+            "label": "P"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Circuit 2"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect the LDR in series with an ammeter and a cell, with a voltmeter across it."
+            },
+            {
+              "code": "B1",
+              "text": "Place a lamp at different distances from the LDR in a dark room."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate R = V ÷ I for each distance."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-132",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "The table shows the resistance of an LDR at different distances from a lamp.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance from lamp / cm",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "rows": [
+          [
+            "resistance / kΩ",
+            "0.6",
+            "1.8",
+            "3.5",
+            "5.6",
+            "8.2"
+          ]
+        ],
+        "caption": "LDR resistance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot resistance against distance and draw a smooth curve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Resistance increases as the distance increases (light intensity decreases)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-133",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how temperature affects the resistance of a thermistor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "thermistor",
+            "label": "T"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R"
+              },
+              {
+                "el": "voltmeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          }
+        ],
+        "caption": "Circuit 3"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place the thermistor (waterproofed) in a beaker of water with a thermometer."
+            },
+            {
+              "code": "B1",
+              "text": "Heat the water; at regular temperatures measure the resistance with an ohmmeter (or V and I)."
+            },
+            {
+              "code": "B1",
+              "text": "Stir and wait for a steady reading each time."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-134",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the resistance of a thermistor at different temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "20",
+          "40",
+          "60",
+          "80",
+          "100"
+        ],
+        "rows": [
+          [
+            "resistance / Ω",
+            "2500",
+            "1200",
+            "600",
+            "350",
+            "220"
+          ]
+        ],
+        "caption": "Thermistor resistance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The resistance decreases as temperature increases (by smaller amounts)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a use for this thermistor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature sensor in a fire alarm / thermostat / thermometer."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-135",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses a multimeter as an ohmmeter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the ohmmeter is connected to measure the resistance of a resistor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Directly across the resistor, with the resistor disconnected from any supply."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the unit shown on the display.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ohms (Ω) or kΩ."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-136",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "In the thermistor experiment, the resistance readings keep changing at each temperature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to improve the readings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The thermistor has not reached the water temperature / the water is not at a uniform temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Stir the water and wait for steady readings."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-137",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student tests an LDR next to a window during the day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why her results may be unreliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Daylight changes (clouds), so the light level is not controlled."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Work in a dark room with a lamp at measured distances."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-138",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that a diode conducts in one direction only.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "diode",
+            "label": "D"
+          },
+          {
+            "el": "lamp"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ],
+        "caption": "Circuit 4"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect a cell, diode and lamp (or ammeter) in series."
+            },
+            {
+              "code": "B1",
+              "text": "Note whether the lamp lights; then reverse the diode and observe again."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-139",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the LDR experiment, a student changes the distance of the lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent variable and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: distance of lamp (light intensity)."
+            },
+            {
+              "code": "B1",
+              "text": "Control: same lamp/power / same LDR / no other light."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.1-140",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student has a box with two terminals and wants to find out whether it contains a resistor or a diode.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she could find out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect the box in series with a cell and ammeter; note the current."
+            },
+            {
+              "code": "B1",
+              "text": "Reverse the connections; if the current is zero one way, it is a diode; if the same both ways, it is a resistor."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

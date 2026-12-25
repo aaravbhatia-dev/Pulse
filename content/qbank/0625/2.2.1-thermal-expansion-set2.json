@@ -1,0 +1,173 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.2.1",
+  "questions": [
+    {
+      "id": "0625-2.2.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Overhead power cables are hung between pylons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the cables left slack in summer?",
+          "options": [
+            "They contract in cold weather and could snap if they were tight.",
+            "They expand in cold weather and would sag too much.",
+            "Slack cables conduct electricity better.",
+            "Slack cables lose less thermal energy."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.1-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bimetallic strip is made of brass bonded to iron. When heated, brass expands more than iron.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe and explain what happens to the strip when it is heated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It bends (curves)."
+            },
+            {
+              "code": "B1",
+              "text": "Brass expands more than iron, so the brass is on the outside of the curve."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest how a bimetallic strip can be used to switch off a heater when a room gets too hot.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The strip forms part of the circuit, touching a contact."
+            },
+            {
+              "code": "B1",
+              "text": "When hot it bends away from the contact, breaking the circuit."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.1-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Gases expand much more than solids for the same rise in temperature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of the forces between particles, why a gas expands more than a solid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In a solid the forces between particles are strong, so they resist moving apart."
+            },
+            {
+              "code": "B1",
+              "text": "In a gas the forces between particles are very weak, so the faster-moving particles spread out much more."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Railway tracks used to be laid in short lengths with gaps between them.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the gaps were needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The steel rails expand on hot days."
+            },
+            {
+              "code": "B1",
+              "text": "Without gaps they would push against each other and buckle (bend)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a thick glass beaker may crack when boiling water is poured into it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The inside surface heats and expands before the outside (glass is a poor conductor)."
+            },
+            {
+              "code": "B1",
+              "text": "The uneven expansion sets up forces that crack the glass."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A metal ball just passes through a metal ring at room temperature.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change would stop the ball from passing through the ring?",
+          "options": [
+            "heating the ball only",
+            "heating the ring only",
+            "cooling the ball only",
+            "heating both by the same amount, if they are made of the same metal"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Heating the ball makes it expand so it no longer fits. Heating the ring makes the hole bigger."
+    }
+  ]
+}

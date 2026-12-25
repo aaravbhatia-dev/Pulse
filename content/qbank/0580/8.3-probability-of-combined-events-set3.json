@@ -1,0 +1,3261 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.3",
+  "questions": [
+    {
+      "id": "0580-8.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the sample space table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "+",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        ],
+        "caption": "Sample space: totals of two fair four-sided spinners"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of a total of 5?",
+          "options": [
+            "1/4",
+            "1/16",
+            "5/16",
+            "1/8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Count the outcomes in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "+",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        ],
+        "caption": "Sample space: totals of two fair four-sided spinners"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of a total greater than 6?",
+          "options": [
+            "3/16",
+            "1/4",
+            "1/8",
+            "5/16"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For independent events, P(A and B) = P(A) × P(B).",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "0.6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "0.4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram: first bag red 0.6, blue 0.4; second bag red 0.3, blue 0.7 on each branch"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Using the tree diagram, what is P(red then red)?",
+          "options": [
+            "0.18",
+            "0.9",
+            "0.3",
+            "0.42"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Add the probabilities of the paths that give the outcome.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "0.6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "0.4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram: first bag red 0.6, blue 0.4; second bag red 0.3, blue 0.7 on each branch"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is P(one red and one blue)?",
+          "options": [
+            "0.54",
+            "0.42",
+            "0.12",
+            "0.46"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Without replacement, the second probabilities change.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "5/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "4/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "3/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "3/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "5/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "2/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram without replacement: first pick red 5/8, blue 3/8; second pick after red: red 4/7, blue 3/7; after blue: red 5/7, blue 2/7"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Using the tree, what is P(both red)?",
+          "options": [
+            "5/14",
+            "25/64",
+            "20/64",
+            "9/14"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Venn diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              320,
+              180
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              30
+            ],
+            "s": "ξ",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              28
+            ],
+            "s": "Music",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              28
+            ],
+            "s": "Sport",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              104.0
+            ],
+            "s": "12",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              104.0
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              104.0
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              182
+            ],
+            "s": "5",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Venn diagram: 30 students; 12 in A only, 5 in both A and B, 8 in B only, 5 in neither"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A student is chosen at random. What is P(Music and Sport)?",
+          "options": [
+            "1/6",
+            "17/30",
+            "13/30",
+            "5/12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read P(A ∪ B) from the Venn diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              320,
+              180
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              30
+            ],
+            "s": "ξ",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              28
+            ],
+            "s": "Music",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              28
+            ],
+            "s": "Sport",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              104.0
+            ],
+            "s": "12",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              104.0
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              104.0
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              182
+            ],
+            "s": "5",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Venn diagram: 30 students; 12 in A only, 5 in both A and B, 8 in B only, 5 in neither"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is P(Music or Sport or both)?",
+          "options": [
+            "5/6",
+            "17/30",
+            "1/6",
+            "13/30"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two fair coins are thrown.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of two heads?",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "1/8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "P(at least one) = 1 − P(none).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair coin is thrown 3 times. What is P(at least one head)?",
+          "options": [
+            "7/8",
+            "1/8",
+            "3/8",
+            "1/2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Independent events multiply.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "P(A) = 0.2 and P(B) = 0.5 are independent. What is P(neither)?",
+          "options": [
+            "0.4",
+            "0.3",
+            "0.1",
+            "0.6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the sample space of two four-sided spinners.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "+",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        ],
+        "caption": "Sample space: totals of two fair four-sided spinners"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find P(total is even), as a decimal.",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.500"
+            }
+          ],
+          "working": "8 ÷ 16 = 0.500"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the tree diagram with replacement.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "0.6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "0.4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram: first bag red 0.6, blue 0.4; second bag red 0.3, blue 0.7 on each branch"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find P(blue then blue).",
+          "answer": 0.28,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.280"
+            }
+          ],
+          "working": "0.4 × 0.7 = 0.280"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the tree diagram without replacement.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "5/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "4/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "3/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "3/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "5/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "2/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram without replacement: first pick red 5/8, blue 3/8; second pick after red: red 4/7, blue 3/7; after blue: red 5/7, blue 2/7"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find P(different colours), as a decimal to 3 s.f.",
+          "answer": 0.5357142857142857,
+          "points": [
+            {
+              "code": "M1",
+              "text": "15/56 + 15/56"
+            },
+            {
+              "code": "A1",
+              "text": "0.536"
+            }
+          ],
+          "working": "15/56 + 15/56 = 0.536"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 4 red and 6 green sweets. Two are taken without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find P(both green), as a decimal to 3 s.f.",
+          "answer": 0.3333333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6/10 × 5/9"
+            },
+            {
+              "code": "A1",
+              "text": "0.333"
+            }
+          ],
+          "working": "6/10 × 5/9 = 0.333"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the Venn diagram of 30 students.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              320,
+              180
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              30
+            ],
+            "s": "ξ",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              28
+            ],
+            "s": "Music",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              28
+            ],
+            "s": "Sport",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              104.0
+            ],
+            "s": "12",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              104.0
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              104.0
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              182
+            ],
+            "s": "5",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Venn diagram: 30 students; 12 in A only, 5 in both A and B, 8 in B only, 5 in neither"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find P(Sport only), as a decimal to 3 s.f.",
+          "answer": 0.26666666666666666,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.267"
+            }
+          ],
+          "working": "8 ÷ 30 = 0.267"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability a bus is late is 0.2 on any day, independently.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability it is late on exactly one of two days.",
+          "answer": 0.32,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 × 0.2 × 0.8"
+            },
+            {
+              "code": "A1",
+              "text": "0.320"
+            }
+          ],
+          "working": "2 × 0.2 × 0.8 = 0.320"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair dice is rolled twice.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability of a total of 7, as a decimal to 3 s.f.",
+          "answer": 0.16666666666666666,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 ÷ 36"
+            },
+            {
+              "code": "A1",
+              "text": "0.167"
+            }
+          ],
+          "working": "6 ÷ 36 = 0.167"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "A coin is thrown and a fair dice is rolled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "List all the outcomes and find P(head and even number).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "H1–H6, T1–T6 (12 outcomes)"
+            },
+            {
+              "code": "B1",
+              "text": "P = 3/12 = 1/4"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the second-pick probabilities change when sweets are not replaced.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use an example.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is one fewer sweet in the bag, and one fewer of the colour taken."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. from 5 red and 3 blue, after taking a red: 4/7 red."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two fair dice are rolled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the probability of a double, and of a total of at least 10.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P(double) = 6/36 = 1/6"
+            },
+            {
+              "code": "B1",
+              "text": "P(total ≥ 10) = 6/36 = 1/6"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The tree diagram shows two independent picks with replacement.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "0.6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "0.4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram: first bag red 0.6, blue 0.4; second bag red 0.3, blue 0.7 on each branch"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(red, red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.18"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(blue, blue).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.28"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(at least one red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 − 0.28 = 0.72"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The tree diagram shows two picks without replacement from 5 red and 3 blue balls.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "5/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "4/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "3/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "3/8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "5/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "2/7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram without replacement: first pick red 5/8, blue 3/8; second pick after red: red 4/7, blue 3/7; after blue: red 5/7, blue 2/7"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(both blue).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6/56 = 3/28"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(both the same colour).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20/56 + 6/56 = 13/28"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(at least one blue).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 − 20/56 = 9/14"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The Venn diagram shows the activities of 30 students.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              320,
+              180
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              24,
+              30
+            ],
+            "s": "ξ",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              100,
+              70
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              90,
+              28
+            ],
+            "s": "Music",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              28
+            ],
+            "s": "Sport",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              104.0
+            ],
+            "s": "12",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              104.0
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              104.0
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              182
+            ],
+            "s": "5",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Venn diagram: 30 students; 12 in A only, 5 in both A and B, 8 in B only, 5 in neither"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students do music?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "17"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(neither).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5/30 = 1/6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(exactly one activity).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20/30 = 2/3"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the totals of two four-sided spinners.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "+",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        ],
+        "caption": "Sample space: totals of two fair four-sided spinners"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which total is most likely?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(total of 2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/16"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(total less than 4).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/16"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair coin is thrown three times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List all the outcomes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "HHH, HHT, HTH, THH, HTT, THT, TTH, TTT"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(exactly two heads).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/8"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(at least two heads).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/8 = 1/2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Ali’s probability of passing a driving test at any attempt is 0.6, independently.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(he fails the first and passes the second).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.24"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(he passes within two attempts).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.6 + 0.24 = 0.84"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner with P(win) = 0.3 is spun twice.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(win both).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.09"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(lose both).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.49"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box has 3 good and 2 faulty batteries. Two are chosen without replacement.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(both faulty).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2/5 × 1/4 = 1/10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(at least one good).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9/10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two fair six-sided dice are rolled and the scores multiplied.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many outcomes are there?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "36"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(product is 12).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/36 = 1/9"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(product is odd).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9/36 = 1/4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a class, P(has a cat) = 0.3 and P(has a dog) = 0.45. P(both) = 0.1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(cat or dog or both).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.65"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(neither).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.35"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair coin and a fair dice are thrown together.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many outcomes are there?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(tails and 6).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/12"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Bag A has 2 red and 3 blue balls. Bag B has 4 red and 1 blue. One ball is taken from each bag.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(both red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2/5 × 4/5 = 8/25"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(one of each colour).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2/5 × 1/5 + 3/5 × 4/5 = 14/25"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that Kim is on time for school is 0.9 each day, independently.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(on time on both Monday and Tuesday).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.81"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(late on at least one of the two days).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.19"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Three cards labelled 1, 2 and 3 are arranged in a random order to make a 3-digit number.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List the possible numbers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "123, 132, 213, 231, 312, 321"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(the number is greater than 200).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/6 = 2/3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-045",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the tree diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              78.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              101.2
+            ],
+            "s": "0.6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              82.4
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              25.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              43.800000000000004
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              29.2
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              78.4,
+              330,
+              109.2
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              109.80000000000001
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              113.2
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              140.0,
+              150,
+              201.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              186.8
+            ],
+            "s": "0.4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              162,
+              205.6
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              170.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              178.2
+            ],
+            "s": "0.3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              174.8
+            ],
+            "s": "Red",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              210,
+              201.6,
+              330,
+              254.8
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              244.2
+            ],
+            "s": "0.7",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              258.8
+            ],
+            "s": "Blue",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Tree diagram: first bag red 0.6, blue 0.4; second bag red 0.3, blue 0.7 on each branch"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is P(blue on the first pick and red on the second)?",
+          "options": [
+            "0.12",
+            "0.28",
+            "0.7",
+            "0.18"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-046",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 7 white and 3 black balls. Two are taken without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find P(one of each colour), as a decimal to 3 s.f.",
+          "answer": 0.46666666666666656,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 × 7/10 × 3/9"
+            },
+            {
+              "code": "A1",
+              "text": "0.467"
+            }
+          ],
+          "working": "2 × 7/10 × 3/9 = 0.467"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that it snows on any day in January is 0.15, independently.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the probability that it snows on at least one of three given days.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P(no snow on all 3) = 0.85³ = 0.614"
+            },
+            {
+              "code": "B1",
+              "text": "P(at least one) = 1 − 0.614 = 0.386"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Independent events multiply.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair coin is thrown and a fair dice is rolled. What is P(head and a 6)?",
+          "options": [
+            "1/12",
+            "1/8",
+            "2/3",
+            "1/6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-049",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "P(Ali scores a penalty) = 0.75 and each penalty is independent.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the probability he scores both of two penalties.",
+          "answer": 0.5625,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.562"
+            }
+          ],
+          "working": "0.75² = 0.562"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two fair spinners, each numbered 1 to 3, are spun and the scores added.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the probability of a total of 4, showing a sample space.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Outcomes (1,3), (2,2), (3,1) out of 9"
+            },
+            {
+              "code": "B1",
+              "text": "P = 3/9 = 1/3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

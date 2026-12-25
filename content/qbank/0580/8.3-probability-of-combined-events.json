@@ -1,0 +1,93 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.3",
+  "questions": [
+    {
+      "id": "0580-8.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two fair coins are thrown.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability of getting two heads.",
+          "answer": 0.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × ½"
+            },
+            {
+              "code": "A1",
+              "text": "0.25"
+            }
+          ],
+          "working": "0.5 × 0.5 = 0.25"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that it rains on any day is 0.3, independently of other days.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that it rains on both Monday and Tuesday.",
+          "answer": 0.09,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.3 × 0.3"
+            },
+            {
+              "code": "A1",
+              "text": "0.09"
+            }
+          ],
+          "working": "0.3 × 0.3 = 0.09"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.3-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 5 red and 3 green sweets. Two are taken without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the probability that both are red.",
+          "answer": 0.35714285714285715,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5/8 × 4/7"
+            },
+            {
+              "code": "A1",
+              "text": "20/56 = 0.357"
+            }
+          ],
+          "working": "20/56 = 5/14"
+        }
+      ]
+    }
+  ]
+}

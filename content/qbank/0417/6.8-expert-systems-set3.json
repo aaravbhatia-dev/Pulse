@@ -1,0 +1,1767 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.8",
+  "questions": [
+    {
+      "id": "0417-6.8-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems copy human expertise.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an expert system?",
+          "options": [
+            "software that uses stored knowledge and rules to give advice like an expert",
+            "a very fast computer",
+            "a robot that repairs cars",
+            "a database of customers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the rules table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Rule",
+          "IF",
+          "THEN"
+        ],
+        "rows": [
+          [
+            "1",
+            "engine will not start AND lights are dim",
+            "battery is flat"
+          ],
+          [
+            "2",
+            "engine will not start AND lights are bright",
+            "check starter motor"
+          ],
+          [
+            "3",
+            "engine starts AND warning light is red",
+            "check oil level"
+          ],
+          [
+            "4",
+            "engine overheats",
+            "check coolant"
+          ]
+        ],
+        "caption": "Rules in a car fault-diagnosis expert system"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The engine will not start and the lights are dim. What does the system conclude?",
+          "options": [
+            "battery is flat",
+            "check starter motor",
+            "check oil level",
+            "check coolant"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the rules table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Rule",
+          "IF",
+          "THEN"
+        ],
+        "rows": [
+          [
+            "1",
+            "engine will not start AND lights are dim",
+            "battery is flat"
+          ],
+          [
+            "2",
+            "engine will not start AND lights are bright",
+            "check starter motor"
+          ],
+          [
+            "3",
+            "engine starts AND warning light is red",
+            "check oil level"
+          ],
+          [
+            "4",
+            "engine overheats",
+            "check coolant"
+          ]
+        ],
+        "caption": "Rules in a car fault-diagnosis expert system"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which rule applies when the engine starts and a red warning light is on?",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the expert system diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              15.0,
+              85.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              104.0
+            ],
+            "s": "User interface",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170.0,
+              81.0,
+              100,
+              38
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              97.5
+            ],
+            "s": "Inference",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              110.5
+            ],
+            "s": "engine",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              315.0,
+              25.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              370,
+              44.0
+            ],
+            "s": "Knowledge base",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              315.0,
+              145.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              370,
+              164.0
+            ],
+            "s": "Rules base",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170.0,
+              11.0,
+              100,
+              38
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              27.5
+            ],
+            "s": "Explanation",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              40.5
+            ],
+            "s": "system",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              125.0,
+              100,
+              170.0,
+              100
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              270.0,
+              100,
+              315.0,
+              40
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              270.0,
+              100,
+              315.0,
+              160
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              81.0,
+              220,
+              49.0
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Expert system: user interface linked to the inference engine and explanation system; inference engine linked to the knowledge base, rules base and the user’s answers"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part tells the user how a conclusion was reached?",
+          "options": [
+            "explanation system",
+            "knowledge base",
+            "rules base",
+            "user interface"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The knowledge base stores facts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is stored in the knowledge base?",
+          "options": [
+            "facts gathered from human experts",
+            "the user’s password",
+            "the printer settings",
+            "web pages"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The inference engine reasons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the inference engine do?",
+          "options": [
+            "applies the rules to the facts and user’s answers to reach conclusions",
+            "stores all the facts",
+            "displays the questions only",
+            "prints reports"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems are used in many fields.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a use of an expert system?",
+          "options": [
+            "identifying plant species from a description",
+            "word processing an essay",
+            "editing a photograph",
+            "sending an email"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Users interact with an expert system through an interface.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a user usually give information to an expert system?",
+          "options": [
+            "by answering questions on screen",
+            "by inserting a DVD",
+            "by scanning a barcode",
+            "by plugging in a sensor only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems are built from interviews.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the first stage in creating an expert system?",
+          "options": [
+            "gathering knowledge from human experts",
+            "printing the results",
+            "testing it with users",
+            "designing the screen colours"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems help with mineral prospecting.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can an expert system help a mining company?",
+          "options": [
+            "by predicting where minerals are likely to be found",
+            "by digging the mine",
+            "by transporting minerals",
+            "by paying miners"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems can be wrong.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of an expert system?",
+          "options": [
+            "it lacks common sense and cannot handle situations not in its rules",
+            "it gets tired",
+            "it forgets facts",
+            "it gives different answers when moody"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems give consistent results.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of an expert system?",
+          "options": [
+            "it always gives the same answer for the same inputs",
+            "it never needs updating",
+            "it understands emotions",
+            "it has no setup cost"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rules use IF…THEN.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are IF…THEN rules stored?",
+          "options": [
+            "rules base",
+            "user interface",
+            "explanation system",
+            "output printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An expert system for car faults is told that the engine is overheating.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which advice would its rules most likely give?",
+          "options": [
+            "check the coolant",
+            "replace the radio",
+            "clean the windows",
+            "inflate the spare tyre"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "Expert systems have several parts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name the parts of an expert system. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "User interface."
+            },
+            {
+              "code": "B1",
+              "text": "Inference engine."
+            },
+            {
+              "code": "B1",
+              "text": "Knowledge base."
+            },
+            {
+              "code": "B1",
+              "text": "Rules base."
+            },
+            {
+              "code": "B1",
+              "text": "Explanation system."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A doctor uses an expert system for diagnosis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she uses it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "She enters the patient’s symptoms/answers questions through the interface."
+            },
+            {
+              "code": "B1",
+              "text": "The system suggests possible illnesses with probabilities and explains its reasoning."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Expert systems are created with help from experts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the knowledge base is created.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Experts are interviewed/questionnaires used to gather knowledge."
+            },
+            {
+              "code": "B1",
+              "text": "The facts are entered into the knowledge base and rules into the rules base."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Expert systems have advantages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using an expert system. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent answers."
+            },
+            {
+              "code": "B1",
+              "text": "Available 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Can hold knowledge of many experts."
+            },
+            {
+              "code": "B1",
+              "text": "Fast."
+            },
+            {
+              "code": "B1",
+              "text": "Cheaper than an expert."
+            },
+            {
+              "code": "B1",
+              "text": "Does not forget."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An expert system must be tested before use.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it can be tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use known cases/scenarios where the correct answer is known."
+            },
+            {
+              "code": "B1",
+              "text": "Compare the system’s conclusions with those of human experts."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The explanation system is part of an expert system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe why it is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows the reasoning behind a conclusion."
+            },
+            {
+              "code": "B1",
+              "text": "Users can check/trust the advice and learn from it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Expert systems have limitations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of expert systems. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lack common sense."
+            },
+            {
+              "code": "B1",
+              "text": "Expensive to set up."
+            },
+            {
+              "code": "B1",
+              "text": "Only as good as the knowledge entered."
+            },
+            {
+              "code": "B1",
+              "text": "Need updating."
+            },
+            {
+              "code": "B1",
+              "text": "Users may rely on them too much."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows rules in a car fault-diagnosis expert system.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Rule",
+          "IF",
+          "THEN"
+        ],
+        "rows": [
+          [
+            "1",
+            "engine will not start AND lights are dim",
+            "battery is flat"
+          ],
+          [
+            "2",
+            "engine will not start AND lights are bright",
+            "check starter motor"
+          ],
+          [
+            "3",
+            "engine starts AND warning light is red",
+            "check oil level"
+          ],
+          [
+            "4",
+            "engine overheats",
+            "check coolant"
+          ]
+        ],
+        "caption": "Rules in a car fault-diagnosis expert system"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the conclusion when the engine will not start and the lights are bright.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check starter motor"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the part of the expert system that stores these rules.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rules base"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a new rule for a car that makes a squealing noise when braking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "IF squealing when braking THEN check brake pads"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the components of an expert system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              15.0,
+              85.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              104.0
+            ],
+            "s": "User interface",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170.0,
+              81.0,
+              100,
+              38
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              97.5
+            ],
+            "s": "Inference",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              110.5
+            ],
+            "s": "engine",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              315.0,
+              25.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              370,
+              44.0
+            ],
+            "s": "Knowledge base",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              315.0,
+              145.0,
+              110,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              370,
+              164.0
+            ],
+            "s": "Rules base",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170.0,
+              11.0,
+              100,
+              38
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              27.5
+            ],
+            "s": "Explanation",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              40.5
+            ],
+            "s": "system",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              125.0,
+              100,
+              170.0,
+              100
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              270.0,
+              100,
+              315.0,
+              40
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              270.0,
+              100,
+              315.0,
+              160
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              81.0,
+              220,
+              49.0
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Expert system: user interface linked to the inference engine and explanation system; inference engine linked to the knowledge base, rules base and the user’s answers"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the user interface.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To ask questions and display results/advice to the user."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the inference engine uses the knowledge base.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It searches the facts in the knowledge base that match the user’s answers."
+            },
+            {
+              "code": "B1",
+              "text": "It applies the rules to those facts to reach a conclusion."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bank uses an expert system to approve loans.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name three items of data the system would ask for. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Income."
+            },
+            {
+              "code": "B1",
+              "text": "Existing debts."
+            },
+            {
+              "code": "B1",
+              "text": "Employment."
+            },
+            {
+              "code": "B1",
+              "text": "Credit history."
+            },
+            {
+              "code": "B1",
+              "text": "Age."
+            },
+            {
+              "code": "B1",
+              "text": "Amount requested."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one concern about using it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "May unfairly refuse people because of rigid rules/biased data; lacks human judgement"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Expert systems are used for plant identification.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the kind of questions the system asks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Questions about leaf shape, colour, flowers, height, habitat."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage for gardeners.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Quick identification without an expert"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A car mechanic uses an expert system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it helps the mechanic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Suggests likely faults from symptoms/test results, saving time."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the mechanic is still needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To carry out repairs and use judgement where the system is wrong."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the expert system component.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Stores facts",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Knowledge base"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Shows the user how a conclusion was reached",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Explanation system"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Applies rules to reach a conclusion",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Inference engine"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Expert systems are used for chess.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it chooses a move.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It evaluates possible moves using stored rules/knowledge of good positions."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of practising against it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Available any time/adjustable difficulty/explains moves"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A hospital considers using an expert system to support junior doctors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Access to expert knowledge at any time."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent."
+            },
+            {
+              "code": "B1",
+              "text": "Suggests rare conditions."
+            },
+            {
+              "code": "B1",
+              "text": "Faster."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cannot examine the patient."
+            },
+            {
+              "code": "B1",
+              "text": "May be wrong."
+            },
+            {
+              "code": "B1",
+              "text": "Expensive."
+            },
+            {
+              "code": "B1",
+              "text": "Doctors may over-rely on it."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Expert systems produce outputs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two forms the output can take. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A diagnosis/conclusion."
+            },
+            {
+              "code": "B1",
+              "text": "A probability/confidence level."
+            },
+            {
+              "code": "B1",
+              "text": "Advice/recommendations."
+            },
+            {
+              "code": "B1",
+              "text": "Explanation of reasoning."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why giving a probability is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The user knows how certain the system is and can decide whether to investigate further."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Knowledge in an expert system can go out of date.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason knowledge goes out of date.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "New discoveries/new products/new laws"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how it should be updated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Experts regularly review and add new facts/rules."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A weather service uses an expert system to warn of floods.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the inputs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rainfall; river levels; soil saturation; forecast data"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A flood risk level/warning for an area"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Rule 2 in a car expert system reads: IF engine will not start AND lights are bright THEN check starter motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the rule uses AND.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both conditions must be true for the conclusion, making it more precise."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the conclusion is different when the lights are dim.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dim lights point to a flat battery rather than a starter fault."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems ask follow-up questions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does an expert system ask different questions to different users?",
+          "options": [
+            "the next question depends on the previous answers",
+            "it asks randomly",
+            "it has no rules",
+            "it is broken"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An online tax adviser is an expert system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one benefit and one risk for users.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Benefit: cheap/available any time/quick answers."
+            },
+            {
+              "code": "B1",
+              "text": "Risk: may give wrong advice for unusual situations/no human checking."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An expert system is built to diagnose faults in a washing machine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the rules would be written.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As IF … THEN statements linking symptoms to faults."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example rule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "IF water does not drain THEN check pump/filter"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems are built in stages.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "After gathering knowledge from experts, what is created next?",
+          "options": [
+            "the knowledge base and rules base",
+            "the final printed report",
+            "the users’ passwords",
+            "a website advert"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An expert system helps customers choose a mobile phone plan.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how it works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It asks questions about usage/budget through the interface."
+            },
+            {
+              "code": "B1",
+              "text": "The inference engine matches answers to rules and recommends a plan."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Geologists use expert systems.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one input to the system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rock/soil sample data; survey readings; location"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Probability that minerals/oil are present at the site"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expert systems give advice.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which area commonly uses expert systems?",
+          "options": [
+            "medical diagnosis",
+            "painting walls",
+            "sweeping floors",
+            "baking bread by hand"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Expert systems can hold the knowledge of several experts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is an advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The system combines more knowledge than any single person."
+            },
+            {
+              "code": "B1",
+              "text": "The knowledge is kept even when experts retire/leave."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

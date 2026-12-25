@@ -1,0 +1,242 @@
+{
+  "subject": "0520",
+  "topicId": "0520-A.2",
+  "questions": [
+    {
+      "id": "0520-A.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Au restaurant, Paul dit au serveur : « L’addition, s’il vous plaît. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Que demande Paul ?",
+          "options": [
+            "the bill",
+            "the menu",
+            "a table",
+            "a drink"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Choisissez le bon article : « Je voudrais ______ eau minérale. »",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Quel article complète la phrase ?",
+          "options": [
+            "de l’",
+            "du",
+            "des",
+            "de la"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sur la carte : « Plat principal : poulet rôti avec des haricots verts ».",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Qu’est-ce que « des haricots verts » ?",
+          "options": [
+            "green beans",
+            "green peppers",
+            "peas",
+            "lettuce"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nAu Café du Port, le menu à 15 euros comprend une entrée, un plat et un dessert. Aujourd’hui, il y a une soupe de poisson, une omelette aux champignons et une tarte aux pommes. Les boissons ne sont pas comprises.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Combien coûte le menu ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15 euros"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Quelle est l’entrée aujourd’hui ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "une soupe de poisson"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Qu’est-ce qui n’est pas compris dans le prix ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "les boissons"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-008",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nJe m’appelle Inès. Je suis végétarienne depuis deux ans, alors je ne mange pas de viande. J’adore les fruits, surtout les fraises, mais je déteste les épinards. Le matin, je bois toujours un chocolat chaud.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Depuis quand Inès est-elle végétarienne ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "depuis deux ans"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Quel fruit préfère-t-elle ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "les fraises"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Qu’est-ce qu’elle boit le matin ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "un chocolat chaud"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "Vous êtes dans un café en France.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Écrivez une phrase pour commander quelque chose à manger et quelque chose à boire.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "utilise une forme polie (je voudrais / je vais prendre / s’il vous plaît)"
+            },
+            {
+              "code": "B1",
+              "text": "mentionne un aliment et une boisson"
+            }
+          ],
+          "model": "Je voudrais un croque-monsieur et un jus d’orange, s’il vous plaît.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0520-A.2-010",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 2,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "Votre correspondant veut savoir ce que vous mangez.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Écrivez trois phrases sur ce que vous aimez manger, ce que vous n’aimez pas et pourquoi.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "un aliment aimé (j’aime / j’adore)"
+            },
+            {
+              "code": "B1",
+              "text": "un aliment pas aimé (je n’aime pas / je déteste)"
+            },
+            {
+              "code": "B1",
+              "text": "une raison (parce que c’est…)"
+            }
+          ],
+          "model": "J’adore les pâtes. Je n’aime pas le poisson parce que c’est trop salé. Le soir, je mange souvent de la soupe.",
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

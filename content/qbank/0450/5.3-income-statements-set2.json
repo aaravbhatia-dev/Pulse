@@ -1,0 +1,334 @@
+{
+  "subject": "0450",
+  "topicId": "0450-5.3",
+  "questions": [
+    {
+      "id": "0450-5.3-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An extract from the income statement of Coastline Cafés is shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Item",
+          "$"
+        ],
+        "rows": [
+          [
+            "Revenue",
+            "250 000"
+          ],
+          [
+            "Cost of sales",
+            "140 000"
+          ],
+          [
+            "Gross profit",
+            "A"
+          ],
+          [
+            "Expenses",
+            "75 000"
+          ],
+          [
+            "Profit",
+            "B"
+          ]
+        ],
+        "caption": "Income statement for Coastline Cafés for the year ending 31 December"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate gross profit (A).",
+          "answer": 110000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "250 000 − 140 000"
+            },
+            {
+              "code": "A1",
+              "text": "110 000"
+            }
+          ],
+          "working": "250 000 − 140 000 = $110 000"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate profit (B).",
+          "answer": 35000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "110 000 − 75 000"
+            },
+            {
+              "code": "A1",
+              "text": "35 000"
+            }
+          ],
+          "working": "110 000 − 75 000 = $35 000"
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which item appears as an expense in an income statement?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the expense.",
+          "options": [
+            "rent of the shop",
+            "cost of raw materials used in products sold",
+            "revenue from sales",
+            "a new factory building"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A business sells 4000 units at $12 each.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its revenue?",
+          "options": [
+            "$48 000",
+            "$4012",
+            "$3333",
+            "$16 000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which calculation gives gross profit?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the correct calculation.",
+          "options": [
+            "revenue − cost of sales",
+            "revenue − expenses",
+            "profit − cost of sales",
+            "gross profit − expenses"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A bank manager asks to see a business’s income statement before agreeing a loan.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the bank manager wants to see the income statement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows whether the business is profitable."
+            },
+            {
+              "code": "B1",
+              "text": "Helps judge whether it can afford to repay the loan and interest."
+            },
+            {
+              "code": "B1",
+              "text": "Shows trends in revenue and costs."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "StyleHair’s gross profit has risen but its profit has fallen this year.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this could happen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gross profit rose because revenue rose or cost of sales fell."
+            },
+            {
+              "code": "B1",
+              "text": "But expenses (e.g. rent, salaries, advertising) rose by more, so profit fell."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two ways StyleHair could increase its profit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cut expenses, e.g. cheaper premises or energy."
+            },
+            {
+              "code": "B1",
+              "text": "Increase prices if customers are loyal."
+            },
+            {
+              "code": "B1",
+              "text": "Increase sales through promotion."
+            },
+            {
+              "code": "B1",
+              "text": "Find cheaper suppliers of products used."
+            }
+          ],
+          "label": "b",
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain",
+        "Define"
+      ],
+      "stem": "Profit is important to private sector businesses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Explain two reasons why profit is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reward for owners for taking risks."
+            },
+            {
+              "code": "B1",
+              "text": "Source of finance (retained profit) for expansion."
+            },
+            {
+              "code": "B1",
+              "text": "Attracts investors and lenders."
+            },
+            {
+              "code": "B1",
+              "text": "Measure of success."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define retained profit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Profit kept in the business after tax and dividends have been paid."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify",
+        "State"
+      ],
+      "stem": "Different stakeholders are interested in a company’s income statement.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Identify two stakeholders who would use the income statement and state why each is interested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shareholders — size of profit and dividends."
+            },
+            {
+              "code": "B1",
+              "text": "Managers — to control costs and make decisions."
+            },
+            {
+              "code": "B1",
+              "text": "Employees — job security / pay rises."
+            },
+            {
+              "code": "B1",
+              "text": "Government — tax on profit."
+            },
+            {
+              "code": "B1",
+              "text": "Banks — ability to repay."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

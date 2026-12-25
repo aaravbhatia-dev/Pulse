@@ -1,0 +1,276 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.4",
+  "questions": [
+    {
+      "id": "0580-5.4-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sphere has radius {{r}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 3,
+            "max": 12,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "V",
+            "expr": "4 / 3 * 3.14159265 * r^3"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its volume.",
+          "answer": "V",
+          "points": [
+            {
+              "code": "M1",
+              "text": "4/3 πr³"
+            },
+            {
+              "code": "A1",
+              "text": "{{V}}"
+            }
+          ],
+          "working": "4/3 × π × {{r}}³ = {{V}}",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cone has base radius 5 cm and perpendicular height 12 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its volume.",
+          "answer": 314,
+          "points": [
+            {
+              "code": "M1",
+              "text": "⅓ × π × 25 × 12"
+            },
+            {
+              "code": "A1",
+              "text": "314 cm³"
+            }
+          ],
+          "working": "100π = 314.2",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A triangular prism has a cross-section that is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. It is 10 cm long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the volume.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "M1",
+              "text": "area 6 cm²"
+            },
+            {
+              "code": "A1",
+              "text": "60 cm³"
+            }
+          ],
+          "working": "6 × 10",
+          "unit": "cm³"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the total surface area.",
+          "answer": 132,
+          "points": [
+            {
+              "code": "A1",
+              "text": "132 cm²"
+            }
+          ],
+          "working": "2 × 6 + (3 + 4 + 5) × 10",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cylinder has volume 500 cm³ and radius 4 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its height.",
+          "answer": 9.95,
+          "points": [
+            {
+              "code": "M1",
+              "text": "h = 500 ÷ (16π)"
+            },
+            {
+              "code": "A1",
+              "text": "9.95 cm"
+            }
+          ],
+          "working": "500 ÷ 50.27",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cone has base radius 6 cm and perpendicular height 8 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the total surface area of the cone, including the base.",
+          "answer": 302,
+          "points": [
+            {
+              "code": "M1",
+              "text": "slant height 10 cm"
+            },
+            {
+              "code": "M1",
+              "text": "πrl + πr² = 60π + 36π"
+            },
+            {
+              "code": "A1",
+              "text": "302 cm²"
+            }
+          ],
+          "working": "96π = 301.6",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The volume of a prism depends on its cross-section.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the volume of a cylinder?",
+          "options": [
+            "πr²h",
+            "2πrh",
+            "⅓πr²h",
+            "4πr²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cuboid tank is 80 cm long, 50 cm wide and 40 cm high. It is filled with water to a depth of 30 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many litres of water are in the tank?",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "80 × 50 × 30 = 120 000 cm³"
+            },
+            {
+              "code": "A1",
+              "text": "120 litres"
+            }
+          ],
+          "working": "120 000 ÷ 1000",
+          "unit": "litres"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.4-010",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A solid metal sphere of radius 6 cm is melted down and recast into a cylinder of radius 4 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the height of the cylinder.",
+          "answer": 18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4/3 π × 216 = 288π"
+            },
+            {
+              "code": "A1",
+              "text": "18 cm"
+            }
+          ],
+          "working": "288π = 16πh",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

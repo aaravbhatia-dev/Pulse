@@ -1,0 +1,100 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.7",
+  "questions": [
+    {
+      "id": "0607-10.7-001",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Estimate"
+      ],
+      "stem": "The scatter diagram shows the temperature and the number of hot drinks a café sold on eight days.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 10,
+          "max": 35,
+          "step": 5
+        },
+        "y": {
+          "label": "hot drinks sold",
+          "min": 0,
+          "max": 120,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                12,
+                105
+              ],
+              [
+                15,
+                96
+              ],
+              [
+                18,
+                84
+              ],
+              [
+                21,
+                70
+              ],
+              [
+                24,
+                62
+              ],
+              [
+                27,
+                48
+              ],
+              [
+                30,
+                37
+              ],
+              [
+                33,
+                26
+              ]
+            ],
+            "style": "points"
+          }
+        ],
+        "caption": "Café sales"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of correlation is shown?",
+          "options": [
+            "negative",
+            "positive",
+            "none",
+            "perfect positive"
+          ],
+          "key": 0,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use a line of best fit to estimate the number of hot drinks sold when it is 20 °C.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "about 75 (accept 70 to 80)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

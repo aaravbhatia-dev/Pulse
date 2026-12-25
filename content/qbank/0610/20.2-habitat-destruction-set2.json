@@ -1,0 +1,250 @@
+{
+  "subject": "0610",
+  "topicId": "0610-20.2",
+  "questions": [
+    {
+      "id": "0610-20.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Habitats are destroyed for many reasons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a reason for habitat destruction?",
+          "options": [
+            "clearing land for housing",
+            "planting new trees",
+            "creating nature reserves",
+            "reducing fishing"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Large areas of tropical rainforest are being cut down.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how deforestation can cause flooding and soil erosion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Without tree roots, soil is not held together, so it is washed away by rain (erosion)."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer trees absorb water and less is transpired, so more water runs off into rivers, causing flooding."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Deforestation reduces the number of species in an area.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What term describes the number of different species in an area?",
+          "options": [
+            "biodiversity",
+            "population",
+            "community",
+            "biomass"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Calculate"
+      ],
+      "stem": "The table shows the area of forest in a country.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "rows": [
+          [
+            "forest area / thousand km²",
+            "50",
+            "44",
+            "37",
+            "30"
+          ]
+        ],
+        "caption": "Forest area"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The area of forest decreased."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage decrease in forest area between 1990 and 2020.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(50 − 30) ÷ 50 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "40%"
+            }
+          ],
+          "working": "20 ÷ 50 × 100 = 40%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Deforestation can lead to the extinction of species.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Organisms lose their habitat, food and shelter."
+            },
+            {
+              "code": "B1",
+              "text": "Species found only in that area may die out."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Deforestation can make the local climate drier.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Trees release water vapour by transpiration."
+            },
+            {
+              "code": "B1",
+              "text": "With fewer trees, less water vapour enters the air, so less rain falls."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mining for minerals can destroy habitats.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an effect of open-cast mining on an ecosystem?",
+          "options": [
+            "removal of vegetation and soil",
+            "increase in biodiversity",
+            "more photosynthesis",
+            "less pollution"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "When forests are cleared, nutrients are lost.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the soil become infertile after deforestation?",
+          "options": [
+            "nutrients are removed with the trees and washed away by rain",
+            "more nutrients are added by decomposers",
+            "the soil gets more nitrogen",
+            "roots add minerals"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

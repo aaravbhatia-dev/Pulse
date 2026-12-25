@@ -1,0 +1,235 @@
+{
+  "subject": "0620",
+  "topicId": "0620-9.2",
+  "questions": [
+    {
+      "id": "0620-9.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Aluminium is used to make aircraft bodies.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pair of properties makes it suitable?",
+          "options": [
+            "low density and resistance to corrosion",
+            "high density and magnetism",
+            "low melting point and softness",
+            "high density and good electrical conductivity"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electrical wiring in houses is usually made of copper.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Copper is a very good electrical conductor and is ductile.",
+            "Copper has a low density.",
+            "Copper is magnetic.",
+            "Copper is the cheapest metal."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "The table shows properties of four metals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "metal",
+          "electrical conductivity",
+          "density / g/cm³",
+          "resistance to corrosion"
+        ],
+        "rows": [
+          [
+            "aluminium",
+            "good",
+            "2.7",
+            "good"
+          ],
+          [
+            "copper",
+            "very good",
+            "8.9",
+            "good"
+          ],
+          [
+            "iron",
+            "fair",
+            "7.9",
+            "poor"
+          ],
+          [
+            "lead",
+            "poor",
+            "11.3",
+            "good"
+          ]
+        ],
+        "caption": "Properties of metals"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Which metal is best for overhead power cables? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Aluminium."
+            },
+            {
+              "code": "B1",
+              "text": "Good conductor with a low density (cables are light) and resists corrosion."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which metal is best for water pipes? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Copper: does not corrode/react with water and is easily shaped."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Aluminium is used to make drinks cans and food trays.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why aluminium is suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It resists corrosion (protective oxide layer)."
+            },
+            {
+              "code": "B1",
+              "text": "It is non-toxic / has a low density / is easily shaped."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Copper is used to make the bases of saucepans.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which property is most important for this use?",
+          "options": [
+            "good thermal conductor",
+            "low density",
+            "high strength",
+            "shiny appearance"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Overhead power cables have an aluminium outer and a steel core.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a steel core used?",
+          "options": [
+            "to add strength",
+            "to improve conductivity",
+            "to reduce density",
+            "to stop corrosion of the aluminium"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Gold is used in electrical connectors in computers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two properties that make gold suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Very good electrical conductor."
+            },
+            {
+              "code": "B1",
+              "text": "Unreactive, so it does not corrode / form an oxide layer."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

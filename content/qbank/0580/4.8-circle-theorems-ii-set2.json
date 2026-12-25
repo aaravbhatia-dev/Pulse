@@ -1,0 +1,230 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.8",
+  "questions": [
+    {
+      "id": "0580-4.8-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two tangents from an external point P touch a circle at A and B. Angle APB = 48°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle PAB.",
+          "answer": 66,
+          "points": [
+            {
+              "code": "M1",
+              "text": "triangle PAB is isosceles (equal tangents)"
+            },
+            {
+              "code": "A1",
+              "text": "66°"
+            }
+          ],
+          "working": "(180 − 48) ÷ 2",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A chord of length 24 cm is 5 cm from the centre of a circle.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the radius.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "perpendicular from centre bisects the chord"
+            },
+            {
+              "code": "A1",
+              "text": "13 cm"
+            }
+          ],
+          "working": "√(12² + 5²)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two chords of a circle are the same length.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is true?",
+          "options": [
+            "They are the same distance from the centre.",
+            "They are parallel.",
+            "They meet at the centre.",
+            "They are diameters."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "PA and PB are tangents to a circle with centre O. OA = 5 cm and OP = 13 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length PA.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tangent ⟂ radius"
+            },
+            {
+              "code": "A1",
+              "text": "12 cm"
+            }
+          ],
+          "working": "√(169 − 25)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "OAPB is formed by the centre O, two tangent points A and B, and the external point P.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why angle AOB + angle APB = 180°.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "angles OAP and OBP are 90° (tangent ⟂ radius)"
+            },
+            {
+              "code": "A1",
+              "text": "angles in a quadrilateral add to 360°, so the other two add to 180°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two chords AB and CD in a circle of radius 10 cm are both 12 cm long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance of each chord from the centre.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(10² − 6²)"
+            },
+            {
+              "code": "A1",
+              "text": "8 cm"
+            }
+          ],
+          "working": "equal chords are equidistant",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Tangents are drawn from an external point to a circle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "The two tangents are equal in length.",
+            "The tangents are parallel.",
+            "The tangents meet at the centre.",
+            "Each tangent is a radius."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.8-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A circle has centre (3, 2). A chord has endpoints (−1, 4) and (7, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show that the line from the centre to the midpoint of the chord is perpendicular to the chord.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "midpoint (3, 4); line from (3, 2) to (3, 4) is vertical, chord is horizontal, so perpendicular"
+            },
+            {
+              "code": "A1",
+              "text": "perpendicular from the centre bisects the chord"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

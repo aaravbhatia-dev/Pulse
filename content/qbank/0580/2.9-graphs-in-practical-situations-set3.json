@@ -1,0 +1,2356 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.9",
+  "questions": [
+    {
+      "id": "0580-2.9-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "On a distance–time graph, a horizontal line means the object is stopped.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For how long did the cyclist stop?",
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "30 minutes",
+            "8 minutes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The gradient of a distance–time graph is the speed.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What was the cyclist’s speed in the first 20 minutes, in km/h?",
+          "options": [
+            "24 km/h",
+            "8 km/h",
+            "0.4 km/h",
+            "20 km/h"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the conversion graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Pounds (£)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Dollars ($)",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                63
+              ]
+            ],
+            "style": "line",
+            "label": "Conversion"
+          }
+        ],
+        "caption": "Conversion graph between pounds and dollars"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "About how many dollars is £30?",
+          "options": [
+            "$38",
+            "$30",
+            "$24",
+            "$45"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The y-intercept of a cost graph is the fixed charge.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Cost ($)",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                24
+              ]
+            ],
+            "style": "line",
+            "label": "Taxi fare"
+          }
+        ],
+        "caption": "Taxi fare against distance"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the fixed charge for the taxi?",
+          "options": [
+            "$4",
+            "$2",
+            "$24",
+            "$0"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The gradient of a cost graph is the cost per unit.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Cost ($)",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                24
+              ]
+            ],
+            "style": "line",
+            "label": "Taxi fare"
+          }
+        ],
+        "caption": "Taxi fare against distance"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the taxi charge per kilometre?",
+          "options": [
+            "$2",
+            "$4",
+            "$2.40",
+            "$20"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "On a speed–time graph, the gradient is the acceleration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the train’s acceleration in the first 10 seconds?",
+          "options": [
+            "1.6 m/s²",
+            "16 m/s²",
+            "0.625 m/s²",
+            "160 m/s²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The area under a speed–time graph is the distance travelled.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How far does the train travel in 40 seconds?",
+          "options": [
+            "480 m",
+            "640 m",
+            "320 m",
+            "400 m"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A negative gradient on a speed–time graph means deceleration.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the deceleration in the last 10 seconds?",
+          "options": [
+            "1.6 m/s²",
+            "16 m/s²",
+            "0.8 m/s²",
+            "3.2 m/s²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interpret each part of the distance–time graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When was the cyclist travelling fastest?",
+          "options": [
+            "From 40 to 60 minutes",
+            "From 0 to 20 minutes",
+            "From 30 to 40 minutes",
+            "From 20 to 30 minutes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read the furthest point from home.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What was the greatest distance of the cyclist from home?",
+          "options": [
+            "12 km",
+            "8 km",
+            "60 km",
+            "10 km"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the distance–time graph of the bike ride.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the speed on the return journey (40 to 60 minutes) in km/h.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 km in 20 min"
+            },
+            {
+              "code": "A1",
+              "text": "36 km/h"
+            }
+          ],
+          "working": "12 km in 20 min = 36 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the distance–time graph of the bike ride.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the average speed for the whole ride, including stops, in km/h.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "24 km in 1 h"
+            },
+            {
+              "code": "A1",
+              "text": "24 km/h"
+            }
+          ],
+          "working": "24 km in 1 h = 24 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the conversion graph between pounds and dollars.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Pounds (£)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Dollars ($)",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                63
+              ]
+            ],
+            "style": "line",
+            "label": "Conversion"
+          }
+        ],
+        "caption": "Conversion graph between pounds and dollars"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Convert $50 into pounds, to the nearest pound.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "A1",
+              "text": "40 £"
+            }
+          ],
+          "working": "read across from 50 = 40 £",
+          "unit": "£",
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the graph of taxi fares.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Cost ($)",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                24
+              ]
+            ],
+            "style": "line",
+            "label": "Taxi fare"
+          }
+        ],
+        "caption": "Taxi fare against distance"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the fare for a 15 km journey, if the graph continues.",
+          "answer": 34,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4 + 2 × 15"
+            },
+            {
+              "code": "A1",
+              "text": "34 $"
+            }
+          ],
+          "working": "4 + 2 × 15 = 34 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the speed–time graph of the train.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the distance travelled at constant speed.",
+          "answer": 320,
+          "points": [
+            {
+              "code": "A1",
+              "text": "320 m"
+            }
+          ],
+          "working": "20 × 16 = 320 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the speed–time graph of the train.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the average speed for the whole 40 seconds.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "480 ÷ 40"
+            },
+            {
+              "code": "A1",
+              "text": "12 m/s"
+            }
+          ],
+          "working": "480 ÷ 40 = 12 m/s",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Use the distance–time graph of the bike ride.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the journey between 20 and 40 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 to 30 min: stopped, 8 km from home."
+            },
+            {
+              "code": "B1",
+              "text": "30 to 40 min: rode 4 km further away at 24 km/h."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Use the conversion graph between pounds and dollars.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Pounds (£)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Dollars ($)",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                63
+              ]
+            ],
+            "style": "line",
+            "label": "Conversion"
+          }
+        ],
+        "caption": "Conversion graph between pounds and dollars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how to use it to change £200 into dollars.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Read £20 (or £40) from the graph and scale up."
+            },
+            {
+              "code": "B1",
+              "text": "£20 ≈ $25, so £200 ≈ $252 (accept $250)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A water tank is filled at a constant rate, then emptied quickly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the shape of the graph of depth against time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A straight line sloping upwards while filling."
+            },
+            {
+              "code": "B1",
+              "text": "Then a steeper straight line sloping down while emptying."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Sketch"
+      ],
+      "stem": "A cylindrical vase and a cone-shaped vase (point at the bottom) are filled at the same steady rate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the graphs of depth against time differ.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cylinder: a straight line (constant rate of rise)."
+            },
+            {
+              "code": "B1",
+              "text": "Cone: a curve that rises quickly at first then more slowly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The distance–time graph shows a bike ride.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How far from home was the cyclist after 20 minutes?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8 km"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What happened between 20 and 30 minutes?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cyclist stopped."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the speed between 30 and 40 minutes, in km/h.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24 km/h"
+            }
+          ],
+          "working": "4 km in 10 min = 24 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-032",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The speed–time graph shows a train travelling between two stations.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the acceleration in the first 10 s.",
+          "answer": 1.6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.60 m/s²"
+            }
+          ],
+          "working": "16 ÷ 10 = 1.60 m/s²",
+          "unit": "m/s²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the total distance between the stations.",
+          "answer": 480,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 10 × 16 + 20 × 16 + ½ × 10 × 16"
+            },
+            {
+              "code": "A1",
+              "text": "480 m"
+            }
+          ],
+          "working": "½ × 10 × 16 + 20 × 16 + ½ × 10 × 16 = 480 m",
+          "unit": "m"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the motion from 30 s to 40 s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Constant deceleration of 1.6 m/s² to a stop."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows taxi fares for journeys of different lengths.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Cost ($)",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                24
+              ]
+            ],
+            "style": "line",
+            "label": "Taxi fare"
+          }
+        ],
+        "caption": "Taxi fare against distance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the fare for a 6 km journey.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "$16"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a formula for the cost C dollars of a journey of d km.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C = 2d + 4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "A journey cost $21. How long was it?",
+          "answer": 8.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8.50 km"
+            }
+          ],
+          "working": "(21 − 4) ÷ 2 = 8.50 km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph converts between pounds and dollars.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Pounds (£)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Dollars ($)",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                63
+              ]
+            ],
+            "style": "line",
+            "label": "Conversion"
+          }
+        ],
+        "caption": "Conversion graph between pounds and dollars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Convert £40 into dollars.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About $50"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Convert $25 into pounds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About £20"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is the number of dollars proportional to the number of pounds? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yes: a straight line through the origin."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car accelerates uniformly from rest to 24 m/s in 8 s, travels at 24 m/s for 20 s, then decelerates uniformly to rest in 6 s.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the speed–time graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Straight line from (0, 0) to (8, 24), horizontal to (28, 24), straight line down to (34, 0)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the total distance travelled.",
+          "answer": 648,
+          "points": [
+            {
+              "code": "M1",
+              "text": "96 + 480 + 72"
+            },
+            {
+              "code": "A1",
+              "text": "648 m"
+            }
+          ],
+          "working": "96 + 480 + 72 = 648 m",
+          "unit": "m"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the deceleration.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4 m/s²"
+            }
+          ],
+          "working": "24 ÷ 6 = 4 m/s²",
+          "unit": "m/s²"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Sam walks to a shop 1.2 km away at 4.8 km/h, spends 10 minutes there and walks home at 3.6 km/h. He leaves at 09 00.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "At what time does he reach the shop?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "09 15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "At what time does he arrive home?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "09 45 (20 min walk back)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-037",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The speed of a cyclist increases from 4 m/s to 10 m/s in 12 s at a constant rate.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the acceleration.",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.500 m/s²"
+            }
+          ],
+          "working": "6 ÷ 12 = 0.500 m/s²",
+          "unit": "m/s²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the distance travelled in this time.",
+          "answer": 84,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × (4 + 10) × 12"
+            },
+            {
+              "code": "A1",
+              "text": "84 m"
+            }
+          ],
+          "working": "½ × (4 + 10) × 12 = 84 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Plumber A charges $30 call-out plus $20 per hour. Plumber B charges $45 per hour and no call-out fee.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the graph of cost against time for each plumber.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: straight line, intercept 30, gradient 20."
+            },
+            {
+              "code": "B1",
+              "text": "B: straight line through the origin, gradient 45."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "For what length of job do they charge the same?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30 + 20h = 45h, h = 1.2 hours (1 h 12 min)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A distance–time graph for a walk goes up at a steady slope for 30 minutes to 2 km, is flat for 15 minutes, then goes down to 0 in 45 minutes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How long was the walker resting?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15 minutes"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Was the walk home faster or slower than the walk out? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slower: the same distance took longer (45 min vs 30 min)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "A curved distance–time graph passes through (0, 0), (2, 4), (4, 16) and (6, 36) (time in s, distance in m).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is the object speeding up or slowing down? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Speeding up: the graph gets steeper."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the speed at t = 4 s by drawing a tangent (the curve is d = t²).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient of tangent ≈ 8 m/s"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-041",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Water drains from a bath. The depth falls from 40 cm to 0 cm at a constant rate in 8 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the rate at which the depth falls, in cm per minute.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5 cm/min"
+            }
+          ],
+          "working": "40 ÷ 8 = 5 cm/min",
+          "unit": "cm/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a formula for the depth D cm after t minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "D = 40 − 5t"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-042",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Use the speed–time graph of the train.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "For how long is the train moving at constant speed?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 s"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How do you know the acceleration and deceleration are equal in size?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both lines have gradient of the same size (16 ÷ 10)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A mobile phone tariff costs $10 a month plus $0.05 per minute.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the monthly cost for 0, 100 and 300 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "$10, $15, $25"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the graph of cost against minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A straight line with intercept 10 and gradient 0.05."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A straight line through the origin shows direct proportion.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which graph shows that cost is proportional to mass?",
+          "options": [
+            "A straight line through (0, 0)",
+            "A straight line with intercept 5",
+            "A curve through (0, 0)",
+            "A horizontal line"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-045",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A speed–time graph is a straight line from (0, 6) to (15, 21), with time in seconds and speed in m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance travelled in 15 seconds.",
+          "answer": 202.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × (6 + 21) × 15"
+            },
+            {
+              "code": "A1",
+              "text": "202 m"
+            }
+          ],
+          "working": "½ × (6 + 21) × 15 = 202 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Use the distance–time graph of the bike ride.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "Distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Cyclist"
+          }
+        ],
+        "caption": "Distance–time graph of a bike ride"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How long did the whole ride take?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60 minutes"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What total distance did the cyclist ride?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "24 km"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-047",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the speed–time graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "Speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 4
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                30,
+                16
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "style": "line",
+            "label": "Train"
+          }
+        ],
+        "caption": "Speed–time graph of a train between stations"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the train’s top speed in km/h?",
+          "options": [
+            "57.6 km/h",
+            "16 km/h",
+            "4.4 km/h",
+            "60 km/h"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the graph of taxi fares.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "Cost ($)",
+          "min": 0,
+          "max": 25,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                10,
+                24
+              ]
+            ],
+            "style": "line",
+            "label": "Taxi fare"
+          }
+        ],
+        "caption": "Taxi fare against distance"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How much more does a 9 km journey cost than a 4 km journey?",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10 $"
+            }
+          ],
+          "working": "22 − 12 = 10 $",
+          "unit": "$"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A graph of the temperature of a cup of tea against time slopes down steeply at first, then levels off at 20 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is happening to the tea.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It cools quickly at first, then more slowly."
+            },
+            {
+              "code": "B1",
+              "text": "It reaches room temperature (20 °C) and stays there."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the conversion graph between pounds and dollars.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Pounds (£)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Dollars ($)",
+          "min": 0,
+          "max": 70,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                63
+              ]
+            ],
+            "style": "line",
+            "label": "Conversion"
+          }
+        ],
+        "caption": "Conversion graph between pounds and dollars"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Using the end point of the line, find how many dollars £1 is worth.",
+          "answer": 1.26,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.26 $"
+            }
+          ],
+          "working": "63 ÷ 50 = 1.26 $",
+          "unit": "$"
+        }
+      ]
+    }
+  ]
+}

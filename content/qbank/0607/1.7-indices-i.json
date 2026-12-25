@@ -1,0 +1,83 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.7",
+  "questions": [
+    {
+      "id": "0607-1.7-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Use a law of indices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Simplify 7⁸ ÷ 7².",
+          "options": [
+            "7⁶",
+            "7⁴",
+            "1⁶",
+            "7¹⁰"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.7-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the value of 5⁰ + 4⁻¹.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Give your answer as a decimal.",
+          "answer": 1.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5⁰ = 1 and 4⁻¹ = 1/4"
+            },
+            {
+              "code": "A1",
+              "text": "1.25"
+            }
+          ],
+          "working": "1 + 0.25 = 1.25"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.7-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Negative indices mean reciprocals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 10⁻²?",
+          "options": [
+            "0.01",
+            "−100",
+            "0.1",
+            "−20"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

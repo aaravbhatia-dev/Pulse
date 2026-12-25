@@ -1,0 +1,135 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.3",
+  "questions": [
+    {
+      "id": "0580-9.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Here are five numbers: 4, 7, 7, 9, 13.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the mean.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "40 ÷ 5"
+            },
+            {
+              "code": "A1",
+              "text": "8"
+            }
+          ],
+          "working": "40 ÷ 5 = 8"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean of five numbers is {{m}}. Four of the numbers are 8, 12, 15 and 9.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 10,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "5 * m - 44"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the fifth number.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "total = 5 × {{m}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "5 × {{m}} − 44 = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.3-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the number of goals a team scored in 24 matches.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "goals",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "5",
+            "8",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Goals scored in 24 matches"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the mean number of goals.",
+          "answer": 1.5416666666666667,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σfx = 37"
+            },
+            {
+              "code": "M1",
+              "text": "÷ 24"
+            },
+            {
+              "code": "A1",
+              "text": "1.54"
+            }
+          ],
+          "working": "37 ÷ 24 = 1.54"
+        }
+      ]
+    }
+  ]
+}

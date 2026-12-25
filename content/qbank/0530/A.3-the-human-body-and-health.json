@@ -1,0 +1,82 @@
+{
+  "subject": "0530",
+  "topicId": "0530-A.3",
+  "questions": [
+    {
+      "id": "0530-A.3-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "En el médico.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «Me duele el estómago»?",
+          "options": [
+            "I have a stomach ache.",
+            "I have a headache.",
+            "My foot hurts.",
+            "I have a cold."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-A.3-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nLucía tiene gripe. Le duele la garganta y está muy cansada. La médica le recomienda descansar en casa y tomar mucho zumo de naranja.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Da dos recomendaciones de la médica.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "descansar en casa"
+            },
+            {
+              "code": "B1",
+              "text": "tomar mucho zumo de naranja"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0530-A.3-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Una vida sana.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Para llevar una vida sana es importante …",
+          "options": [
+            "dormir ocho horas",
+            "comer comida rápida todos los días",
+            "no beber agua",
+            "jugar a videojuegos toda la noche"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

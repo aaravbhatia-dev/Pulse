@@ -1,0 +1,259 @@
+{
+  "subject": "0417",
+  "topicId": "0417-15.1",
+  "questions": [
+    {
+      "id": "0417-15.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spell checker does not highlight the sentence “Their going to the park.”",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why not?",
+          "options": [
+            "every word is a correctly spelled word",
+            "the spell checker is switched off for all text",
+            "the sentence is too short",
+            "the font is too small"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A British student’s spell checker underlines “colour” and suggests “color”.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What should be changed?",
+          "options": [
+            "the proofing language to English (UK)",
+            "the font size",
+            "the margins",
+            "the page orientation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A writer wants another word with a similar meaning to “important”.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool should be used?",
+          "options": [
+            "a thesaurus",
+            "a spell checker",
+            "a word count",
+            "a check digit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student types “teh” and it changes to “the” automatically.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature did this?",
+          "options": [
+            "autocorrect",
+            "thesaurus",
+            "mail merge",
+            "widow control"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A scientist’s report contains many technical words and names that the spell checker underlines.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what she should do and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Check each word is correctly spelled."
+            },
+            {
+              "code": "B1",
+              "text": "Add the correct technical words/names to the custom dictionary."
+            },
+            {
+              "code": "B1",
+              "text": "So they are not flagged again and real errors are easier to spot."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "Spell checkers and grammar checkers are proofing tools.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a spell checker works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It compares each word with words in a dictionary."
+            },
+            {
+              "code": "B1",
+              "text": "Words not found are highlighted and alternatives suggested."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three limitations of a spell checker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Does not detect real words used wrongly (their/there)."
+            },
+            {
+              "code": "B1",
+              "text": "Flags names and technical terms."
+            },
+            {
+              "code": "B1",
+              "text": "May use the wrong language dictionary."
+            },
+            {
+              "code": "B1",
+              "text": "Cannot check meaning / missing words."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Validation is a software tool that helps reduce errors when data is entered.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how validation helps reduce errors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data is automatically checked against rules when it is entered."
+            },
+            {
+              "code": "B1",
+              "text": "Unreasonable data is rejected with an error message."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why validation cannot guarantee the data is correct.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data can be reasonable but still wrong, e.g. age 15 typed instead of 16."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-15.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An essay must be no more than 1500 words.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the student can check the length of the essay.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the word count tool."
+            },
+            {
+              "code": "B1",
+              "text": "Select the text to count only part of it if required."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

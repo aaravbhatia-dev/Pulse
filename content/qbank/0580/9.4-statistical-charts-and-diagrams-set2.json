@@ -1,0 +1,277 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.4",
+  "questions": [
+    {
+      "id": "0580-9.4-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a survey of {{n}} people, {{a}} chose blue as their favourite colour.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 60,
+            "max": 60,
+            "step": 1
+          },
+          {
+            "name": "a",
+            "min": 5,
+            "max": 25,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ang",
+            "expr": "a / n * 360"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the angle of the blue sector in a pie chart.",
+          "answer": "ang",
+          "points": [
+            {
+              "code": "M1",
+              "text": "a/n × 360"
+            },
+            {
+              "code": "A1",
+              "text": "{{ang}}°"
+            }
+          ],
+          "working": "{{a}} ÷ {{n}} × 360 = {{ang}}",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Different charts suit different data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is best for showing the proportion of a budget spent on each item?",
+          "options": [
+            "pie chart",
+            "scatter diagram",
+            "line graph",
+            "stem-and-leaf diagram"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Here are the test marks of 12 students: 34, 45, 52, 38, 41, 56, 47, 33, 59, 44, 50, 48.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Draw an ordered stem-and-leaf diagram with a key.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "3 | 3 4 8; 4 | 1 4 5 7 8; 5 | 0 2 6 9"
+            },
+            {
+              "code": "A1",
+              "text": "key, e.g. 3 | 4 = 34"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "The table shows the masses of 40 parcels.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass m (kg)",
+          "0 < m ≤ 2",
+          "2 < m ≤ 4",
+          "4 < m ≤ 6",
+          "6 < m ≤ 8"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "6",
+            "15",
+            "12",
+            "7"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to draw a frequency polygon for this data, giving the points to plot.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "plot frequency against the midpoint of each class, joined with straight lines"
+            },
+            {
+              "code": "A1",
+              "text": "(1, 6), (3, 15), (5, 12), (7, 7)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a pie chart, the sector for \"walk\" is 72° and represents 18 students.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many students are represented altogether?",
+          "answer": 90,
+          "points": [
+            {
+              "code": "M1",
+              "text": "18 × 360/72"
+            },
+            {
+              "code": "A1",
+              "text": "90"
+            }
+          ],
+          "working": "18 × 5"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A frequency polygon is drawn for grouped data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are the points plotted?",
+          "options": [
+            "at the midpoints of the classes",
+            "at the upper class boundaries",
+            "at the lower class boundaries",
+            "at the class widths"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "The table shows how 30 students travel to school.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "method",
+          "walk",
+          "bus",
+          "car",
+          "bike"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "12",
+            "9",
+            "6",
+            "3"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the angle for each sector of a pie chart.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "walk 144°, bus 108°, car 72°, bike 36°"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.4-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two pie charts show the favourite sports of 40 boys and 80 girls. Football has a 90° sector in both.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Kai says the same number of boys and girls chose football. Is he right? Explain.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "No: 10 boys but 20 girls; the angle shows proportion, not number."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

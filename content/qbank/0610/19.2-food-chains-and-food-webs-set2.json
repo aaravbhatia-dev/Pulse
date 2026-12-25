@@ -1,0 +1,192 @@
+{
+  "subject": "0610",
+  "topicId": "0610-19.2",
+  "questions": [
+    {
+      "id": "0610-19.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A food web in a pond: algae and pondweed are eaten by water snails and mayfly larvae; snails and larvae are eaten by small fish; small fish are eaten by herons.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "organism",
+          "eats"
+        ],
+        "rows": [
+          [
+            "water snail",
+            "algae, pondweed"
+          ],
+          [
+            "mayfly larva",
+            "algae"
+          ],
+          [
+            "small fish",
+            "water snails, mayfly larvae"
+          ],
+          [
+            "heron",
+            "small fish"
+          ]
+        ],
+        "caption": "Pond feeding relationships"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write one food chain with four organisms from this web.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "algae (or pondweed) → water snail (or mayfly larva) → small fish → heron"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name a primary consumer and a secondary consumer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "primary: water snail / mayfly larva"
+            },
+            {
+              "code": "B1",
+              "text": "secondary: small fish"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what would happen to the small fish population if the herons were removed. Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would increase, because fewer are eaten (until food becomes limiting)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0610-19.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Bacteria and fungi break down dead leaves.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are these organisms called?",
+          "options": [
+            "decomposers",
+            "producers",
+            "herbivores",
+            "carnivores"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A pyramid of numbers for oak tree → caterpillars → birds is not pyramid-shaped.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is only one oak tree (a large producer) but many caterpillars feeding on it."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a pyramid of biomass for the same chain would be pyramid-shaped.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows the mass of organisms; the tree has a much greater mass than all the caterpillars."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-19.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a food chain, arrows are drawn between organisms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the arrows show?",
+          "options": [
+            "the direction of energy transfer",
+            "which organism is larger",
+            "which organism eats the other",
+            "the direction of water flow"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.2-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Different ecological pyramids show different information.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pyramid is always pyramid-shaped?",
+          "options": [
+            "pyramid of energy",
+            "pyramid of numbers",
+            "pyramid of biomass in all ecosystems",
+            "none of these"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "subject": "0610",
+  "topicId": "0610-14.4",
+  "questions": [
+    {
+      "id": "0610-14.4-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The graph shows blood glucose concentration of a person who drank a glucose solution at time 0.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 150,
+          "step": 30
+        },
+        "y": {
+          "label": "blood glucose / mg per 100 cm³",
+          "min": 60,
+          "max": 180,
+          "step": 20
+        },
+        "series": [
+          {
+            "style": "curve",
+            "points": [
+              [
+                0,
+                85
+              ],
+              [
+                15,
+                120
+              ],
+              [
+                30,
+                150
+              ],
+              [
+                45,
+                145
+              ],
+              [
+                60,
+                125
+              ],
+              [
+                90,
+                100
+              ],
+              [
+                120,
+                88
+              ],
+              [
+                150,
+                85
+              ]
+            ]
+          }
+        ],
+        "caption": "Blood glucose after a glucose drink"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the change in blood glucose concentration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It rises to a peak at about 30–45 minutes and then falls back towards the starting level by about 120 minutes."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the concentration falls after 45 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The pancreas secretes insulin."
+            },
+            {
+              "code": "B1",
+              "text": "Insulin causes the liver (and muscles) to take up glucose and convert it to glycogen."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the graph would differ for a person with type 1 diabetes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would rise higher and stay high for longer (little or no insulin)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0610-14.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Homeostasis uses negative feedback.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is negative feedback?",
+          "options": [
+            "a change from the normal value causes a response that reverses the change",
+            "a change from the normal value causes a response that increases the change",
+            "the body ignores small changes",
+            "hormones are released only when food is eaten"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.4-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A person is in a cold room. Their body temperature starts to fall.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain three ways the body responds to raise its temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shivering: muscles contract, increasing respiration, which releases heat."
+            },
+            {
+              "code": "B1",
+              "text": "Vasoconstriction: arterioles to the skin narrow, so less blood flows near the surface and less heat is lost."
+            },
+            {
+              "code": "B1",
+              "text": "Less sweating / hairs stand up trapping air (insulation)."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-14.4-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Type 1 diabetes is a condition affecting blood glucose control.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the cause of type 1 diabetes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The pancreas does not produce (enough) insulin."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways type 1 diabetes is managed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insulin injections."
+            },
+            {
+              "code": "B1",
+              "text": "Monitoring blood glucose and controlling diet / regular exercise."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-14.4-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Blood glucose concentration falls below normal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which hormone is released and what does it do?",
+          "options": [
+            "glucagon; causes the liver to convert glycogen to glucose",
+            "insulin; causes the liver to convert glucose to glycogen",
+            "adrenaline; causes the liver to store glucose",
+            "glucagon; causes the kidneys to excrete glucose"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.4-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Body temperature is monitored and controlled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of the brain monitors blood temperature?",
+          "options": [
+            "hypothalamus",
+            "cerebellum",
+            "medulla",
+            "pituitary gland"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

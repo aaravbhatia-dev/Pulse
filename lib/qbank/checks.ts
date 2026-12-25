@@ -25,6 +25,10 @@ function diagramText(diagram: DiagramSpec | undefined): string {
   }
   if (diagram.kind === 'graph') return `graph ${diagram.x.label} ${diagram.y.label} ${diagram.series.map((s) => s.style ?? 'line').join(' ')}`;
   if (diagram.kind === 'meter' || diagram.kind === 'scale') return `${diagram.kind} ${diagram.label} ${diagram.unit}`;
+  // Figures and charts count by their words only, so shared drawing structure never looks like a copy.
+  if (diagram.kind === 'figure') return `figure ${diagram.alt} ${diagram.shapes.map((s) => (s.t === 'text' ? s.s : '')).join(' ')}`;
+  if (diagram.kind === 'bar') return `bar chart ${diagram.xLabel} ${diagram.y.label} ${diagram.categories.join(' ')} ${diagram.series.map((s) => s.label ?? '').join(' ')}`;
+  if (diagram.kind === 'pie') return `pie chart ${diagram.slices.map((s) => s.label).join(' ')}`;
   return `table ${diagram.headers.join(' ')} ${diagram.rows.flat().join(' ')}`;
 }
 
@@ -139,8 +143,17 @@ export function checkQuestion(question: QuestionDoc, context: BankContext = {}):
   return { passed, confidence, checks, warnings, checkedAt: new Date().toISOString() };
 }
 
-/** Checks a whole bank, including duplicates between questions. */
+/**
+ * Checks a whole bank, including duplicates between questions. Duplicates are looked for
+ * within one subject only: a student studies 0580 or 0607, never both, so two syllabuses
+ * that share content may share a question (as import.ts and the review screen already assume).
+ */
 export function checkBank(questions: QuestionDoc[], reference: number[][] = []): Map<string, QualityReport> {
-  const bank = new Map(questions.map((q) => [q.id, signature(questionText(q))]));
-  return new Map(questions.map((q) => [q.id, checkQuestion(q, { bank, reference })]));
+  const banks = new Map<string, Map<string, number[]>>();
+  for (const q of questions) {
+    const bank = banks.get(q.subject) ?? new Map<string, number[]>();
+    bank.set(q.id, signature(questionText(q)));
+    banks.set(q.subject, bank);
+  }
+  return new Map(questions.map((q) => [q.id, checkQuestion(q, { bank: banks.get(q.subject), reference })]));
 }

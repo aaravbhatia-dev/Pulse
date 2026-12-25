@@ -1,0 +1,2084 @@
+{
+  "subject": "0417",
+  "topicId": "0417-1.2",
+  "questions": [
+    {
+      "id": "0417-1.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The CPU processes data and instructions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does CPU stand for?",
+          "options": [
+            "central processing unit",
+            "computer processing unit",
+            "central program unit",
+            "control processing unit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "RAM is volatile.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the contents of RAM when the power is switched off?",
+          "options": [
+            "they are lost",
+            "they are saved to ROM",
+            "they are printed",
+            "they remain unchanged"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ROM is read only.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is usually stored in ROM?",
+          "options": [
+            "the start-up (boot) instructions",
+            "the user’s documents",
+            "web pages being viewed",
+            "photographs"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the block diagram of a computer system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              41.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              70.5
+            ],
+            "s": "Input",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              131.0,
+              73,
+              155.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              70.5
+            ],
+            "s": "CPU and",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              83.5
+            ],
+            "s": "memory",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              245.0,
+              73,
+              269.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              269.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              70.5
+            ],
+            "s": "Output",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              112,
+              120,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              131
+            ],
+            "s": "Backing storage",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              96,
+              200,
+              112
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Block diagram: input devices to CPU and internal memory to output devices, with backing storage"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part carries out calculations and logical decisions?",
+          "options": [
+            "CPU",
+            "input devices",
+            "output devices",
+            "backing storage"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Backing storage is non-volatile and long term.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              41.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              70.5
+            ],
+            "s": "Input",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              131.0,
+              73,
+              155.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              70.5
+            ],
+            "s": "CPU and",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              83.5
+            ],
+            "s": "memory",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              245.0,
+              73,
+              269.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              269.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              70.5
+            ],
+            "s": "Output",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              112,
+              120,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              131
+            ],
+            "s": "Backing storage",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              96,
+              200,
+              112
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Block diagram: input devices to CPU and internal memory to output devices, with backing storage"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does a computer need backing storage?",
+          "options": [
+            "to store programs and data permanently",
+            "to process instructions quickly",
+            "to display results",
+            "to enter data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "RAM holds data that is currently in use.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is a document stored while it is being edited?",
+          "options": [
+            "RAM",
+            "ROM",
+            "the printer",
+            "the monitor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "More RAM lets more programs run at once.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the likely effect of adding more RAM to a computer?",
+          "options": [
+            "it can run more programs at the same time without slowing down",
+            "it stores more files permanently",
+            "the screen becomes clearer",
+            "the keyboard responds faster"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Input devices enter data into the computer.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an input device?",
+          "options": [
+            "scanner",
+            "speaker",
+            "plotter",
+            "projector"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare RAM and ROM.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about RAM is correct?",
+          "options": [
+            "data can be read from and written to it",
+            "it is non-volatile",
+            "it holds the boot program permanently",
+            "it cannot be changed by the user"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Backing storage is usually larger than RAM.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a typical capacity for backing storage on a laptop?",
+          "options": [
+            "512 GB",
+            "8 KB",
+            "16 bytes",
+            "4 MB"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The CPU fetches instructions from memory.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does the CPU fetch the instructions it executes?",
+          "options": [
+            "from RAM",
+            "directly from the keyboard",
+            "from the monitor",
+            "from the printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Output devices show the results of processing.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an output device?",
+          "options": [
+            "inkjet printer",
+            "microphone",
+            "barcode reader",
+            "mouse"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ROM chips can be found in many devices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the BIOS stored in ROM rather than RAM?",
+          "options": [
+            "it must not be lost when the power is off",
+            "ROM is faster to write to",
+            "RAM is too small",
+            "ROM can be changed by every user"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data flows through a computer system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              41.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              70.5
+            ],
+            "s": "Input",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              131.0,
+              73,
+              155.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              70.5
+            ],
+            "s": "CPU and",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              83.5
+            ],
+            "s": "memory",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              245.0,
+              73,
+              269.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              269.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              70.5
+            ],
+            "s": "Output",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              112,
+              120,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              131
+            ],
+            "s": "Backing storage",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              96,
+              200,
+              112
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Block diagram: input devices to CPU and internal memory to output devices, with backing storage"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the correct order of a computer system?",
+          "options": [
+            "input → processing → output",
+            "output → processing → input",
+            "processing → input → output",
+            "storage → output → input"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A computer has RAM and ROM.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two differences between RAM and ROM. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM is volatile, ROM is non-volatile."
+            },
+            {
+              "code": "B1",
+              "text": "RAM can be written to, ROM is read only."
+            },
+            {
+              "code": "B1",
+              "text": "RAM holds data/programs in use, ROM holds start-up instructions."
+            },
+            {
+              "code": "B1",
+              "text": "RAM is usually larger."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A gamer’s computer becomes slow when several programs are open.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why upgrading the RAM may help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More programs/data can be held in RAM at once."
+            },
+            {
+              "code": "B1",
+              "text": "Less data needs to be swapped to slower backing storage (virtual memory)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The CPU is often called the brain of the computer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the role of the CPU.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It fetches and executes program instructions."
+            },
+            {
+              "code": "B1",
+              "text": "It processes data / carries out calculations and logical comparisons and controls other parts."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Phones have internal storage as well as RAM.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a phone needs both.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM holds apps/data currently in use but is volatile."
+            },
+            {
+              "code": "B1",
+              "text": "Storage keeps apps, photos and files permanently when the phone is off."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "A supermarket checkout is a computer system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name one input device and one output device used at a checkout.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Input: barcode scanner/keypad/touch screen/card reader/scales."
+            },
+            {
+              "code": "B1",
+              "text": "Output: screen/receipt printer/speaker/beeper."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A smart washing machine has a small processor and ROM.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why its control program is stored in ROM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The program does not need to change."
+            },
+            {
+              "code": "B1",
+              "text": "It must be kept when the machine is switched off (non-volatile)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Internal memory and backing storage are different.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two differences between internal memory and backing storage. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Internal memory is accessed directly by the CPU, backing storage is not."
+            },
+            {
+              "code": "B1",
+              "text": "RAM is volatile, backing storage is non-volatile."
+            },
+            {
+              "code": "B1",
+              "text": "Backing storage has larger capacity."
+            },
+            {
+              "code": "B1",
+              "text": "Internal memory is faster."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The block diagram shows the main parts of a computer system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              41.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              70.5
+            ],
+            "s": "Input",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              131.0,
+              73,
+              155.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              70.5
+            ],
+            "s": "CPU and",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              83.5
+            ],
+            "s": "memory",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              245.0,
+              73,
+              269.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              269.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              70.5
+            ],
+            "s": "Output",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              112,
+              120,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              131
+            ],
+            "s": "Backing storage",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              96,
+              200,
+              112
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Block diagram: input devices to CPU and internal memory to output devices, with backing storage"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the part that processes data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "CPU"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one example of an input device and one of an output device.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Input: keyboard/mouse/microphone/scanner."
+            },
+            {
+              "code": "B1",
+              "text": "Output: monitor/printer/speaker."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the arrow to backing storage is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data/programs are saved to and loaded from backing storage for long-term use."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student opens a word-processing program and types an essay.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe where the program is loaded from and to.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From backing storage into RAM."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens to unsaved work if the power fails.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is lost because RAM is volatile."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the student can prevent losing work.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Save regularly to backing storage / use autosave."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Compare RAM and ROM.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which is volatile?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which stores the BIOS?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ROM"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which can the user write to?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A computer advert lists: 3.2 GHz processor, 16 GB RAM, 1 TB SSD.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what 16 GB RAM tells the buyer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The amount of memory available for programs/data in use."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what 1 TB SSD tells the buyer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The capacity of permanent backing storage for files/programs."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the processor speed affects performance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A higher clock speed means more instructions processed per second."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A games console has RAM, ROM and internal storage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the ROM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stores start-up/firmware instructions."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the internal storage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stores games, saved progress and updates permanently."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the RAM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Holds the game data and instructions while the game is played."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Classify"
+      ],
+      "stem": "Classify each as input, output or storage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Webcam",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Input"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Headphones",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Output"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Memory stick",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Storage"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An ATM is a computer system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two input devices on an ATM. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Keypad."
+            },
+            {
+              "code": "B1",
+              "text": "Card reader."
+            },
+            {
+              "code": "B1",
+              "text": "Touch screen."
+            },
+            {
+              "code": "B1",
+              "text": "Camera."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two output devices on an ATM. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Screen."
+            },
+            {
+              "code": "B1",
+              "text": "Receipt printer."
+            },
+            {
+              "code": "B1",
+              "text": "Speaker."
+            },
+            {
+              "code": "B1",
+              "text": "Cash dispenser."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A computer runs low on RAM and uses virtual memory.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe virtual memory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Part of backing storage used as if it were RAM."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why using virtual memory slows the computer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data is swapped between RAM and backing storage."
+            },
+            {
+              "code": "B1",
+              "text": "Backing storage is much slower than RAM."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Every computer system follows the input-process-output model.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens at the processing stage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The CPU carries out calculations/operations on the data."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give an example of input, process and output for a calculator app. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Input: numbers typed."
+            },
+            {
+              "code": "B1",
+              "text": "Process: calculation."
+            },
+            {
+              "code": "B1",
+              "text": "Output: answer displayed."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For each scenario, say whether RAM, ROM or backing storage is used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Holding a web page currently being viewed",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Keeping holiday photos for years",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Backing storage"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Holding the instructions to start the computer",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ROM"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student must choose between more RAM or a larger SSD for the same price.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a reason to choose more RAM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To run more/bigger programs smoothly at once (e.g. video editing, games)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a reason to choose a larger SSD.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To store more files/programs/games."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Recommend one for a student who mostly stores large video projects, with a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Larger SSD: the projects need lots of permanent storage."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Data is entered, processed, stored and output in a school library system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of data input.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Scanning a book barcode/student ID"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of processing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Checking whether the book is available / calculating the return date"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A receipt/screen showing the due date"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A tablet’s RAM is 4 GB and its storage is 128 GB.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the storage is much larger than the RAM. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Storage keeps all files/apps permanently."
+            },
+            {
+              "code": "B1",
+              "text": "RAM only holds what is currently in use (and is more expensive per GB)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Identify a backing storage device.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which of these is backing storage?",
+          "options": [
+            "hard disk drive",
+            "RAM",
+            "ROM",
+            "CPU"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The term \"volatile\" is used to describe memory.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what volatile means and give an example of volatile memory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data is lost when the power is switched off."
+            },
+            {
+              "code": "B1",
+              "text": "RAM"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A digital camera contains a processor, memory and a memory card.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the memory card.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stores photos permanently / backing storage."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the memory card is removable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Photos can be transferred to a computer/printer easily; cards can be swapped when full."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cache memory sits close to the processor.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does a CPU use cache memory?",
+          "options": [
+            "to hold frequently used data so it can be fetched faster than from RAM",
+            "to store files when the power is off",
+            "to connect to the internet",
+            "to display images"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A computer is switched on and the screen shows a start-up logo.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the roles of ROM and RAM during start-up.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ROM holds the BIOS/boot instructions that start the computer."
+            },
+            {
+              "code": "B1",
+              "text": "The operating system is loaded from backing storage into RAM."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The block diagram shows the main parts of a computer system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              41.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              70.5
+            ],
+            "s": "Input",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              131.0,
+              73,
+              155.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              70.5
+            ],
+            "s": "CPU and",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              200.0,
+              83.5
+            ],
+            "s": "memory",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              245.0,
+              73,
+              269.0,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              269.0,
+              50,
+              90,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              70.5
+            ],
+            "s": "Output",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              314.0,
+              83.5
+            ],
+            "s": "devices",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              112,
+              120,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              131
+            ],
+            "s": "Backing storage",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              96,
+              200,
+              112
+            ],
+            "arrow": "both"
+          }
+        ],
+        "alt": "Block diagram: input devices to CPU and internal memory to output devices, with backing storage"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of memory that the CPU uses directly while a program runs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM (internal memory)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why data must be copied to backing storage before switching off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM is volatile, so unsaved data would be lost."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-051",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Computer systems have hardware and software.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which component is a type of internal memory?",
+          "options": [
+            "ROM",
+            "external hard drive",
+            "memory card",
+            "cloud storage"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

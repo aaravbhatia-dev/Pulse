@@ -1,0 +1,103 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.5.1",
+  "questions": [
+    {
+      "id": "0625-1.5.1-011",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A car of mass {{m}} kg moves along a straight, level road. The driving force is {{F}} N and the total resistive force is {{R}} N.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 800,
+            "max": 1500,
+            "step": 100
+          },
+          {
+            "name": "F",
+            "min": 2000,
+            "max": 4000,
+            "step": 200
+          },
+          {
+            "name": "R",
+            "min": 400,
+            "max": 1200,
+            "step": 100
+          }
+        ],
+        "derived": [
+          {
+            "name": "res",
+            "expr": "F - R"
+          },
+          {
+            "name": "acc",
+            "expr": "(F - R) / m"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the resultant force on the car.",
+          "answer": "res",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{res}} N"
+            }
+          ],
+          "working": "{{F}} − {{R}} = {{res}} N",
+          "unit": "N",
+          "sf": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the acceleration of the car.",
+          "answer": "acc",
+          "points": [
+            {
+              "code": "M1",
+              "text": "a = F ÷ m"
+            },
+            {
+              "code": "A1",
+              "text": "{{acc}} m/s²"
+            }
+          ],
+          "working": "{{res}} ÷ {{m}} = {{acc}} m/s²",
+          "unit": "m/s²"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "As the car speeds up, the resistive force increases. Explain why the car eventually reaches a constant top speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The resistive force increases until it equals the driving force."
+            },
+            {
+              "code": "B1",
+              "text": "The resultant force is then zero, so there is no acceleration."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

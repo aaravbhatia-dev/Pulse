@@ -1,0 +1,105 @@
+{
+  "subject": "0607",
+  "topicId": "0607-3.3",
+  "questions": [
+    {
+      "id": "0607-3.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "g(x) = x² + 2x",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 1,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "a * a + 2 * a"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Work out g({{a}}).",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{a}}² + 2 × {{a}} = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "h(x) = 4 − 7x",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write down an expression for h⁻¹(x).",
+          "points": [
+            {
+              "code": "M1",
+              "text": "x = 4 − 7y"
+            },
+            {
+              "code": "A1",
+              "text": "(4 − x)/7"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.3-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "p(x) = x − 5 and q(x) = 3x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Work out qp(8).",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "p(8) = 3 first"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "q(3) = 9"
+        }
+      ],
+      "explanation": "In a composite function, apply the function nearest the x first."
+    }
+  ]
+}

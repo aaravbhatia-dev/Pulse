@@ -1,0 +1,298 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.11",
+  "questions": [
+    {
+      "id": "0417-6.11-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A satnav works out a car’s position using signals from satellites.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the minimum number of satellites usually needed to calculate a position on the Earth’s surface?",
+          "options": [
+            "three",
+            "one",
+            "two",
+            "ten"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A council produces a map showing layers of data such as population, schools and flood risk.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which system does this?",
+          "options": [
+            "a geographic information system (GIS)",
+            "an EPOS terminal",
+            "an expert system for diagnosis",
+            "a learning management system"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Television pictures are sent around the world using satellites.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of satellite communication?",
+          "options": [
+            "there is a slight delay (latency) and bad weather can affect the signal",
+            "it only works in one city",
+            "it cannot carry video",
+            "it needs cables to every home"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A parcel company can tell customers exactly where their delivery van is.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What technology allows this?",
+          "options": [
+            "GPS tracking",
+            "OMR",
+            "MICR",
+            "a plotter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A satnav receiver in a car uses GPS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how the satnav calculates the car’s position.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Satellites send signals containing their position and the time."
+            },
+            {
+              "code": "B1",
+              "text": "The receiver calculates how long each signal took to arrive."
+            },
+            {
+              "code": "B1",
+              "text": "It works out its distance from at least three satellites."
+            },
+            {
+              "code": "B1",
+              "text": "It uses these distances to calculate its exact position (trilateration)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Many drivers use satnav systems.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using a satnav.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less chance of getting lost."
+            },
+            {
+              "code": "B1",
+              "text": "Finds the fastest/shortest route."
+            },
+            {
+              "code": "B1",
+              "text": "Warns of traffic jams or speed cameras."
+            },
+            {
+              "code": "B1",
+              "text": "Gives estimated arrival time."
+            },
+            {
+              "code": "B1",
+              "text": "Driver does not need to read a map."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of using a satnav.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Maps may be out of date."
+            },
+            {
+              "code": "B1",
+              "text": "May send drivers along unsuitable roads."
+            },
+            {
+              "code": "B1",
+              "text": "Signal can be lost in tunnels or cities."
+            },
+            {
+              "code": "B1",
+              "text": "Drivers may be distracted by the screen."
+            },
+            {
+              "code": "B1",
+              "text": "Over-reliance means people lose map skills."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Emergency services use a GIS to plan their work.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what a GIS is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A system that captures, stores and displays geographical data."
+            },
+            {
+              "code": "B1",
+              "text": "Data is shown as layers on a map."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways the emergency services could use a GIS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Find the nearest ambulance/fire station to an incident."
+            },
+            {
+              "code": "B1",
+              "text": "Plan the quickest routes."
+            },
+            {
+              "code": "B1",
+              "text": "Identify areas with high numbers of incidents."
+            },
+            {
+              "code": "B1",
+              "text": "Plan where to place new stations."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Communication satellites orbit the Earth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two uses of media communication satellites.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Satellite television broadcasting."
+            },
+            {
+              "code": "B1",
+              "text": "Telephone calls across the world or from remote areas."
+            },
+            {
+              "code": "B1",
+              "text": "Internet access in remote places."
+            },
+            {
+              "code": "B1",
+              "text": "Live news reports from anywhere."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

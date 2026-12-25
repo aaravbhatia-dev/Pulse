@@ -1,0 +1,4804 @@
+{
+  "subject": "0580",
+  "topicId": "0580-7.2",
+  "questions": [
+    {
+      "id": "0580-7.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A column vector (x, y) moves x across and y up.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which column vector describes 4 right and 2 down?",
+          "options": [
+            "(4, −2)",
+            "(−4, 2)",
+            "(2, −4)",
+            "(4, 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read the vectors from the grid.",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is vector a?",
+          "options": [
+            "(3, 1)",
+            "(1, 3)",
+            "(3, 3)",
+            "(1, 1)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Add vectors by adding components.",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a + b?",
+          "options": [
+            "(4, 4)",
+            "(2, −2)",
+            "(3, 3)",
+            "(4, 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Vector subtraction: a − b means a + (−b).",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Using the vectors on the grid, which column vector is a − b?",
+          "options": [
+            "(2, −2)",
+            "(−2, 2)",
+            "(4, 4)",
+            "(2, 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Multiply each component by the scalar.",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 3a?",
+          "options": [
+            "(9, 3)",
+            "(6, 4)",
+            "(3, 3)",
+            "(9, 1)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a vector from its start and end points.",
+      "diagram": {
+        "kind": "figure",
+        "w": 228,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              160,
+              58,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              160,
+              86,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              114,
+              160,
+              114,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              142,
+              160,
+              142,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              160,
+              170,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              198,
+              160,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              132,
+              198,
+              132
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              104,
+              198,
+              104
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              76,
+              198,
+              76
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              48,
+              198,
+              48
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              58,
+              174
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86,
+              174
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              174
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              142,
+              174
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              174
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              198,
+              174
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              136
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              108
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              80
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              52
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              164
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              48,
+              170,
+              132
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              58,
+              48
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              42
+            ],
+            "s": "P",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              132
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              178,
+              136
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with points P(1, 4) and Q(5, 1) and the vector PQ drawn"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the vector PQ?",
+          "options": [
+            "(4, −3)",
+            "(−4, 3)",
+            "(4, 3)",
+            "(6, 5)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Parallel vectors are multiples of each other.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which vector is parallel to (2, −5)?",
+          "options": [
+            "(−6, 15)",
+            "(5, −2)",
+            "(4, 10)",
+            "(−2, −5)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Solve vector equations component by component.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If (x, 3) + (2, y) = (7, −1), what are x and y?",
+          "options": [
+            "x = 5, y = −4",
+            "x = 9, y = 2",
+            "x = 5, y = 4",
+            "x = −5, y = −4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A negative vector reverses direction.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If c = (−3, 5), what is −c?",
+          "options": [
+            "(3, −5)",
+            "(−3, −5)",
+            "(5, −3)",
+            "(3, 5)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Combine scalars and vectors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If p = (1, −2) and q = (3, 4), what is 2p + q?",
+          "options": [
+            "(5, 0)",
+            "(4, 2)",
+            "(7, 6)",
+            "(5, −8)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "a = (3, 1) and b = (1, 3).",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the x-component of 2a − b.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "6 − 1 = 5"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the vectors a and b drawn on the grid.",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Work out the second (vertical) component of a + 2b.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "1 + 6 = 7"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Vector u = (k, 6) is parallel to v = (2, 3).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find k.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "u = 2v"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "u = 2v = 4"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "m(2, 1) + n(1, 3) = (7, 11).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find m.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2m + n = 7, m + 3n = 11"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "2m + n = 7, m + 3n = 11 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The point A(2, 5) is translated by the vector (−6, 3).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the y-coordinate of the image.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8"
+            }
+          ],
+          "working": "5 + 3 = 8"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "P is (1, 4) and Q is (5, 1).",
+      "diagram": {
+        "kind": "figure",
+        "w": 228,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              160,
+              58,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              160,
+              86,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              114,
+              160,
+              114,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              142,
+              160,
+              142,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              160,
+              170,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              198,
+              160,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              132,
+              198,
+              132
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              104,
+              198,
+              104
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              76,
+              198,
+              76
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              48,
+              198,
+              48
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              58,
+              174
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86,
+              174
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              174
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              142,
+              174
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              174
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              198,
+              174
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              136
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              108
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              80
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              52
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              164
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              48,
+              170,
+              132
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              58,
+              48
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              42
+            ],
+            "s": "P",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              132
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              178,
+              136
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with points P(1, 4) and Q(5, 1) and the vector PQ drawn"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write down vector PQ and vector QP.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "PQ = (4, −3)"
+            },
+            {
+              "code": "B1",
+              "text": "QP = (−4, 3)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain the difference between a position vector and a column vector between two points.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give an example.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A position vector starts at the origin, e.g. OA = (2, 5) for A(2, 5)."
+            },
+            {
+              "code": "B1",
+              "text": "A vector AB is the movement from A to B: AB = OB − OA."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the vectors (6, −4) and (−9, 6) are parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find a scalar multiple.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−9, 6) = −1.5 × (6, −4)"
+            },
+            {
+              "code": "B1",
+              "text": "One is a scalar multiple of the other, so they are parallel."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A is (2, −1) and AB = (5, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the coordinates of B and the vector BA.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B = (7, 2)"
+            },
+            {
+              "code": "B1",
+              "text": "BA = (−5, −3)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The grid shows vectors a and b.",
+      "diagram": {
+        "kind": "figure",
+        "w": 242,
+        "h": 206,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              176,
+              82,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              108,
+              176,
+              108,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              134,
+              176,
+              134,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              176,
+              160,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              186,
+              176,
+              186,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              212,
+              176,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              176,
+              212,
+              176
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              124,
+              212,
+              124
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              98,
+              212,
+              98
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              72,
+              212,
+              72
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              46,
+              212,
+              46
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              212,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              176,
+              56,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              150,
+              212,
+              150
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              164
+            ],
+            "s": "−1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              82,
+              164
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              108,
+              164
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              134,
+              164
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              164
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              186,
+              164
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              164
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              180
+            ],
+            "s": "−1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              128
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              102
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              76
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              50
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              154
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              134,
+              124
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              91.2,
+              129.6
+            ],
+            "s": "a",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              56,
+              150,
+              82,
+              72
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              57.6,
+              111.2
+            ],
+            "s": "b",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with vectors a from (0, 0) to (3, 1) and b from (0, 0) to (1, 3) drawn as arrows"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a and b as column vectors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a = (3, 1), b = (1, 3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find a + b.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, 4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find 2a − 3b.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3, −7)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "p = (4, −1), q = (−2, 3) and r = (0, 5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p + q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 2)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find 3q − r.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−6, 4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p − q + r.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(6, 1)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve the vector equations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "(x, 4) + (3, y) = (5, 1)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 2, y = −3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2(x, y) − (1, 5) = (7, 3)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 4, y = 4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A robot starts at (0, 0) and moves by (3, 2), then (−1, 4), then (2, −5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its final position.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, 1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What single vector would take it back to the start?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−4, −1)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "OA = (2, 3) and OB = (8, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(6, −2)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "M is the midpoint of AB. Find OM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(5, 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Write each movement as a column vector.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "5 left and 2 up",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−5, 2)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "3 right and 6 down",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3, −6)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "a = (2, 5) and b = (−1, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find a − 2b.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, −1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the vector c such that a + c = b.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−3, −2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The vectors (3, 2) and (k, 8) are parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write (k, 8) as a multiple of (3, 2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4(3, 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The grid shows the vector PQ from P(1, 4) to Q(5, 1).",
+      "diagram": {
+        "kind": "figure",
+        "w": 228,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              160,
+              58,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              160,
+              86,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              114,
+              160,
+              114,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              142,
+              160,
+              142,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              160,
+              170,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              198,
+              160,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              132,
+              198,
+              132
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              104,
+              198,
+              104
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              76,
+              198,
+              76
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              48,
+              198,
+              48
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              20,
+              198,
+              20
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              30,
+              20
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              30,
+              160,
+              198,
+              160
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              58,
+              174
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              86,
+              174
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              114,
+              174
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              142,
+              174
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              174
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              198,
+              174
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              136
+            ],
+            "s": "1",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              108
+            ],
+            "s": "2",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              80
+            ],
+            "s": "3",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              52
+            ],
+            "s": "4",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              22,
+              24
+            ],
+            "s": "5",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              206,
+              164
+            ],
+            "s": "x",
+            "anchor": "start",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              14
+            ],
+            "s": "y",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              48,
+              170,
+              132
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              58,
+              48
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              42
+            ],
+            "s": "P",
+            "anchor": "end",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              170,
+              132
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              178,
+              136
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Grid with points P(1, 4) and Q(5, 1) and the vector PQ drawn"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down PQ.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, −3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "R is such that QR = PQ. Find R.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(9, −2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "ABCD is a parallelogram with A(1, 1), B(5, 2) and D(2, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, 1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why DC = AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Opposite sides of a parallelogram are equal and parallel."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(6, 5)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Find m and n such that m(1, 2) + n(3, −1) = (10, 6).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write two equations.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m + 3n = 10"
+            },
+            {
+              "code": "B1",
+              "text": "2m − n = 6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m = 4, n = 2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "u = (6, −2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find ½u.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3, −1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find −2u.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−12, 4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A ship travels with velocity (8, 6) km/h. A current adds (−2, 1) km/h.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the resultant velocity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(6, 7) km/h"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the displacement after 3 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(18, 21) km"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Points A(−2, 3), B(1, 7) and C(4, 11).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find AB and BC.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "AB = (3, 4) and BC = (3, 4)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does this show about A, B and C?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are collinear and B is the midpoint of AC."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The zero vector has no movement.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is (3, −2) + (−3, 2)?",
+          "options": [
+            "(0, 0)",
+            "(6, −4)",
+            "(0, −4)",
+            "(−6, 4)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-045",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "p = (2, k) and q = (6, 9) are parallel.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find k.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "q = 3p"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "q = 3p = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the vectors (2, 3) and (3, 2) are not equal.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare components.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Their x-components (2 and 3) are different."
+            },
+            {
+              "code": "B1",
+              "text": "Equal vectors need both components the same."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the missing vector in a sum.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If (2, 5) + v = (−1, 3), what is v?",
+          "options": [
+            "(−3, −2)",
+            "(1, 8)",
+            "(3, 2)",
+            "(−3, 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-048",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A translation by (4, −7) maps point A onto (1, 2).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the x-coordinate of A.",
+          "answer": -3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-3"
+            }
+          ],
+          "working": "1 − 4 = -3"
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A shape is translated by (3, −2) and then by (−1, 5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the single translation vector and describe it in words.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 3)"
+            },
+            {
+              "code": "B1",
+              "text": "2 units right and 3 units up"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-7.2-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "r = (5, 2) and s = (−1, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find 2r + 3s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(7, 16)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the vector t such that r + t = 2s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−7, 6)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

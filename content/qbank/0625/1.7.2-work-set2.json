@@ -1,0 +1,150 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.2",
+  "questions": [
+    {
+      "id": "0625-1.7.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Work is done when a force moves an object in the direction of the force.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which situation is no work done on the object?",
+          "options": [
+            "a person holds a heavy bag still for five minutes",
+            "a crane lifts a box onto a lorry",
+            "a person pushes a car along a flat road",
+            "a horse pulls a cart up a hill"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "State"
+      ],
+      "stem": "A worker pushes a crate {{dist}} m across a rough floor at a steady speed, using a horizontal force of {{F}} N.",
+      "template": {
+        "vars": [
+          {
+            "name": "F",
+            "min": 100,
+            "max": 300,
+            "step": 10
+          },
+          {
+            "name": "dist",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "w",
+            "expr": "F * dist"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the work done by the worker.",
+          "answer": "w",
+          "points": [
+            {
+              "code": "M1",
+              "text": "W = Fd"
+            },
+            {
+              "code": "A1",
+              "text": "{{w}} J"
+            }
+          ],
+          "working": "{{F}} × {{dist}} = {{w}} J",
+          "unit": "J",
+          "sf": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The crate’s kinetic energy does not change. State what happens to the energy transferred by the worker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is transferred to thermal (internal) energy of the crate, floor and surroundings, by friction."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.2-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A crane lifts a load of mass 500 kg through a vertical height of 8.0 m at a steady speed. It takes 20 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the work done on the load.",
+          "answer": 39200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "W = mgh"
+            },
+            {
+              "code": "A1",
+              "text": "39 200 J"
+            }
+          ],
+          "working": "500 × 9.8 × 8.0 = 39 200 J",
+          "unit": "J",
+          "sf": 5
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the useful power output of the crane.",
+          "answer": 1960,
+          "points": [
+            {
+              "code": "M1",
+              "text": "P = W ÷ t"
+            },
+            {
+              "code": "A1",
+              "text": "1960 W"
+            }
+          ],
+          "working": "39 200 ÷ 20 = 1960 W",
+          "unit": "W",
+          "sf": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1634 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.3.2",
+  "questions": [
+    {
+      "id": "0625-4.3.2-106",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Components can be connected in series.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the same for every component in a series circuit?",
+          "options": [
+            "the current",
+            "the p.d.",
+            "the resistance",
+            "the power"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-107",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Components can be connected in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the same for each branch of a parallel circuit?",
+          "options": [
+            "the p.d.",
+            "the current",
+            "the resistance",
+            "the charge stored"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows three resistors in series.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "2.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₂",
+            "value": "4.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₃",
+            "value": "6.0 Ω"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Three resistors in series"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the combined resistance?",
+          "options": [
+            "12 Ω",
+            "2.0 Ω",
+            "1.1 Ω",
+            "48 Ω"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows three resistors in series with a 6.0 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "2.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₂",
+            "value": "4.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₃",
+            "value": "6.0 Ω"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Three resistors in series"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the current?",
+          "options": [
+            "0.50 A",
+            "2.0 A",
+            "72 A",
+            "3.0 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two resistors are connected in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does their combined resistance compare with each one?",
+          "options": [
+            "It is less than the smaller resistance.",
+            "It is greater than the larger resistance.",
+            "It is the sum of the two.",
+            "It is between the two values."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-111",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows 6.0 Ω and 3.0 Ω resistors in parallel.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "6.0 Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "3.0 Ω"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Two resistors in parallel"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is their combined resistance?",
+          "options": [
+            "2.0 Ω",
+            "9.0 Ω",
+            "4.5 Ω",
+            "0.50 Ω"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-112",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows two resistors in parallel with a 6.0 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "6.0 Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "3.0 Ω"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Two resistors in parallel"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the ammeter read?",
+          "options": [
+            "3.0 A",
+            "1.0 A",
+            "0.67 A",
+            "2.0 A"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "I₁ = 6/6 = 1.0 A, I₂ = 6/3 = 2.0 A; total 3.0 A."
+    },
+    {
+      "id": "0625-4.3.2-113",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a series–parallel combination.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "4.0 Ω"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "6.0 Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₃",
+                "value": "6.0 Ω"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "14 V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Series–parallel combination"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the total resistance?",
+          "options": [
+            "7.0 Ω",
+            "16 Ω",
+            "10 Ω",
+            "2.4 Ω"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-114",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows ammeters in a parallel circuit. A₁ reads 0.20 A and A₂ reads 0.35 A.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₁"
+                  },
+                  {
+                    "el": "lamp"
+                  }
+                ]
+              },
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₂"
+                  },
+                  {
+                    "el": "resistor"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₃"
+          }
+        ],
+        "caption": "Branch and main currents"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does A₃ read?",
+          "options": [
+            "0.55 A",
+            "0.15 A",
+            "0.35 A",
+            "0.20 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-115",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows three identical lamps in parallel. Lamp L₂ breaks.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "lamp",
+                "label": "L₃"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "caption": "Three identical lamps in parallel"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens?",
+          "options": [
+            "L₁ and L₃ stay lit and the ammeter reading falls.",
+            "All the lamps go out.",
+            "L₁ and L₃ get brighter.",
+            "The ammeter reading rises."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-116",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Household lights are connected in parallel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is one advantage of this?",
+          "options": [
+            "Each lamp gets the full mains p.d. and can be switched separately.",
+            "The total resistance is higher.",
+            "Less current is drawn from the supply.",
+            "If one lamp fails all go out."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-117",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two identical lamps are connected in series to a battery.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does each lamp compare with one lamp alone on the same battery?",
+          "options": [
+            "It is dimmer.",
+            "It is brighter.",
+            "It is the same.",
+            "It does not light."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-118",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows three resistors in series with a 6.0 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "2.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₂",
+            "value": "4.0 Ω"
+          },
+          {
+            "el": "resistor",
+            "label": "R₃",
+            "value": "6.0 Ω"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Three resistors in series"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the combined resistance.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "A1",
+              "text": "12.0 Ω"
+            }
+          ],
+          "working": "2.0 + 4.0 + 6.0 = 12.0 Ω",
+          "unit": "Ω"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current.",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 ÷ 12"
+            },
+            {
+              "code": "A1",
+              "text": "0.50 A"
+            }
+          ],
+          "working": "6.0 ÷ 12 = 0.50 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across R₃.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.50 × 6.0"
+            },
+            {
+              "code": "A1",
+              "text": "3.0 V"
+            }
+          ],
+          "working": "0.50 × 6.0 = 3.0 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-119",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows two resistors in parallel with a 6.0 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₁",
+                "value": "6.0 Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "3.0 Ω"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "6.0 V"
+          }
+        ],
+        "caption": "Two resistors in parallel"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current in each resistor.",
+          "answer": 1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "I₁ = 6.0 ÷ 6.0 = 1.0 A"
+            },
+            {
+              "code": "A1",
+              "text": "1.0 A"
+            }
+          ],
+          "working": "I₁ = 6.0 ÷ 6.0 = 1.0 A, I₂ = 6.0 ÷ 3.0 = 2.0 A = 1.0 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the combined resistance using 1/R = 1/R₁ + 1/R₂.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1/R = 1/6 + 1/3 = 1/2"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 Ω"
+            }
+          ],
+          "working": "1/R = 1/6 + 1/3 = 1/2 = 2.0 Ω",
+          "unit": "Ω"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that your answer agrees with the total current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6.0 V ÷ 2.0 Ω = 3.0 A = 1.0 + 2.0 A."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-120",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows a series–parallel combination with a 14 V battery.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "resistor",
+            "label": "R₁",
+            "value": "4.0 Ω"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor",
+                "label": "R₂",
+                "value": "6.0 Ω"
+              },
+              {
+                "el": "resistor",
+                "label": "R₃",
+                "value": "6.0 Ω"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery",
+            "value": "14 V"
+          },
+          {
+            "el": "ammeter"
+          }
+        ],
+        "caption": "Series–parallel combination"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the combined resistance of R₂ and R₃.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1/R = 1/6 + 1/6"
+            },
+            {
+              "code": "A1",
+              "text": "3.0 Ω"
+            }
+          ],
+          "working": "1/R = 1/6 + 1/6 = 3.0 Ω",
+          "unit": "Ω"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the total resistance and current.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "R = 4.0 + 3.0 = 7.0 Ω"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 A"
+            }
+          ],
+          "working": "R = 4.0 + 3.0 = 7.0 Ω, I = 14 ÷ 7.0 = 2.0 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate the current in R₂.",
+          "answer": 1,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.0 A"
+            }
+          ],
+          "working": "half of 2.0 A (equal branches) = 1.0 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-121",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Calculate"
+      ],
+      "stem": "The diagram shows ammeters in a parallel circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₁"
+                  },
+                  {
+                    "el": "lamp"
+                  }
+                ]
+              },
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₂"
+                  },
+                  {
+                    "el": "resistor"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₃"
+          }
+        ],
+        "caption": "Branch and main currents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the rule for currents at a junction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sum of currents into a junction equals the sum of currents out."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "A₃ reads 0.90 A and A₁ reads 0.35 A. Calculate the reading on A₂.",
+          "answer": 0.55,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.55 A"
+            }
+          ],
+          "working": "0.90 − 0.35 = 0.55 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-122",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows three identical lamps in parallel.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              },
+              {
+                "el": "lamp",
+                "label": "L₃"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "caption": "Three identical lamps in parallel"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the lamps are all equally bright.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each lamp has the full battery p.d. across it."
+            },
+            {
+              "code": "B1",
+              "text": "They are identical, so the current in each is the same."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what happens to the ammeter reading when one lamp is unscrewed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It decreases (by one third)."
+            },
+            {
+              "code": "B1",
+              "text": "There is one fewer branch, so the total current is smaller."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-123",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Adding another resistor in parallel reduces the total resistance of a circuit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It provides an extra path for the current."
+            },
+            {
+              "code": "B1",
+              "text": "So more current flows for the same p.d., meaning lower total resistance."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-124",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Decorative lights can be wired in series or in parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of connecting them in series.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: simple wiring / each lamp needs only a small p.d."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: if one lamp fails, all go out / cannot switch separately."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-125",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 10 Ω and a 40 Ω resistor are connected in parallel.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the combined resistance.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1/R = 1/10 + 1/40 = 5/40"
+            },
+            {
+              "code": "A1",
+              "text": "8.0 Ω"
+            }
+          ],
+          "working": "1/R = 1/10 + 1/40 = 5/40 = 8.0 Ω",
+          "unit": "Ω"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-126",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Two resistors of 5.0 Ω and 15 Ω are in series with a 12 V supply.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the current.",
+          "answer": 0.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12 ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "0.60 A"
+            }
+          ],
+          "working": "12 ÷ 20 = 0.60 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across each resistor.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.60 × 5.0 = 3.0 V"
+            },
+            {
+              "code": "A1",
+              "text": "3.0 V"
+            }
+          ],
+          "working": "0.60 × 5.0 = 3.0 V, 0.60 × 15 = 9.0 V = 3.0 V",
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-127",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A potential divider uses two resistors in series.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the larger resistor has the larger p.d. across it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same current flows through both."
+            },
+            {
+              "code": "B1",
+              "text": "V = IR, so a larger R gives a larger V."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-128",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Three 12 Ω resistors can be connected in different ways.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the combined resistance with all three in parallel.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4.0 Ω"
+            }
+          ],
+          "working": "12 ÷ 3 = 4.0 Ω",
+          "unit": "Ω"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the combined resistance with two in parallel, in series with the third.",
+          "answer": 18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 + 12"
+            },
+            {
+              "code": "A1",
+              "text": "18.0 Ω"
+            }
+          ],
+          "working": "6 + 12 = 18.0 Ω",
+          "unit": "Ω"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.3.2-129",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that the current is the same everywhere in a series circuit and shared in a parallel circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₁"
+                  },
+                  {
+                    "el": "lamp"
+                  }
+                ]
+              },
+              {
+                "series": [
+                  {
+                    "el": "ammeter",
+                    "label": "A₂"
+                  },
+                  {
+                    "el": "resistor"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₃"
+          }
+        ],
+        "caption": "Branch and main currents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the experiments.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Series: place an ammeter at different points in a series loop of lamps; readings are equal."
+            },
+            {
+              "code": "B1",
+              "text": "Parallel: place ammeters in each branch and the main circuit; branch currents add to the main current."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-130",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows ammeter readings in a parallel circuit.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "position",
+          "main",
+          "branch 1",
+          "branch 2",
+          "branch 3"
+        ],
+        "rows": [
+          [
+            "current / A",
+            "0.72",
+            "0.24",
+            "0.36",
+            "0.12"
+          ]
+        ],
+        "caption": "Parallel circuit currents"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the results support the junction rule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.24 + 0.36 + 0.12 = 0.72 A = main current."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify which branch has the highest resistance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Branch 3 (smallest current)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-131",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the number of identical resistors in parallel affects the total current from a cell.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect one resistor to a cell with an ammeter in the main circuit."
+            },
+            {
+              "code": "B1",
+              "text": "Add identical resistors in parallel one at a time, recording the current each time."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the cell and resistor type the same; switch off between readings."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-132",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Deduce"
+      ],
+      "stem": "The table shows the total current as identical resistors are added in parallel to a cell.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of resistors",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "current / A",
+            "0.15",
+            "0.30",
+            "0.44",
+            "0.60"
+          ]
+        ],
+        "caption": "Resistors in parallel"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The total current is directly proportional to the number of resistors."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each resistor has the same p.d. and draws the same current; currents add."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-133",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to measure the combined resistance of two resistors in series and in parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the measurements.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect the combination to a supply with an ammeter in series and voltmeter across the combination."
+            },
+            {
+              "code": "B1",
+              "text": "Record V and I; R = V ÷ I."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat for the other arrangement and compare with the calculated values."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-134",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student measures the p.d. across each lamp in a series circuit of three lamps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the relationship she expects between the three p.d.s and the supply p.d.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The p.d.s add up to the supply p.d."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-135",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student measures 0.18 A and 0.27 A in two branches but 0.49 A in the main circuit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this does not disprove the junction rule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.18 + 0.27 = 0.45 A; the difference is small and due to meter calibration/precision."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to improve the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same ammeter for all readings / a more precise digital ammeter."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-136",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student records V = 6.0 V and I = 0.50 A for two resistors in series and V = 6.0 V and I = 2.25 A for the same resistors in parallel.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the series resistance.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 ÷ 0.50"
+            },
+            {
+              "code": "A1",
+              "text": "12.0 Ω"
+            }
+          ],
+          "working": "6.0 ÷ 0.50 = 12.0 Ω",
+          "unit": "Ω"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the parallel resistance.",
+          "answer": 2.6666666666666665,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.0 ÷ 2.25"
+            },
+            {
+              "code": "A1",
+              "text": "2.7 Ω"
+            }
+          ],
+          "working": "6.0 ÷ 2.25 = 2.7 Ω",
+          "unit": "Ω"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-137",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "In a series–parallel experiment, the lamps become hot and the readings drift.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to reduce this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The filaments heat up, increasing resistance."
+            },
+            {
+              "code": "B1",
+              "text": "Use resistors instead of lamps / switch off between readings / take readings quickly."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-138",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the number of lamps in series affects the current.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent variable and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: number of lamps."
+            },
+            {
+              "code": "B1",
+              "text": "Control: same supply p.d. / identical lamps."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.3.2-139",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to compare the brightness of lamps in series and in parallel using the same battery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she can compare brightness objectively.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a light meter (or LDR) at a fixed distance from each lamp."
+            },
+            {
+              "code": "B1",
+              "text": "Record the readings for each arrangement."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

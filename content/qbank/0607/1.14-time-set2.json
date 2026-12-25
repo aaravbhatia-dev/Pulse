@@ -1,0 +1,208 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.14",
+  "questions": [
+    {
+      "id": "0607-1.14-003",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ferry leaves at 06 50 and the crossing takes 3 hours 25 minutes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What time does the ferry arrive?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "10 15"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert a decimal number of hours to hours and minutes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 3.7 hours in hours and minutes?",
+          "options": [
+            "3 h 42 min",
+            "3 h 70 min",
+            "3 h 7 min",
+            "4 h 10 min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A shop opens at 08 45 and closes at 17 30.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "For how long is the shop open?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "8 hours 45 minutes"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A video lasts 1 hour 38 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many seconds is this?",
+          "answer": 5880,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5880"
+            }
+          ],
+          "working": "98 × 60 = 5880",
+          "unit": "seconds"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert from 24-hour to 12-hour time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 00 35 in 12-hour time?",
+          "options": [
+            "12.35 a.m.",
+            "12.35 p.m.",
+            "0.35 p.m.",
+            "10.35 a.m."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A plane departs London at 14 10 local time and flies for 11 h 30 min to Tokyo. Tokyo is 9 hours ahead of London.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the local time of arrival.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "14 10 + 11 h 30 min = 01 40 London time"
+            },
+            {
+              "code": "A1",
+              "text": "10 40 (next day) Tokyo time"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A walker covers 9 km at 4 km/h.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Work out the time taken in hours and minutes.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "9 ÷ 4 = 2.25 h"
+            },
+            {
+              "code": "A1",
+              "text": "2 h 15 min"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Lessons start at 08 25 and each lasts 50 minutes with no breaks.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When does the third lesson end?",
+          "options": [
+            "10 55",
+            "10 45",
+            "11 05",
+            "10 25"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

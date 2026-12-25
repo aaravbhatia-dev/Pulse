@@ -1,0 +1,204 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.1",
+  "questions": [
+    {
+      "id": "0580-3.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A point has a negative x-coordinate and a positive y-coordinate.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which quadrant does it lie?",
+          "options": [
+            "second",
+            "first",
+            "third",
+            "fourth"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-004",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Three vertices of a rectangle are (−2, 1), (4, 1) and (4, 5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the coordinates of the fourth vertex.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(−2, 5)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Points on a vertical line share a coordinate.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point lies on the line x = −3?",
+          "options": [
+            "(−3, 7)",
+            "(7, −3)",
+            "(3, −3)",
+            "(0, −3)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The point A(3, −2) is reflected in the y-axis to give B, then B is reflected in the x-axis to give C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the coordinates of B and C.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "B(−3, −2), C(−3, 2)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A triangle has vertices (1, 1), (7, 1) and (1, 5).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "base 6, height 4"
+            },
+            {
+              "code": "A1",
+              "text": "12"
+            }
+          ],
+          "working": "½ × 6 × 4",
+          "unit": "square units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The line y = x passes through the origin.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point is on y = x?",
+          "options": [
+            "(−4, −4)",
+            "(4, −4)",
+            "(−4, 4)",
+            "(0, 4)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A square has vertices at (0, 0) and (6, 0) and lies above the x-axis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the coordinates of the other two vertices.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(6, 6) and (0, 6)"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-3.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The point (0, −5) is plotted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which axis does it lie?",
+          "options": [
+            "the y-axis",
+            "the x-axis",
+            "neither axis",
+            "both axes"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

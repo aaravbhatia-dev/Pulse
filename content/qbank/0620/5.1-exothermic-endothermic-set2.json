@@ -1,0 +1,224 @@
+{
+  "subject": "0620",
+  "topicId": "0620-5.1",
+  "questions": [
+    {
+      "id": "0620-5.1-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "A student mixes pairs of solutions and measures the temperature before and after.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "reaction",
+          "starting temperature / °C",
+          "final temperature / °C"
+        ],
+        "rows": [
+          [
+            "A",
+            "21.0",
+            "34.5"
+          ],
+          [
+            "B",
+            "21.0",
+            "15.5"
+          ],
+          [
+            "C",
+            "20.5",
+            "27.0"
+          ],
+          [
+            "D",
+            "21.0",
+            "18.0"
+          ]
+        ],
+        "caption": "Temperature changes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Which reactions are endothermic? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B and D."
+            },
+            {
+              "code": "B1",
+              "text": "The temperature decreased, so thermal energy was taken in from the surroundings."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which reaction releases the most energy?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A (largest temperature rise, if volumes are the same)"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to make the temperature measurements more reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use an insulated (polystyrene) cup with a lid / stir before reading / repeat and average."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-5.1-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Hydrogen burns in chlorine: H–H + Cl–Cl → 2 H–Cl. Bond energies in kJ/mol: H–H 436, Cl–Cl 242, H–Cl 431.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the energy needed to break the bonds in the reactants.",
+          "answer": 678,
+          "points": [
+            {
+              "code": "A1",
+              "text": "678 kJ"
+            }
+          ],
+          "working": "436 + 242 = 678 kJ",
+          "unit": "kJ"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the energy released when the bonds in the products form.",
+          "answer": 862,
+          "points": [
+            {
+              "code": "A1",
+              "text": "862 kJ"
+            }
+          ],
+          "working": "2 × 431 = 862 kJ",
+          "unit": "kJ"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "Calculate the enthalpy change, ΔH, for the reaction.",
+          "answer": -184,
+          "points": [
+            {
+              "code": "M1",
+              "text": "678 − 862"
+            },
+            {
+              "code": "A1",
+              "text": "−184 kJ/mol"
+            }
+          ],
+          "working": "678 − 862 = −184 kJ/mol",
+          "unit": "kJ/mol"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State whether the reaction is exothermic or endothermic and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exothermic."
+            },
+            {
+              "code": "B1",
+              "text": "More energy is released forming bonds than is needed to break bonds (ΔH is negative)."
+            }
+          ],
+          "label": "d"
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Calcium carbonate decomposes when heated strongly. The reaction is endothermic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the reaction pathway diagram for this reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Products drawn at a higher energy level than reactants."
+            },
+            {
+              "code": "B1",
+              "text": "A curve rising from reactants to a peak and falling to products; Ea shown from reactants to the peak."
+            },
+            {
+              "code": "B1",
+              "text": "ΔH arrow pointing upwards from reactants to products (positive)."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0620-5.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cold pack for sports injuries becomes cold when a seal inside it is broken.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which type of change happens in the pack?",
+          "options": [
+            "endothermic",
+            "exothermic",
+            "combustion",
+            "neutralisation"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

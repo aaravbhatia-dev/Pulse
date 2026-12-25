@@ -1,0 +1,77 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.1",
+  "questions": [
+    {
+      "id": "0580-8.1-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag contains {{r}} red counters and {{b}} blue counters. One is taken at random.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 2,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 3,
+            "max": 15,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "r / (r + b)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability it is red, as a decimal.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{r}} ÷ ({{r}} + {{b}}) = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair six-sided dice is rolled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of rolling a number greater than 4?",
+          "options": [
+            "1/3",
+            "1/2",
+            "2/3",
+            "1/6"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

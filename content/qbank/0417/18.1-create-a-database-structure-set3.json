@@ -1,0 +1,1673 @@
+{
+  "subject": "0417",
+  "topicId": "0417-18.1",
+  "questions": [
+    {
+      "id": "0417-18.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Every table needs a key field.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which field is the primary key of the Pets table?",
+          "options": [
+            "PetID",
+            "Name",
+            "Species",
+            "OwnerID"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Pets table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the most suitable data type for Weight (kg)?",
+          "options": [
+            "numeric (decimal)",
+            "Boolean",
+            "text",
+            "date"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Pets and Owners tables.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "OwnerID",
+          "Surname",
+          "Phone"
+        ],
+        "rows": [
+          [
+            "C087",
+            "Silva",
+            "07700 900461"
+          ],
+          [
+            "C104",
+            "Ahmed",
+            "07700 900812"
+          ]
+        ],
+        "caption": "Owners table in the vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is OwnerID in the Pets table?",
+          "options": [
+            "a foreign key",
+            "a primary key",
+            "a calculated field",
+            "a Boolean field"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Relationships link tables.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "One owner can have many pets. What type of relationship is this?",
+          "options": [
+            "one-to-many",
+            "one-to-one",
+            "many-to-many",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Boolean fields store two values.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data type is most suitable for Vaccinated?",
+          "options": [
+            "Boolean",
+            "text",
+            "date",
+            "currency"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Phone numbers may start with 0.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "OwnerID",
+          "Surname",
+          "Phone"
+        ],
+        "rows": [
+          [
+            "C087",
+            "Silva",
+            "07700 900461"
+          ],
+          [
+            "C104",
+            "Ahmed",
+            "07700 900812"
+          ]
+        ],
+        "caption": "Owners table in the vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is Phone stored as text?",
+          "options": [
+            "it starts with 0, contains spaces and is not used in calculations",
+            "text uses no storage",
+            "numbers cannot be stored",
+            "phone numbers are dates"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data can be imported.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which file format is most often used to import data into a new database table?",
+          "options": [
+            ".csv",
+            ".mp3",
+            ".gif",
+            ".css"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Records and fields make tables.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a record?",
+          "options": [
+            "all the data about one item, such as one pet",
+            "one column of data",
+            "a table name",
+            "a type of query"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Referential integrity protects links.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does referential integrity prevent?",
+          "options": [
+            "a pet being linked to an OwnerID that does not exist",
+            "two pets having the same name",
+            "a date being entered",
+            "a table having many fields"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Field sizes can be set.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why set a field length of 5 for PetID?",
+          "options": [
+            "all IDs have 5 characters, so longer entries are rejected",
+            "to make the field numeric",
+            "to allow names",
+            "to create a relationship"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Dates have a data type.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data type should DateOfBirth use?",
+          "options": [
+            "date",
+            "text",
+            "Boolean",
+            "currency"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Flat-file databases have one table.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of a flat-file database compared with a relational database?",
+          "options": [
+            "data is repeated, wasting space and causing inconsistencies",
+            "it can store more tables",
+            "it is always faster to update",
+            "it needs relationships"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fields are columns.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "OwnerID",
+          "Surname",
+          "Phone"
+        ],
+        "rows": [
+          [
+            "C087",
+            "Silva",
+            "07700 900461"
+          ],
+          [
+            "C104",
+            "Ahmed",
+            "07700 900812"
+          ]
+        ],
+        "caption": "Owners table in the vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many fields are shown in the Owners table?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A primary key is set for each table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a primary key is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It uniquely identifies each record."
+            },
+            {
+              "code": "B1",
+              "text": "It allows tables to be linked/no duplicate records."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A foreign key links two tables.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what a foreign key is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A field in one table that is the primary key of another table."
+            },
+            {
+              "code": "B1",
+              "text": "It is used to create the relationship between the tables."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Relational databases are widely used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of a relational database over a flat file. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less data duplication."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent data."
+            },
+            {
+              "code": "B1",
+              "text": "Easier to update."
+            },
+            {
+              "code": "B1",
+              "text": "Saves storage."
+            },
+            {
+              "code": "B1",
+              "text": "More flexible queries."
+            },
+            {
+              "code": "B1",
+              "text": "Better integrity."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A .csv file of exam entries is imported into a new database.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what must be checked or set during import.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The separator (comma) and whether the first row has field names."
+            },
+            {
+              "code": "B1",
+              "text": "Data types for each field and the primary key."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A database stores currency values.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a currency data type is better than text for prices.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Calculations (totals, averages) can be done."
+            },
+            {
+              "code": "B1",
+              "text": "Values are displayed with the currency symbol and 2 decimal places/sorted correctly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A data-entry form is created for a table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three features of a good data-entry form. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear labels."
+            },
+            {
+              "code": "B1",
+              "text": "Logical order."
+            },
+            {
+              "code": "B1",
+              "text": "Drop-down lists."
+            },
+            {
+              "code": "B1",
+              "text": "Validation messages."
+            },
+            {
+              "code": "B1",
+              "text": "Navigation buttons."
+            },
+            {
+              "code": "B1",
+              "text": "Enough space."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent layout."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Field names should be chosen carefully.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two rules for naming fields. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Meaningful names."
+            },
+            {
+              "code": "B1",
+              "text": "No spaces/special characters."
+            },
+            {
+              "code": "B1",
+              "text": "Unique within the table."
+            },
+            {
+              "code": "B1",
+              "text": "Short but descriptive."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The tables show part of a vet’s database.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a suitable data type for Species.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the Pets and Owners tables are linked.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "OwnerID is the primary key of Owners and a foreign key in Pets."
+            },
+            {
+              "code": "B1",
+              "text": "One owner can have many pets (one-to-many relationship)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the surname of Nemo’s owner.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ahmed"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A new table called Appointments is created.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest four suitable fields with data types. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "AppointmentID text."
+            },
+            {
+              "code": "B1",
+              "text": "PetID text."
+            },
+            {
+              "code": "B1",
+              "text": "Date date."
+            },
+            {
+              "code": "B1",
+              "text": "Time time."
+            },
+            {
+              "code": "B1",
+              "text": "Vet text."
+            },
+            {
+              "code": "B1",
+              "text": "Cost currency."
+            },
+            {
+              "code": "B1",
+              "text": "Attended Boolean."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the foreign key.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "PetID"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school database stores students and their clubs. Each student can join many clubs and each club has many students.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name this type of relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Many-to-many"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it is usually set up in a relational database.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A link table (e.g. Membership) containing StudentID and ClubID is created."
+            },
+            {
+              "code": "B1",
+              "text": "This gives two one-to-many relationships (Students–Membership and Clubs–Membership)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Validation rules are set in the table design.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a validation rule for Weight (kg).",
+          "points": [
+            {
+              "code": "B1",
+              "text": ">0 And <200 (range check)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a validation rule for Species.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In (\"Dog\",\"Cat\",\"Fish\",\"Rabbit\",\"Bird\")/lookup list"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "State a suitable data type.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Number of pets owned",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Integer/number"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Email address",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Membership paid (yes/no)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boolean"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A database field must store times of appointments.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the data type.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Time (date/time)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a suitable display format.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "hh:mm (24-hour)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A gym stores all members and all classes in one large table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one problem caused by this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Member details repeated for each class booked; updates must be made many times; inconsistencies"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a better structure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Separate Members, Classes and Bookings tables."
+            },
+            {
+              "code": "B1",
+              "text": "Linked by primary/foreign keys (MemberID, ClassID)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A field stores postcodes such as PE3 8QR.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the data type.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a validation check.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Format check/length check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Database forms can use drop-down lists.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one benefit of a drop-down list for the Species field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster and consistent spelling/only valid values"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe where the list values could come from.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A lookup table/typed list in the field properties"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An AutoNumber field is used as a primary key.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what AutoNumber does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Automatically gives each new record a unique number."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No duplicates/user does not need to create IDs"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Field length affects storage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a field length for Surname.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30–40 characters"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why it should not be 255.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wastes storage/allows unrealistic entries"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Keys can be compound.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a compound (composite) key?",
+          "options": [
+            "a primary key made from two or more fields together",
+            "a key that is always a number",
+            "a foreign key in two tables",
+            "a password for the database"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Data types affect sorting.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens if numbers are stored as text and then sorted.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are sorted alphabetically/character by character."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. 10 comes before 9."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the Pets table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PetID",
+          "Name",
+          "Species",
+          "DateOfBirth",
+          "Weight (kg)",
+          "Vaccinated",
+          "OwnerID"
+        ],
+        "rows": [
+          [
+            "P0012",
+            "Bella",
+            "Dog",
+            "03/04/2020",
+            "18.5",
+            "Yes",
+            "C104"
+          ],
+          [
+            "P0013",
+            "Milo",
+            "Cat",
+            "11/09/2022",
+            "4.2",
+            "No",
+            "C087"
+          ],
+          [
+            "P0014",
+            "Nemo",
+            "Fish",
+            "20/01/2024",
+            "0.1",
+            "No",
+            "C104"
+          ]
+        ],
+        "caption": "Pets table in a vet’s database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the number of records shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why Name is not a suitable primary key.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two pets could have the same name."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Tables store data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a database table, what is a field?",
+          "options": [
+            "one item of data about each record, shown as a column",
+            "a complete row",
+            "a report",
+            "a form"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A database stores product prices.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a data type and format.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Currency with 2 decimal places"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the format matters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prices display consistently with currency symbol"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lookup fields help data entry.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a lookup field do in a database table?",
+          "options": [
+            "lets the user choose a value from a list or another table",
+            "calculates totals",
+            "prints labels",
+            "deletes records"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Indexes can be set on fields.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a field used often in searches might be indexed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Searches/sorting on that field become faster."
+            },
+            {
+              "code": "B1",
+              "text": "The database finds matching records without reading every record."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A library creates a Loans table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the primary key.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LoanID"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two foreign keys.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "BookID"
+            },
+            {
+              "code": "B1",
+              "text": "MemberID"
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Data types control input.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data type should store a student’s date of birth?",
+          "options": [
+            "date",
+            "currency",
+            "Boolean",
+            "AutoNumber"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

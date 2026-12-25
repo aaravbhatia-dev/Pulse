@@ -1,0 +1,154 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.3.4",
+  "questions": [
+    {
+      "id": "0625-2.3.4-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A vacuum flask has a double glass wall with a vacuum between the walls. The walls are silvered and the flask has a plastic stopper.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how each feature reduces thermal energy transfer: the vacuum, the silvered surfaces, the stopper.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vacuum: no particles, so no conduction or convection across the gap."
+            },
+            {
+              "code": "B1",
+              "text": "Silvered surfaces: reflect infrared radiation back (and are poor emitters)."
+            },
+            {
+              "code": "B1",
+              "text": "Stopper: plastic is a poor conductor and it stops convection currents / evaporation out of the top."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.4-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A house loses thermal energy through its roof.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the main reason that a thick layer of fibreglass in the loft reduces energy loss?",
+          "options": [
+            "It traps air, which is a poor conductor, and stops convection.",
+            "It reflects infrared radiation back into the house.",
+            "It is a good conductor that spreads the energy out.",
+            "It absorbs thermal energy and stores it."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.4-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cooking pans are often made of copper or aluminium with a thick base.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the pans are made of metal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metals are good thermal conductors, so energy passes quickly from the cooker to the food."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the handles are made of plastic or wood.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plastic/wood are poor conductors (insulators), so the handle stays cool enough to hold."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Greenhouses stay warmer than the air outside on a sunny day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how a greenhouse stays warm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Short-wavelength radiation from the Sun passes through the glass and is absorbed by plants and soil."
+            },
+            {
+              "code": "B1",
+              "text": "These warm surfaces emit longer-wavelength infrared, which cannot pass easily through the glass."
+            },
+            {
+              "code": "B1",
+              "text": "The glass also stops warm air escaping by convection."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.4-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Emergency foil blankets are given to runners after a marathon.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does the shiny foil help the runner keep warm?",
+          "options": [
+            "It reflects the infrared radiation emitted by the runner back towards the body.",
+            "It conducts thermal energy into the body.",
+            "It absorbs infrared from the surroundings and passes it to the runner.",
+            "It produces thermal energy when it is crumpled."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

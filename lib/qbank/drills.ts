@@ -1,7 +1,7 @@
 import type { MarkLossTag, Rag } from '../types';
 import { isAutoMarked, totalMarks } from './marking';
 import type { StoredSet } from './session';
-import { allocate, forTier, minutesFor, pickMixed, shuffle, styleOf, type PaperSpec } from './sets';
+import { allocate, fitsPaper, forTier, minutesFor, paperAccepts, paperWeights, pickMixed, shuffle, styleOf, type PaperSection, type PaperSpec } from './sets';
 import type { PaperStyle, QuestionDoc, Tier } from './types';
 
 /**
@@ -95,11 +95,30 @@ export interface MatchSimPlan {
   reason?: 'empty' | 'coverage';
 }
 
-export const paperTarget = (paper: PaperSpec): number => (paper.format === 'mcq' ? paper.questions ?? 40 : paper.marks ?? 80);
-const unitsOf = (paper: PaperSpec, question: QuestionDoc): number => (paper.format === 'mcq' ? 1 : totalMarks(question));
+/** The parts a paper is built in: its sections, or the whole paper as one part. */
+interface Part {
+  section?: PaperSection;
+  /** Count questions (multiple choice, or a section set as a number of questions) rather than marks. */
+  byCount: boolean;
+  target: number;
+}
+
+function partsOf(paper: PaperSpec): Part[] {
+  if (paper.sections?.length) {
+    return paper.sections.map((section) => ({
+      section,
+      byCount: section.questions !== undefined,
+      target: section.questions ?? section.marks ?? 0,
+    }));
+  }
+  return [{ byCount: paper.format === 'mcq', target: paper.format === 'mcq' ? paper.questions ?? 40 : paper.marks ?? 80 }];
+}
+
+/** Questions (MCQ papers), marks (written papers), or the sum of the section targets the real paper has. */
+export const paperTarget = (paper: PaperSpec): number => partsOf(paper).reduce((s, p) => s + p.target, 0);
 
 export function poolForPaper(bank: readonly QuestionDoc[], paper: PaperSpec): QuestionDoc[] {
-  return forTier(bank, paper.tier === 'all' ? undefined : paper.tier).filter((q) => styleOf(q) === paper.format);
+  return forTier(bank, paper.tier === 'all' ? undefined : paper.tier).filter((q) => paperAccepts(paper, q));
 }
 
 export function coverageFor(pool: readonly QuestionDoc[], weights: Record<string, number>): number {
@@ -109,13 +128,91 @@ export function coverageFor(pool: readonly QuestionDoc[], weights: Record<string
   return Object.entries(weights).reduce((s, [id, w]) => s + (present.has(id) ? w : 0), 0) / total;
 }
 
+/** Topics in a random order where heavier topics tend to come first (weighted sampling without replacement). */
+function weightedOrder(topics: readonly string[], weights: Record<string, number>, random: Random): string[] {
+  return topics
+    .map((id) => ({ id, key: -Math.log(Math.max(random(), 1e-12)) / Math.max(weights[id] ?? 1, 1e-6) }))
+    .sort((a, b) => a.key - b.key)
+    .map((t) => t.id);
+}
+
+/**
+ * Fills one part of a paper.
+ * Counted parts (multiple choice): each topic's share of the questions by weight, then a top-up.
+ * Mark-based parts: whole questions taken topic by topic, heavier topics first, until the marks are
+ * reached without going more than 3 over; several mixes are tried and the closest kept.
+ */
+function fillPart(pool: readonly QuestionDoc[], part: Part, weights: Record<string, number>, random: Random): { chosen: QuestionDoc[]; units: number } {
+  const unitsOf = (q: QuestionDoc) => (part.byCount ? 1 : totalMarks(q));
+  const available = pool.reduce((s, q) => s + unitsOf(q), 0);
+  const goal = Math.min(part.target, available);
+  if (goal <= 0) return { chosen: [], units: 0 };
+  const topics = [...new Set(pool.map((q) => q.topicId))];
+  const byTopicOf = () => {
+    const byTopic = new Map<string, QuestionDoc[]>();
+    for (const question of shuffle(pool, random)) byTopic.set(question.topicId, [...(byTopic.get(question.topicId) ?? []), question]);
+    return byTopic;
+  };
+
+  if (part.byCount) {
+    const slots = allocate(Object.fromEntries(topics.map((id) => [id, weights[id] ?? 1])), goal);
+    const byTopic = byTopicOf();
+    const chosen: QuestionDoc[] = [];
+    const taken = new Set<string>();
+    for (const [topic, slot] of Object.entries(slots)) {
+      for (const question of (byTopic.get(topic) ?? []).slice(0, slot)) {
+        chosen.push(question);
+        taken.add(question.id);
+      }
+    }
+    for (const question of shuffle(pool, random)) {
+      if (chosen.length >= goal) break;
+      if (taken.has(question.id)) continue;
+      chosen.push(question);
+      taken.add(question.id);
+    }
+    return { chosen, units: chosen.length };
+  }
+
+  const attempt = (): { chosen: QuestionDoc[]; units: number } => {
+    const byTopic = byTopicOf();
+    const order = weightedOrder(topics, weights, random);
+    const chosen: QuestionDoc[] = [];
+    let units = 0;
+    let added = true;
+    // Round after round over the topics (heaviest first) until the marks are reached.
+    while (units < goal && added) {
+      added = false;
+      for (const topic of order) {
+        if (units >= goal) break;
+        const queue = byTopic.get(topic) ?? [];
+        const index = queue.findIndex((q) => units + unitsOf(q) <= goal + 3);
+        if (index < 0) continue;
+        const [question] = queue.splice(index, 1);
+        chosen.push(question);
+        units += unitsOf(question);
+        added = true;
+      }
+    }
+    return { chosen, units };
+  };
+
+  let best = attempt();
+  for (let i = 0; i < 40 && best.units !== goal; i += 1) {
+    const next = attempt();
+    if (Math.abs(next.units - goal) < Math.abs(best.units - goal)) best = next;
+  }
+  return best;
+}
+
 export function buildMatchSim(
   bank: readonly QuestionDoc[],
   paper: PaperSpec,
-  weights: Record<string, number>,
+  allWeights: Record<string, number>,
   scope: MatchScope,
   random: Random = Math.random,
 ): MatchSimPlan {
+  const weights = paperWeights(paper, allWeights);
   const target = paperTarget(paper);
   const allForPaper = poolForPaper(bank, paper);
   const coverage = coverageFor(allForPaper, weights);
@@ -124,56 +221,28 @@ export function buildMatchSim(
   if (scoped.length === 0) return { ...empty, reason: 'empty' };
   if (scope.kind === 'syllabus' && coverage < SYLLABUS_COVERAGE_NEEDED) return { ...empty, reason: 'coverage' };
 
-  const available = scoped.reduce((s, q) => s + unitsOf(paper, q), 0);
-  const goal = Math.min(target, available);
-  const topics = [...new Set(scoped.map((q) => q.topicId))];
-  const slots = allocate(Object.fromEntries(topics.map((id) => [id, weights[id] ?? 1])), goal);
-
-  // One attempt: fill each topic's share by weight, then top up towards the paper's total.
-  const attempt = (): { chosen: QuestionDoc[]; units: number } => {
-    const byTopic = new Map<string, QuestionDoc[]>();
-    for (const question of shuffle(scoped, random)) byTopic.set(question.topicId, [...(byTopic.get(question.topicId) ?? []), question]);
-    const chosen: QuestionDoc[] = [];
-    const taken = new Set<string>();
-    let units = 0;
-    for (const [topic, slot] of Object.entries(slots)) {
-      let got = 0;
-      for (const question of byTopic.get(topic) ?? []) {
-        const size = unitsOf(paper, question);
-        if (got >= slot || (paper.format !== 'mcq' && got > 0 && got + size > slot + 3)) continue;
-        chosen.push(question);
-        taken.add(question.id);
-        got += size;
-        units += size;
-      }
-    }
-    for (const question of shuffle(scoped, random)) {
-      if (units >= goal) break;
-      const size = unitsOf(paper, question);
-      if (taken.has(question.id) || (paper.format !== 'mcq' && units + size > goal + 3)) continue;
-      chosen.push(question);
-      taken.add(question.id);
-      units += size;
-    }
-    return { chosen, units };
-  };
-
-  // Written papers are built from whole questions: try several mixes and keep the closest to the real total.
-  let best = attempt();
-  for (let i = 0; i < (paper.format === 'mcq' ? 0 : 40) && best.units !== goal; i += 1) {
-    const next = attempt();
-    if (Math.abs(next.units - goal) < Math.abs(best.units - goal)) best = next;
+  // Build part by part (sections in paper order), never using a question twice.
+  const chosen: QuestionDoc[] = [];
+  const used = new Set<string>();
+  let units = 0;
+  let short = false;
+  for (const part of partsOf(paper)) {
+    const pool = scoped.filter((q) => !used.has(q.id) && (!part.section || fitsPaper(paper, q, part.section)));
+    const built = fillPart(pool, part, weights, random);
+    built.chosen.sort(bySyllabus);
+    for (const q of built.chosen) used.add(q.id);
+    chosen.push(...built.chosen);
+    units += built.units;
+    // Mark-based parts are built from whole questions, so within 3 marks of the target counts as full length.
+    if (built.units < part.target - (part.byCount ? 0 : 3)) short = true;
   }
-  const { chosen, units } = best;
-  chosen.sort(bySyllabus);
-  // Written papers are built from whole questions, so a paper within 3 marks of the real total counts as full length.
-  const short = units < target - (paper.format === 'mcq' ? 0 : 3);
+  if (chosen.length === 0) return { ...empty, reason: 'empty' };
   return {
     paper,
     questions: chosen,
     marks: chosen.reduce((s, q) => s + totalMarks(q), 0),
     target,
-    minutes: short ? Math.max(10, Math.round((paper.minutes * units) / target)) : paper.minutes,
+    minutes: short ? Math.max(10, Math.round((paper.minutes * Math.min(units, target)) / target)) : paper.minutes,
     coverage,
     short,
   };

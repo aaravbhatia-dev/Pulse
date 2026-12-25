@@ -1,0 +1,288 @@
+{
+  "subject": "0620",
+  "topicId": "0620-12.2",
+  "questions": [
+    {
+      "id": "0620-12.2-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A student titrates 25.0 cm³ of sodium hydroxide with hydrochloric acid. Her results are shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "titration",
+          "rough",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "final reading / cm³",
+            "22.30",
+            "21.60",
+            "42.80",
+            "21.10"
+          ],
+          [
+            "initial reading / cm³",
+            "0.00",
+            "0.00",
+            "21.60",
+            "0.00"
+          ],
+          [
+            "titre / cm³",
+            "22.30",
+            "21.60",
+            "21.20",
+            "21.10"
+          ]
+        ],
+        "caption": "Titration results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the concordant titres.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "21.20 and 21.10 cm³ (within 0.10 cm³; the rough and 21.60 are excluded)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the mean titre using the concordant results.",
+          "answer": 21.15,
+          "points": [
+            {
+              "code": "A1",
+              "text": "21.15 cm³"
+            }
+          ],
+          "working": "(21.20 + 21.10) ÷ 2 = 21.15 cm³",
+          "unit": "cm³"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the first titration was rough.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is done quickly to find the approximate end-point, so it overshoots."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.2-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "25.0 cm³ of sodium hydroxide solution is neutralised by {{V}} cm³ of 0.150 mol/dm³ sulfuric acid. 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 15.0,
+            "max": 24.0,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "na",
+            "expr": "V / 1000 * 0.15"
+          },
+          {
+            "name": "cb",
+            "expr": "2 * V / 1000 * 0.15 / 0.025"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the moles of sulfuric acid used.",
+          "answer": "na",
+          "points": [
+            {
+              "code": "M1",
+              "text": "volume in dm³ × concentration"
+            },
+            {
+              "code": "A1",
+              "text": "{{na:4}} mol"
+            }
+          ],
+          "working": "{{V}} ÷ 1000 × 0.150 = {{na:4}} mol",
+          "unit": "mol"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 3,
+          "prompt": "Calculate the concentration of the sodium hydroxide in mol/dm³.",
+          "answer": "cb",
+          "points": [
+            {
+              "code": "M1",
+              "text": "moles NaOH = 2 × moles acid"
+            },
+            {
+              "code": "M1",
+              "text": "÷ 0.0250"
+            },
+            {
+              "code": "A1",
+              "text": "{{cb}} mol/dm³"
+            }
+          ],
+          "working": "2 × {{na:4}} ÷ 0.0250 = {{cb}} mol/dm³",
+          "unit": "mol/dm³"
+        }
+      ]
+    },
+    {
+      "id": "0620-12.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Methyl orange is used in a titration where acid is added to alkali.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the colour change at the end-point?",
+          "options": [
+            "yellow to orange",
+            "red to yellow",
+            "colourless to pink",
+            "blue to colourless"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student carries out a titration.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why she rinses the pipette with the alkali before use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To remove any water that would dilute the alkali."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why she adds the acid drop by drop near the end-point.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So she does not overshoot the end-point; one drop can change the colour."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why universal indicator is not used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It changes colour gradually, so there is no sharp end-point."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-12.2-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a titration, the acid is added from a burette.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "To what precision should a burette be read?",
+          "options": [
+            "0.05 cm³",
+            "1 cm³",
+            "0.5 cm³",
+            "0.001 cm³"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-12.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A titration is used to prepare a pure salt solution.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the student do after finding the volume of acid needed?",
+          "options": [
+            "repeats the titration with the same volumes but no indicator",
+            "adds excess acid and filters",
+            "adds more indicator and boils the solution",
+            "adds solid alkali until no more dissolves"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1489 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.4",
+  "questions": [
+    {
+      "id": "0607-10.4-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The mode is the most common value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the mode of 3, 7, 7, 2, 9, 7, 4?",
+          "options": [
+            "7",
+            "4",
+            "5.6",
+            "9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The median is the middle value when ordered.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the median of 8, 3, 6, 10, 5?",
+          "options": [
+            "6",
+            "5",
+            "6.4",
+            "10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The mean is the total divided by the number of values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the mean of 4, 9, 11, 6, 10?",
+          "options": [
+            "8",
+            "9",
+            "40",
+            "7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The range is the largest minus the smallest.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the range of 15, 22, 9, 31, 18?",
+          "options": [
+            "22",
+            "31",
+            "9",
+            "19"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For an even number of values, average the two middle ones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the median of 2, 4, 7, 9, 12, 15?",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "8.2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the frequency table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of goals",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "5",
+            "8",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Goals scored in 24 matches"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the modal number of goals?",
+          "options": [
+            "1",
+            "8",
+            "0",
+            "2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the position of the median in a frequency table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of goals",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "5",
+            "8",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Goals scored in 24 matches"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the median number of goals?",
+          "options": [
+            "1",
+            "1.5",
+            "2",
+            "6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For grouped data, use midpoints to estimate the mean.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "0 < t ≤ 10",
+            "4"
+          ],
+          [
+            "10 < t ≤ 20",
+            "9"
+          ],
+          [
+            "20 < t ≤ 30",
+            "12"
+          ],
+          [
+            "30 < t ≤ 40",
+            "5"
+          ]
+        ],
+        "caption": "Times taken by 30 students to travel to school"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the modal class of the travel times?",
+          "options": [
+            "20 < t ≤ 30",
+            "10 < t ≤ 20",
+            "30 < t ≤ 40",
+            "0 < t ≤ 10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Interquartile range = upper quartile − lower quartile.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For the data 3, 5, 7, 8, 10, 12, 15, what is the IQR?",
+          "options": [
+            "7",
+            "12",
+            "5",
+            "8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Outliers affect the mean more than the median.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which average is best for incomes where one person earns far more than the rest?",
+          "options": [
+            "Median",
+            "Mean",
+            "Range",
+            "Mode is always best"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the mean of 12, 15, 9, 20, 14 and 8.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the mean.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "78 ÷ 6"
+            },
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "78 ÷ 6 = 13"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the frequency table of goals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of goals",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "5",
+            "8",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Goals scored in 24 matches"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the mean number of goals.",
+          "answer": 1.5416666666666667,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(0 + 8 + 12 + 9 + 8) ÷ 24"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "1.54"
+            }
+          ],
+          "working": "(0 + 8 + 12 + 9 + 8) ÷ 24 = 1.54"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-023",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the grouped travel times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "0 < t ≤ 10",
+            "4"
+          ],
+          [
+            "10 < t ≤ 20",
+            "9"
+          ],
+          [
+            "20 < t ≤ 30",
+            "12"
+          ],
+          [
+            "30 < t ≤ 40",
+            "5"
+          ]
+        ],
+        "caption": "Times taken by 30 students to travel to school"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate an estimate of the mean time.",
+          "answer": 21.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σfx ÷ 30 = 630 ÷ 30"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "21 min"
+            }
+          ],
+          "working": "Σfx ÷ 30 = 630 ÷ 30 = 21 min",
+          "unit": "min"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean of five numbers is 12. Four of them are 10, 15, 8 and 14.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the fifth number.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "60 − 47"
+            },
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "60 − 47 = 13"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean height of 8 boys is 152 cm and of 12 girls is 147 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the mean height of all 20 students.",
+          "answer": 149,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(1216 + 1764) ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "149 cm"
+            }
+          ],
+          "working": "(1216 + 1764) ÷ 20 = 149 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the interquartile range of 21, 25, 18, 30, 27, 22, 35, 19, 24, 28, 31.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Order the data first.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "LQ 21, UQ 30"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "LQ 21, UQ 30 = 9"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A set of 7 numbers has median 10, mode 12 and range 8. The smallest number is 5.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the largest number.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "5 + 8 = 13"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Team A’s scores: 12, 15, 14, 13, 16. Team B’s: 8, 22, 10, 19, 11.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the teams using the mean and range.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Means: A 14, B 14 — the same average."
+            },
+            {
+              "code": "B1",
+              "text": "Ranges: A 4, B 14 — A is more consistent."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The salaries in a small company are $20 000 (×6) and $150 000 (×1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain which average best represents a typical salary.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The mean ($38 571) is distorted by the one high salary."
+            },
+            {
+              "code": "B1",
+              "text": "The median/mode ($20 000) is more typical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the mean from a grouped frequency table is only an estimate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Refer to midpoints.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The exact values within each class are not known."
+            },
+            {
+              "code": "B1",
+              "text": "The midpoint is used to represent every value in the class."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the goals scored in 24 matches.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of goals",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "5",
+            "8",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Goals scored in 24 matches"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the mode.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 (12th and 13th values are both 1)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate the mean.",
+          "answer": 1.5416666666666667,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.54"
+            }
+          ],
+          "working": "37 ÷ 24 = 1.54"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-032",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the travel times of 30 students.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "0 < t ≤ 10",
+            "4"
+          ],
+          [
+            "10 < t ≤ 20",
+            "9"
+          ],
+          [
+            "20 < t ≤ 30",
+            "12"
+          ],
+          [
+            "30 < t ≤ 40",
+            "5"
+          ]
+        ],
+        "caption": "Times taken by 30 students to travel to school"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the class containing the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 < t ≤ 30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate an estimate of the mean.",
+          "answer": 21,
+          "points": [
+            {
+              "code": "A1",
+              "text": "21 min"
+            }
+          ],
+          "working": "630 ÷ 30 = 21 min",
+          "unit": "min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the range cannot be found exactly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The exact smallest and largest times are not known."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The ages of a family are 42, 39, 14, 11 and 8.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "22.8"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "14"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "In 5 years’ time, what will the mean age be?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "27.8"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Data: 4, 7, 8, 10, 11, 13, 15, 18, 21.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "11"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the lower and upper quartiles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LQ 7.5, UQ 16.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the IQR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "9"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Five numbers have mean 6, median 5 and mode 4. All are whole numbers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total of the numbers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down a possible set of numbers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. 4, 4, 5, 8, 9"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the averages of 6, 2, 9, 6, 4, 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Mode",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Median",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Mean",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The heights of two groups of plants: Group X has median 24 cm and IQR 6 cm. Group Y has median 21 cm and IQR 11 cm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which group is taller on average?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group X"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which group is more varied? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group Y: larger IQR."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A student’s marks in four tests are 68, 74, 71 and 79.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean mark.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "73"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What mark is needed in a fifth test to make the mean 75?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "83"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The number of pets owned by 40 students: 0 (12), 1 (15), 2 (8), 3 (4), 4 (1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0 + 15 + 16 + 12 + 4) ÷ 40 = 1.175"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the range.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Choose"
+      ],
+      "stem": "Choose the most suitable average for each and give a reason.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The most popular shoe size sold in a shop",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mode: it shows the most common size."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "House prices in a town with a few very expensive houses",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Median: not affected by extreme values."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Masses (kg) of 20 parcels: 0 < m ≤ 2 (6), 2 < m ≤ 4 (8), 4 < m ≤ 8 (5), 8 < m ≤ 12 (1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the midpoints.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1, 3, 6, 10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate an estimate of the mean.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(6 + 24 + 30 + 10) ÷ 20 = 3.5 kg"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean of 10 numbers is 18. One number, 45, is removed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the total of the remaining 9 numbers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "135"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find their mean.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The marks of 12 students: 34, 41, 45, 48, 52, 55, 58, 61, 63, 67, 72, 88.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "56.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the IQR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "UQ 65, LQ 46.5: IQR 18.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is 88 an outlier using 1.5 × IQR above the UQ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "65 + 27.75 = 92.75 > 88, so no."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Temperatures (°C) over a week: −3, 2, −1, 4, 0, −2, 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the mean temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/7 ≈ 0.43 °C"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the range.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7 °C"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Adding the same number to every value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If 5 is added to every value in a data set, what happens to the mean?",
+          "options": [
+            "It increases by 5",
+            "It stays the same",
+            "It is multiplied by 5",
+            "It decreases by 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-046",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean of x, x + 3, x + 7 and 2x is 11.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find x.",
+          "answer": 6.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5x + 10 = 44"
+            },
+            {
+              "code": "A1",
+              "text": "6.80"
+            }
+          ],
+          "working": "5x + 10 = 44 = 6.80"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "If every value in a data set is doubled, explain what happens to the mean and to the range.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give both.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The mean doubles."
+            },
+            {
+              "code": "B1",
+              "text": "The range doubles."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The mean uses every value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which average is affected most by one very large value?",
+          "options": [
+            "Mean",
+            "Median",
+            "Mode",
+            "They are all equally affected"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-049",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The median of 3, 8, x, 12, 15 (in order) is 10.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find x.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10"
+            }
+          ],
+          "working": "middle value = 10"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Write down five numbers with mean 7 and range 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show that they work.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. 2, 5, 7, 9, 12"
+            },
+            {
+              "code": "B1",
+              "text": "Total 35 ÷ 5 = 7; range 12 − 2 = 10"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

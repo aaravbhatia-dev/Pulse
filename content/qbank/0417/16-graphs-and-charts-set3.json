@@ -1,0 +1,1672 @@
+{
+  "subject": "0417",
+  "topicId": "0417-16",
+  "questions": [
+    {
+      "id": "0417-16-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Charts show data visually.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart is best for comparing the sales of four products?",
+          "options": [
+            "bar chart",
+            "pie chart showing one product",
+            "scatter graph",
+            "line graph of one product"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the bar chart of smoothie sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              135,
+              160,
+              150,
+              190,
+              210
+            ]
+          }
+        ],
+        "xLabel": "Month",
+        "y": {
+          "label": "Sales (units)",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Monthly sales of a café’s new smoothie"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which month were the most smoothies sold?",
+          "options": [
+            "Jun",
+            "May",
+            "Mar",
+            "Jan"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the pie chart of travel to school.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Walk",
+            "value": 35
+          },
+          {
+            "label": "Bus",
+            "value": 25
+          },
+          {
+            "label": "Car",
+            "value": 30
+          },
+          {
+            "label": "Cycle",
+            "value": 10
+          }
+        ],
+        "show": "percent",
+        "caption": "How 200 students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many of the 200 students cycle?",
+          "options": [
+            "20",
+            "10",
+            "35",
+            "50"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the line graph of greenhouse temperature.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (hours)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "y": {
+          "label": "Temperature (°C)",
+          "min": 10,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                14
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                4,
+                19
+              ],
+              [
+                6,
+                24
+              ],
+              [
+                8,
+                27
+              ],
+              [
+                10,
+                25
+              ],
+              [
+                12,
+                21
+              ]
+            ],
+            "style": "line",
+            "label": "Greenhouse temperature"
+          }
+        ],
+        "caption": "Greenhouse temperature over 12 hours"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At what time was the temperature highest?",
+          "options": [
+            "8 hours",
+            "6 hours",
+            "10 hours",
+            "12 hours"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Line graphs show change over time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data is best shown on a line graph?",
+          "options": [
+            "a patient’s temperature taken every hour",
+            "favourite colours of a class",
+            "the share of votes for each candidate",
+            "the number of each type of pet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pie charts show parts of a whole.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When is a pie chart suitable?",
+          "options": [
+            "when showing how a total is divided into parts",
+            "when showing a trend over many years",
+            "when comparing two unrelated variables",
+            "when there are 40 categories"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Scatter graphs show relationships.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart shows whether taller people have bigger shoe sizes?",
+          "options": [
+            "scatter graph",
+            "pie chart",
+            "bar chart of shoe sizes",
+            "line graph of one person"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Charts need labels.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which element tells the reader what a chart is about?",
+          "options": [
+            "the chart title",
+            "the gridlines",
+            "the plot area colour",
+            "the border"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Axis scales affect the message.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might starting the y-axis at 100 instead of 0 be misleading?",
+          "options": [
+            "small differences look much larger than they are",
+            "it hides the title",
+            "it removes the legend",
+            "it changes the data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Legends identify series.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When is a legend needed on a chart?",
+          "options": [
+            "when there is more than one data series",
+            "always, even with one series",
+            "only on pie charts",
+            "never"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the comparison bar chart.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "series": [
+          {
+            "values": [
+              40,
+              55,
+              60,
+              70
+            ],
+            "label": "North shop"
+          },
+          {
+            "values": [
+              35,
+              50,
+              65,
+              80
+            ],
+            "label": "South shop"
+          }
+        ],
+        "xLabel": "Quarter",
+        "y": {
+          "label": "Profit ($000)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "caption": "Profit of two shops by quarter"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which quarter did the South shop first make more profit than the North shop?",
+          "options": [
+            "Q3",
+            "Q1",
+            "Q2",
+            "Q4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Secondary axes show different units.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why would a chart of rainfall (mm) and temperature (°C) use a secondary axis?",
+          "options": [
+            "the two series have different units and ranges",
+            "to add more colours",
+            "to remove the legend",
+            "to make a pie chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the pie chart of travel to school.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Walk",
+            "value": 35
+          },
+          {
+            "label": "Bus",
+            "value": 25
+          },
+          {
+            "label": "Car",
+            "value": 30
+          },
+          {
+            "label": "Cycle",
+            "value": 10
+          }
+        ],
+        "show": "percent",
+        "caption": "How 200 students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method of travel is used by the most students?",
+          "options": [
+            "Walk",
+            "Car",
+            "Bus",
+            "Cycle"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A chart is placed in a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three features every chart should have. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Title."
+            },
+            {
+              "code": "B1",
+              "text": "Axis titles/labels."
+            },
+            {
+              "code": "B1",
+              "text": "Suitable scale."
+            },
+            {
+              "code": "B1",
+              "text": "Legend (if more than one series)."
+            },
+            {
+              "code": "B1",
+              "text": "Data labels/units."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-16-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A company wants to show how its budget is split between departments.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a pie chart is suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows each department’s share of the whole budget."
+            },
+            {
+              "code": "B1",
+              "text": "Proportions are easy to compare visually."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A chart shows monthly sales from 480 to 520.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to change the axis so differences are clearer, and one risk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set the y-axis minimum to e.g. 450 instead of 0."
+            },
+            {
+              "code": "B1",
+              "text": "Risk: differences may look larger than they really are."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A pie chart needs percentages on each slice.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to add them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the chart and add data labels."
+            },
+            {
+              "code": "B1",
+              "text": "Choose to show percentages (and category names)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student uses a line graph to show the favourite fruits of her class.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is unsuitable and suggest a better chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fruits are separate categories with no order/trend, so a line joining them is meaningless."
+            },
+            {
+              "code": "B1",
+              "text": "Use a bar chart (or pie chart)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A chart is created from spreadsheet data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the steps to create a bar chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the data including labels."
+            },
+            {
+              "code": "B1",
+              "text": "Insert a bar/column chart, then add title and axis labels."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Non-adjacent data is used for a chart.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how to select two columns that are not next to each other.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the first column."
+            },
+            {
+              "code": "B1",
+              "text": "Hold Ctrl and select the second column, then insert the chart."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows monthly sales of a café’s new smoothie.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              135,
+              160,
+              150,
+              190,
+              210
+            ]
+          }
+        ],
+        "xLabel": "Month",
+        "y": {
+          "label": "Sales (units)",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Monthly sales of a café’s new smoothie"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the total sales from January to March.",
+          "answer": 415,
+          "points": [
+            {
+              "code": "M1",
+              "text": "120 + 135 + 160"
+            },
+            {
+              "code": "A1",
+              "text": "415 units"
+            }
+          ],
+          "working": "120 + 135 + 160 = 415 units",
+          "unit": "units"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sales generally increase (with a small dip in April)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement to the chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data labels/gridlines/target line/better title with year"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pie chart shows how 200 students travel to school.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "Walk",
+            "value": 35
+          },
+          {
+            "label": "Bus",
+            "value": 25
+          },
+          {
+            "label": "Car",
+            "value": 30
+          },
+          {
+            "label": "Cycle",
+            "value": 10
+          }
+        ],
+        "show": "percent",
+        "caption": "How 200 students travel to school"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate how many students travel by car.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "M1",
+              "text": "30% of 200"
+            },
+            {
+              "code": "A1",
+              "text": "60 students"
+            }
+          ],
+          "working": "30% of 200 = 60 students",
+          "unit": "students"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make the Walk slice stand out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pull out (explode) the slice/use a different colour."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The line graph shows greenhouse temperature over 12 hours.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (hours)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "y": {
+          "label": "Temperature (°C)",
+          "min": 10,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                14
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                4,
+                19
+              ],
+              [
+                6,
+                24
+              ],
+              [
+                8,
+                27
+              ],
+              [
+                10,
+                25
+              ],
+              [
+                12,
+                21
+              ]
+            ],
+            "style": "line",
+            "label": "Greenhouse temperature"
+          }
+        ],
+        "caption": "Greenhouse temperature over 12 hours"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the temperature at 4 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "19 °C"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the y-axis starts at 10 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No readings are below 10, so the changes are easier to see."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to add a horizontal line showing a 25 °C limit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a second series of 25 at every time/add a target line."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart compares the profit of two shops.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "series": [
+          {
+            "values": [
+              40,
+              55,
+              60,
+              70
+            ],
+            "label": "North shop"
+          },
+          {
+            "values": [
+              35,
+              50,
+              65,
+              80
+            ],
+            "label": "South shop"
+          }
+        ],
+        "xLabel": "Quarter",
+        "y": {
+          "label": "Profit ($000)",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "caption": "Profit of two shops by quarter"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a legend is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There are two series (shops), so the legend shows which bar is which."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the difference in Q4 profit between the shops.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10 $000"
+            }
+          ],
+          "working": "80 − 70 = 10 $000",
+          "unit": "$000"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A scientist plots hours of sunlight against plant height.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the most suitable chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Scatter graph"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a line of best fit helps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows the trend/relationship and allows estimates."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-16-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the best chart for each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Share of votes for four candidates",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pie chart"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Daily temperature over a month",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Line graph"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Number of books borrowed by each year group",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bar chart"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-16-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chart is copied into a word-processed report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of linking rather than pasting.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The chart updates when the spreadsheet data changes."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one disadvantage of linking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The link breaks if the spreadsheet is moved/renamed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A pie chart has 15 slices, many very small.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why it is hard to read.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small slices and many colours are hard to distinguish/label."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group small categories as “Other”."
+            },
+            {
+              "code": "B1",
+              "text": "Use a bar chart instead."
+            },
+            {
+              "code": "B1",
+              "text": "Add data labels."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A column chart needs to show values above each bar.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to add them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add data labels positioned outside end."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one benefit for the reader.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Exact values can be read without estimating from the axis."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Axis titles should include units.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a suitable y-axis title for a chart of rainfall.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rainfall (mm)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why units are needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Readers know what the numbers measure."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-16-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chart shows sales in dollars and number of customers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a secondary axis would be set up.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plot customers on the secondary (right) axis with its own scale."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make the two series easy to tell apart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use different chart types (bar and line)/colours/legend"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A chart’s gridlines can be changed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one reason to add gridlines.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easier to read values from the chart"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one reason to remove some gridlines.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduce clutter"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-16-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Charts can be sorted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might bars be sorted from highest to lowest?",
+          "options": [
+            "to make it easier to compare and rank categories",
+            "to change the data values",
+            "to hide the smallest category",
+            "to turn it into a pie chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Chart colours affect accessibility.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to make a chart easier to read for colour-blind users. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use patterns/textures."
+            },
+            {
+              "code": "B1",
+              "text": "Data labels."
+            },
+            {
+              "code": "B1",
+              "text": "Colour-blind-friendly palette."
+            },
+            {
+              "code": "B1",
+              "text": "High contrast."
+            },
+            {
+              "code": "B1",
+              "text": "Avoid red/green together."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the bar chart of smoothie sales.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              135,
+              160,
+              150,
+              190,
+              210
+            ]
+          }
+        ],
+        "xLabel": "Month",
+        "y": {
+          "label": "Sales (units)",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Monthly sales of a café’s new smoothie"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the month with the lowest sales.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Jan"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate the increase in sales from April to June.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "A1",
+              "text": "60 units"
+            }
+          ],
+          "working": "210 − 150 = 60 units",
+          "unit": "units"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Charts summarise data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of a chart explains what the colours mean?",
+          "options": [
+            "legend",
+            "title",
+            "axis",
+            "gridline"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chart title should be informative.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Improve the title “Chart 1” for a chart of monthly rainfall in Pune in 2025.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Monthly rainfall in Pune, 2025"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the improved title is better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tells the reader exactly what the chart shows."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-16-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Charts can show trends.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart type best shows how a town’s population changed from 1950 to 2020?",
+          "options": [
+            "line graph",
+            "pie chart",
+            "scatter graph of two towns",
+            "doughnut chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A chart has the wrong data range.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to change the data used by the chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the chart and choose select data/edit data range."
+            },
+            {
+              "code": "B1",
+              "text": "Highlight the correct cells and confirm."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chart shows exam marks for 30 students by name.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a bar chart with 30 bars may be hard to read.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too many bars/labels overlap."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better way to show the spread of marks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group marks into ranges and show a bar chart/histogram of frequencies."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-051",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pie charts use slices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a pie chart, what does the size of a slice show?",
+          "options": [
+            "its proportion of the total",
+            "its order in the data",
+            "the time it was recorded",
+            "its colour"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

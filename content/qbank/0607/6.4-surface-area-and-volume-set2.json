@@ -1,0 +1,276 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.4",
+  "questions": [
+    {
+      "id": "0607-6.4-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ball has diameter {{r}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 6,
+            "max": 24,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "V",
+            "expr": "4 * 3.14159265 * (r / 2)^2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its surface area.",
+          "answer": "V",
+          "points": [
+            {
+              "code": "M1",
+              "text": "4πr²"
+            },
+            {
+              "code": "A1",
+              "text": "{{V}}"
+            }
+          ],
+          "working": "4 × π × ({{r}}/2)² = {{V}}",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A square-based pyramid has base side 9 cm and height 14 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its volume.",
+          "answer": 378,
+          "points": [
+            {
+              "code": "M1",
+              "text": "⅓ × 81 × 14"
+            },
+            {
+              "code": "A1",
+              "text": "378 cm³"
+            }
+          ],
+          "working": "= 378",
+          "unit": "cm³"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A prism has a trapezium cross-section with parallel sides 6 cm and 10 cm, height 4 cm, and length 15 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Find the volume of the prism.",
+          "answer": 480,
+          "points": [
+            {
+              "code": "M1",
+              "text": "area 32 cm²"
+            },
+            {
+              "code": "A1",
+              "text": "480 cm³"
+            }
+          ],
+          "working": "32 × 15",
+          "unit": "cm³"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The prism is solid metal with density 7.8 g/cm³. Find its mass in kg.",
+          "answer": 3.744,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.74 kg"
+            }
+          ],
+          "working": "480 × 7.8 = 3744 g",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A sphere has volume 1000 cm³.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its radius.",
+          "answer": 6.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "r³ = 750/π"
+            },
+            {
+              "code": "A1",
+              "text": "6.20 cm"
+            }
+          ],
+          "working": "∛238.7",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A hemisphere has radius 7 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its total surface area, including the flat face.",
+          "answer": 462,
+          "points": [
+            {
+              "code": "M1",
+              "text": "curved 2πr² = 307.9"
+            },
+            {
+              "code": "M1",
+              "text": "flat πr² = 153.9"
+            },
+            {
+              "code": "A1",
+              "text": "462 cm²"
+            }
+          ],
+          "working": "3π × 49 = 461.8",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Formulae for solids are given on the formula sheet.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the curved surface area of a cone?",
+          "options": [
+            "πrl",
+            "πr²l",
+            "2πrl",
+            "⅓πr²h"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cylindrical tin has radius 4 cm and height 11 cm. A label covers its curved surface.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the label.",
+          "answer": 276,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2π × 4 × 11"
+            },
+            {
+              "code": "A1",
+              "text": "276 cm²"
+            }
+          ],
+          "working": "88π = 276.5",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.4-010",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Water from a full cylinder of radius 5 cm and height 12 cm is poured into a cone of radius 10 cm, which it exactly fills.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the height of the cone.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "300π = ⅓π × 100 × h"
+            },
+            {
+              "code": "A1",
+              "text": "9 cm"
+            }
+          ],
+          "working": "h = 9",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

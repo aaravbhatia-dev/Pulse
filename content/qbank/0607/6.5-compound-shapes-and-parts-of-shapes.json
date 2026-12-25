@@ -1,0 +1,70 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.5",
+  "questions": [
+    {
+      "id": "0607-6.5-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A metal plate is a square of side 12 cm with a circular hole of radius 3 cm cut out of it.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of metal left.",
+          "answer": 115.726,
+          "points": [
+            {
+              "code": "M1",
+              "text": "square 144 and circle 9π"
+            },
+            {
+              "code": "A1",
+              "text": "116"
+            }
+          ],
+          "working": "144 − 28.27 = 116 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.5-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A solid is a hemisphere of radius 3 cm on top of a cylinder of radius 3 cm and height 10 cm. The volume of a sphere is (4/3)πr³.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the volume of the solid.",
+          "answer": 339.29,
+          "points": [
+            {
+              "code": "M1",
+              "text": "π × 9 × 10"
+            },
+            {
+              "code": "M1",
+              "text": "adds (2/3)π × 27"
+            },
+            {
+              "code": "A1",
+              "text": "339"
+            }
+          ],
+          "working": "108π = 339 cm³",
+          "unit": "cm³"
+        }
+      ]
+    }
+  ]
+}

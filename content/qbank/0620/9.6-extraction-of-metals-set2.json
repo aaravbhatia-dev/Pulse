@@ -1,0 +1,195 @@
+{
+  "subject": "0620",
+  "topicId": "0620-9.6",
+  "questions": [
+    {
+      "id": "0620-9.6-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some metals are extracted by heating their oxides with carbon.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which metal cannot be extracted in this way?",
+          "options": [
+            "aluminium",
+            "iron",
+            "zinc",
+            "lead"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Write"
+      ],
+      "stem": "Iron is extracted from hematite in a blast furnace.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the raw materials added to the blast furnace.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "hematite (iron ore)"
+            },
+            {
+              "code": "B1",
+              "text": "coke (carbon)"
+            },
+            {
+              "code": "B1",
+              "text": "limestone"
+            },
+            {
+              "code": "B1",
+              "text": "hot air"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation for the reduction of iron(III) oxide by carbon monoxide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the purpose of limestone.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Limestone decomposes to calcium oxide, which reacts with silica (acidic impurity) to form slag."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Aluminium is extracted by electrolysis of aluminium oxide dissolved in molten cryolite.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why cryolite is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Aluminium oxide has a very high melting point; dissolving it in cryolite lowers the operating temperature, saving energy."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the half-equation for the formation of aluminium at the cathode.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Al³⁺ + 3e⁻ → Al"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the carbon anodes must be replaced regularly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oxygen forms at the anodes."
+            },
+            {
+              "code": "B1",
+              "text": "It reacts with the hot carbon to form carbon dioxide, so the anodes burn away."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the blast furnace, slag is formed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is slag?",
+          "options": [
+            "calcium silicate",
+            "calcium carbonate",
+            "iron(III) oxide",
+            "carbon monoxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-9.6-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Metals are extracted from their ores in different ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the position of a metal in the reactivity series affects the method used to extract it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metals more reactive than carbon (e.g. aluminium) must be extracted by electrolysis."
+            },
+            {
+              "code": "B1",
+              "text": "Metals less reactive than carbon (e.g. iron, zinc) can be extracted by reduction with carbon."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

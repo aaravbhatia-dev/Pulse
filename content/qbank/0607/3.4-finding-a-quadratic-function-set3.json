@@ -1,0 +1,2793 @@
+{
+  "subject": "0607",
+  "topicId": "0607-3.4",
+  "questions": [
+    {
+      "id": "0607-3.4-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "If a quadratic has roots p and q, it can be written y = a(x − p)(x − q).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation has roots 2 and −3?",
+          "options": [
+            "y = (x − 2)(x + 3)",
+            "y = (x + 2)(x − 3)",
+            "y = (x − 2)(x − 3)",
+            "y = x² − 6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the vertex form y = a(x − h)² + k.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which quadratic has vertex (3, −4) and a = 1?",
+          "options": [
+            "y = (x − 3)² − 4",
+            "y = (x + 3)² − 4",
+            "y = (x − 3)² + 4",
+            "y = (x − 4)² + 3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The parabola crosses the x-axis at 1 and 5 and passes through (0, 5).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -0.4,
+                7.56
+              ],
+              [
+                -0.3,
+                6.89
+              ],
+              [
+                -0.2,
+                6.24
+              ],
+              [
+                -0.1,
+                5.61
+              ],
+              [
+                -0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.41
+              ],
+              [
+                0.2,
+                3.84
+              ],
+              [
+                0.3,
+                3.29
+              ],
+              [
+                0.4,
+                2.76
+              ],
+              [
+                0.5,
+                2.25
+              ],
+              [
+                0.6,
+                1.76
+              ],
+              [
+                0.7,
+                1.29
+              ],
+              [
+                0.8,
+                0.84
+              ],
+              [
+                0.9,
+                0.41
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.1,
+                -0.39
+              ],
+              [
+                1.2,
+                -0.76
+              ],
+              [
+                1.3,
+                -1.11
+              ],
+              [
+                1.4,
+                -1.44
+              ],
+              [
+                1.5,
+                -1.75
+              ],
+              [
+                1.6,
+                -2.04
+              ],
+              [
+                1.7,
+                -2.31
+              ],
+              [
+                1.8,
+                -2.56
+              ],
+              [
+                1.9,
+                -2.79
+              ],
+              [
+                2.0,
+                -3.0
+              ],
+              [
+                2.1,
+                -3.19
+              ],
+              [
+                2.2,
+                -3.36
+              ],
+              [
+                2.3,
+                -3.51
+              ],
+              [
+                2.4,
+                -3.64
+              ],
+              [
+                2.5,
+                -3.75
+              ],
+              [
+                2.6,
+                -3.84
+              ],
+              [
+                2.7,
+                -3.91
+              ],
+              [
+                2.8,
+                -3.96
+              ],
+              [
+                2.9,
+                -3.99
+              ],
+              [
+                3.0,
+                -4.0
+              ],
+              [
+                3.1,
+                -3.99
+              ],
+              [
+                3.2,
+                -3.96
+              ],
+              [
+                3.3,
+                -3.91
+              ],
+              [
+                3.4,
+                -3.84
+              ],
+              [
+                3.5,
+                -3.75
+              ],
+              [
+                3.6,
+                -3.64
+              ],
+              [
+                3.7,
+                -3.51
+              ],
+              [
+                3.8,
+                -3.36
+              ],
+              [
+                3.9,
+                -3.19
+              ],
+              [
+                4.0,
+                -3.0
+              ],
+              [
+                4.1,
+                -2.79
+              ],
+              [
+                4.2,
+                -2.56
+              ],
+              [
+                4.3,
+                -2.31
+              ],
+              [
+                4.4,
+                -2.04
+              ],
+              [
+                4.5,
+                -1.75
+              ],
+              [
+                4.6,
+                -1.44
+              ],
+              [
+                4.7,
+                -1.11
+              ],
+              [
+                4.8,
+                -0.76
+              ],
+              [
+                4.9,
+                -0.39
+              ],
+              [
+                5.0,
+                -0.0
+              ],
+              [
+                5.1,
+                0.41
+              ],
+              [
+                5.2,
+                0.84
+              ],
+              [
+                5.3,
+                1.29
+              ],
+              [
+                5.4,
+                1.76
+              ],
+              [
+                5.5,
+                2.25
+              ],
+              [
+                5.6,
+                2.76
+              ],
+              [
+                5.7,
+                3.29
+              ],
+              [
+                5.8,
+                3.84
+              ],
+              [
+                5.9,
+                4.41
+              ],
+              [
+                6.0,
+                5.0
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola crossing the x-axis at 1 and 5"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its equation?",
+          "options": [
+            "y = (x − 1)(x − 5)",
+            "y = (x + 1)(x + 5)",
+            "y = −(x − 1)(x − 5)",
+            "y = 5(x − 1)(x − 5)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The parabola has maximum point (−1, 6) and passes through (0, 5).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -4,
+          "max": 2,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -3.6,
+                -0.76
+              ],
+              [
+                -3.5,
+                -0.25
+              ],
+              [
+                -3.4,
+                0.24
+              ],
+              [
+                -3.3,
+                0.71
+              ],
+              [
+                -3.2,
+                1.16
+              ],
+              [
+                -3.1,
+                1.59
+              ],
+              [
+                -3.0,
+                2.0
+              ],
+              [
+                -2.9,
+                2.39
+              ],
+              [
+                -2.8,
+                2.76
+              ],
+              [
+                -2.7,
+                3.11
+              ],
+              [
+                -2.6,
+                3.44
+              ],
+              [
+                -2.5,
+                3.75
+              ],
+              [
+                -2.4,
+                4.04
+              ],
+              [
+                -2.3,
+                4.31
+              ],
+              [
+                -2.2,
+                4.56
+              ],
+              [
+                -2.1,
+                4.79
+              ],
+              [
+                -2.0,
+                5.0
+              ],
+              [
+                -1.9,
+                5.19
+              ],
+              [
+                -1.8,
+                5.36
+              ],
+              [
+                -1.7,
+                5.51
+              ],
+              [
+                -1.6,
+                5.64
+              ],
+              [
+                -1.5,
+                5.75
+              ],
+              [
+                -1.4,
+                5.84
+              ],
+              [
+                -1.3,
+                5.91
+              ],
+              [
+                -1.2,
+                5.96
+              ],
+              [
+                -1.1,
+                5.99
+              ],
+              [
+                -1.0,
+                6.0
+              ],
+              [
+                -0.9,
+                5.99
+              ],
+              [
+                -0.8,
+                5.96
+              ],
+              [
+                -0.7,
+                5.91
+              ],
+              [
+                -0.6,
+                5.84
+              ],
+              [
+                -0.5,
+                5.75
+              ],
+              [
+                -0.4,
+                5.64
+              ],
+              [
+                -0.3,
+                5.51
+              ],
+              [
+                -0.2,
+                5.36
+              ],
+              [
+                -0.1,
+                5.19
+              ],
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.79
+              ],
+              [
+                0.2,
+                4.56
+              ],
+              [
+                0.3,
+                4.31
+              ],
+              [
+                0.4,
+                4.04
+              ],
+              [
+                0.5,
+                3.75
+              ],
+              [
+                0.6,
+                3.44
+              ],
+              [
+                0.7,
+                3.11
+              ],
+              [
+                0.8,
+                2.76
+              ],
+              [
+                0.9,
+                2.39
+              ],
+              [
+                1.0,
+                2.0
+              ],
+              [
+                1.1,
+                1.59
+              ],
+              [
+                1.2,
+                1.16
+              ],
+              [
+                1.3,
+                0.71
+              ],
+              [
+                1.4,
+                0.24
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola with maximum point (−1, 6)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its equation?",
+          "options": [
+            "y = −(x + 1)² + 6",
+            "y = (x + 1)² + 6",
+            "y = −(x − 1)² + 6",
+            "y = −(x + 1)² − 6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a using another point.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A quadratic has roots 1 and 4 and passes through (0, 8). What is a?",
+          "options": [
+            "2",
+            "8",
+            "0.5",
+            "4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The line of symmetry is halfway between the roots.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A quadratic has roots −2 and 6. What is its line of symmetry?",
+          "options": [
+            "x = 2",
+            "x = 4",
+            "x = −2",
+            "y = 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The y-intercept of y = ax² + bx + c is c.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A quadratic in the form y = ax² + bx + c passes through (0, −7). What is c?",
+          "options": [
+            "−7",
+            "7",
+            "0",
+            "−3.5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expand the vertex form.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is y = 2(x − 1)² + 3 in the form ax² + bx + c?",
+          "options": [
+            "2x² − 4x + 5",
+            "2x² − 2x + 4",
+            "x² − 2x + 4",
+            "2x² + 4x + 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A repeated root means the vertex is on the x-axis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which quadratic touches the x-axis only at x = 3?",
+          "options": [
+            "y = (x − 3)²",
+            "y = x² − 3",
+            "y = (x + 3)²",
+            "y = x(x − 3)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A negative value of a gives a maximum.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which quadratic opens downwards?",
+          "options": [
+            "y = −0.5x² + 4x",
+            "y = 0.5x² − 4x",
+            "y = x² − 4",
+            "y = (x − 2)²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-021",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic y = a(x − 1)(x − 5) passes through (3, −8).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "a(2)(−2) = −8"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "a(2)(−2) = −8 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-022",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic has vertex (2, −3) and passes through (4, 5).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a in y = a(x − 2)² − 3.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4a − 3 = 5"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "4a − 3 = 5 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "y = x² + bx + c passes through (1, 0) and (4, 0).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find c.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(x − 1)(x − 4)"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "(x − 1)(x − 4) = 4"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "y = ax² + bx + c passes through (0, 3), (1, 6) and (−1, 4).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find a.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "a + b = 3, a − b = 1"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "a + b = 3, a − b = 1 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The parabola has maximum point (−1, 6).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -4,
+          "max": 2,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -3.6,
+                -0.76
+              ],
+              [
+                -3.5,
+                -0.25
+              ],
+              [
+                -3.4,
+                0.24
+              ],
+              [
+                -3.3,
+                0.71
+              ],
+              [
+                -3.2,
+                1.16
+              ],
+              [
+                -3.1,
+                1.59
+              ],
+              [
+                -3.0,
+                2.0
+              ],
+              [
+                -2.9,
+                2.39
+              ],
+              [
+                -2.8,
+                2.76
+              ],
+              [
+                -2.7,
+                3.11
+              ],
+              [
+                -2.6,
+                3.44
+              ],
+              [
+                -2.5,
+                3.75
+              ],
+              [
+                -2.4,
+                4.04
+              ],
+              [
+                -2.3,
+                4.31
+              ],
+              [
+                -2.2,
+                4.56
+              ],
+              [
+                -2.1,
+                4.79
+              ],
+              [
+                -2.0,
+                5.0
+              ],
+              [
+                -1.9,
+                5.19
+              ],
+              [
+                -1.8,
+                5.36
+              ],
+              [
+                -1.7,
+                5.51
+              ],
+              [
+                -1.6,
+                5.64
+              ],
+              [
+                -1.5,
+                5.75
+              ],
+              [
+                -1.4,
+                5.84
+              ],
+              [
+                -1.3,
+                5.91
+              ],
+              [
+                -1.2,
+                5.96
+              ],
+              [
+                -1.1,
+                5.99
+              ],
+              [
+                -1.0,
+                6.0
+              ],
+              [
+                -0.9,
+                5.99
+              ],
+              [
+                -0.8,
+                5.96
+              ],
+              [
+                -0.7,
+                5.91
+              ],
+              [
+                -0.6,
+                5.84
+              ],
+              [
+                -0.5,
+                5.75
+              ],
+              [
+                -0.4,
+                5.64
+              ],
+              [
+                -0.3,
+                5.51
+              ],
+              [
+                -0.2,
+                5.36
+              ],
+              [
+                -0.1,
+                5.19
+              ],
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.79
+              ],
+              [
+                0.2,
+                4.56
+              ],
+              [
+                0.3,
+                4.31
+              ],
+              [
+                0.4,
+                4.04
+              ],
+              [
+                0.5,
+                3.75
+              ],
+              [
+                0.6,
+                3.44
+              ],
+              [
+                0.7,
+                3.11
+              ],
+              [
+                0.8,
+                2.76
+              ],
+              [
+                0.9,
+                2.39
+              ],
+              [
+                1.0,
+                2.0
+              ],
+              [
+                1.1,
+                1.59
+              ],
+              [
+                1.2,
+                1.16
+              ],
+              [
+                1.3,
+                0.71
+              ],
+              [
+                1.4,
+                0.24
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola with maximum point (−1, 6)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find where it crosses the positive x-axis, to 3 s.f.",
+          "answer": 1.4494897427831779,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(x + 1)² = 6"
+            },
+            {
+              "code": "A1",
+              "text": "1.45"
+            }
+          ],
+          "working": "(x + 1)² = 6 = 1.45"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the parabola that crosses the x-axis at 1 and 5.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -0.4,
+                7.56
+              ],
+              [
+                -0.3,
+                6.89
+              ],
+              [
+                -0.2,
+                6.24
+              ],
+              [
+                -0.1,
+                5.61
+              ],
+              [
+                -0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.41
+              ],
+              [
+                0.2,
+                3.84
+              ],
+              [
+                0.3,
+                3.29
+              ],
+              [
+                0.4,
+                2.76
+              ],
+              [
+                0.5,
+                2.25
+              ],
+              [
+                0.6,
+                1.76
+              ],
+              [
+                0.7,
+                1.29
+              ],
+              [
+                0.8,
+                0.84
+              ],
+              [
+                0.9,
+                0.41
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.1,
+                -0.39
+              ],
+              [
+                1.2,
+                -0.76
+              ],
+              [
+                1.3,
+                -1.11
+              ],
+              [
+                1.4,
+                -1.44
+              ],
+              [
+                1.5,
+                -1.75
+              ],
+              [
+                1.6,
+                -2.04
+              ],
+              [
+                1.7,
+                -2.31
+              ],
+              [
+                1.8,
+                -2.56
+              ],
+              [
+                1.9,
+                -2.79
+              ],
+              [
+                2.0,
+                -3.0
+              ],
+              [
+                2.1,
+                -3.19
+              ],
+              [
+                2.2,
+                -3.36
+              ],
+              [
+                2.3,
+                -3.51
+              ],
+              [
+                2.4,
+                -3.64
+              ],
+              [
+                2.5,
+                -3.75
+              ],
+              [
+                2.6,
+                -3.84
+              ],
+              [
+                2.7,
+                -3.91
+              ],
+              [
+                2.8,
+                -3.96
+              ],
+              [
+                2.9,
+                -3.99
+              ],
+              [
+                3.0,
+                -4.0
+              ],
+              [
+                3.1,
+                -3.99
+              ],
+              [
+                3.2,
+                -3.96
+              ],
+              [
+                3.3,
+                -3.91
+              ],
+              [
+                3.4,
+                -3.84
+              ],
+              [
+                3.5,
+                -3.75
+              ],
+              [
+                3.6,
+                -3.64
+              ],
+              [
+                3.7,
+                -3.51
+              ],
+              [
+                3.8,
+                -3.36
+              ],
+              [
+                3.9,
+                -3.19
+              ],
+              [
+                4.0,
+                -3.0
+              ],
+              [
+                4.1,
+                -2.79
+              ],
+              [
+                4.2,
+                -2.56
+              ],
+              [
+                4.3,
+                -2.31
+              ],
+              [
+                4.4,
+                -2.04
+              ],
+              [
+                4.5,
+                -1.75
+              ],
+              [
+                4.6,
+                -1.44
+              ],
+              [
+                4.7,
+                -1.11
+              ],
+              [
+                4.8,
+                -0.76
+              ],
+              [
+                4.9,
+                -0.39
+              ],
+              [
+                5.0,
+                -0.0
+              ],
+              [
+                5.1,
+                0.41
+              ],
+              [
+                5.2,
+                0.84
+              ],
+              [
+                5.3,
+                1.29
+              ],
+              [
+                5.4,
+                1.76
+              ],
+              [
+                5.5,
+                2.25
+              ],
+              [
+                5.6,
+                2.76
+              ],
+              [
+                5.7,
+                3.29
+              ],
+              [
+                5.8,
+                3.84
+              ],
+              [
+                5.9,
+                4.41
+              ],
+              [
+                6.0,
+                5.0
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola crossing the x-axis at 1 and 5"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the y-coordinate of its vertex.",
+          "answer": -4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "x = 3: (2)(−2)"
+            },
+            {
+              "code": "A1",
+              "text": "-4"
+            }
+          ],
+          "working": "x = 3: (2)(−2) = -4"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic has roots −1 and 3 and its vertex has y-coordinate −8.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a in y = a(x + 1)(x − 3).",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "vertex x = 1: a(2)(−2) = −8"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "vertex x = 1: a(2)(−2) = −8 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A parabola crosses the x-axis at x = −2 and x = 4, and the y-axis at y = −16.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its equation in the form y = ax² + bx + c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = a(x + 2)(x − 4); −8a = −16, a = 2"
+            },
+            {
+              "code": "B1",
+              "text": "y = 2x² − 4x − 16"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A parabola has vertex (−3, 2) and passes through (−1, 10).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its equation in vertex form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = a(x + 3)² + 2; 4a + 2 = 10"
+            },
+            {
+              "code": "B1",
+              "text": "a = 2: y = 2(x + 3)² + 2"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic passes through (0, 1), (1, 4) and (2, 11).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find its equation by forming equations in a, b and c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "c = 1; a + b = 3; 4a + 2b = 10"
+            },
+            {
+              "code": "B1",
+              "text": "a = 2, b = 1: y = 2x² + x + 1"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the information \"roots 2 and 6\" is not enough to find a unique quadratic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two different quadratics with these roots.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Any multiple a(x − 2)(x − 6) has these roots."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. (x − 2)(x − 6) and 3(x − 2)(x − 6)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "A bridge arch is a parabola 20 m wide at ground level and 8 m high in the middle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Taking the ground as the x-axis and the left foot at the origin, find its equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = a x(x − 20) with vertex (10, 8)"
+            },
+            {
+              "code": "B1",
+              "text": "a(10)(−10) = 8, a = −0.08: y = −0.08x(x − 20)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-033",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The parabola crosses the x-axis at 1 and 5 and passes through (0, 5).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -0.4,
+                7.56
+              ],
+              [
+                -0.3,
+                6.89
+              ],
+              [
+                -0.2,
+                6.24
+              ],
+              [
+                -0.1,
+                5.61
+              ],
+              [
+                -0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.41
+              ],
+              [
+                0.2,
+                3.84
+              ],
+              [
+                0.3,
+                3.29
+              ],
+              [
+                0.4,
+                2.76
+              ],
+              [
+                0.5,
+                2.25
+              ],
+              [
+                0.6,
+                1.76
+              ],
+              [
+                0.7,
+                1.29
+              ],
+              [
+                0.8,
+                0.84
+              ],
+              [
+                0.9,
+                0.41
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.1,
+                -0.39
+              ],
+              [
+                1.2,
+                -0.76
+              ],
+              [
+                1.3,
+                -1.11
+              ],
+              [
+                1.4,
+                -1.44
+              ],
+              [
+                1.5,
+                -1.75
+              ],
+              [
+                1.6,
+                -2.04
+              ],
+              [
+                1.7,
+                -2.31
+              ],
+              [
+                1.8,
+                -2.56
+              ],
+              [
+                1.9,
+                -2.79
+              ],
+              [
+                2.0,
+                -3.0
+              ],
+              [
+                2.1,
+                -3.19
+              ],
+              [
+                2.2,
+                -3.36
+              ],
+              [
+                2.3,
+                -3.51
+              ],
+              [
+                2.4,
+                -3.64
+              ],
+              [
+                2.5,
+                -3.75
+              ],
+              [
+                2.6,
+                -3.84
+              ],
+              [
+                2.7,
+                -3.91
+              ],
+              [
+                2.8,
+                -3.96
+              ],
+              [
+                2.9,
+                -3.99
+              ],
+              [
+                3.0,
+                -4.0
+              ],
+              [
+                3.1,
+                -3.99
+              ],
+              [
+                3.2,
+                -3.96
+              ],
+              [
+                3.3,
+                -3.91
+              ],
+              [
+                3.4,
+                -3.84
+              ],
+              [
+                3.5,
+                -3.75
+              ],
+              [
+                3.6,
+                -3.64
+              ],
+              [
+                3.7,
+                -3.51
+              ],
+              [
+                3.8,
+                -3.36
+              ],
+              [
+                3.9,
+                -3.19
+              ],
+              [
+                4.0,
+                -3.0
+              ],
+              [
+                4.1,
+                -2.79
+              ],
+              [
+                4.2,
+                -2.56
+              ],
+              [
+                4.3,
+                -2.31
+              ],
+              [
+                4.4,
+                -2.04
+              ],
+              [
+                4.5,
+                -1.75
+              ],
+              [
+                4.6,
+                -1.44
+              ],
+              [
+                4.7,
+                -1.11
+              ],
+              [
+                4.8,
+                -0.76
+              ],
+              [
+                4.9,
+                -0.39
+              ],
+              [
+                5.0,
+                -0.0
+              ],
+              [
+                5.1,
+                0.41
+              ],
+              [
+                5.2,
+                0.84
+              ],
+              [
+                5.3,
+                1.29
+              ],
+              [
+                5.4,
+                1.76
+              ],
+              [
+                5.5,
+                2.25
+              ],
+              [
+                5.6,
+                2.76
+              ],
+              [
+                5.7,
+                3.29
+              ],
+              [
+                5.8,
+                3.84
+              ],
+              [
+                5.9,
+                4.41
+              ],
+              [
+                6.0,
+                5.0
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola crossing the x-axis at 1 and 5"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation in factorised form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = (x − 1)(x − 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write it in the form y = ax² + bx + c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = x² − 6x + 5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write it in vertex form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = (x − 3)² − 4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-034",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The parabola has maximum point (−1, 6) and passes through (0, 5).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -4,
+          "max": 2,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -3.6,
+                -0.76
+              ],
+              [
+                -3.5,
+                -0.25
+              ],
+              [
+                -3.4,
+                0.24
+              ],
+              [
+                -3.3,
+                0.71
+              ],
+              [
+                -3.2,
+                1.16
+              ],
+              [
+                -3.1,
+                1.59
+              ],
+              [
+                -3.0,
+                2.0
+              ],
+              [
+                -2.9,
+                2.39
+              ],
+              [
+                -2.8,
+                2.76
+              ],
+              [
+                -2.7,
+                3.11
+              ],
+              [
+                -2.6,
+                3.44
+              ],
+              [
+                -2.5,
+                3.75
+              ],
+              [
+                -2.4,
+                4.04
+              ],
+              [
+                -2.3,
+                4.31
+              ],
+              [
+                -2.2,
+                4.56
+              ],
+              [
+                -2.1,
+                4.79
+              ],
+              [
+                -2.0,
+                5.0
+              ],
+              [
+                -1.9,
+                5.19
+              ],
+              [
+                -1.8,
+                5.36
+              ],
+              [
+                -1.7,
+                5.51
+              ],
+              [
+                -1.6,
+                5.64
+              ],
+              [
+                -1.5,
+                5.75
+              ],
+              [
+                -1.4,
+                5.84
+              ],
+              [
+                -1.3,
+                5.91
+              ],
+              [
+                -1.2,
+                5.96
+              ],
+              [
+                -1.1,
+                5.99
+              ],
+              [
+                -1.0,
+                6.0
+              ],
+              [
+                -0.9,
+                5.99
+              ],
+              [
+                -0.8,
+                5.96
+              ],
+              [
+                -0.7,
+                5.91
+              ],
+              [
+                -0.6,
+                5.84
+              ],
+              [
+                -0.5,
+                5.75
+              ],
+              [
+                -0.4,
+                5.64
+              ],
+              [
+                -0.3,
+                5.51
+              ],
+              [
+                -0.2,
+                5.36
+              ],
+              [
+                -0.1,
+                5.19
+              ],
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.1,
+                4.79
+              ],
+              [
+                0.2,
+                4.56
+              ],
+              [
+                0.3,
+                4.31
+              ],
+              [
+                0.4,
+                4.04
+              ],
+              [
+                0.5,
+                3.75
+              ],
+              [
+                0.6,
+                3.44
+              ],
+              [
+                0.7,
+                3.11
+              ],
+              [
+                0.8,
+                2.76
+              ],
+              [
+                0.9,
+                2.39
+              ],
+              [
+                1.0,
+                2.0
+              ],
+              [
+                1.1,
+                1.59
+              ],
+              [
+                1.2,
+                1.16
+              ],
+              [
+                1.3,
+                0.71
+              ],
+              [
+                1.4,
+                0.24
+              ]
+            ],
+            "style": "curve",
+            "label": "Parabola"
+          }
+        ],
+        "caption": "A parabola with maximum point (−1, 6)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write its equation in vertex form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −(x + 1)² + 6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Expand to the form y = ax² + bx + c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x² − 2x + 5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "A ball is thrown from (0, 2) and reaches a maximum height of 7 m at a horizontal distance of 5 m.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the height as y = a(x − 5)² + 7 and find a.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2 = 25a + 7, a = −0.2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the horizontal distance when the ball lands, to 3 s.f.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 5)² = 35, x = 10.9 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic has roots 3 and −5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation if a = 1.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = x² + 2x − 15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation if it passes through (1, 24).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a(−2)(6) = 24, a = −2: y = −2x² − 4x + 30"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the points (−1, 0), (0, −3) and (3, 0).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the roots of the quadratic through these points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1 and 3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = (x + 1)(x − 3) = x² − 2x − 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "y = ax² + bx + c has its vertex at (2, 1) and y-intercept 9.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write y = a(x − 2)² + 1 and find a.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4a + 1 = 9, a = 2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find b and c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x² − 8x + 9: b = −8, c = 9"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "The cross-section of a satellite dish is a parabola. It is 1.2 m wide and 0.3 m deep, with the vertex at the origin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation as y = ax² and find a.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.3 = a(0.6)², a = 0.833…"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How deep is the dish 0.4 m from the centre?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.833 × 0.16 = 0.133 m"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Write the form you would use for each set of information.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Roots and one other point",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = a(x − p)(x − q)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Vertex and one other point",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = a(x − h)² + k"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Three general points",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = ax² + bx + c with simultaneous equations"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic passes through (−2, 3), (0, −1) and (2, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why b = 0.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The points are symmetric about x = 0."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = x² − 1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "Profit P ($) from selling at price x ($) is a quadratic. P = 0 when x = 4 or x = 16, and P = 288 when x = 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P = a(x − 4)(x − 16); a(6)(−6) = 288, a = −8"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the maximum profit and at what price?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "$288 at x = $10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The quadratic y = x² + px + q has vertex (−4, −7).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation in vertex form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = (x + 4)² − 7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p and q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "p = 8, q = 9"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Check"
+      ],
+      "stem": "Kim says the quadratic with roots 1 and 7 and y-intercept 14 is y = 2(x − 1)(x − 7).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Check the y-intercept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2 × (−1) × (−7) = 14 ✓"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the minimum point.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 4: 2(3)(−3) = −18; (4, −18)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A parabola passes through (1, 2), (2, 1) and (3, 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the vertex.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 1)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = (x − 2)² + 1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-046",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Write down a quadratic with each property.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Roots 0 and 5",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. y = x(x − 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Vertex (0, −2), opening upwards",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. y = x² − 2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-047",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use vertex form to find the y-intercept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the y-intercept of y = 3(x + 2)² − 5?",
+          "options": [
+            "7",
+            "−5",
+            "1",
+            "12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-048",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic y = ax² + bx + c has roots 2 and 8 and passes through (5, 18).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a.",
+          "answer": -2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "a(3)(−3) = 18"
+            },
+            {
+              "code": "A1",
+              "text": "-2"
+            }
+          ],
+          "working": "a(3)(−3) = 18 = -2"
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-049",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A quadratic through the origin has c = 0.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation passes through (0, 0) and (4, 0)?",
+          "options": [
+            "y = x² − 4x",
+            "y = x² + 4x",
+            "y = x² − 4",
+            "y = (x − 4)²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.4-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A quadratic has vertex (5, 2) and y-intercept 52.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a in y = a(x − 5)² + 2.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "25a + 2 = 52"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "25a + 2 = 52 = 2"
+        }
+      ]
+    }
+  ]
+}

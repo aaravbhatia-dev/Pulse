@@ -1,0 +1,429 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.2",
+  "questions": [
+    {
+      "id": "0625-4.5.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The coil of an a.c. generator rotates in a magnetic field.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change would not increase the peak output voltage?",
+          "options": [
+            "using thinner wire for the coil",
+            "rotating the coil faster",
+            "using a stronger magnet",
+            "using more turns on the coil"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In a simple a.c. generator, the output e.m.f. is zero when the plane of the coil is at right angles to the field lines.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the e.m.f. is zero in this position.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sides of the coil move parallel to the field lines."
+            },
+            {
+              "code": "B1",
+              "text": "They are not cutting field lines, so no e.m.f. is induced."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the output is alternating.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each side of the coil moves up through the field and then down."
+            },
+            {
+              "code": "B1",
+              "text": "So the induced e.m.f. reverses direction every half turn."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Determine"
+      ],
+      "stem": "The graph shows the e.m.f. from a generator.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / ms",
+          "min": 0,
+          "max": 40,
+          "step": 10
+        },
+        "y": {
+          "label": "e.m.f. / V",
+          "min": -6,
+          "max": 6,
+          "step": 2
+        },
+        "series": [
+          {
+            "style": "curve",
+            "points": [
+              [
+                0,
+                0.0
+              ],
+              [
+                1,
+                1.55
+              ],
+              [
+                2,
+                2.94
+              ],
+              [
+                3,
+                4.05
+              ],
+              [
+                4,
+                4.76
+              ],
+              [
+                5,
+                5.0
+              ],
+              [
+                6,
+                4.76
+              ],
+              [
+                7,
+                4.05
+              ],
+              [
+                8,
+                2.94
+              ],
+              [
+                9,
+                1.55
+              ],
+              [
+                10,
+                0.0
+              ],
+              [
+                11,
+                -1.55
+              ],
+              [
+                12,
+                -2.94
+              ],
+              [
+                13,
+                -4.05
+              ],
+              [
+                14,
+                -4.76
+              ],
+              [
+                15,
+                -5.0
+              ],
+              [
+                16,
+                -4.76
+              ],
+              [
+                17,
+                -4.05
+              ],
+              [
+                18,
+                -2.94
+              ],
+              [
+                19,
+                -1.55
+              ],
+              [
+                20,
+                -0.0
+              ],
+              [
+                21,
+                1.55
+              ],
+              [
+                22,
+                2.94
+              ],
+              [
+                23,
+                4.05
+              ],
+              [
+                24,
+                4.76
+              ],
+              [
+                25,
+                5.0
+              ],
+              [
+                26,
+                4.76
+              ],
+              [
+                27,
+                4.05
+              ],
+              [
+                28,
+                2.94
+              ],
+              [
+                29,
+                1.55
+              ],
+              [
+                30,
+                0.0
+              ],
+              [
+                31,
+                -1.55
+              ],
+              [
+                32,
+                -2.94
+              ],
+              [
+                33,
+                -4.05
+              ],
+              [
+                34,
+                -4.76
+              ],
+              [
+                35,
+                -5.0
+              ],
+              [
+                36,
+                -4.76
+              ],
+              [
+                37,
+                -4.05
+              ],
+              [
+                38,
+                -2.94
+              ],
+              [
+                39,
+                -1.55
+              ],
+              [
+                40,
+                -0.0
+              ]
+            ]
+          }
+        ],
+        "caption": "Generator output"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Determine the time for one complete cycle.",
+          "answer": 0.02,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.020 s (20 ms)"
+            }
+          ],
+          "working": "one cycle takes 20 ms",
+          "unit": "s"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the frequency of the output.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "f = 1 ÷ T"
+            },
+            {
+              "code": "A1",
+              "text": "50 Hz"
+            }
+          ],
+          "working": "1 ÷ 0.020 = 50 Hz",
+          "unit": "Hz"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how many complete turns the coil makes each second.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50"
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A bicycle dynamo is a small generator that lights a bicycle lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the dynamo produces a current when the wheel turns.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The wheel turns a magnet near (inside) a coil."
+            },
+            {
+              "code": "B1",
+              "text": "The changing magnetic field induces an e.m.f. in the coil, which drives a current through the lamp."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the lamp goes dim when the cyclist slows down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The magnet rotates more slowly, so the field changes more slowly and a smaller e.m.f. is induced."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A generator has slip rings. A d.c. motor has a split-ring commutator.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the slip rings do?",
+          "options": [
+            "keep each end of the coil connected to the same output terminal, so the output alternates",
+            "reverse the connections every half turn, so the output is direct",
+            "increase the voltage of the output",
+            "stop the coil from overheating"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.2-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Sketch",
+        "Describe"
+      ],
+      "stem": "The coil of a generator is turned at a steady speed. The peak output is 4 V at 10 Hz.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the graph of e.m.f. against time over 0.2 s.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A sine-shaped curve with peaks of +4 V and −4 V."
+            },
+            {
+              "code": "B1",
+              "text": "Two complete cycles in 0.2 s (period 0.1 s)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "The speed of rotation is halved. Describe the new graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Peak e.m.f. halves to 2 V."
+            },
+            {
+              "code": "B1",
+              "text": "Period doubles to 0.2 s, so one cycle in 0.2 s."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "subject": "0500",
+  "topicId": "0500-2.2",
+  "questions": [
+    {
+      "id": "0500-2.2-001",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 2,
+      "commandWords": [
+        "Rewrite"
+      ],
+      "stem": "A student copied this sentence into a summary:\n\n“They cool buildings in summer, soak up heavy rain that would otherwise flood drains, and give bees somewhere to feed.”",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Rewrite the information in no more than 15 words, using your own words.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "keeps all three ideas (cooling, flood prevention, food for bees)"
+            },
+            {
+              "code": "B1",
+              "text": "uses own words rather than copying phrases"
+            },
+            {
+              "code": "B1",
+              "text": "within the word limit"
+            }
+          ],
+          "model": "Rooftop gardens lower temperatures, reduce flooding and feed bees.",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0500-2.2-002",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Summaries are marked partly on how concise and clear they are.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three ways to make a summary concise.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "leave out examples, quotations and repetition"
+            },
+            {
+              "code": "B1",
+              "text": "combine related points into one sentence"
+            },
+            {
+              "code": "B1",
+              "text": "replace long phrases with single precise words"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

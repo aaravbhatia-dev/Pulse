@@ -1,0 +1,240 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.1",
+  "questions": [
+    {
+      "id": "0580-5.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A bottle holds 1.75 litres of water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many millilitres is this?",
+          "options": [
+            "1750 ml",
+            "175 ml",
+            "17 500 ml",
+            "17.5 ml"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A garden plot has an area of 3.6 m².",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Convert this area to cm².",
+          "answer": 36000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "× 10 000"
+            },
+            {
+              "code": "A1",
+              "text": "36 000 cm²"
+            }
+          ],
+          "working": "3.6 × 10 000",
+          "unit": "cm²",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A bag of flour has a mass of 2.4 kg. Each cake uses 150 g.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many cakes can be made?",
+          "answer": 16,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2400 ÷ 150"
+            },
+            {
+              "code": "A1",
+              "text": "16"
+            }
+          ],
+          "working": "= 16"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Area units are converted using a squared factor.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many mm² are in 1 cm²?",
+          "options": [
+            "100",
+            "10",
+            "1000",
+            "10 000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert {{a}} cm³ into litres.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 1200,
+            "max": 9500,
+            "step": 100
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "a / 1000"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Write your answer.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{r}}"
+            }
+          ],
+          "working": "{{a}} ÷ 1000 = {{r}}",
+          "unit": "litres"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A field measures 120 m by 85 m.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its area in hectares (1 hectare = 10 000 m²).",
+          "answer": 1.02,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10 200 m²"
+            },
+            {
+              "code": "A1",
+              "text": "1.02 hectares"
+            }
+          ],
+          "working": "10 200 ÷ 10 000",
+          "unit": "hectares"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Choose sensible units for measurements.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which unit is most suitable for the mass of a lorry?",
+          "options": [
+            "tonnes",
+            "grams",
+            "milligrams",
+            "millilitres"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-5.1-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Water flows out of a pipe at 250 cm³ per second.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many litres flow out in 1 minute?",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "250 × 60 = 15 000 cm³"
+            },
+            {
+              "code": "A1",
+              "text": "15 litres"
+            }
+          ],
+          "working": "15 000 ÷ 1000",
+          "unit": "litres"
+        }
+      ]
+    }
+  ]
+}

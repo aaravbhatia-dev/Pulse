@@ -1,0 +1,92 @@
+{
+  "subject": "0530",
+  "topicId": "0530-B.2",
+  "questions": [
+    {
+      "id": "0530-B.2-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "En casa.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Dónde te duchas?",
+          "options": [
+            "en el cuarto de baño",
+            "en la cocina",
+            "en el comedor",
+            "en el jardín"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-B.2-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nVivimos en una casa grande en las afueras. Tiene cuatro dormitorios, un jardín con piscina y un garaje. Lo malo es que está lejos de mi instituto.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Dónde está la casa?",
+          "options": [
+            "en las afueras",
+            "en el centro de la ciudad",
+            "en la playa",
+            "en la montaña"
+          ],
+          "key": 0,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuál es el problema de la casa?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "está lejos del instituto"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0530-B.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Las tareas de casa.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «Pongo la mesa»?",
+          "options": [
+            "I lay the table.",
+            "I clean the table.",
+            "I buy a table.",
+            "I cook dinner."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

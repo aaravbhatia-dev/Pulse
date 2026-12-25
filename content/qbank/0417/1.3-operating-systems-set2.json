@@ -1,0 +1,271 @@
+{
+  "subject": "0417",
+  "topicId": "0417-1.3",
+  "questions": [
+    {
+      "id": "0417-1.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hamid is listening to music, downloading a file and typing an essay on his laptop at the same time.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which function of the operating system allows this?",
+          "options": [
+            "multitasking",
+            "compiling",
+            "defragmenting",
+            "encrypting"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A user plugs a new scanner into a USB port and the computer recognises it straight away.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of the operating system’s work is this?",
+          "options": [
+            "managing peripherals using drivers",
+            "managing user passwords",
+            "compressing files",
+            "running a spreadsheet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Smartphones and tablets mostly use a touch-based operating system interface.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which action is a gesture on a touch screen?",
+          "options": [
+            "pinching two fingers to zoom in",
+            "typing a command such as COPY",
+            "pressing Ctrl and C on a keyboard",
+            "double-clicking a mouse"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An operating system manages memory and files.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how an operating system manages memory.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It allocates RAM to programs when they open."
+            },
+            {
+              "code": "B1",
+              "text": "It frees the RAM when programs close."
+            },
+            {
+              "code": "B1",
+              "text": "It stops programs using each other’s memory."
+            },
+            {
+              "code": "B1",
+              "text": "It uses virtual memory / moves data to storage when RAM is full."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Ms Pereira teaches ICT. Some of her students are beginners and one is an experienced network technician.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the beginners would prefer a GUI.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Icons and menus are easy to recognise."
+            },
+            {
+              "code": "B1",
+              "text": "They do not need to learn or type commands."
+            },
+            {
+              "code": "B1",
+              "text": "They can use a mouse or touch screen to select items."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the technician might prefer a CLI.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gives direct access to system settings."
+            },
+            {
+              "code": "B1",
+              "text": "Commands can be typed quickly / combined into scripts."
+            },
+            {
+              "code": "B1",
+              "text": "Uses less memory/processing power."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "Operating systems carry out many tasks so that the user does not have to.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "State four functions of an operating system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Manages memory."
+            },
+            {
+              "code": "B1",
+              "text": "Manages files and folders."
+            },
+            {
+              "code": "B1",
+              "text": "Handles input and output devices/peripherals."
+            },
+            {
+              "code": "B1",
+              "text": "Provides a user interface."
+            },
+            {
+              "code": "B1",
+              "text": "Manages security / user accounts / passwords."
+            },
+            {
+              "code": "B1",
+              "text": "Allows multitasking."
+            },
+            {
+              "code": "B1",
+              "text": "Handles errors and interrupts."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens when a computer is switched on (booted).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Start-up instructions in ROM run."
+            },
+            {
+              "code": "B1",
+              "text": "They load the operating system from backing storage into RAM."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.3-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Many supermarket self-checkouts use a touch-screen interface rather than a keyboard and mouse.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why a touch-screen interface is suitable for a self-checkout.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customers can select options without training."
+            },
+            {
+              "code": "B1",
+              "text": "No keyboard or mouse that could be damaged or stolen."
+            },
+            {
+              "code": "B1",
+              "text": "Large buttons make it quick to use."
+            },
+            {
+              "code": "B1",
+              "text": "Easy to clean."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

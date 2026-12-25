@@ -1,0 +1,1927 @@
+{
+  "subject": "0417",
+  "topicId": "0417-13.3",
+  "questions": [
+    {
+      "id": "0417-13.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Headers appear at the top of each page.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where is a header placed?",
+          "options": [
+            "in the top margin of every page",
+            "only on the first page",
+            "in the middle of the text",
+            "in a table"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the header and footer diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              10,
+              180,
+              240
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              240,
+              40
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              220,
+              240,
+              220
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              30
+            ],
+            "s": "Greenleaf Ltd",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              232,
+              30
+            ],
+            "s": "14/06/2025",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              238
+            ],
+            "s": "report.docx",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              185,
+              238
+            ],
+            "s": "Page 3 of 12",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              60,
+              225,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              77,
+              225,
+              77
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              94,
+              225,
+              94
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              111,
+              225,
+              111
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              128,
+              225,
+              128
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              145,
+              225,
+              145
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              162,
+              225,
+              162
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              179,
+              225,
+              179
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              196,
+              225,
+              196
+            ],
+            "thin": true
+          }
+        ],
+        "alt": "A page with a header containing the company name on the left and the date on the right, and a footer with the file name on the left and Page 3 of 12 in the centre"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item in the footer is most likely an automated field?",
+          "options": [
+            "Page 3 of 12",
+            "the dashed line",
+            "the body text",
+            "the margin"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Automated fields update.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is an automated page number better than typing numbers?",
+          "options": [
+            "it updates automatically if pages are added or removed",
+            "it is bolder",
+            "it uses less ink",
+            "it cannot be seen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Different first page is common.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A report cover must not show the header. Which setting is needed?",
+          "options": [
+            "different first page",
+            "landscape orientation",
+            "two columns",
+            "repeat header row"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Tab positions align header items.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can text be placed on the left, centre and right of a footer?",
+          "options": [
+            "use the left, centre and right tab stops or alignment in the footer",
+            "press the space bar many times",
+            "use three page breaks",
+            "merge cells"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "File names can be inserted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a footer show the file name and path?",
+          "options": [
+            "so a printed copy can be traced back to the saved file",
+            "to make the page longer",
+            "to protect the file",
+            "to compress the file"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Odd and even pages can differ.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which setting lets left and right pages of a book have different headers?",
+          "options": [
+            "different odd and even pages",
+            "different first page",
+            "section break only",
+            "line spacing"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Footers appear at the bottom of the page.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item is commonly placed in a footer?",
+          "options": [
+            "page number",
+            "main title of each paragraph",
+            "a table of results",
+            "the body text"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sections can have different headers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can chapter 2 of a report show a different header from chapter 1?",
+          "options": [
+            "insert a section break and unlink the header from the previous section",
+            "press Enter many times",
+            "change the font size",
+            "use a column break"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Dates can be automatic.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to an automatic date field when the document is opened next week?",
+          "options": [
+            "it can update to show the current date",
+            "it shows the date it was typed forever",
+            "it is deleted",
+            "it becomes a page number"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Headers should be consistent.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should headers be consistent throughout a document?",
+          "options": [
+            "it looks professional and helps the reader",
+            "it reduces file size",
+            "it stops viruses",
+            "it makes printing faster"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Logos often appear in headers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the advantage of placing a company logo in the header?",
+          "options": [
+            "it appears on every page automatically",
+            "it changes on each page",
+            "it is hidden when printed",
+            "it becomes editable text"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the header and footer diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              10,
+              180,
+              240
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              240,
+              40
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              220,
+              240,
+              220
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              30
+            ],
+            "s": "Greenleaf Ltd",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              232,
+              30
+            ],
+            "s": "14/06/2025",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              238
+            ],
+            "s": "report.docx",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              185,
+              238
+            ],
+            "s": "Page 3 of 12",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              60,
+              225,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              77,
+              225,
+              77
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              94,
+              225,
+              94
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              111,
+              225,
+              111
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              128,
+              225,
+              128
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              145,
+              225,
+              145
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              162,
+              225,
+              162
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              179,
+              225,
+              179
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              196,
+              225,
+              196
+            ],
+            "thin": true
+          }
+        ],
+        "alt": "A page with a header containing the company name on the left and the date on the right, and a footer with the file name on the left and Page 3 of 12 in the centre"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is on the right of the header?",
+          "options": [
+            "the date",
+            "the page number",
+            "the file name",
+            "the company name"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Headers and footers appear on every page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three items commonly placed in headers or footers. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Page number."
+            },
+            {
+              "code": "B1",
+              "text": "Date."
+            },
+            {
+              "code": "B1",
+              "text": "File name/path."
+            },
+            {
+              "code": "B1",
+              "text": "Document title."
+            },
+            {
+              "code": "B1",
+              "text": "Author."
+            },
+            {
+              "code": "B1",
+              "text": "Company name/logo."
+            },
+            {
+              "code": "B1",
+              "text": "Chapter title."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student types a page number at the bottom of each page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an automated page number is better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It updates automatically when pages are added/removed."
+            },
+            {
+              "code": "B1",
+              "text": "It saves time and avoids errors/inconsistency."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A report needs “Page X of Y” in the footer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to add this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the footer and insert the page number field."
+            },
+            {
+              "code": "B1",
+              "text": "Type “of” and insert the number of pages field."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company report must show the company name at the top left and the date at the top right of every page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to do this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the header and type the company name at the left."
+            },
+            {
+              "code": "B1",
+              "text": "Tab/right-align to the right and insert an automatic date field."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report’s cover page and contents page should have no page numbers, but numbering should start at 1 on the introduction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this is done.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert a section break before the introduction and unlink its footer from the previous section."
+            },
+            {
+              "code": "B1",
+              "text": "Remove numbers from the first section and set numbering to start at 1 in the new section."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Headers and footers sit in the margins.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the margins may need to be adjusted.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Header/footer content may overlap the body text if margins are too small."
+            },
+            {
+              "code": "B1",
+              "text": "Enough space is needed for them to fit."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Mirror headers are used in books.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how page numbers might be placed on odd and even pages.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Odd (right-hand) pages: number on the right."
+            },
+            {
+              "code": "B1",
+              "text": "Even (left-hand) pages: number on the left, so numbers are on the outside edge."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the header and footer of a report.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              10,
+              180,
+              240
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              240,
+              40
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              220,
+              240,
+              220
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              30
+            ],
+            "s": "Greenleaf Ltd",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              232,
+              30
+            ],
+            "s": "14/06/2025",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              238
+            ],
+            "s": "report.docx",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              185,
+              238
+            ],
+            "s": "Page 3 of 12",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              60,
+              225,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              77,
+              225,
+              77
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              94,
+              225,
+              94
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              111,
+              225,
+              111
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              128,
+              225,
+              128
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              145,
+              225,
+              145
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              162,
+              225,
+              162
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              179,
+              225,
+              179
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              196,
+              225,
+              196
+            ],
+            "thin": true
+          }
+        ],
+        "alt": "A page with a header containing the company name on the left and the date on the right, and a footer with the file name on the left and Page 3 of 12 in the centre"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make the date update automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert a date field set to update automatically."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to insert the file name automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert a file name field (quick parts/field)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why “Page 3 of 12” is helpful to the reader.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows position and total length; easy to check all pages are present."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A newsletter needs a footer with the club name centred and the page number on the right.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to place the items.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the footer and type the club name at the centre tab/centre position."
+            },
+            {
+              "code": "B1",
+              "text": "Insert the page number field at the right tab/right position."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make the footer text smaller than the body text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the footer text and reduce the font size (or apply a footer style)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A long thesis has different chapter titles in the header of each chapter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how section breaks help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each chapter can be its own section with its own header."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why “link to previous” must be turned off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Otherwise changing one header changes them all."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A cover page is designed for a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the header is usually removed from the cover.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cover has its own design/headers look untidy there."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the setting used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different first page"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "State whether each item usually goes in the header, footer or body.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Page number",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Footer (or header)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Main paragraph text",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Body"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Company logo",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Header"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A legal document must show “Confidential” on every page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the best way to do this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Put “Confidential” in the header/footer (or a watermark)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is better than typing it on each page.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Appears automatically on every page/cannot be forgotten."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student’s footer shows page numbers in different positions on different pages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Numbers were typed manually/different sections with different settings."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Remove manual numbers and insert one automated page number field in a consistent position."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A footer should show the author’s name and the date the file was last saved.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to insert the author’s name automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert the author field from document properties."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a saved date may be better than today’s date.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shows when the content was last changed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Page numbers can use different formats.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one alternative format to 1, 2, 3.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "i, ii, iii / a, b, c / Page 1 of 10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give a section where Roman numerals are often used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Contents/preface/introduction pages"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A header contains a logo and text that overlap the body text.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to fix the problem. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increase the top margin/header distance."
+            },
+            {
+              "code": "B1",
+              "text": "Resize the logo."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce header text size."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the problem may only appear when printed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Printer margins/scaling may differ from the screen view."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Headers can include a horizontal line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to add a line under the header text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply a bottom border to the header paragraph."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason for using a line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Separates the header from the body text clearly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fields can show document information.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which field shows the total number of pages?",
+          "options": [
+            "NumPages",
+            "Date",
+            "FileName",
+            "Author"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A teacher prints 30 copies of a 10-page booklet and the pages get mixed up.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how headers and footers help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Page numbers show the correct order."
+            },
+            {
+              "code": "B1",
+              "text": "A title/file name in the header/footer shows which booklet each page belongs to."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the header and footer diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 300,
+        "h": 260,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              10,
+              180,
+              240
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              240,
+              40
+            ],
+            "dash": true
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              220,
+              240,
+              220
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              30
+            ],
+            "s": "Greenleaf Ltd",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              232,
+              30
+            ],
+            "s": "14/06/2025",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              68,
+              238
+            ],
+            "s": "report.docx",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              185,
+              238
+            ],
+            "s": "Page 3 of 12",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              60,
+              225,
+              60
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              77,
+              225,
+              77
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              94,
+              225,
+              94
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              111,
+              225,
+              111
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              128,
+              225,
+              128
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              145,
+              225,
+              145
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              162,
+              225,
+              162
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              179,
+              225,
+              179
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              75,
+              196,
+              225,
+              196
+            ],
+            "thin": true
+          }
+        ],
+        "alt": "A page with a header containing the company name on the left and the date on the right, and a footer with the file name on the left and Page 3 of 12 in the centre"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what appears on the left of the footer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The file name (report.docx)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one more item that could be added to the header.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Document title/logo/author/chapter name"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Headers and footers repeat.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How often does a header normally appear?",
+          "options": [
+            "on every page of the section",
+            "only once",
+            "only on even pages",
+            "only when printed in colour"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A footer contains the full file path.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of a file path.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C:\\Reports\\2025\\sales.docx"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one disadvantage of showing it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reveals folder names/structure; long text clutters the footer"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Headers can be edited.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do you usually open the header area to edit it?",
+          "options": [
+            "double-click in the top margin",
+            "press Delete",
+            "use the spell checker",
+            "insert a table"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A document must show the date it was created, not today’s date.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to insert this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert a date field based on the creation date (CreateDate)."
+            },
+            {
+              "code": "B1",
+              "text": "Or insert a fixed date that does not update."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-13.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A report’s header must show the chapter title on each chapter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how a field can do this automatically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert a StyleRef field linked to the Heading 1 style."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The header updates automatically with each chapter title."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-13.3-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Footers can show page numbers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are page numbers most often placed?",
+          "options": [
+            "in the footer",
+            "in the body text",
+            "in a table cell",
+            "in the title"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3432 @@
+{
+  "subject": "0625",
+  "topicId": "0625-6.2.2",
+  "questions": [
+    {
+      "id": "0625-6.2.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is one of billions of stars in a galaxy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the name of our galaxy?",
+          "options": [
+            "the Milky Way",
+            "Andromeda",
+            "the Solar System",
+            "Proxima Centauri"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Distances to stars are measured in light-years.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a light-year?",
+          "options": [
+            "the distance light travels in one year",
+            "the time light takes to reach Earth",
+            "the brightness of a star",
+            "one year on a planet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows distances to some stars.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "distance from Earth / light-years"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "4.2"
+          ],
+          [
+            "Sirius",
+            "8.6"
+          ],
+          [
+            "Vega",
+            "25"
+          ],
+          [
+            "Betelgeuse",
+            "550"
+          ]
+        ],
+        "caption": "Distances to some stars"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How long does light from Sirius take to reach Earth?",
+          "options": [
+            "8.6 years",
+            "8.6 minutes",
+            "8.6 days",
+            "86 years"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Galaxies contain stars.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Approximately how many stars does a typical galaxy contain?",
+          "options": [
+            "billions",
+            "hundreds",
+            "thousands",
+            "eight"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Stars form from clouds of gas and dust.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What makes the cloud collapse to form a protostar?",
+          "options": [
+            "gravity",
+            "magnetism",
+            "nuclear fission",
+            "friction"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The flow chart shows the life cycles of stars.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is X, the remnant of a supernova?",
+          "options": [
+            "a neutron star or a black hole",
+            "a white dwarf",
+            "a red giant",
+            "a protostar"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A star like the Sun will eventually stop fusing hydrogen in its core.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What will it become next?",
+          "options": [
+            "a red giant",
+            "a supernova",
+            "a black hole",
+            "a neutron star"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A stable star stays the same size for billions of years.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "The inward force of gravity is balanced by outward pressure from fusion energy.",
+            "There is no gravity in a star.",
+            "Fusion has stopped.",
+            "The star is cooling down."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Elements heavier than iron are made in a particular event.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are they made?",
+          "options": [
+            "in supernova explosions",
+            "in protostars",
+            "in white dwarfs",
+            "in planetary atmospheres"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Proxima Centauri is 4.2 light-years away.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "distance from Earth / light-years"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "4.2"
+          ],
+          [
+            "Sirius",
+            "8.6"
+          ],
+          [
+            "Vega",
+            "25"
+          ],
+          [
+            "Betelgeuse",
+            "550"
+          ]
+        ],
+        "caption": "Distances to some stars"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "We see it as it was 4.2 years ago.",
+            "We see it as it will be in 4.2 years.",
+            "Its light arrives instantly.",
+            "It is inside the Solar System."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A star much more massive than the Sun ends its life differently.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to a red supergiant?",
+          "options": [
+            "It explodes as a supernova.",
+            "It gently becomes a white dwarf.",
+            "It becomes a planet.",
+            "It shrinks into a protostar."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "One light-year is about 9.5 × 10¹⁵ m.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which object is about one light-year away?",
+          "options": [
+            "no star – the nearest star is over 4 light-years away",
+            "the Sun",
+            "the Moon",
+            "Jupiter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "State"
+      ],
+      "stem": "Astronomers use the light-year to measure distances.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define a light-year.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The distance travelled by light in a vacuum in one year."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why the light-year is used instead of metres.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distances to stars are enormous; light-years give manageable numbers."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Light travels at 3.0 × 10⁸ m/s. One year is 3.2 × 10⁷ s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the distance in one light-year, in units of 10¹⁵ m.",
+          "answer": 9.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 10⁸ × 3.2 × 10⁷"
+            },
+            {
+              "code": "A1",
+              "text": "9.6 × 10¹⁵ m"
+            }
+          ],
+          "working": "3.0 × 10⁸ × 3.2 × 10⁷ = 9.6 × 10¹⁵ m",
+          "unit": "× 10¹⁵ m"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the distance to Proxima Centauri (4.2 light-years), in units of 10¹⁶ m.",
+          "answer": 4.032,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.2 × 9.6 × 10¹⁵"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 × 10¹⁶ m"
+            }
+          ],
+          "working": "4.2 × 9.6 × 10¹⁵ = 4.0 × 10¹⁶ m",
+          "unit": "× 10¹⁶ m"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The Sun is a star in the Milky Way galaxy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a galaxy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A very large collection of billions of stars (with gas and dust) held together by gravity."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the approximate diameter of the Milky Way in light-years.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 100 000 light-years."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-026",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The flow chart shows the life cycles of stars.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a star forms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A cloud of gas and dust (nebula) collapses under gravity."
+            },
+            {
+              "code": "B1",
+              "text": "It heats up to form a protostar; when hot enough, hydrogen fusion starts and it becomes a stable star."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the life cycle of a star like the Sun after it becomes stable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When hydrogen in the core runs low it expands into a red giant."
+            },
+            {
+              "code": "B1",
+              "text": "The outer layers drift away as a planetary nebula, leaving a white dwarf."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Very massive stars end their lives differently from the Sun.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the life cycle of a very massive star after the stable stage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It becomes a red supergiant."
+            },
+            {
+              "code": "B1",
+              "text": "It explodes as a supernova."
+            },
+            {
+              "code": "B1",
+              "text": "It leaves a neutron star or (if very massive) a black hole."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A stable star is in equilibrium.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the forces that keep a stable star the same size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gravity pulls the matter inwards."
+            },
+            {
+              "code": "B1",
+              "text": "Outward pressure from the hot gas (from fusion energy) balances it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Earth contains elements such as gold and uranium.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain where these elements came from.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They were formed in a supernova explosion of an earlier massive star."
+            },
+            {
+              "code": "B1",
+              "text": "The material spread into a nebula that later formed the Sun and planets."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows distances to some stars.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "distance from Earth / light-years"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "4.2"
+          ],
+          [
+            "Sirius",
+            "8.6"
+          ],
+          [
+            "Vega",
+            "25"
+          ],
+          [
+            "Betelgeuse",
+            "550"
+          ]
+        ],
+        "caption": "Distances to some stars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which star is nearest to the Sun.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Proxima Centauri."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is meant by saying we see Betelgeuse as it was 550 years ago.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Its light takes 550 years to reach us."
+            },
+            {
+              "code": "B1",
+              "text": "So the light we see left it 550 years ago."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-031",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The distance to the Sun is about 8 light-minutes, while Proxima Centauri is 4.2 light-years away.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate how many times further away Proxima Centauri is than the Sun. (1 year ≈ 5.3 × 10⁵ minutes)",
+          "answer": 278250.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.2 × 5.3 × 10⁵ ÷ 8"
+            },
+            {
+              "code": "A1",
+              "text": "280 000"
+            }
+          ],
+          "working": "4.2 × 5.3 × 10⁵ ÷ 8 = 280 000"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A black hole may form at the end of a very massive star’s life.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why light cannot escape from a black hole.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Its gravitational field is so strong that nothing, not even light, can escape."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens to the core of a star to form a black hole.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It collapses under gravity to an extremely small, dense region."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Stars are grouped into galaxies.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the name of the nearest large galaxy to the Milky Way.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Andromeda."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A white dwarf is very hot but very faint.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is very small (about the size of the Earth), so it has a tiny surface area."
+            },
+            {
+              "code": "B1",
+              "text": "It has no fusion, so it slowly cools."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Protostars become stars when their cores are hot enough.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the protostar heats up as it collapses.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gravitational potential energy is converted into thermal energy as the material falls inwards."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what happens when the core reaches about 10 million K.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hydrogen nuclei begin to fuse into helium."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun appears as a bright disc but other stars appear as points of light.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Other stars are so far away (light-years) that their angular size is tiny."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Neutron stars and white dwarfs are both remnants of stars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare how they form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "White dwarf: core left after a Sun-like star sheds its outer layers."
+            },
+            {
+              "code": "B1",
+              "text": "Neutron star: dense core left after a supernova of a massive star."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Light from the Andromeda galaxy takes 2.5 million years to reach Earth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the distance to Andromeda in light-years.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.5 million (2.5 × 10⁶) light-years."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why we can never see Andromeda as it is now.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The light left Andromeda 2.5 million years ago, so we see it as it was then."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.2-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Interpret"
+      ],
+      "stem": "The table gives distances to some stars in light-years.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "distance from Earth / light-years"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "4.2"
+          ],
+          [
+            "Sirius",
+            "8.6"
+          ],
+          [
+            "Vega",
+            "25"
+          ],
+          [
+            "Betelgeuse",
+            "550"
+          ]
+        ],
+        "caption": "Distances to some stars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of the distances.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bars of equal width with labels."
+            },
+            {
+              "code": "B1",
+              "text": "Suitable scale (or note Betelgeuse is too far for the same scale)."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a logarithmic scale might be better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The distances range from 4 to 550 light-years, so small values would be hard to see."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student calculates light travel times using light speed 3.0 × 10⁸ m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Calculate the time for light to travel from the Moon (3.8 × 10⁸ m away).",
+          "answer": 1.3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.3 s"
+            }
+          ],
+          "working": "3.8 × 10⁸ ÷ 3.0 × 10⁸ = 1.3 s",
+          "unit": "s"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to model how far apart stars are compared with their sizes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan a scale model.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Choose a scale so the Sun is a small object (e.g. 1 cm across)."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate the distance of Proxima Centauri at that scale (about 300 km)."
+            },
+            {
+              "code": "B1",
+              "text": "Comment on what this shows about the emptiness of space."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-042",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the expected lifetime of stars of different masses.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass compared with Sun",
+          "0.5",
+          "1",
+          "5",
+          "10",
+          "25"
+        ],
+        "rows": [
+          [
+            "lifetime / billion years",
+            "60",
+            "10",
+            "0.1",
+            "0.03",
+            "0.007"
+          ]
+        ],
+        "caption": "Stellar lifetimes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More massive stars have much shorter lifetimes."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Massive stars have higher core temperatures and pressures, so they fuse their fuel much faster."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student observes the night sky with binoculars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State one safety precaution and one reason binoculars help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Never point them at the Sun."
+            },
+            {
+              "code": "B1",
+              "text": "They collect more light, showing fainter stars."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a computer simulation of a star’s life cycle.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the simulation shows the difference between a Sun-like star and a massive star.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sun-like: red giant → planetary nebula → white dwarf."
+            },
+            {
+              "code": "B1",
+              "text": "Massive: red supergiant → supernova → neutron star/black hole."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student counts the stars visible in a small patch of sky from a city and from the countryside.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why more stars are seen in the countryside.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less light pollution, so faint stars can be seen."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to make the comparison fair.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same patch of sky, same time of night, clear skies, let eyes adapt to the dark."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the star-counting investigation, a student changes the location.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the dependent variable and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dependent: number of stars counted."
+            },
+            {
+              "code": "B1",
+              "text": "Control: area of sky / time / weather."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student says “all stars end as black holes”.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              50,
+              119
+            ],
+            "s": "gas and dust",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              100,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              119
+            ],
+            "s": "protostar",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              100,
+              80,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              119
+            ],
+            "s": "stable star",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              115,
+              100,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              115,
+              190,
+              115
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              40,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              59
+            ],
+            "s": "red giant",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              160,
+              100,
+              30
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              179
+            ],
+            "s": "red supergiant",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              108,
+              290,
+              60
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              122,
+              290,
+              170
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              70
+            ],
+            "s": "Sun-like",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "very massive",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              2,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              19
+            ],
+            "s": "planetary nebula",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              40,
+              340,
+              28
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              2,
+              80,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              230,
+              19
+            ],
+            "s": "white dwarf",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              15,
+              270,
+              15
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              290,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              340,
+              223
+            ],
+            "s": "supernova",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              190,
+              340,
+              206
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              206,
+              100,
+              26
+            ],
+            "fill": "light",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              223
+            ],
+            "s": "X",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              290,
+              219,
+              270,
+              219
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "Flow chart of stellar life cycles. A cloud of gas and dust forms a protostar, then a stable star. A star like the Sun becomes a red giant, then forms a planetary nebula and a white dwarf. A much more massive star becomes a red supergiant, explodes as a supernova and leaves a neutron star or a black hole."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Evaluate this statement using the life-cycle flow chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only the most massive stars end as black holes."
+            },
+            {
+              "code": "B1",
+              "text": "Sun-like stars end as white dwarfs; others end as neutron stars."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student converts the distance to Vega (25 light-years) into metres, using 1 light-year = 9.5 × 10¹⁵ m.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "star",
+          "distance from Earth / light-years"
+        ],
+        "rows": [
+          [
+            "Proxima Centauri",
+            "4.2"
+          ],
+          [
+            "Sirius",
+            "8.6"
+          ],
+          [
+            "Vega",
+            "25"
+          ],
+          [
+            "Betelgeuse",
+            "550"
+          ]
+        ],
+        "caption": "Distances to some stars"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the distance in units of 10¹⁷ m.",
+          "answer": 2.375,
+          "points": [
+            {
+              "code": "M1",
+              "text": "25 × 9.5 × 10¹⁵"
+            },
+            {
+              "code": "A1",
+              "text": "2.4 × 10¹⁷ m"
+            }
+          ],
+          "working": "25 × 9.5 × 10¹⁵ = 2.4 × 10¹⁷ m",
+          "unit": "× 10¹⁷ m"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-049",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Using the stellar lifetime table, a student considers why life might develop near Sun-like stars but not near massive stars.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass compared with Sun",
+          "0.5",
+          "1",
+          "5",
+          "10",
+          "25"
+        ],
+        "rows": [
+          [
+            "lifetime / billion years",
+            "60",
+            "10",
+            "0.1",
+            "0.03",
+            "0.007"
+          ]
+        ],
+        "caption": "Stellar lifetimes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest the reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sun-like stars last billions of years, giving time for life to evolve."
+            },
+            {
+              "code": "B1",
+              "text": "Massive stars last only millions of years."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-6.2.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a planisphere (star chart) to find constellations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe why the stars in a constellation are not necessarily close to each other.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They only appear close in the same direction from Earth."
+            },
+            {
+              "code": "B1",
+              "text": "They may be at very different distances."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

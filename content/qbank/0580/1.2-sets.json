@@ -1,0 +1,132 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.2",
+  "questions": [
+    {
+      "id": "0580-1.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a class of {{N}} students, {{A}} play football, {{B}} play cricket and {{both}} play both.",
+      "template": {
+        "vars": [
+          {
+            "name": "N",
+            "min": 30,
+            "max": 36,
+            "step": 1
+          },
+          {
+            "name": "A",
+            "min": 14,
+            "max": 18,
+            "step": 1
+          },
+          {
+            "name": "B",
+            "min": 12,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "both",
+            "min": 5,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "none",
+            "expr": "N - A - B + both"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many students play neither sport?",
+          "answer": "none",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{A}} + {{B}} − {{both}} in the union"
+            },
+            {
+              "code": "A1",
+              "text": "{{none}}"
+            }
+          ],
+          "working": "{{N}} − ({{A}} + {{B}} − {{both}}) = {{none}}"
+        }
+      ],
+      "explanation": "Draw a Venn diagram: put the overlap in first, then the rest of each circle, then the region outside."
+    },
+    {
+      "id": "0580-1.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A and B are sets.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does A ∪ B mean?",
+          "options": [
+            "the elements in A or B or both",
+            "the elements in both A and B",
+            "the elements not in A",
+            "the number of elements in A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.2-003",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "A = {x : x is a factor of 12} and B = {x : x is an even number less than 12}.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "List the elements of A ∩ B.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{2, 4, 6}"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find n(A ∪ B).",
+          "points": [
+            {
+              "code": "A1",
+              "text": "9  (A has 6 elements, B has 5, 3 are shared)"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

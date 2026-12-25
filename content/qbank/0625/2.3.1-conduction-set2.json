@@ -1,0 +1,211 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.3.1",
+  "questions": [
+    {
+      "id": "0625-2.3.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some materials are poor thermal conductors (insulators).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which material is the best thermal insulator?",
+          "options": [
+            "air trapped in small pockets",
+            "aluminium",
+            "copper",
+            "steel"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A metal spoon and a wooden spoon are left in a pan of hot soup.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which spoon handle becomes hot first and explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The metal spoon."
+            },
+            {
+              "code": "B1",
+              "text": "Metal is a good thermal conductor; wood is a poor conductor (insulator)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a woollen jumper keeps a person warm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wool traps air between its fibres."
+            },
+            {
+              "code": "B1",
+              "text": "Air is a poor conductor (and is trapped, so cannot convect)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student fixes small balls of wax along a copper rod and a glass rod of the same size. One end of each rod is heated with a Bunsen burner. She records the time for the wax at 10 cm from the hot end to melt.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rod",
+          "time for wax at 10 cm to melt / s"
+        ],
+        "rows": [
+          [
+            "copper",
+            "45"
+          ],
+          [
+            "glass",
+            "did not melt within 600 s"
+          ]
+        ],
+        "caption": "Results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which rod is the better conductor and how the results show this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "copper"
+            },
+            {
+              "code": "B1",
+              "text": "The wax melts much sooner (in less time) on the copper rod."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State two variables that must be kept the same to make this a fair test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Any two: rod length/thickness; distance of the wax from the flame; size of wax balls; same flame / same heating position."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use heat-proof mat / do not touch the rods / clamp the rods / wear eye protection."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Metals conduct thermal energy far better than non-metals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the two ways in which thermal energy is conducted through a metal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lattice vibrations: hotter atoms vibrate more and pass the vibration to neighbours."
+            },
+            {
+              "code": "B1",
+              "text": "Free (delocalised) electrons gain kinetic energy and move quickly through the metal, transferring energy to atoms further away."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why non-metals are poor conductors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have no (or very few) free electrons, so they rely on lattice vibrations only, which are slower."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A metal door handle and a wooden door are both at 15 °C. A person touches each in turn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the metal feel colder?",
+          "options": [
+            "Metal conducts thermal energy away from the hand faster.",
+            "Metal is at a lower temperature than wood.",
+            "Wood gives out thermal energy to the hand.",
+            "Metal absorbs more radiation from the hand."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

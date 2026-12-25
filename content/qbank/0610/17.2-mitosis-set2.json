@@ -1,0 +1,240 @@
+{
+  "subject": "0610",
+  "topicId": "0610-17.2",
+  "questions": [
+    {
+      "id": "0610-17.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A human skin cell divides by mitosis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many chromosomes are in each new cell?",
+          "options": [
+            "46",
+            "23",
+            "92",
+            "12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Mitosis has several roles in the body.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three roles of mitosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "growth"
+            },
+            {
+              "code": "B1",
+              "text": "repair of damaged tissue"
+            },
+            {
+              "code": "B1",
+              "text": "replacement of cells / asexual reproduction"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Before a cell divides by mitosis, its chromosomes are copied.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe what happens to the chromosomes during mitosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each chromosome has been replicated into two identical copies."
+            },
+            {
+              "code": "B1",
+              "text": "The copies separate and move to opposite ends (poles) of the cell."
+            },
+            {
+              "code": "B1",
+              "text": "A new nucleus forms at each end, then the cytoplasm divides."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Stem cells are found in human embryos and bone marrow.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a stem cell?",
+          "options": [
+            "an unspecialised cell that can divide to produce cells that become specialised",
+            "a specialised cell that cannot divide",
+            "a cell found only in plant stems",
+            "a gamete"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell division is normally controlled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What can result from uncontrolled cell division?",
+          "options": [
+            "cancer",
+            "meiosis",
+            "fertilisation",
+            "differentiation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.2-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student counts cells in different stages in a root tip under a microscope.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "stage",
+          "number of cells"
+        ],
+        "rows": [
+          [
+            "not dividing",
+            "170"
+          ],
+          [
+            "chromosomes visible",
+            "18"
+          ],
+          [
+            "chromosomes lined up",
+            "6"
+          ],
+          [
+            "chromosomes separating",
+            "3"
+          ],
+          [
+            "two nuclei forming",
+            "3"
+          ]
+        ],
+        "caption": "Root tip cell counts"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage of cells that were dividing.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(18 + 6 + 3 + 3) ÷ 200 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "15%"
+            }
+          ],
+          "working": "30 ÷ 200 × 100 = 15%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a root tip is used to observe mitosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is a region of rapid growth, so many cells are dividing."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mitosis produces new cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do the new cells compare with the parent cell?",
+          "options": [
+            "genetically identical",
+            "genetically different",
+            "with half the chromosomes",
+            "with double the chromosomes"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.3",
+  "questions": [
+    {
+      "id": "0580-4.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A map has a scale of 1 : {{s}}. Two towns are {{m}} cm apart on the map.",
+      "template": {
+        "vars": [
+          {
+            "name": "s",
+            "min": 20000,
+            "max": 80000,
+            "step": 20000
+          },
+          {
+            "name": "m",
+            "min": 2,
+            "max": 15,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "km",
+            "expr": "m * s / 100000"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the real distance between the towns in kilometres.",
+          "answer": "km",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{m}} × {{s}} cm"
+            },
+            {
+              "code": "A1",
+              "text": "{{km}}"
+            }
+          ],
+          "working": "{{m}} × {{s}} = … cm, ÷ 100 000 = {{km}} km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A plan of a garden uses the scale 1 cm to 5 m. A wall is 23 m long.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How long is the wall on the plan?",
+          "answer": 4.6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4.6"
+            }
+          ],
+          "working": "23 ÷ 5 = 4.6 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The bearing of a lighthouse L from a harbour H is 070°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the bearing of H from L.",
+          "answer": 250,
+          "points": [
+            {
+              "code": "M1",
+              "text": "070 + 180"
+            },
+            {
+              "code": "A1",
+              "text": "250"
+            }
+          ],
+          "working": "70° + 180° = 250°",
+          "unit": "°"
+        }
+      ]
+    }
+  ]
+}

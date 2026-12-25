@@ -1,0 +1,104 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.3",
+  "questions": [
+    {
+      "id": "0607-6.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A circular table top has diameter {{dd}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "dd",
+            "min": 60,
+            "max": 150,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "3.14159265 * (dd / 2) ^ 2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its area.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "π × ({{dd}} ÷ 2)²"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "π × {{dd}}²/4 = {{ans}} cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.3-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A slice of pizza is a sector of a circle of radius {{r}} cm with angle {{t}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 4,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 30,
+            "max": 150,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "3.14159265 * r * r * t / 360"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of the slice.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{t}}/360 × π × {{r}}²"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "= {{ans}}",
+          "unit": "cm²"
+        }
+      ]
+    }
+  ]
+}

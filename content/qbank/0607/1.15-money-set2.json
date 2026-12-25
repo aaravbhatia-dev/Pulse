@@ -1,0 +1,275 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.15",
+  "questions": [
+    {
+      "id": "0607-1.15-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "The exchange rate is €1 = ₹{{r}}. Leah changes ₹50 000 into euros.",
+      "template": {
+        "vars": [
+          {
+            "name": "r",
+            "min": 85,
+            "max": 95,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "r2",
+            "expr": "50000 / r"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many euros does she receive?",
+          "answer": "r2",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{r2}}"
+            }
+          ],
+          "working": "50 000 ÷ {{r}} = {{r2}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bakery makes 120 cakes at a cost of $0.85 each and sells them at $1.40 each.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage profit.",
+          "answer": 64.7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "profit ÷ cost × 100"
+            },
+            {
+              "code": "A1",
+              "text": "64.7%"
+            }
+          ],
+          "working": "0.55 ÷ 0.85 × 100 = 64.7%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Maria earns ${{w}} per hour for a 35-hour week plus double time for {{o}} extra hours.",
+      "template": {
+        "vars": [
+          {
+            "name": "w",
+            "min": 10,
+            "max": 20,
+            "step": 0.5
+          },
+          {
+            "name": "o",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "pay",
+            "expr": "w * 35 + w * 2 * o"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Work out her total weekly pay.",
+          "answer": "pay",
+          "points": [
+            {
+              "code": "M1",
+              "text": "basic + overtime"
+            },
+            {
+              "code": "A1",
+              "text": "{{pay}}"
+            }
+          ],
+          "working": "{{w}} × 35 + {{w}} × 2 × {{o}} = {{pay}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Taxi A charges $3 plus $1.20 per km. Taxi B charges $5 plus $1 per km.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For what distance do the two taxis cost the same?",
+          "options": [
+            "10 km",
+            "5 km",
+            "2 km",
+            "20 km"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A prize of $1500 is shared between two people in the ratio 7 : 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much does the person with the smaller share get?",
+          "answer": 450,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1500 ÷ 10 = 150"
+            },
+            {
+              "code": "A1",
+              "text": "$450"
+            }
+          ],
+          "working": "150 × 3 = 450"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A water bill has a standing charge of $12.40 plus $1.85 per cubic metre. A family uses {{u}} m³.",
+      "template": {
+        "vars": [
+          {
+            "name": "u",
+            "min": 10,
+            "max": 30,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "b",
+            "expr": "12.4 + 1.85 * u"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the total charge.",
+          "answer": "b",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{b}}"
+            }
+          ],
+          "working": "12.40 + 1.85 × {{u}} = {{b}}"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Hotel rooms cost $120 per night plus a service charge of 12.5%.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much does one night cost in total?",
+          "answer": 135,
+          "points": [
+            {
+              "code": "A1",
+              "text": "$135"
+            }
+          ],
+          "working": "120 × 1.125 = 135"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.15-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Decide"
+      ],
+      "stem": "A pair of shoes costs ₹4200 in India and €48 in France. The exchange rate is €1 = ₹90.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Where is it cheaper, and by how much? Show your working.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "€48 × 90 = ₹4320"
+            },
+            {
+              "code": "A1",
+              "text": "India, by ₹120 (about €1.33)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,13 @@
-import { STARTER_DECKS, starterCardKey } from '@/content/flashcards';
+import { loadStarterCards, starterCardKey, starterDeckKey } from '@/content/flashcards';
 import { addDays, todayISO } from '@/lib/dates';
 import { getSupabaseBrowserClient } from '@/lib/supabase/client';
+import { CHAPTERS, SUBJECT_CODES } from '@/lib/syllabus';
 import type { DataMode, SubjectCode } from '@/lib/types';
 import { FLASHCARD_XP } from '@/lib/xp';
 
 /**
- * Flashcards: starter decks ship with the app; your own decks live in Supabase when signed in
+ * Flashcards: every syllabus topic has a starter deck that ships with the app (loaded per subject,
+ * only when the library opens); your own decks live in Supabase when signed in
  * (localStorage in demo mode). Scheduling is SM-2 style. Signed in, the server schedules and pays
  * XP (review_flashcard); demo mode mirrors the same rules on the device.
  */
@@ -25,6 +27,8 @@ export interface Deck {
   key: string;
   subject: SubjectCode;
   title: string;
+  /** The syllabus topic of a starter deck; null for your own and squad decks. */
+  topicId: string | null;
   starter: boolean;
   mine: boolean;
   visibility: 'private' | 'squad';
@@ -75,16 +79,47 @@ function newId(): string {
   return globalThis.crypto?.randomUUID?.() ?? `local-${Date.now()}-${Math.random().toString(36).slice(2)}`;
 }
 
-export const STARTER: Deck[] = STARTER_DECKS.map((deck) => ({
-  key: `starter:${deck.id}`,
-  subject: deck.subject,
-  title: deck.title,
-  starter: true,
-  mine: false,
-  visibility: 'private',
-  squadId: null,
-  cards: deck.cards.map((card, index) => ({ key: starterCardKey(deck.id, index), front: card.front, back: card.back, keyTerms: card.keyTerms ?? [] })),
-}));
+let starterCache: Promise<Deck[]> | null = null;
+
+/** One starter deck per syllabus topic, in syllabus order. Loaded once, then cached. */
+export function starterDecks(): Promise<Deck[]> {
+  starterCache ??= Promise.all(SUBJECT_CODES.map(async (subject) => ({ subject, cards: await loadStarterCards(subject) })))
+    .then((loaded) =>
+      loaded.flatMap(({ subject, cards }) =>
+        CHAPTERS[subject].flatMap((chapter) =>
+          chapter.topics
+            .filter((topic) => (cards[topic.number]?.length ?? 0) > 0)
+            .map((topic) => ({
+              key: starterDeckKey(topic.id),
+              subject,
+              title: `${topic.number} ${topic.title}`,
+              topicId: topic.id,
+              starter: true,
+              mine: false,
+              visibility: 'private' as const,
+              squadId: null,
+              cards: cards[topic.number].map(([front, back, keyTerms], index) => ({ key: starterCardKey(topic.id, index), front, back, keyTerms: keyTerms ?? [] })),
+            })),
+        ),
+      ),
+    )
+    .catch((error: unknown) => {
+      starterCache = null;
+      throw error;
+    });
+  return starterCache;
+}
+
+/** A study list of every card that is due (not new) across one subject's decks. */
+export function dueDeck(decks: readonly Deck[], reviews: ReadonlyMap<string, ReviewState>, subject: SubjectCode, today = todayISO()): Deck {
+  const cards = decks.filter((d) => d.subject === subject).flatMap((d) => d.cards.filter((c) => {
+    const r = reviews.get(c.key);
+    return r !== undefined && r.dueOn <= today;
+  }));
+  return { key: dueDeckKey(subject), subject, title: 'Due cards', topicId: null, starter: false, mine: false, visibility: 'private', squadId: null, cards };
+}
+
+export const dueDeckKey = (subject: SubjectCode): string => `due:${subject}`;
 
 // ── Decks ────────────────────────────────────────────────────────────────────
 
@@ -99,12 +134,12 @@ export async function loadDecks(mode: DataMode, userId: string | null): Promise<
   if (mode === 'demo') {
     const local = read<LocalDeck[]>(LOCAL_DECKS, []);
     return [
-      ...local.map((d) => ({ key: d.id, subject: d.subject, title: d.title, starter: false, mine: true, visibility: 'private' as const, squadId: null, cards: d.cards.map((c) => ({ key: c.id, front: c.front, back: c.back, keyTerms: c.keyTerms })) })),
-      ...STARTER,
+      ...local.map((d) => ({ key: d.id, subject: d.subject, title: d.title, topicId: null, starter: false, mine: true, visibility: 'private' as const, squadId: null, cards: d.cards.map((c) => ({ key: c.id, front: c.front, back: c.back, keyTerms: c.keyTerms })) })),
+      ...(await starterDecks()),
     ];
   }
   const supabase = getSupabaseBrowserClient();
-  if (!supabase) return STARTER;
+  if (!supabase) return starterDecks();
   const { data, error } = await supabase
     .from('flashcard_decks')
     .select('id, owner_id, subject, title, visibility, squad_id, flashcards(id, front, back, key_terms, position)')
@@ -120,6 +155,7 @@ export async function loadDecks(mode: DataMode, userId: string | null): Promise<
       key: String(r.id),
       subject: r.subject as SubjectCode,
       title: String(r.title),
+      topicId: null,
       starter: false,
       mine: r.owner_id === userId,
       visibility: (r.visibility as 'private' | 'squad') ?? 'private',
@@ -127,7 +163,7 @@ export async function loadDecks(mode: DataMode, userId: string | null): Promise<
       cards,
     } satisfies Deck;
   });
-  return [...custom, ...STARTER];
+  return [...custom, ...(await starterDecks())];
 }
 
 export async function saveDeck(mode: DataMode, input: DeckInput, existingKey?: string): Promise<string> {

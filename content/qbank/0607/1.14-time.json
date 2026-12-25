@@ -1,0 +1,60 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.14",
+  "questions": [
+    {
+      "id": "0607-1.14-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "A flight leaves at 22 40 and lands at 06 15 the next day.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How long is the journey, in minutes?",
+          "answer": 455,
+          "points": [
+            {
+              "code": "M1",
+              "text": "7 h 35 min"
+            },
+            {
+              "code": "A1",
+              "text": "455"
+            }
+          ],
+          "working": "7 h 35 min = 455 minutes",
+          "unit": "minutes"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.14-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Write the time using the 24-hour clock.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is 11.05 pm in the 24-hour clock?",
+          "options": [
+            "23 05",
+            "11 05",
+            "22 05",
+            "23 50"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

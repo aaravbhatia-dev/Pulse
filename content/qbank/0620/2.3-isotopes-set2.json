@@ -1,0 +1,204 @@
+{
+  "subject": "0620",
+  "topicId": "0620-2.3",
+  "questions": [
+    {
+      "id": "0620-2.3-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two atoms are isotopes of the same element.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is different about them?",
+          "options": [
+            "the number of neutrons",
+            "the number of protons",
+            "the number of electrons",
+            "their chemical properties"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.3-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Neon has three isotopes. Their abundances are: neon-20, 90.5%; neon-21, 0.3%; neon-22, 9.2%.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the relative atomic mass of neon to one decimal place.",
+          "answer": 20.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100"
+            },
+            {
+              "code": "A1",
+              "text": "20.2"
+            }
+          ],
+          "working": "(1810 + 6.3 + 202.4) ÷ 100 = 20.19 ≈ 20.2"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the relative atomic mass is closer to 20 than to 22.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most neon atoms (90.5%) are neon-20, so the weighted average is close to 20."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Gallium has two isotopes, gallium-69 and gallium-71. The relative atomic mass of gallium is 69.8.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the percentage abundance of gallium-69.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "M1",
+              "text": "69x + 71(100 − x) = 6980"
+            },
+            {
+              "code": "A1",
+              "text": "60%"
+            }
+          ],
+          "working": "7100 − 2x = 6980, so x = 60%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the number of neutrons in each isotope (proton number 31).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "gallium-69: 38 neutrons"
+            },
+            {
+              "code": "B1",
+              "text": "gallium-71: 40 neutrons"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "Hydrogen has three isotopes: ¹H, ²H and ³H.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the number of protons and neutrons in each isotope.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "¹H: 1 proton, 0 neutrons; ²H: 1 proton, 1 neutron; ³H: 1 proton, 2 neutrons"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why all three isotopes react with oxygen to form water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have the same number of electrons (1), so the same electronic configuration and chemical properties."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Four atoms are written ¹²₆A, ¹⁴₆B, ¹⁴₇C and ¹⁶₈D.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two are isotopes of the same element?",
+          "options": [
+            "A and B",
+            "B and C",
+            "C and D",
+            "A and D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.3-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Bromine consists of about 50% bromine-79 and 50% bromine-81.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relative atomic mass of bromine?",
+          "options": [
+            "80",
+            "79",
+            "81",
+            "160"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

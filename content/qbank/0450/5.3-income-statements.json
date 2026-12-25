@@ -1,0 +1,98 @@
+{
+  "subject": "0450",
+  "topicId": "0450-5.3",
+  "questions": [
+    {
+      "id": "0450-5.3-001",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows figures from a company’s income statement.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "item",
+          "$"
+        ],
+        "rows": [
+          [
+            "revenue",
+            "80 000"
+          ],
+          [
+            "cost of sales",
+            "48 000"
+          ],
+          [
+            "expenses",
+            "20 000"
+          ]
+        ],
+        "caption": "Extract from an income statement"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the gross profit.",
+          "answer": 32000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "32 000"
+            }
+          ],
+          "working": "80 000 − 48 000 = $32 000",
+          "sf": 5
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the profit for the year.",
+          "answer": 12000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "gross profit − expenses"
+            },
+            {
+              "code": "A1",
+              "text": "12 000"
+            }
+          ],
+          "working": "32 000 − 20 000 = $12 000",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0450-5.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some profit is kept in the business after dividends are paid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this called?",
+          "options": [
+            "retained profit",
+            "gross profit",
+            "revenue",
+            "cost of sales"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

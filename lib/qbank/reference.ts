@@ -1,3 +1,10 @@
+import reference0417 from '../../data/reference/0417.json';
+import reference0450 from '../../data/reference/0450.json';
+import reference0500 from '../../data/reference/0500.json';
+import reference0520 from '../../data/reference/0520.json';
+import reference0530 from '../../data/reference/0530.json';
+import reference0580 from '../../data/reference/0580.json';
+import reference0607 from '../../data/reference/0607.json';
 import reference0610 from '../../data/reference/0610.json';
 import reference0620 from '../../data/reference/0620.json';
 import reference0625 from '../../data/reference/0625.json';
@@ -24,6 +31,13 @@ export interface SubjectReference {
 }
 
 const REFERENCES: Partial<Record<SubjectCode, SubjectReference>> = {
+  '0417': reference0417 as unknown as SubjectReference,
+  '0450': reference0450 as unknown as SubjectReference,
+  '0500': reference0500 as unknown as SubjectReference,
+  '0520': reference0520 as unknown as SubjectReference,
+  '0530': reference0530 as unknown as SubjectReference,
+  '0580': reference0580 as unknown as SubjectReference,
+  '0607': reference0607 as unknown as SubjectReference,
   '0610': reference0610 as unknown as SubjectReference,
   '0620': reference0620 as unknown as SubjectReference,
   '0625': reference0625 as unknown as SubjectReference,

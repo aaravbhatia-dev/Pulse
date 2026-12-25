@@ -1,0 +1,112 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.8",
+  "questions": [
+    {
+      "id": "0607-10.8-001",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "The cumulative frequency curve shows the journey times of 120 workers.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "journey time / minutes",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "cumulative frequency",
+          "min": 0,
+          "max": 120,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                20,
+                35
+              ],
+              [
+                30,
+                72
+              ],
+              [
+                40,
+                100
+              ],
+              [
+                50,
+                114
+              ],
+              [
+                60,
+                120
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Journey times of 120 workers"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Estimate the median.",
+          "answer": 28.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "reads across at 60"
+            },
+            {
+              "code": "A1",
+              "text": "about 28"
+            }
+          ],
+          "working": "from the graph",
+          "unit": "minutes",
+          "tolerance": {
+            "abs": 2
+          }
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Estimate how many workers take more than 40 minutes.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "M1",
+              "text": "120 − 100"
+            },
+            {
+              "code": "A1",
+              "text": "20"
+            }
+          ],
+          "working": "120 − 100 = 20",
+          "tolerance": {
+            "abs": 2
+          }
+        }
+      ]
+    }
+  ]
+}

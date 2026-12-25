@@ -1,0 +1,281 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.8",
+  "questions": [
+    {
+      "id": "0417-6.8-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An expert system asks a car owner questions about strange noises and suggests what may be wrong.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of the expert system applies the rules to the answers?",
+          "options": [
+            "the inference engine",
+            "the knowledge base",
+            "the user interface",
+            "the printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In an expert system, which part stores IF … THEN statements?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the part.",
+          "options": [
+            "the rules base",
+            "the explanation system",
+            "the user interface",
+            "the input form"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which of these is a typical use of an expert system?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the use.",
+          "options": [
+            "mineral prospecting",
+            "printing payslips",
+            "sending SMS messages",
+            "storing music"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A mining company is developing an expert system to help geologists find where to drill for minerals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how the expert system would be created.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gather knowledge from human experts (interviews, questionnaires)."
+            },
+            {
+              "code": "B1",
+              "text": "Create the knowledge base of facts."
+            },
+            {
+              "code": "B1",
+              "text": "Create the rules base (IF … THEN rules)."
+            },
+            {
+              "code": "B1",
+              "text": "Design the user interface and the inference engine."
+            },
+            {
+              "code": "B1",
+              "text": "Test the system using known results."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "A doctor uses an expert system to help diagnose illnesses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how the doctor uses the system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Doctor enters symptoms through the user interface / answers questions."
+            },
+            {
+              "code": "B1",
+              "text": "Inference engine compares answers with the knowledge base using the rules."
+            },
+            {
+              "code": "B1",
+              "text": "System suggests possible illnesses with probabilities."
+            },
+            {
+              "code": "B1",
+              "text": "Explanation system shows how it reached the conclusion."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using an expert system for diagnosis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent answers."
+            },
+            {
+              "code": "B1",
+              "text": "Can contain knowledge from many experts."
+            },
+            {
+              "code": "B1",
+              "text": "Fast."
+            },
+            {
+              "code": "B1",
+              "text": "Available at any time / in remote areas."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lacks common sense / cannot examine the patient."
+            },
+            {
+              "code": "B1",
+              "text": "Only as good as its data and rules."
+            },
+            {
+              "code": "B1",
+              "text": "Doctors may rely on it too much."
+            },
+            {
+              "code": "B1",
+              "text": "Expensive to develop."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "Expert systems are made up of several components.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is stored in the knowledge base.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Facts about the subject area."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the purpose of the explanation system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Explains to the user how the conclusion was reached."
+            },
+            {
+              "code": "B1",
+              "text": "Shows the reasoning/rules used and the probability."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.8-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chess program is an example of an expert system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an expert system can be useful for training chess players.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It contains the knowledge of expert players."
+            },
+            {
+              "code": "B1",
+              "text": "It suggests and explains good moves."
+            },
+            {
+              "code": "B1",
+              "text": "It is available whenever the learner wants to practise."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

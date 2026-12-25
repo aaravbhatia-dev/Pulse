@@ -1,0 +1,2079 @@
+{
+  "subject": "0610",
+  "topicId": "0610-20.1",
+  "questions": [
+    {
+      "id": "0610-20.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the effect of nitrate fertiliser on wheat yield.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the increase in yield when 100 kg per hectare is added?",
+          "options": [
+            "2.8 tonnes per hectare",
+            "5.8 tonnes per hectare",
+            "1.6 tonnes per hectare",
+            "3.0 tonnes per hectare"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the effect of nitrate fertiliser on wheat yield.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why would a farmer not add more than 200 kg per hectare?",
+          "options": [
+            "There is no further increase in yield, so extra fertiliser is wasted.",
+            "Yield falls to zero.",
+            "Fertiliser kills wheat at any amount.",
+            "Wheat cannot absorb nitrates."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows world population and food production.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1960,
+          "max": 2020,
+          "step": 10
+        },
+        "y": {
+          "label": "index (1960 = 100)",
+          "min": 0,
+          "max": 400,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                122
+              ],
+              [
+                1980,
+                146
+              ],
+              [
+                1990,
+                174
+              ],
+              [
+                2000,
+                202
+              ],
+              [
+                2010,
+                229
+              ],
+              [
+                2020,
+                256
+              ]
+            ],
+            "style": "line",
+            "label": "world population"
+          },
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                135
+              ],
+              [
+                1980,
+                175
+              ],
+              [
+                1990,
+                220
+              ],
+              [
+                2000,
+                260
+              ],
+              [
+                2010,
+                310
+              ],
+              [
+                2020,
+                350
+              ]
+            ],
+            "style": "line",
+            "label": "world food production"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the graph show?",
+          "options": [
+            "Food production increased faster than population.",
+            "Population increased faster than food production.",
+            "Food production fell.",
+            "Both stayed the same."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the effect of insecticide on potato yield.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "treatment",
+          "mean yield of potatoes / tonnes per hectare",
+          "cost of treatment / $ per hectare"
+        ],
+        "rows": [
+          [
+            "no insecticide",
+            "28",
+            "0"
+          ],
+          [
+            "insecticide sprayed twice",
+            "36",
+            "120"
+          ],
+          [
+            "insecticide sprayed four times",
+            "38",
+            "240"
+          ]
+        ],
+        "caption": "Effect of insecticide on potato yield"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much extra yield is gained by spraying twice?",
+          "options": [
+            "8 tonnes per hectare",
+            "36 tonnes per hectare",
+            "10 tonnes per hectare",
+            "2 tonnes per hectare"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table compares chicken farming methods.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "method",
+          "free-range",
+          "intensive (indoor)"
+        ],
+        "rows": [
+          [
+            "feed needed for 1 kg of meat / kg",
+            "3.0",
+            "1.9"
+          ],
+          [
+            "time to reach market mass / days",
+            "81",
+            "42"
+          ],
+          [
+            "animals per 100 m²",
+            "25",
+            "1700"
+          ]
+        ],
+        "caption": "Chicken farming methods"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does intensive farming need less feed per kg of meat?",
+          "options": [
+            "Chickens move less and lose less heat, so less energy is used in respiration.",
+            "Chickens eat more.",
+            "Chickens are larger.",
+            "Free-range chickens photosynthesise."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Farmers use chemicals to increase food production.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a herbicide do?",
+          "options": [
+            "kills weeds that compete with crops",
+            "kills insects that eat crops",
+            "adds nutrients to soil",
+            "kills fungi"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Large areas are planted with a single crop.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this called?",
+          "options": [
+            "monoculture",
+            "crop rotation",
+            "intensive livestock farming",
+            "selective breeding"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Famine affects some countries.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a cause of famine?",
+          "options": [
+            "drought causing crop failure",
+            "high crop yields",
+            "good transport links",
+            "low population"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Monocultures have negative impacts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a negative impact of monocultures?",
+          "options": [
+            "reduced biodiversity",
+            "increased variety of habitats",
+            "fewer pests",
+            "less use of pesticides"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Selective breeding is used in agriculture.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does selective breeding increase food production?",
+          "options": [
+            "by producing crops and animals with higher yields",
+            "by killing insect pests",
+            "by adding nitrates to soil",
+            "by removing weeds"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Intensive livestock farming keeps many animals together.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a negative impact?",
+          "options": [
+            "Disease spreads easily between animals.",
+            "Animals have more space.",
+            "Less food is produced.",
+            "Less waste is produced."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Machinery is used on large farms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does machinery help increase food production?",
+          "options": [
+            "Large areas can be planted and harvested quickly and efficiently.",
+            "It adds nutrients to the soil.",
+            "It kills pests.",
+            "It changes crop genes."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the effect of nitrate fertiliser on wheat yield.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of fertiliser on yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yield increases as fertiliser increases up to about 200 kg per hectare."
+            },
+            {
+              "code": "B1",
+              "text": "No further increase above 200 kg per hectare (levels off at 6.8)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why nitrate increases the yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nitrate is needed to make amino acids/proteins for growth."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one environmental problem of adding too much fertiliser.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Run-off into rivers causes eutrophication."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows world population and food production from 1960 to 2020.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1960,
+          "max": 2020,
+          "step": 10
+        },
+        "y": {
+          "label": "index (1960 = 100)",
+          "min": 0,
+          "max": 400,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                122
+              ],
+              [
+                1980,
+                146
+              ],
+              [
+                1990,
+                174
+              ],
+              [
+                2000,
+                202
+              ],
+              [
+                2010,
+                229
+              ],
+              [
+                2020,
+                256
+              ]
+            ],
+            "style": "line",
+            "label": "world population"
+          },
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                135
+              ],
+              [
+                1980,
+                175
+              ],
+              [
+                1990,
+                220
+              ],
+              [
+                2000,
+                260
+              ],
+              [
+                2010,
+                310
+              ],
+              [
+                2020,
+                350
+              ]
+            ],
+            "style": "line",
+            "label": "world food production"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the changes in population and food production.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both increased."
+            },
+            {
+              "code": "B1",
+              "text": "Food production increased more (to 350 compared with 256)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why famine still happens even though food production has increased.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food is unevenly distributed / poverty / war / drought in some regions."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the effect of insecticide on potato yield.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "treatment",
+          "mean yield of potatoes / tonnes per hectare",
+          "cost of treatment / $ per hectare"
+        ],
+        "rows": [
+          [
+            "no insecticide",
+            "28",
+            "0"
+          ],
+          [
+            "insecticide sprayed twice",
+            "36",
+            "120"
+          ],
+          [
+            "insecticide sprayed four times",
+            "38",
+            "240"
+          ]
+        ],
+        "caption": "Effect of insecticide on potato yield"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how insecticides increase yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kill insects that eat or damage the crop."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the farmer may choose to spray only twice.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Spraying four times gives only 2 more tonnes but doubles the cost."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one environmental disadvantage of insecticides.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kill useful insects such as pollinators / may pass along food chains."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table compares chicken farming methods.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "method",
+          "free-range",
+          "intensive (indoor)"
+        ],
+        "rows": [
+          [
+            "feed needed for 1 kg of meat / kg",
+            "3.0",
+            "1.9"
+          ],
+          [
+            "time to reach market mass / days",
+            "81",
+            "42"
+          ],
+          [
+            "animals per 100 m²",
+            "25",
+            "1700"
+          ]
+        ],
+        "caption": "Chicken farming methods"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of intensive farming shown in the table.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less feed needed per kg of meat."
+            },
+            {
+              "code": "B1",
+              "text": "Chickens reach market mass faster / more chickens per area."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages of intensive farming.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Poor animal welfare (overcrowding)."
+            },
+            {
+              "code": "B1",
+              "text": "Disease spreads easily / more antibiotics used / waste pollution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A farmer in 1950 produced 2 tonnes of wheat per hectare; her granddaughter now produces 8 tonnes per hectare on the same land.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest three changes in farming that could explain the increase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use of chemical fertilisers."
+            },
+            {
+              "code": "B1",
+              "text": "Use of pesticides (insecticides/herbicides)."
+            },
+            {
+              "code": "B1",
+              "text": "Selectively bred high-yield varieties / machinery."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Large areas of land are used to grow only oil palm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two negative effects of monocultures.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduced biodiversity / habitat loss."
+            },
+            {
+              "code": "B1",
+              "text": "Pests and diseases spread easily / soil nutrients depleted."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A region suffers a severe shortage of food even though nearby regions have plenty.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest three reasons why food does not reach the people who need it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "War or conflict disrupts transport and farming."
+            },
+            {
+              "code": "B1",
+              "text": "Poverty – people cannot afford food."
+            },
+            {
+              "code": "B1",
+              "text": "Poor roads/storage; extreme weather destroys local crops."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Herbicides are sprayed on fields of wheat.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how herbicides increase yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kill weeds."
+            },
+            {
+              "code": "B1",
+              "text": "Less competition for light, water and minerals."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Farmers grow different crops in a field each year (crop rotation).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one advantage of crop rotation compared with a monoculture.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduces the build-up of pests/diseases / maintains soil nutrients."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why legumes are included in the rotation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nitrogen-fixing bacteria add nitrogen compounds to the soil."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Intensive livestock farming produces a lot of waste.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this waste can pollute rivers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Run-off of animal waste/slurry into water."
+            },
+            {
+              "code": "B1",
+              "text": "Causes eutrophication / spreads pathogens."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Insecticides are chemicals used in farming.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what an insecticide does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kills insects (pests)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Selective breeding has produced high-yielding crops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a farmer could produce a variety of rice with larger grains.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select plants with the largest grains and breed them."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat over many generations."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Most of the world’s food comes from only a few crop species.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one risk of relying on very few crop species.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A disease or pest could destroy much of the world’s food supply."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way the risk could be reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grow a wider variety of crops / keep seed banks."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows world population and food production.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1960,
+          "max": 2020,
+          "step": 10
+        },
+        "y": {
+          "label": "index (1960 = 100)",
+          "min": 0,
+          "max": 400,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                122
+              ],
+              [
+                1980,
+                146
+              ],
+              [
+                1990,
+                174
+              ],
+              [
+                2000,
+                202
+              ],
+              [
+                2010,
+                229
+              ],
+              [
+                2020,
+                256
+              ]
+            ],
+            "style": "line",
+            "label": "world population"
+          },
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                135
+              ],
+              [
+                1980,
+                175
+              ],
+              [
+                1990,
+                220
+              ],
+              [
+                2000,
+                260
+              ],
+              [
+                2010,
+                310
+              ],
+              [
+                2020,
+                350
+              ]
+            ],
+            "style": "line",
+            "label": "world food production"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage increase in food production from 1960 to 2020.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(350 − 100) ÷ 100 × 100 = 250%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason for the increase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fertilisers / pesticides / machinery / selective breeding."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of fertiliser concentration on the growth of cress.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grow cress in dishes watered with different concentrations of fertiliser solution."
+            },
+            {
+              "code": "B1",
+              "text": "Keep all other conditions the same."
+            },
+            {
+              "code": "B1",
+              "text": "After 7 days measure the height or dry mass of the seedlings."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Number of seeds / volume of solution."
+            },
+            {
+              "code": "B1",
+              "text": "Light / temperature."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The bar chart shows wheat yield with different amounts of fertiliser.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "fertiliser / kg per hectare",
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "rows": [
+          [
+            "yield / tonnes per hectare",
+            "3.0",
+            "4.6",
+            "5.8",
+            "6.5",
+            "6.8",
+            "6.8"
+          ]
+        ],
+        "caption": "Wheat yield"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot the data as a line graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows the effect of insecticide on potato yield. Potatoes sell for $40 per tonne.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "treatment",
+          "mean yield of potatoes / tonnes per hectare",
+          "cost of treatment / $ per hectare"
+        ],
+        "rows": [
+          [
+            "no insecticide",
+            "28",
+            "0"
+          ],
+          [
+            "insecticide sprayed twice",
+            "36",
+            "120"
+          ],
+          [
+            "insecticide sprayed four times",
+            "38",
+            "240"
+          ]
+        ],
+        "caption": "Effect of insecticide on potato yield"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the extra income from spraying twice.",
+          "answer": 320,
+          "points": [
+            {
+              "code": "A1",
+              "text": "320 $"
+            }
+          ],
+          "working": "8 × 40 = 320 $",
+          "unit": "$"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State whether spraying twice is profitable and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yes: extra income $320 is more than the cost $120."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table compares chicken farming methods.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "method",
+          "free-range",
+          "intensive (indoor)"
+        ],
+        "rows": [
+          [
+            "feed needed for 1 kg of meat / kg",
+            "3.0",
+            "1.9"
+          ],
+          [
+            "time to reach market mass / days",
+            "81",
+            "42"
+          ],
+          [
+            "animals per 100 m²",
+            "25",
+            "1700"
+          ]
+        ],
+        "caption": "Chicken farming methods"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate how many times more chickens are kept per 100 m² in the intensive system.",
+          "answer": 68,
+          "points": [
+            {
+              "code": "A1",
+              "text": "68"
+            }
+          ],
+          "working": "1700 ÷ 25 = 68"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way the welfare of intensively farmed chickens could be improved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More space / natural light / perches."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes that more fertiliser always gives a higher yield.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the bar chart to evaluate this conclusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Not true: yield levels off above 200 kg per hectare."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest another factor that may limit yield at high fertiliser levels.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light / water / temperature / other minerals."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Students handle fertiliser solutions in the cress investigation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wear gloves / wash hands / avoid contact with eyes."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Yields of rice were recorded for a traditional variety and a selectively bred variety.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "variety",
+          "traditional",
+          "selectively bred"
+        ],
+        "rows": [
+          [
+            "yield / tonnes per hectare",
+            "3.0",
+            "7.5"
+          ]
+        ],
+        "caption": "Rice yields"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage increase in yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(7.5 − 3.0) ÷ 3.0 × 100 = 150%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one disadvantage of the new variety.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "May need more fertiliser/water / less resistant to local pests / less genetic variety."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A farmer wants to compare two fertilisers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she could set up a fair field trial.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Divide a field into equal plots; apply each fertiliser to several plots at random."
+            },
+            {
+              "code": "B1",
+              "text": "Same crop, same amount of fertiliser; measure yield at harvest."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A field of 12 hectares produced 78 tonnes of wheat.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the yield in tonnes per hectare.",
+          "answer": 6.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.5 t/ha"
+            }
+          ],
+          "working": "78 ÷ 12 = 6.5 t/ha",
+          "unit": "t/ha"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the bar chart to estimate how much fertiliser was used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 150 kg per hectare."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the field trial, the plots are the same size.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So yields can be compared fairly."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The number of weeds and the crop yield were recorded in fields with and without herbicide.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "field",
+          "no herbicide",
+          "herbicide"
+        ],
+        "rows": [
+          [
+            "weeds per m²",
+            "85",
+            "6"
+          ],
+          [
+            "yield / tonnes per hectare",
+            "4.1",
+            "6.2"
+          ]
+        ],
+        "caption": "Herbicide trial"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship between weeds and yield.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer weeds – higher yield."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Weeds compete with the crop for light, water and minerals."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows world population and food production.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1960,
+          "max": 2020,
+          "step": 10
+        },
+        "y": {
+          "label": "index (1960 = 100)",
+          "min": 0,
+          "max": 400,
+          "step": 50
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                122
+              ],
+              [
+                1980,
+                146
+              ],
+              [
+                1990,
+                174
+              ],
+              [
+                2000,
+                202
+              ],
+              [
+                2010,
+                229
+              ],
+              [
+                2020,
+                256
+              ]
+            ],
+            "style": "line",
+            "label": "world population"
+          },
+          {
+            "points": [
+              [
+                1960,
+                100
+              ],
+              [
+                1970,
+                135
+              ],
+              [
+                1980,
+                175
+              ],
+              [
+                1990,
+                220
+              ],
+              [
+                2000,
+                260
+              ],
+              [
+                2010,
+                310
+              ],
+              [
+                2020,
+                350
+              ]
+            ],
+            "style": "line",
+            "label": "world food production"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Read the food production index in 1990.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "220."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why an index (1960 = 100) is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Allows changes in two different quantities to be compared on one scale."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.1-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the effect of nitrate fertiliser on wheat yield.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "250"
+        ],
+        "series": [
+          {
+            "values": [
+              3.0,
+              4.6,
+              5.8,
+              6.5,
+              6.8,
+              6.8
+            ]
+          }
+        ],
+        "xLabel": "fertiliser added / kg per hectare",
+        "y": {
+          "label": "wheat yield / tonnes per hectare",
+          "min": 0,
+          "max": 8,
+          "step": 1
+        },
+        "caption": "Effect of nitrate fertiliser on wheat yield."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the yield with no fertiliser?",
+          "options": [
+            "3.0 tonnes per hectare",
+            "4.6 tonnes per hectare",
+            "6.8 tonnes per hectare",
+            "0 tonnes per hectare"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some people choose organic food grown without chemical pesticides or fertilisers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one advantage of organic farming for the environment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less pollution of rivers / less harm to non-target species."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one disadvantage of organic farming.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lower yields / more expensive food."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

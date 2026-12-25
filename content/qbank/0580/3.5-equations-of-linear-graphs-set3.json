@@ -1,0 +1,1531 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.5",
+  "questions": [
+    {
+      "id": "0580-3.5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In y = mx + c, c is the y-intercept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the y-intercept of y = 4x − 9?",
+          "options": [
+            "−9",
+            "4",
+            "9",
+            "−4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the gradient and intercept from the graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "style": "line",
+            "label": "line P"
+          }
+        ],
+        "caption": "Line P through (0, −1) and (4, 7)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the equation of line P?",
+          "options": [
+            "y = 2x − 1",
+            "y = x − 1",
+            "y = 2x + 1",
+            "y = −2x − 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line sloping down has a negative gradient.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -1,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "style": "line",
+            "label": "line Q"
+          }
+        ],
+        "caption": "Line Q through (0, 5) and (5, 0)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the equation of line Q?",
+          "options": [
+            "y = 5 − x",
+            "y = x + 5",
+            "y = 5 − 5x",
+            "y = −x − 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use y = mx + c with a known gradient and intercept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line has gradient −3 and passes through (0, 2)?",
+          "options": [
+            "y = −3x + 2",
+            "y = 2x − 3",
+            "y = 3x + 2",
+            "y = −3x − 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Substitute a point to find c.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A line has gradient 2 and passes through (3, 10). What is its equation?",
+          "options": [
+            "y = 2x + 4",
+            "y = 2x + 10",
+            "y = 2x − 4",
+            "y = 3x + 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "First find the gradient between two points.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the equation of the line through (1, 3) and (5, 11)?",
+          "options": [
+            "y = 2x + 1",
+            "y = 2x + 3",
+            "y = 4x − 1",
+            "y = 8x − 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Write the equation in the form ax + by = c.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is y = (2/3)x + 4 written with integer coefficients?",
+          "options": [
+            "2x − 3y = −12",
+            "2x + 3y = 12",
+            "3y − 2x = 4",
+            "2x − 3y = 12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line through the origin has c = 0.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line passes through the origin?",
+          "options": [
+            "y = 5x",
+            "y = x + 5",
+            "y = 5",
+            "x = 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange to read off the gradient and intercept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are the gradient and y-intercept of 3x + y = 7?",
+          "options": [
+            "−3 and 7",
+            "3 and 7",
+            "7 and −3",
+            "−3 and −7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find where two lines meet by solving simultaneously.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where do y = 3x − 2 and y = x + 4 meet?",
+          "options": [
+            "(3, 7)",
+            "(2, 4)",
+            "(1, 1)",
+            "(−3, 1)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line has equation y = 6 − 0.5x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Write down its gradient.",
+          "answer": -0.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-0.500"
+            }
+          ],
+          "working": "m = −0.5 = -0.500"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line has gradient 4 and passes through (2, 5).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the y-intercept c.",
+          "answer": -3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5 = 8 + c"
+            },
+            {
+              "code": "A1",
+              "text": "-3"
+            }
+          ],
+          "working": "5 = 8 + c = -3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line P passes through (0, −1) and (4, 7).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "style": "line",
+            "label": "line P"
+          }
+        ],
+        "caption": "Line P through (0, −1) and (4, 7)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the y-coordinate on P when x = 10.",
+          "answer": 19,
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = 2x − 1"
+            },
+            {
+              "code": "A1",
+              "text": "19"
+            }
+          ],
+          "working": "y = 2x − 1 = 19"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line Q passes through (0, 5) and (5, 0).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -1,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "style": "line",
+            "label": "line Q"
+          }
+        ],
+        "caption": "Line Q through (0, 5) and (5, 0)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the x-coordinate on Q when y = −3.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8"
+            }
+          ],
+          "working": "y = 5 − x = 8"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line through (−2, 7) and (4, −5) has equation y = mx + c.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find c.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "m = −2"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "m = −2, 7 = 4 + c = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line 2x + 5y = 30 crosses the axes at A and B.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the area of the triangle OAB.",
+          "answer": 45,
+          "points": [
+            {
+              "code": "M1",
+              "text": "A(15, 0), B(0, 6)"
+            },
+            {
+              "code": "A1",
+              "text": "45 square units"
+            }
+          ],
+          "working": "A(15, 0), B(0, 6) = 45 square units",
+          "unit": "square units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line y = kx + 2 passes through the midpoint of (1, 4) and (5, 8).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find k.",
+          "answer": 1.3333333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "midpoint (3, 6): 3k + 2 = 6"
+            },
+            {
+              "code": "A1",
+              "text": "1.33"
+            }
+          ],
+          "working": "midpoint (3, 6): 3k + 2 = 6 = 1.33"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line with gradient −2 passing through (4, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 = −8 + c, so c = 9"
+            },
+            {
+              "code": "B1",
+              "text": "y = −2x + 9"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain how you can tell from y = 7 − 3x that the line slopes downwards.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Refer to the gradient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The coefficient of x (the gradient) is −3."
+            },
+            {
+              "code": "B1",
+              "text": "A negative gradient means the line slopes down from left to right."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line through (−3, 2) and (3, 6).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your answer in the form ax + by = c with integers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m = 4/6 = 2/3; y = (2/3)x + 4"
+            },
+            {
+              "code": "B1",
+              "text": "2x − 3y = −12"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Check"
+      ],
+      "stem": "Does the point (5, 13) lie on the line 3x − y = 2? Explain.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3(5) − 13 = 2"
+            },
+            {
+              "code": "B1",
+              "text": "Yes, it satisfies the equation."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A straight fence on a plan starts on the x-axis at (6, 0) and meets the y-axis at (0, −4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the equation of the fence line in the form y = mx + c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient = 4/6 = 2/3"
+            },
+            {
+              "code": "B1",
+              "text": "y = (2/3)x − 4"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Line P passes through (0, −1) and (4, 7).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -3
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "style": "line",
+            "label": "line P"
+          }
+        ],
+        "caption": "Line P through (0, −1) and (4, 7)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the equation of P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x − 1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where P crosses the x-axis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0.5, 0)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Line Q passes through (0, 5) and (5, 0).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -1,
+          "max": 6,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -2,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "style": "line",
+            "label": "line Q"
+          }
+        ],
+        "caption": "Line Q through (0, 5) and (5, 0)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of Q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 5 − x (x + y = 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where Q meets the line y = x.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2.5, 2.5)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Write down the gradient and y-intercept of each line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 3x + 7",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m = 3, c = 7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = −x − 2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m = −1, c = −2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 4",
+          "points": [
+            {
+              "code": "B1",
+              "text": "m = 0, c = 4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A is (−1, 5) and B is (3, −3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −2x + 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the midpoint of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1, 1)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-037",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "A candle is 24 cm tall and burns down 1.5 cm each hour.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an equation for the height h cm after t hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "h = 24 − 1.5t"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What are the gradient and intercept in context?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient −1.5: burns 1.5 cm per hour; intercept 24: starting height."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "When will the candle have burnt out?",
+          "answer": 16,
+          "points": [
+            {
+              "code": "A1",
+              "text": "16 hours"
+            }
+          ],
+          "working": "24 ÷ 1.5 = 16 hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line L has equation 4x − 3y = 12.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of L.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the intercepts with both axes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3, 0) and (0, −4)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length between these intercepts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Match"
+      ],
+      "stem": "Match each description to an equation: y = 2x, y = −2, y = x + 2, x = 2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A horizontal line",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A vertical line",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A line through the origin",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "The lines y = 2x + 1 and 3x + 2y = 16 intersect at P.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the coordinates of P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3x + 4x + 2 = 16, x = 2: P(2, 5)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the line through P and the origin.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2.5x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Model"
+      ],
+      "stem": "A gym charges a joining fee and a monthly fee. After 3 months the total is $95; after 7 months it is $175.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the monthly fee.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "$80 ÷ 4 = $20"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the joining fee.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "95 − 60 = $35"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an equation for the total cost C after n months.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C = 20n + 35"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Triangle OAB has O(0, 0), A(6, 0) and B(2, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x + 6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of OB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Rearrange"
+      ],
+      "stem": "Write each equation in the form y = mx + c.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "2y = 6x − 8",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 3x − 4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "x + 4y = 12",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/4 + 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "5x − y = 1",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 5x − 1"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A line has equation y = 0.5x + 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find y when x = −4.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find x when y = 7.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line has gradient 3/4 and passes through (8, 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find its equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 0.75x − 4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where it crosses the x-axis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(16/3, 0)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A spring has length L = 12 + 0.8m cm when a mass of m kg hangs on it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the length with no mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12 cm"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How much does it stretch per kg?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.8 cm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The points (1, 2), (4, 11) and (k, 20) are collinear.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the line through the first two points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 3x − 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Identify c in an equation with the terms in a different order.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the y-intercept of y = −2 + 5x?",
+          "options": [
+            "−2",
+            "5",
+            "2",
+            "−5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-049",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A ski slope is modelled by a line of gradient −3 through the point (−2, 4).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "At what height does the model cross the y-axis?",
+          "answer": -2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4 = 6 + c"
+            },
+            {
+              "code": "A1",
+              "text": "-2"
+            }
+          ],
+          "working": "4 = 6 + c = -2"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.5-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line y = 3x + c passes through (2, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find c and write the equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 = 6 + c, c = −5"
+            },
+            {
+              "code": "B1",
+              "text": "y = 3x − 5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

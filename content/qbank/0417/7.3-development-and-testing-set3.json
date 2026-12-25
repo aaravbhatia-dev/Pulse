@@ -1,0 +1,1429 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.3",
+  "questions": [
+    {
+      "id": "0417-7.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Systems are tested before use.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a new system tested?",
+          "options": [
+            "to find and fix errors before it is used",
+            "to train staff",
+            "to choose a changeover method",
+            "to write the user guide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the test plan.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Test",
+          "Field",
+          "Test data",
+          "Type of data",
+          "Expected result"
+        ],
+        "rows": [
+          [
+            "1",
+            "Mark (0–100)",
+            "57",
+            "Normal",
+            "Accepted"
+          ],
+          [
+            "2",
+            "Mark (0–100)",
+            "100",
+            "?",
+            "Accepted"
+          ],
+          [
+            "3",
+            "Mark (0–100)",
+            "-5",
+            "Abnormal",
+            "?"
+          ],
+          [
+            "4",
+            "Mark (0–100)",
+            "abc",
+            "Abnormal",
+            "Error message"
+          ]
+        ],
+        "caption": "Part of a test plan"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of data is used in test 2?",
+          "options": [
+            "extreme",
+            "normal",
+            "abnormal",
+            "live"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the test plan.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Test",
+          "Field",
+          "Test data",
+          "Type of data",
+          "Expected result"
+        ],
+        "rows": [
+          [
+            "1",
+            "Mark (0–100)",
+            "57",
+            "Normal",
+            "Accepted"
+          ],
+          [
+            "2",
+            "Mark (0–100)",
+            "100",
+            "?",
+            "Accepted"
+          ],
+          [
+            "3",
+            "Mark (0–100)",
+            "-5",
+            "Abnormal",
+            "?"
+          ],
+          [
+            "4",
+            "Mark (0–100)",
+            "abc",
+            "Abnormal",
+            "Error message"
+          ]
+        ],
+        "caption": "Part of a test plan"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the expected result of test 3?",
+          "options": [
+            "rejected with an error message",
+            "accepted",
+            "rounded to 0",
+            "stored as 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Normal data should be accepted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For a field accepting ages 16 to 65, which is normal data?",
+          "options": [
+            "30",
+            "16",
+            "70",
+            "twenty"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Extreme data is at the boundary.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For a field accepting ages 16 to 65, which is extreme data?",
+          "options": [
+            "65",
+            "40",
+            "66",
+            "-1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Abnormal data should be rejected.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For a field accepting ages 16 to 65, which is abnormal data?",
+          "options": [
+            "80",
+            "16",
+            "65",
+            "35"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Live data is real data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is live data?",
+          "options": [
+            "real data from the organisation, used to test the system",
+            "data made up for testing",
+            "data that is always wrong",
+            "data that has been deleted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Systems are built in modules.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are systems tested in modules first?",
+          "options": [
+            "errors are easier to find in small parts",
+            "modules are never joined",
+            "it avoids testing",
+            "modules need no data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Test plans record actual results.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What should happen if the actual result differs from the expected result?",
+          "options": [
+            "the error is fixed and the test is repeated",
+            "the test plan is thrown away",
+            "the expected result is changed to match",
+            "the system is installed anyway"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A test plan is written before testing.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which column is not usually part of a test plan?",
+          "options": [
+            "staff salary",
+            "test data",
+            "expected result",
+            "actual result"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Development creates the system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens in the development stage?",
+          "options": [
+            "the system is created, e.g. database tables, forms and validation built",
+            "staff are interviewed",
+            "the old system is observed",
+            "the system is evaluated by users"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Testing uses different data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are normal, extreme and abnormal data all used?",
+          "options": [
+            "to check the system accepts valid data and rejects invalid data correctly",
+            "to fill the database",
+            "to slow the system down",
+            "to choose the changeover method"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Whole systems are tested too.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the whole system tested after testing each module?",
+          "options": [
+            "to check the modules work together correctly",
+            "modules never have errors",
+            "to save time",
+            "to delete test data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A field accepts marks from 0 to 100 and the tester enters 57.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What should happen?",
+          "options": [
+            "the mark is accepted",
+            "an error message appears",
+            "the mark is rounded to 60",
+            "the record is deleted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Test data includes normal, extreme and abnormal data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe each type of test data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Normal: valid data within the range that should be accepted."
+            },
+            {
+              "code": "B1",
+              "text": "Extreme: valid data at the boundaries of the range, which should be accepted."
+            },
+            {
+              "code": "B1",
+              "text": "Abnormal: invalid data that should be rejected."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A quiz app asks players to rate a question with a whole number from 1 to 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest one item of normal, one of extreme and one of abnormal test data for the rating box.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Normal: 5 (any 2–9)"
+            },
+            {
+              "code": "B1",
+              "text": "Extreme: 1 or 10"
+            },
+            {
+              "code": "B1",
+              "text": "Abnormal: 0/11/abc/5.5"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school tests its new system with live data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why live data is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It shows how the system copes with real data and real volumes."
+            },
+            {
+              "code": "B1",
+              "text": "Results can be compared with the old system’s known results."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A test plan is used during testing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what a test plan contains.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "What is being tested and the test data."
+            },
+            {
+              "code": "B1",
+              "text": "Type of data, expected result and actual result/remedial action."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Testing found that the value 0 was accepted in a field that should only accept 1 to 100.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what has gone wrong and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The range check is set incorrectly (e.g. ≥0 instead of ≥1)."
+            },
+            {
+              "code": "B1",
+              "text": "Change the validation rule and retest with 0, 1 and 100."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Development of a database includes several tasks.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two tasks carried out during development. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Create tables/fields."
+            },
+            {
+              "code": "B1",
+              "text": "Set data types."
+            },
+            {
+              "code": "B1",
+              "text": "Build forms/reports/queries."
+            },
+            {
+              "code": "B1",
+              "text": "Add validation."
+            },
+            {
+              "code": "B1",
+              "text": "Set up relationships/key fields."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Testing should be planned before the system is built.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tests can be based on the design/requirements."
+            },
+            {
+              "code": "B1",
+              "text": "All parts are covered and nothing is forgotten."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table is part of a test plan for a Mark field that accepts 0 to 100.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Test",
+          "Field",
+          "Test data",
+          "Type of data",
+          "Expected result"
+        ],
+        "rows": [
+          [
+            "1",
+            "Mark (0–100)",
+            "57",
+            "Normal",
+            "Accepted"
+          ],
+          [
+            "2",
+            "Mark (0–100)",
+            "100",
+            "?",
+            "Accepted"
+          ],
+          [
+            "3",
+            "Mark (0–100)",
+            "-5",
+            "Abnormal",
+            "?"
+          ],
+          [
+            "4",
+            "Mark (0–100)",
+            "abc",
+            "Abnormal",
+            "Error message"
+          ]
+        ],
+        "caption": "Part of a test plan"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the missing type of data for test 2.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Extreme"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the missing expected result for test 3.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rejected/error message"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one more item of extreme data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A date-of-birth field accepts students aged 11 to 18.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item of normal test data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A date making the student 12–17"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item of abnormal test data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A future date/a date making them 5/text"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the expected result is written before testing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the actual result can be compared fairly."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A company tests its new payroll system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why it uses data from last month’s payroll.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is real (live) data with realistic volumes."
+            },
+            {
+              "code": "B1",
+              "text": "The correct results are already known, so the new outputs can be checked against them."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why abnormal data is still tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To make sure invalid data is rejected and does not cause errors/crashes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Testing is done in stages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why each module is tested separately first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Errors are easier to find/fix in a small section."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the complete system is then tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check data passes correctly between modules."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A test shows an actual result different from the expected result.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what the developer should do.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Find the cause, correct the error and repeat the test."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the test must be repeated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check the fix works and has not caused new errors."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For a field accepting 1 to 50, classify each item of test data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "50",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Extreme"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "23",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Normal"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "75",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Abnormal"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Users help to test a new booking system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one benefit of involving users in testing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They use it as in real life and spot usability problems."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one thing they could test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Making/cancelling a booking; printing tickets; searching"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A developer tests a field that accepts prices from 0.01 to 999.99.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two items of extreme data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.01"
+            },
+            {
+              "code": "B1",
+              "text": "999.99"
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item of abnormal data and its expected result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1000/0/-5/abc: rejected with error message"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Development of a spreadsheet model includes testing formulas.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test a formula.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enter data with known results and compare with a hand calculation."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one error testing could find.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wrong cell reference; wrong operator; missing brackets"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Test results are recorded.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why test results are kept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Evidence the system was tested; used for documentation/evaluation; to track fixes"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one way of recording evidence.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Screenshots/printouts in a test log"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A system passes all tests with test data but fails with live data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason this could happen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Live data has cases/volumes not covered by test data."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how to prevent this in future.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use more realistic/varied test data including large volumes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the test plan.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Test",
+          "Field",
+          "Test data",
+          "Type of data",
+          "Expected result"
+        ],
+        "rows": [
+          [
+            "1",
+            "Mark (0–100)",
+            "57",
+            "Normal",
+            "Accepted"
+          ],
+          [
+            "2",
+            "Mark (0–100)",
+            "100",
+            "?",
+            "Accepted"
+          ],
+          [
+            "3",
+            "Mark (0–100)",
+            "-5",
+            "Abnormal",
+            "?"
+          ],
+          [
+            "4",
+            "Mark (0–100)",
+            "abc",
+            "Abnormal",
+            "Error message"
+          ]
+        ],
+        "caption": "Part of a test plan"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the type of data in test 4.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Abnormal"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the validation check being tested by test 4.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Type check"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Boundary testing checks limits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For a field accepting 1 to 100, which pair is extreme data?",
+          "options": [
+            "1 and 100",
+            "0 and 101",
+            "50 and 51",
+            "-1 and 1000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A developer builds and tests a new online form.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to test that the presence check works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Leave the required field blank and try to submit."
+            },
+            {
+              "code": "B1",
+              "text": "Check that an error message appears and the data is not saved."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Testing may reveal the system is too slow.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test the speed of a system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enter large volumes of data/many users and time the responses."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one fix.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Upgrade hardware; improve queries/indexing"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Testing uses planned data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data is designed to be rejected?",
+          "options": [
+            "abnormal data",
+            "normal data",
+            "extreme data",
+            "live data"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Test plans list expected results.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In a test plan, what is the “actual result”?",
+          "options": [
+            "what really happened when the test was carried out",
+            "what the designer hoped would happen",
+            "the type of test data",
+            "the field name"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A developer tests the navigation of a website.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how she would test that all links work.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Click each link in turn."
+            },
+            {
+              "code": "B1",
+              "text": "Check that it opens the correct page and record the result in the test plan."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A spreadsheet should show an error if a price is negative.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one item of test data for this check.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "-1 (or any negative)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the expected result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An error message/the value is rejected."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

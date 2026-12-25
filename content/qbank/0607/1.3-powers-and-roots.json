@@ -1,0 +1,132 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.3",
+  "questions": [
+    {
+      "id": "0607-1.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "Find {{a}} cubed minus the cube root of {{b}}. Do not use a calculator.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 2,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "name": "c",
+            "min": 2,
+            "max": 5,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "b",
+            "expr": "c * c * c"
+          },
+          {
+            "name": "ans",
+            "expr": "a * a * a - c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{a}}³ and ∛{{b}} = {{c}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{a}}³ − {{c}} = {{ans}}",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-1.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use your knowledge of powers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the value of 3⁴?",
+          "options": [
+            "81",
+            "12",
+            "64",
+            "27"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-1.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cube-shaped box has a volume of {{V}} cm³.",
+      "template": {
+        "vars": [
+          {
+            "name": "s",
+            "min": 4,
+            "max": 15,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "V",
+            "expr": "s * s * s"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of one edge.",
+          "answer": "s",
+          "points": [
+            {
+              "code": "M1",
+              "text": "∛{{V}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{s}}"
+            }
+          ],
+          "working": "∛{{V}} = {{s}} cm",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

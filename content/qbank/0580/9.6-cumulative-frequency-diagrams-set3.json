@@ -1,0 +1,2477 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.6",
+  "questions": [
+    {
+      "id": "0580-9.6-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cumulative frequency is a running total.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the cumulative frequency for t ≤ 30?",
+          "options": [
+            "42",
+            "22",
+            "20",
+            "54"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Plot cumulative frequency at the upper class boundary.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point should be plotted for the class 20 < t ≤ 30?",
+          "options": [
+            "(30, 42)",
+            "(25, 22)",
+            "(20, 42)",
+            "(30, 22)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The median is at half the total frequency.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Read the median from the curve.",
+          "options": [
+            "About 25 min",
+            "About 30 min",
+            "About 20 min",
+            "About 35 min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The lower quartile is at ¼ of the total frequency.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Read the lower quartile.",
+          "options": [
+            "About 16 min",
+            "About 10 min",
+            "About 25 min",
+            "About 20 min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "IQR = UQ − LQ.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Estimate the interquartile range.",
+          "options": [
+            "About 16 min",
+            "About 25 min",
+            "About 50 min",
+            "About 8 min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read across from a time to find how many are below it.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many students spent 35 minutes or less?",
+          "options": [
+            "About 48",
+            "About 54",
+            "About 42",
+            "About 12"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the apple masses curve.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the median mass of the apples?",
+          "options": [
+            "About 157 g",
+            "About 141 g",
+            "About 172 g",
+            "About 120 g"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find how many are above a value.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many apples weigh more than 170 g?",
+          "options": [
+            "About 23",
+            "About 57",
+            "About 10",
+            "About 70"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Percentiles divide data into 100 parts.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For 60 students, which cumulative frequency gives the 90th percentile?",
+          "options": [
+            "54",
+            "90",
+            "6",
+            "45"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A steep part of the curve shows many values in that interval.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which interval is the curve steepest?",
+          "options": [
+            "20 to 30 min",
+            "0 to 10 min",
+            "40 to 50 min",
+            "10 to 20 min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-021",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the table of homework times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the cumulative frequency for t ≤ 40.",
+          "answer": 54,
+          "points": [
+            {
+              "code": "A1",
+              "text": "54"
+            }
+          ],
+          "working": "6 + 14 + 22 + 12 = 54"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-022",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the cumulative frequency curve of homework times.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the upper quartile.",
+          "answer": 33,
+          "points": [
+            {
+              "code": "A1",
+              "text": "33 min"
+            }
+          ],
+          "working": "read at 45 = 33 min",
+          "unit": "min",
+          "tolerance": 0.08
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-023",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the cumulative frequency curve of homework times.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate the number of students who spent more than 15 minutes.",
+          "answer": 47,
+          "points": [
+            {
+              "code": "M1",
+              "text": "60 − 13"
+            },
+            {
+              "code": "A1",
+              "text": "47"
+            }
+          ],
+          "working": "60 − 13 = 47",
+          "tolerance": 0.08
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-024",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the curve of apple masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate the interquartile range of the masses.",
+          "answer": 31,
+          "points": [
+            {
+              "code": "M1",
+              "text": "UQ ≈ 172, LQ ≈ 141"
+            },
+            {
+              "code": "A1",
+              "text": "31 g"
+            }
+          ],
+          "working": "UQ ≈ 172, LQ ≈ 141 = 31 g",
+          "unit": "g",
+          "tolerance": 0.15
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the curve of apple masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Apples over 150 g are graded large. Estimate the percentage of large apples.",
+          "answer": 61,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(80 − 31) ÷ 80"
+            },
+            {
+              "code": "A1",
+              "text": "61 %"
+            }
+          ],
+          "working": "(80 − 31) ÷ 80 = 61 %",
+          "unit": "%",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the table of homework times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Use the class midpoints to estimate the mean time.",
+          "answer": 24.666666666666668,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Σfx ÷ 60"
+            },
+            {
+              "code": "A1",
+              "text": "24.7 min"
+            }
+          ],
+          "working": "Σfx ÷ 60 = 24.7 min",
+          "unit": "min"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-027",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the cumulative frequency is plotted at the upper class boundary.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use an example.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The running total counts all values up to the end of the class."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. 42 students took 30 minutes or less, so (30, 42)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Group A has median 25 min and IQR 15 min. Group B has median 28 min and IQR 8 min.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the two groups.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group B spent longer on average (higher median)."
+            },
+            {
+              "code": "B1",
+              "text": "Group B’s times were more consistent (smaller IQR)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Describe how to find the 80th percentile from a cumulative frequency curve of 60 values.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the steps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Find 80% of 60 = 48 on the cumulative frequency axis."
+            },
+            {
+              "code": "B1",
+              "text": "Read across to the curve and down to the value axis."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-030",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the time spent on homework by 60 students.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Complete the cumulative frequencies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6, 20, 42, 54, 60"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the points to plot.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0, 0), (10, 6), (20, 20), (30, 42), (40, 54), (50, 60)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class contains the median?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 < t ≤ 30"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-031",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The cumulative frequency curve shows the homework times of 60 students.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the median.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 25 min"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the IQR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 33 − 16.5 = 16.5 min"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many students spent more than 40 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-032",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The cumulative frequency curve shows the masses of 80 apples.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the median mass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 157 g"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the lower quartile.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 141 g"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many apples weigh between 140 g and 160 g.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "44 − 18 = 26"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Heights (cm) of 40 plants: 0 < h ≤ 10 (3), 10 < h ≤ 20 (9), 20 < h ≤ 30 (15), 30 < h ≤ 40 (10), 40 < h ≤ 50 (3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the cumulative frequencies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3, 12, 27, 37, 40"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class contains the median?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20 < h ≤ 30"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which class contains the upper quartile?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30 < h ≤ 40"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two curves show exam marks. Boys: median 54, LQ 42, UQ 66. Girls: median 58, LQ 51, UQ 64.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the IQR for each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Boys 24; girls 13"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Compare the marks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Girls scored higher on average and were more consistent."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A cumulative frequency curve for 120 runners gives: 30 runners finish within 42 min, 60 within 48 min, 90 within 55 min.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the median time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "48 min"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the IQR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13 min"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-036",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the homework times curve.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the 10th percentile.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 10 min (6th value)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the 90th percentile.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 40 min (54th value)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A cumulative frequency curve levels off at the top.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does the final height of the curve tell you?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The total frequency."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does a flat part of the curve mean?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There are few or no values in that interval."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Ages of 200 people: the CF curve gives 50 people aged up to 24, 100 up to 37 and 150 up to 52.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the median age.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "37"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the IQR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "28"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-039",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the apple masses curve. Apples under 130 g are rejected.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many apples are rejected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 11"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What percentage is this?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 14%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Times (s) for 50 swimmers: 60 < t ≤ 70 (4), 70 < t ≤ 80 (13), 80 < t ≤ 90 (20), 90 < t ≤ 100 (10), 100 < t ≤ 110 (3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the cumulative frequencies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4, 17, 37, 47, 50"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the median by interpolation within its class.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "80 + (25 − 17)/20 × 10 = 84 s"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-041",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the homework times curve. The top 20% of students by time get a merit.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many students get a merit?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the minimum time needed for a merit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 35 min (48th value)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two classes take the same test. Class X: median 62, IQR 20. Class Y: median 62, IQR 9.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the same about the classes?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The median (average)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is different?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Class X is more spread out."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-043",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The upper quartile is at ¾ of the total.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For 80 apples, which cumulative frequency gives the upper quartile?",
+          "options": [
+            "60",
+            "20",
+            "40",
+            "75"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-044",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the curve of apple masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Estimate the number of apples with mass at most 145 g.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24"
+            }
+          ],
+          "working": "read at 145 = 24",
+          "tolerance": 0.15
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the median read from a cumulative frequency curve is only an estimate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Refer to grouped data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The curve is drawn from grouped data."
+            },
+            {
+              "code": "B1",
+              "text": "The exact values within each class are not known."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-046",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The median is the value halfway through the data.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For 60 students, which cumulative frequency gives the median?",
+          "options": [
+            "30",
+            "60",
+            "15",
+            "45"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-047",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the homework times table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Time t (min)",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30",
+          "30 < t ≤ 40",
+          "40 < t ≤ 50"
+        ],
+        "rows": [
+          [
+            "Frequency",
+            "6",
+            "14",
+            "22",
+            "12",
+            "6"
+          ]
+        ],
+        "caption": "Time spent on homework by 60 students"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many students spent more than 30 minutes?",
+          "answer": 18,
+          "points": [
+            {
+              "code": "A1",
+              "text": "18"
+            }
+          ],
+          "working": "12 + 6 = 18"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-048",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the curve of apple masses.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Mass (g)",
+          "min": 100,
+          "max": 200,
+          "step": 20
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 80,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                100,
+                0
+              ],
+              [
+                120,
+                5
+              ],
+              [
+                140,
+                18
+              ],
+              [
+                160,
+                44
+              ],
+              [
+                180,
+                70
+              ],
+              [
+                200,
+                80
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of the masses of 80 apples"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Estimate the 10th and 90th percentiles of the masses.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10th percentile (8th apple): about 125 g"
+            },
+            {
+              "code": "B1",
+              "text": "90th percentile (72nd apple): about 184 g"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-049",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the cumulative frequency curve of homework times.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Time (min)",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "y": {
+          "label": "Cumulative frequency",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                42
+              ],
+              [
+                40,
+                54
+              ],
+              [
+                50,
+                60
+              ]
+            ],
+            "style": "curve",
+            "label": "Cumulative frequency"
+          }
+        ],
+        "caption": "Cumulative frequency curve of homework times for 60 students"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many students spent between 15 and 35 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "48 − 13 = 35"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What percentage is this, to 3 s.f.?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "58.3%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-9.6-050",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cumulative frequency curve always increases or stays level.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why can a cumulative frequency curve never go down?",
+          "options": [
+            "Frequencies are added, never subtracted",
+            "The data are discrete",
+            "The median is in the middle",
+            "The axes start at zero"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

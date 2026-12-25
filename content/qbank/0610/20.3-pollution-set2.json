@@ -1,0 +1,241 @@
+{
+  "subject": "0610",
+  "topicId": "0610-20.3",
+  "questions": [
+    {
+      "id": "0610-20.3-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fertiliser runs into a lake.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the first stage of eutrophication?",
+          "options": [
+            "rapid growth of algae",
+            "death of fish",
+            "increase in decomposing bacteria",
+            "oxygen levels fall"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Samples of river water are taken at five sites. Untreated sewage enters the river at site B.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "site",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "rows": [
+          [
+            "dissolved oxygen / mg per dm³",
+            "9.0",
+            "8.5",
+            "2.0",
+            "5.0",
+            "8.0"
+          ],
+          [
+            "number of fish caught",
+            "12",
+            "10",
+            "0",
+            "3",
+            "9"
+          ]
+        ],
+        "caption": "River survey"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the oxygen concentration changes downstream from site B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It falls sharply after B (lowest at C) and then gradually recovers at D and E."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the oxygen concentration falls at site C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bacteria feed on the sewage and multiply."
+            },
+            {
+              "code": "B1",
+              "text": "They respire aerobically, using up dissolved oxygen."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why there are no fish at site C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is too little oxygen for fish to respire."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plastic waste is found in oceans.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why non-biodegradable plastics are a problem in the oceans.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are not broken down by decomposers, so they persist for a very long time."
+            },
+            {
+              "code": "B1",
+              "text": "Animals become entangled or eat them, which can kill them."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Burning fossil fuels releases gases into the air.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which gas is a main cause of acid rain?",
+          "options": [
+            "sulfur dioxide",
+            "carbon dioxide",
+            "methane",
+            "oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Methane and carbon dioxide are greenhouse gases.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how increasing levels of these gases can cause climate change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They absorb (trap) infrared radiation (heat) radiated from the Earth."
+            },
+            {
+              "code": "B1",
+              "text": "More gas traps more heat, so the average temperature rises (enhanced greenhouse effect)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Female contraceptive hormones can enter rivers in treated sewage.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What effect can they have on aquatic life?",
+          "options": [
+            "feminisation of male fish",
+            "increased growth of algae",
+            "acidification of water",
+            "faster transpiration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cattle farming releases a greenhouse gas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which gas?",
+          "options": [
+            "methane",
+            "sulfur dioxide",
+            "nitrogen",
+            "oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

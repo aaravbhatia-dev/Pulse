@@ -1,0 +1,203 @@
+{
+  "subject": "0620",
+  "topicId": "0620-8.3",
+  "questions": [
+    {
+      "id": "0620-8.3-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "A student adds aqueous solutions of halogens to aqueous solutions of potassium halides and records the colour after mixing.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "halogen added",
+          "potassium chloride",
+          "potassium bromide",
+          "potassium iodide"
+        ],
+        "rows": [
+          [
+            "chlorine",
+            "—",
+            "orange",
+            "brown"
+          ],
+          [
+            "bromine",
+            "no change",
+            "—",
+            "brown"
+          ],
+          [
+            "iodine",
+            "no change",
+            "no change",
+            "—"
+          ]
+        ],
+        "caption": "Colour after mixing"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the results to place chlorine, bromine and iodine in order of reactivity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "chlorine > bromine > iodine"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the colour change when chlorine is added to potassium bromide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chlorine displaces bromine from potassium bromide; bromine is orange."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the balanced equation for this reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cl₂ + 2KBr → 2KCl + Br₂"
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-8.3-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Astatine is below iodine in Group VII.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the most likely description of astatine?",
+          "options": [
+            "a black solid, less reactive than iodine",
+            "a green gas, more reactive than chlorine",
+            "a red liquid, more reactive than bromine",
+            "a colourless gas, less reactive than iodine"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.3-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Write",
+        "Explain"
+      ],
+      "stem": "Bromine water is added to aqueous sodium iodide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the ionic equation for the reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Br₂ + 2I⁻ → 2Br⁻ + I₂"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of electrons, why this is a redox reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Iodide ions lose electrons (oxidised)."
+            },
+            {
+              "code": "B1",
+              "text": "Bromine gains electrons (reduced)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-8.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The halogens show trends down the group.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does colour change down Group VII?",
+          "options": [
+            "It gets darker.",
+            "It gets lighter.",
+            "It stays the same.",
+            "All halogens are colourless."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.3-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Fluorine is more reactive than chlorine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain this in terms of electronic structure.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fluorine has fewer shells, so the outer shell is closer to the nucleus and less shielded."
+            },
+            {
+              "code": "B1",
+              "text": "There is a stronger attraction for an extra electron, so it gains an electron more easily."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

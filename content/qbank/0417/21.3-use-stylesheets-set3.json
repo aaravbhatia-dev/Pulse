@@ -1,0 +1,1459 @@
+{
+  "subject": "0417",
+  "topicId": "0417-21.3",
+  "questions": [
+    {
+      "id": "0417-21.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CSS controls presentation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which CSS declaration makes text red?",
+          "options": [
+            "color: red;",
+            "text: red;",
+            "font-color = red",
+            "<red>"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stylesheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which selector styles every element with class=\"notice\"?",
+          "options": [
+            ".notice",
+            "#notice",
+            "notice",
+            "*notice"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stylesheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which element is styled by line 4?",
+          "options": [
+            "the element with id=\"footer\"",
+            "every footer element",
+            "every element with class=\"footer\"",
+            "the body"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Generic font families are fallbacks.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is sans-serif included after Arial on line 1?",
+          "options": [
+            "the browser uses any sans-serif font if Arial is not available",
+            "it makes text bold",
+            "it changes the colour",
+            "it is a comment"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hex colours use six digits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What colour is #FFFFFF?",
+          "options": [
+            "white",
+            "black",
+            "red",
+            "blue"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Inline styles have high priority.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A paragraph is blue in the external stylesheet and has style=\"color: green\" inline. What colour is it?",
+          "options": [
+            "green",
+            "blue",
+            "black",
+            "red"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Stylesheets are linked in the head.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line links an external stylesheet called site.css?",
+          "options": [
+            "<link rel=\"stylesheet\" href=\"site.css\">",
+            "<style src=\"site.css\">",
+            "<css>site.css</css>",
+            "<a href=\"site.css\">"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CSS rules have selectors and declarations.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In h1 { color: navy; }, what is h1?",
+          "options": [
+            "the selector",
+            "the property",
+            "the value",
+            "the comment"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Internal styles beat external ones when later.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "An external stylesheet sets h2 to black. An internal style block after it sets h2 to purple. What colour is h2?",
+          "options": [
+            "purple",
+            "black",
+            "blue",
+            "default"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Comments explain CSS.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a CSS comment?",
+          "options": [
+            "/* main menu */",
+            "<!-- main menu -->",
+            "// main menu",
+            "# main menu"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Units size elements.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does width: 50% mean for an image?",
+          "options": [
+            "half the width of its containing element",
+            "50 pixels wide",
+            "half its original file size",
+            "50 times larger"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Margins and padding differ.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is padding?",
+          "options": [
+            "space between an element’s content and its border",
+            "space outside the border",
+            "the border colour",
+            "the font size"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the stylesheet.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What alignment does line 2 give to h1 headings?",
+          "options": [
+            "centre",
+            "left",
+            "right",
+            "justify"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "CSS selectors include classes and ids.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between a class selector and an id selector.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A class (.name) can be applied to many elements."
+            },
+            {
+              "code": "B1",
+              "text": "An id (#name) identifies one unique element."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "CSS can be written in three places.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the difference between external, internal and inline CSS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "External: in a separate .css file linked to many pages."
+            },
+            {
+              "code": "B1",
+              "text": "Internal: in a <style> block in the head of one page."
+            },
+            {
+              "code": "B1",
+              "text": "Inline: in a style attribute on a single element."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A website’s house style must apply to every page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an external stylesheet is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "One file controls the look of all pages."
+            },
+            {
+              "code": "B1",
+              "text": "A change in the file updates every page/consistency."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "All h2 headings must be dark blue, 24 pixels and in a serif font.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write the CSS rule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "h2 { color: #00008B; font-size: 24px;"
+            },
+            {
+              "code": "B1",
+              "text": "font-family: \"Times New Roman\", serif; }"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A stylesheet in a css folder is linked from pages in the main folder.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why href=\"css/style.css\" is used rather than a full computer path.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is a relative path that works wherever the site folder is stored/uploaded."
+            },
+            {
+              "code": "B1",
+              "text": "A full path to the developer’s computer would not exist on the server."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The box model controls spacing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the order of content, padding, border and margin from inside to outside.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Content, then padding around it, then the border."
+            },
+            {
+              "code": "B1",
+              "text": "Margin is outside the border."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hex colour codes are used in CSS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what #003366 means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It gives red, green and blue values in hexadecimal (00, 33, 66)."
+            },
+            {
+              "code": "B1",
+              "text": "Together they make a dark blue colour."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the external stylesheet style.css.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the colour and size of h1 headings.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "#003366 (dark blue), 32px"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML for a paragraph that uses the notice class.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<p class=\"notice\">…</p>"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what line 5 does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Images never become wider than their container, so they fit small screens."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The web designer edits style.css.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule that makes all paragraphs 16px with 1.5 line height.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "p { font-size: 16px; line-height: 1.5; }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Edit line 3 so notices also have a light yellow background.",
+          "points": [
+            {
+              "code": "B1",
+              "text": ".notice { color: #CC0000; font-weight: bold; background-color: #FFFFCC; }"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule giving the element with id=\"menu\" a 10px padding.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "#menu { padding: 10px; }"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A heading has style rules from three places: external (blue), internal (green) and inline (red).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the colour displayed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Red"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Inline styles override internal and external styles (cascade/specificity)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "CSS can style links.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule to remove the underline from links.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a { text-decoration: none; }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule to change link colour when the mouse is over it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a:hover { color: #FF6600; }"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the CSS property for each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Text colour",
+          "points": [
+            {
+              "code": "B1",
+              "text": "color"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Background colour",
+          "points": [
+            {
+              "code": "B1",
+              "text": "background-color"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Text size",
+          "points": [
+            {
+              "code": "B1",
+              "text": "font-size"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A table is styled with CSS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule that adds a 1px solid black border to table cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "td, th { border: 1px solid black; }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a rule that removes double borders.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "table { border-collapse: collapse; }"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A designer uses font-family: \"Brush Script MT\"; with no fallback.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the problem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "If the font is not installed, the browser uses a default font, changing the design."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Rewrite the declaration with a suitable fallback.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "font-family: \"Brush Script MT\", cursive;"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Several selectors can share one rule.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write one rule that makes h1, h2 and h3 use Georgia with a serif fallback.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "h1, h2, h3 { font-family: Georgia, serif; }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of grouping selectors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less repetition/easier to update"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Internal stylesheets are placed in the head.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the tags used to hold internal CSS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<style> … </style>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one situation where internal CSS is suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Single-page site/styles used only on one page"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A page must look good on phones.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a media query that sets body font size to 18px on screens up to 600px wide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "@media (max-width: 600px) { body { font-size: 18px; } }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what the media query does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Applies the rule only when the screen is 600px wide or less."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Margins can be set for each side.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a declaration giving 20px top and bottom and 10px left and right margins.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "margin: 20px 10px;"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a declaration that centres a fixed-width block horizontally.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "margin: 0 auto;"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Classes can be reused.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which HTML applies two classes, notice and large, to a paragraph?",
+          "options": [
+            "<p class=\"notice large\">",
+            "<p class=\"notice\" class=\"large\">",
+            "<p id=\"notice large\">",
+            "<p style=\"notice large\">"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Background images can be set with CSS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write a CSS rule to give the body a background image called sea.jpg in an images folder.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "body { background-image: url(\"images/sea.jpg\"); }"
+            },
+            {
+              "code": "B1",
+              "text": "Uses a relative path inside url()."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the stylesheet style.css.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Line",
+          "CSS"
+        ],
+        "rows": [
+          [
+            "1",
+            "body { font-family: Arial, sans-serif; background-color: #F5F5F5; }"
+          ],
+          [
+            "2",
+            "h1 { color: #003366; font-size: 32px; text-align: center; }"
+          ],
+          [
+            "3",
+            ".notice { color: #CC0000; font-weight: bold; }"
+          ],
+          [
+            "4",
+            "#footer { font-size: 12px; border-top: 1px solid #999999; }"
+          ],
+          [
+            "5",
+            "img { max-width: 100%; }"
+          ]
+        ],
+        "caption": "External stylesheet style.css"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the font size of the footer text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12px"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the border shown above the footer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A 1 pixel solid grey line at the top."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CSS declarations end with semicolons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which declaration is written correctly?",
+          "options": [
+            "font-size: 14px;",
+            "font-size = 14px",
+            "font-size 14px;",
+            "fontsize: 14 px"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An element has both a class rule and an id rule setting different colours.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which rule usually wins.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The id rule"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An id selector is more specific than a class selector."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Text can be transformed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which declaration displays text in capital letters without retyping it?",
+          "options": [
+            "text-transform: uppercase;",
+            "font-size: capital;",
+            "text-align: upper;",
+            "color: caps;"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Borders can be styled in CSS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write a CSS declaration for a 2px dashed red border.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "border: 2px dashed red;"
+            },
+            {
+              "code": "B1",
+              "text": "Width, style and colour given in one shorthand declaration."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A class rule .highlight should make text yellow on a black background.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the rule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": ".highlight { color: yellow; background-color: black; }"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write HTML that applies it to a span.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<span class=\"highlight\">…</span>"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-21.3-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Colours can be named.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a valid CSS colour value?",
+          "options": [
+            "navy",
+            "bluish",
+            "colour-1",
+            "darkish"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

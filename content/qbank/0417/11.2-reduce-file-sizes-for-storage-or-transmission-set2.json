@@ -1,0 +1,259 @@
+{
+  "subject": "0417",
+  "topicId": "0417-11.2",
+  "questions": [
+    {
+      "id": "0417-11.2-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A file is compressed so that the original can be restored exactly, with no data lost.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of compression is this?",
+          "options": [
+            "lossless",
+            "lossy",
+            "partial",
+            "encrypted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which file type uses lossy compression?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the file type.",
+          "options": [
+            ".jpg",
+            ".zip",
+            ".png",
+            ".txt"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spreadsheet of exam results needs to be made smaller for emailing.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method should be used?",
+          "options": [
+            "zip the file (lossless compression)",
+            "save it as a .jpg",
+            "reduce its colour depth",
+            "reduce its resolution"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which change will reduce the file size of a photograph?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the change.",
+          "options": [
+            "reducing the resolution",
+            "increasing the colour depth",
+            "adding more layers",
+            "saving it as an uncompressed .bmp"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Lossy and lossless compression are both used to reduce file sizes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between lossy and lossless compression.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossy compression permanently removes some data; the original cannot be recovered exactly."
+            },
+            {
+              "code": "B1",
+              "text": "Lossless compression keeps all the data so the original can be restored exactly."
+            },
+            {
+              "code": "B1",
+              "text": "Lossy usually gives smaller files."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain",
+        "Describe"
+      ],
+      "stem": "A web designer has a large photo to put on a home page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the file size of the photo should be reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large files make the web page load slowly."
+            },
+            {
+              "code": "B1",
+              "text": "Uses more of visitors’ data / server storage."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three ways to reduce the photo’s file size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduce the resolution/dimensions."
+            },
+            {
+              "code": "B1",
+              "text": "Crop unwanted parts."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce the colour depth."
+            },
+            {
+              "code": "B1",
+              "text": "Save as a compressed format such as .jpg."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Colour depth and resolution affect the size of an image file.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what is meant by colour depth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The number of bits used to store the colour of each pixel."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why reducing the colour depth reduces the file size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer bits are stored for each pixel."
+            },
+            {
+              "code": "B1",
+              "text": "So the total number of bits in the file is smaller."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A music service streams songs as compressed files.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why lossy compression is acceptable for music but not for a word-processed document.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small losses in sound quality are hardly noticed by listeners."
+            },
+            {
+              "code": "B1",
+              "text": "Losing data from a document would change or lose words/characters, so it must be lossless."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "subject": "0607",
+  "topicId": "0607-9.1",
+  "questions": [
+    {
+      "id": "0607-9.1-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A drawer has {{g}} black socks, {{y}} grey socks and 4 white socks. One sock is taken at random.",
+      "template": {
+        "vars": [
+          {
+            "name": "g",
+            "min": 3,
+            "max": 9,
+            "step": 1
+          },
+          {
+            "name": "y",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "p",
+            "expr": "(g + y) / (g + y + 4)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that it is not white, as a decimal.",
+          "answer": "p",
+          "points": [
+            {
+              "code": "M1",
+              "text": "black or grey out of total"
+            },
+            {
+              "code": "A1",
+              "text": "{{p}}"
+            }
+          ],
+          "working": "({{g}} + {{y}}) ÷ ({{g}} + {{y}} + 4)"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A card is picked at random from the numbers 1 to 20.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability it is a multiple of 4?",
+          "options": [
+            "1/4",
+            "1/5",
+            "1/3",
+            "1/20"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that a seed germinates is 0.82.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the probability that it does not germinate.",
+          "answer": 0.18,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.18"
+            }
+          ],
+          "working": "1 − 0.82"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag contains red, blue, green and yellow counters. The table gives the probabilities of picking each colour.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "outcome",
+          "red",
+          "blue",
+          "green",
+          "yellow"
+        ],
+        "rows": [
+          [
+            "probability",
+            "0.4",
+            "x",
+            "0.15",
+            "0.2"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find x.",
+          "answer": 0.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.75 + x = 1"
+            },
+            {
+              "code": "A1",
+              "text": "0.25"
+            }
+          ],
+          "working": "x = 0.25"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Events can be impossible, unlikely, even, likely or certain.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "An event has probability 0. What does this mean?",
+          "options": [
+            "it is impossible",
+            "it is certain",
+            "it is unlikely",
+            "it has an even chance"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "Two fair four-sided dice, each numbered 1 to 4, are rolled and the scores added.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Draw a sample space and find the probability of a total of 5.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "16 outcomes; totals of 5: (1,4), (2,3), (3,2), (4,1)"
+            },
+            {
+              "code": "A1",
+              "text": "P = 4/16 = 1/4"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two dice are rolled and the scores multiplied.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability that the product is 12?",
+          "options": [
+            "1/9",
+            "1/12",
+            "1/6",
+            "1/36"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Sara says: \"I’ve rolled a fair dice five times without a six, so I am bound to get a six next.\"",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the statement is wrong.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Each roll is independent; the probability is still 1/6."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "subject": "0580",
+  "topicId": "0580-7.3",
+  "questions": [
+    {
+      "id": "0580-7.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The vector v has components ({{x}}, {{y}}).",
+      "template": {
+        "vars": [
+          {
+            "name": "x",
+            "min": 1,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "y",
+            "min": 1,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "sqrt(x * x + y * y)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the magnitude of v.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "√({{x}}² + {{y}}²)"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "= {{ans}}"
+        }
+      ]
+    }
+  ]
+}

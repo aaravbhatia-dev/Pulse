@@ -1,0 +1,238 @@
+{
+  "subject": "0620",
+  "topicId": "0620-8.1",
+  "questions": [
+    {
+      "id": "0620-8.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Elements in the Periodic Table are arranged in a particular order.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In what order are they arranged?",
+          "options": [
+            "increasing proton number",
+            "increasing mass number",
+            "increasing number of neutrons",
+            "alphabetical order"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Element E is in Group VI of the Periodic Table.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the charge on the ion formed by E?",
+          "options": [
+            "2−",
+            "2+",
+            "6+",
+            "6−"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Predict"
+      ],
+      "stem": "Period 3 contains the elements sodium to argon.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the metallic character of the elements changes across Period 3.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From metals on the left (Na, Mg, Al) to non-metals on the right (Si is a metalloid, then P, S, Cl, Ar)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict whether the oxide of sulfur is acidic or basic and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Acidic: sulfur is a non-metal."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Elements in the same group have similar chemical properties.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They have the same number of outer-shell electrons.",
+            "They have the same number of shells.",
+            "They have the same proton number.",
+            "They have the same relative atomic mass."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "The table gives the electronic configurations of five elements, V to Z (not their real symbols).",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "element",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "rows": [
+          [
+            "electronic configuration",
+            "2,1",
+            "2,4",
+            "2,8",
+            "2,8,1",
+            "2,8,7"
+          ]
+        ],
+        "caption": "Electronic configurations"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which two elements are in the same group?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "V and Y (both have 1 outer electron)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which element is a noble gas?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X (full outer shell, 2,8)"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which element is in Period 3, Group VII?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Z (2,8,7)"
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An element is a shiny solid that conducts electricity. It is in Period 4.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where in Period 4 is it most likely to be found?",
+          "options": [
+            "on the left or in the centre",
+            "on the far right",
+            "in Group VIII",
+            "in Group VII"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-8.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Predict",
+        "Explain"
+      ],
+      "stem": "Selenium is in Group VI, below sulfur.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict the formula of the compound formed between hydrogen and selenium. Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "H₂Se."
+            },
+            {
+              "code": "B1",
+              "text": "Selenium is in the same group as oxygen and sulfur (H₂O, H₂S), so it needs two electrons / forms Se²⁻."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

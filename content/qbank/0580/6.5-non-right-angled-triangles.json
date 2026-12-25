@@ -1,0 +1,122 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.5",
+  "questions": [
+    {
+      "id": "0580-6.5-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In triangle ABC, angle A = {{A}}°, angle B = {{B}}° and BC = {{a}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "A",
+            "min": 30,
+            "max": 70,
+            "step": 1
+          },
+          {
+            "name": "B",
+            "min": 40,
+            "max": 80,
+            "step": 1
+          },
+          {
+            "name": "a",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "a * sin(B) / sin(A)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Use the sine rule to find AC.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "AC = {{a}} sin {{B}}° ÷ sin {{A}}°"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "= {{ans}} cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Two sides of a triangle are {{a}} cm and {{b}} cm, and the angle between them is {{C}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 5,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "C",
+            "min": 30,
+            "max": 150,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "0.5 * a * b * sin(C)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the area of the triangle.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ab sin C"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "½ × {{a}} × {{b}} × sin {{C}}° = {{ans}}",
+          "unit": "cm²"
+        }
+      ]
+    }
+  ]
+}

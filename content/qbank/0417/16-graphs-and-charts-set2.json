@@ -1,0 +1,299 @@
+{
+  "subject": "0417",
+  "topicId": "0417-16",
+  "questions": [
+    {
+      "id": "0417-16-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A shop wants to show what percentage of its sales came from each of five departments.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart is most suitable?",
+          "options": [
+            "a pie chart",
+            "a line graph",
+            "a scatter graph",
+            "a table of formulas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A scientist records temperature every hour for 24 hours and wants to show the trend.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart is most suitable?",
+          "options": [
+            "a line graph",
+            "a pie chart",
+            "a single bar",
+            "a radar chart with no labels"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A chart shows only one data series: monthly rainfall.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which element should be removed?",
+          "options": [
+            "the legend",
+            "the chart title",
+            "the axis titles",
+            "the category labels"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A teacher wants to see if there is a relationship between hours of revision and test score for 30 students.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart should be used?",
+          "options": [
+            "a scatter graph",
+            "a pie chart",
+            "a line graph joining the students in name order",
+            "a stacked bar chart of names"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "List",
+        "Explain"
+      ],
+      "stem": "A bar chart compares the sales of four ice-cream flavours.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Flavour",
+          "Vanilla",
+          "Chocolate",
+          "Strawberry",
+          "Mint"
+        ],
+        "rows": [
+          [
+            "Number sold",
+            "512",
+            "498",
+            "481",
+            "506"
+          ]
+        ],
+        "caption": "Ice-cream sales in July"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "List four labels the chart should have.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chart title."
+            },
+            {
+              "code": "B1",
+              "text": "x-axis title (e.g. Flavour)."
+            },
+            {
+              "code": "B1",
+              "text": "y-axis title (e.g. Number sold)."
+            },
+            {
+              "code": "B1",
+              "text": "Category labels for each bar."
+            },
+            {
+              "code": "B1",
+              "text": "Data labels / values (if required)."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "The sales are all between 480 and 520. Explain why setting the y-axis minimum to 450 could mislead a reader.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The differences look much bigger than they really are."
+            },
+            {
+              "code": "B1",
+              "text": "Readers may think one flavour sells several times more than another."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-16-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Name",
+        "Explain"
+      ],
+      "stem": "A company compares its sales in 2025 and 2026 for each month.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name a suitable type of chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Comparative (clustered) bar/column chart or line graph with two series."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a legend is needed on this chart.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There are two data series."
+            },
+            {
+              "code": "B1",
+              "text": "The legend shows which colour represents each year."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A pie chart shows how students travel to school.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to highlight the \"walk\" segment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Drag the segment out / extract (explode) it."
+            },
+            {
+              "code": "B1",
+              "text": "Or change its colour."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to show the percentage on each segment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add data labels."
+            },
+            {
+              "code": "B1",
+              "text": "Set them to show percentages."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-16-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chart compares rainfall (0–300 mm) and temperature (0–30 °C) for each month.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a secondary axis is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The two series have very different scales/units."
+            },
+            {
+              "code": "B1",
+              "text": "Using a second y-axis lets both series be seen clearly on the same chart."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

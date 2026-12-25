@@ -1,0 +1,106 @@
+{
+  "subject": "0625",
+  "topicId": "0625-3.3",
+  "questions": [
+    {
+      "id": "0625-3.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Different electromagnetic waves are used for communication.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which waves are used to communicate with satellites?",
+          "options": [
+            "microwaves",
+            "gamma rays",
+            "ultraviolet",
+            "X-rays"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-3.3-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "State"
+      ],
+      "stem": "A mobile phone network uses microwaves of frequency 1.8 × 10⁹ Hz. The speed of electromagnetic waves is 3.0 × 10⁸ m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the wavelength of the microwaves.",
+          "answer": 0.167,
+          "points": [
+            {
+              "code": "M1",
+              "text": "λ = v ÷ f"
+            },
+            {
+              "code": "A1",
+              "text": "0.17 m"
+            }
+          ],
+          "working": "3.0 × 10⁸ ÷ 1.8 × 10⁹ = 0.17 m",
+          "unit": "m"
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State one harmful effect of each: microwaves, ultraviolet, X-rays.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "microwaves: internal heating of body cells"
+            },
+            {
+              "code": "B1",
+              "text": "ultraviolet: damage to surface cells and eyes / skin cancer / eye conditions"
+            },
+            {
+              "code": "B1",
+              "text": "X-rays: mutation or damage to cells (cancer)"
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-3.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electromagnetic waves all share some properties.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which property is shared by all electromagnetic waves?",
+          "options": [
+            "They are transverse.",
+            "They are longitudinal.",
+            "They have the same frequency.",
+            "They need a medium to travel through."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

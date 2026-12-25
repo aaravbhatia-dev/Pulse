@@ -1,0 +1,212 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.12",
+  "questions": [
+    {
+      "id": "0580-2.12-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Differentiate"
+      ],
+      "stem": "Differentiate the polynomial y = 3x⁴ − 2x² + 5x − 9 with respect to x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the gradient function.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "12x³ − 4x + 5"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A curve has equation y = 2x² − 7x + 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the gradient of the curve at the point where x = 3.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "dy/dx = 4x − 7"
+            },
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "4(3) − 7 = 5"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-006",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The curve y = x² + 4x − 5 has one turning point.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find its coordinates and state whether it is a maximum or a minimum.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "2x + 4 = 0"
+            },
+            {
+              "code": "A1",
+              "text": "(−2, −9)"
+            },
+            {
+              "code": "A1",
+              "text": "minimum (coefficient of x² positive / d²y/dx² = 2 > 0)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A curve has equation y = x³ − 6x² + 9x + 2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find the coordinates of both turning points and determine their nature.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "3x² − 12x + 9 = 0 → x = 1, 3"
+            },
+            {
+              "code": "A1",
+              "text": "(1, 6) maximum"
+            },
+            {
+              "code": "A1",
+              "text": "(3, 2) minimum"
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The curve y = x² − 3x + 1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the equation of the tangent at the point (4, 5).",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient 2(4) − 3 = 5"
+            },
+            {
+              "code": "A1",
+              "text": "y = 5x − 15"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The gradient of the curve y = x³ − 2x is 10 at two points.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the positive x-coordinate of these points.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3x² − 2 = 10"
+            },
+            {
+              "code": "A1",
+              "text": "x = 2"
+            }
+          ],
+          "working": "x² = 4"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.12-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "An open box has volume V = 4x³ − 24x² + 36x cm³, where 0 < x < 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find the value of x that gives the maximum volume.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "dV/dx = 36 − 48x + 12x² = 0"
+            },
+            {
+              "code": "M1",
+              "text": "x² − 4x + 3 = 0 → x = 1 or 3"
+            },
+            {
+              "code": "A1",
+              "text": "x = 1 (maximum; x = 3 gives V = 0)"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "subject": "0610",
+  "topicId": "0610-9.2",
+  "questions": [
+    {
+      "id": "0610-9.2-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student measures her pulse rate before, during and after five minutes of exercise.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0 (rest)",
+          "2",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13"
+        ],
+        "rows": [
+          [
+            "pulse rate / beats per minute",
+            "70",
+            "125",
+            "140",
+            "110",
+            "88",
+            "74",
+            "70"
+          ]
+        ],
+        "caption": "Pulse rate (exercise from 0 to 5 min)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the changes in pulse rate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rises from 70 at rest to a maximum of about 140 during exercise."
+            },
+            {
+              "code": "B1",
+              "text": "Falls after exercise, returning to resting rate by about 8 minutes."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the pulse rate stays high for a few minutes after exercise.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To carry lactic acid to the liver / supply oxygen to repay the oxygen debt."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how she could make her results more reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat the experiment and calculate means / use a pulse monitor."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-9.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Coronary arteries supply the heart muscle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do they supply?",
+          "options": [
+            "oxygen and glucose",
+            "carbon dioxide and urea",
+            "deoxygenated blood",
+            "lymph"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-9.2-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "The cardiac cycle includes contraction of the atria and ventricles.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what happens to the valves when the ventricles contract.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The atrioventricular valves close (stopping backflow into the atria)."
+            },
+            {
+              "code": "B1",
+              "text": "The semilunar valves open, letting blood into the arteries."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the walls of the atria are thinner than the walls of the ventricles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The atria only pump blood a short distance into the ventricles, at low pressure."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-9.2-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A patient has a partly blocked coronary artery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two treatments for coronary heart disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stent: a mesh tube inserted to hold the artery open (after angioplasty)."
+            },
+            {
+              "code": "B1",
+              "text": "Bypass surgery: a blood vessel from elsewhere is used to go around the blockage / aspirin to reduce clotting."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-9.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The septum is a wall of muscle in the heart.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its function?",
+          "options": [
+            "to keep oxygenated and deoxygenated blood separate",
+            "to pump blood to the lungs",
+            "to stop blood flowing back into the atria",
+            "to supply oxygen to heart muscle"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

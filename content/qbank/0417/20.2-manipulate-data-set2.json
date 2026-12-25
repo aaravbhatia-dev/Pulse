@@ -1,0 +1,268 @@
+{
+  "subject": "0417",
+  "topicId": "0417-20.2",
+  "questions": [
+    {
+      "id": "0417-20.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spreadsheet shows only rows where the Region column is “North”; the other rows are hidden.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What has been applied?",
+          "options": [
+            "a filter",
+            "a sort",
+            "conditional formatting",
+            "a chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell A1 contains 7.468. Cell B1 contains =ROUND(A1,1).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What value is stored in B1?",
+          "options": [
+            "7.5",
+            "7.4",
+            "7.47",
+            "7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cell A1 contains 9.85.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does =INT(A1) display?",
+          "options": [
+            "9",
+            "10",
+            "9.9",
+            "9.85"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A spreadsheet lists 400 cars for sale with the columns Make, Model, Year, Mileage and Price.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to sort the data by Make in ascending order and then by Price in descending order within each Make.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select all the data (including every column)."
+            },
+            {
+              "code": "B1",
+              "text": "Use custom sort."
+            },
+            {
+              "code": "B1",
+              "text": "First level: Make, A–Z."
+            },
+            {
+              "code": "B1",
+              "text": "Second level: Price, largest to smallest."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to show only cars made after 2020 with a mileage below 30 000.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply a filter/AutoFilter."
+            },
+            {
+              "code": "B1",
+              "text": "Year: greater than 2020."
+            },
+            {
+              "code": "B1",
+              "text": "Mileage: less than 30000 (both conditions applied)."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-20.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "ROUND and number formatting both change how many decimal places are seen.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between using =ROUND(A1,2) and formatting A1 to 2 decimal places.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "ROUND changes the value actually stored/used in calculations."
+            },
+            {
+              "code": "B1",
+              "text": "Formatting only changes how the value is displayed; the full value is still used."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this difference matters when adding a column of prices.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Formatted values may appear not to add up because the hidden decimals are still included."
+            },
+            {
+              "code": "B1",
+              "text": "ROUND makes the total match the displayed values."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain",
+        "Give",
+        "Describe"
+      ],
+      "stem": "A spreadsheet model is used to answer “what if” questions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what a \"what if\" question is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changing an input value to see the effect on the results."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example for a school trip budget model.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "What if the coach cost rises by 10%? / what if 5 more students go? — see the effect on cost per student."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the model should be tested.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use normal, abnormal and extreme test data."
+            },
+            {
+              "code": "B1",
+              "text": "Compare results with values calculated by hand / expected results."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-20.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A user sorts only the Surname column of a spreadsheet that also holds forenames and phone numbers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the problem this causes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The surnames are reordered but the other columns are not."
+            },
+            {
+              "code": "B1",
+              "text": "So each surname no longer matches the correct forename/phone number — the data is corrupted."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2772 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.1",
+  "questions": [
+    {
+      "id": "0625-1.7.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy can be stored in different ways.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which energy store increases when a book is lifted onto a high shelf?",
+          "options": [
+            "gravitational potential",
+            "kinetic",
+            "elastic",
+            "nuclear"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A stretched catapult is about to be released.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which store is most of its energy?",
+          "options": [
+            "elastic (strain)",
+            "chemical",
+            "kinetic",
+            "thermal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Food, fuels and batteries all store energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this store called?",
+          "options": [
+            "chemical",
+            "nuclear",
+            "elastic",
+            "electrostatic"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sankey diagram shows energy transfers in a filament lamp.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              44.5,
+              270,
+              49.0,
+              231.0,
+              49.0,
+              231.0,
+              210,
+              190.5,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "electrical 100 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "light 10 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              237.0,
+              200
+            ],
+            "s": "thermal 90 J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for a filament lamp: 100 J of electrical energy in, 10 J useful light out to the right, 90 J wasted as thermal energy downwards."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage of the energy is usefully transferred?",
+          "options": [
+            "10%",
+            "90%",
+            "100%",
+            "9%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy can be transferred between stores in different ways.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is NOT a way in which energy is transferred?",
+          "options": [
+            "by gravitational potential",
+            "mechanically (by forces)",
+            "electrically (by currents)",
+            "by heating"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a pendulum swinging from X to Z.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              100,
+              22,
+              60,
+              8
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              195.0,
+              142.58330249197704
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              195.0,
+              142.58330249197704,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              130,
+              170
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              65,
+              142.6
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              65,
+              142.6,
+              8
+            ],
+            "dash": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              160,
+              8
+            ],
+            "dash": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              130,
+              30,
+              130,
+              240,
+              300
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              146
+            ],
+            "s": "X",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              130,
+              186
+            ],
+            "s": "Y",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              146
+            ],
+            "s": "Z",
+            "size": "s"
+          }
+        ],
+        "alt": "A pendulum bob released from position X, swinging through the lowest point Y to position Z on the other side."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At which position is the kinetic energy of the bob greatest?",
+          "options": [
+            "Y",
+            "X",
+            "Z",
+            "It is the same at X, Y and Z."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The principle of conservation of energy is an important law of physics.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does it state?",
+          "options": [
+            "Energy cannot be created or destroyed, only transferred between stores.",
+            "Energy is always transferred usefully.",
+            "Energy is destroyed by friction.",
+            "Wasted energy eventually disappears."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sankey diagram shows energy transfers in an electric motor.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              71.5,
+              270,
+              103.0,
+              177.0,
+              103.0,
+              177.0,
+              210,
+              163.5,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "electrical 500 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "kinetic 350 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              183.0,
+              200
+            ],
+            "s": "thermal + sound ? J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for an electric motor: 500 J of electrical energy in, 350 J useful kinetic energy to the right, the rest wasted downwards as thermal and sound energy."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much energy is wasted?",
+          "options": [
+            "150 J",
+            "350 J",
+            "500 J",
+            "850 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car of mass 800 kg travels at 20 m/s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its kinetic energy?",
+          "options": [
+            "160 000 J",
+            "8000 J",
+            "16 000 J",
+            "320 000 J"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Ek = ½ × 800 × 20² = 160 000 J."
+    },
+    {
+      "id": "0625-1.7.1-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A 2.0 kg box is lifted 3.0 m. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gain in gravitational potential energy?",
+          "options": [
+            "59 J",
+            "6.0 J",
+            "29 J",
+            "20 J"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ball is released from rest at A on the smooth ramp shown. g = 9.8 N/kg; friction and air resistance are negligible.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              10,
+              150,
+              310,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              150,
+              3,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              22,
+              150,
+              15,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              34,
+              150,
+              27,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              46,
+              150,
+              39,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              150,
+              51,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              150,
+              63,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              150,
+              75,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              94,
+              150,
+              87,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              150,
+              99,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              118,
+              150,
+              111,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              150,
+              123,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              142,
+              150,
+              135,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              154,
+              150,
+              147,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              166,
+              150,
+              159,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              150,
+              171,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              183,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              150,
+              195,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              150,
+              207,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              150,
+              219,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              238,
+              150,
+              231,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              150,
+              243,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              262,
+              150,
+              255,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              274,
+              150,
+              267,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              286,
+              150,
+              279,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              298,
+              150,
+              291,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              80,
+              150,
+              80,
+              40,
+              290,
+              150
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              32,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              92,
+              18
+            ],
+            "s": "A",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              62,
+              40,
+              62,
+              150
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              98
+            ],
+            "s": "1.8 m",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              142
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A ball at point A at the top of a smooth ramp of height 1.8 m; point B is at the bottom."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its speed at B?",
+          "options": [
+            "5.9 m/s",
+            "35 m/s",
+            "18 m/s",
+            "3.4 m/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "½v² = gh → v = √(2 × 9.8 × 1.8) = 5.9 m/s."
+    },
+    {
+      "id": "0625-1.7.1-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The speed of a moving trolley is doubled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to its kinetic energy?",
+          "options": [
+            "It becomes four times as large.",
+            "It doubles.",
+            "It halves.",
+            "It stays the same."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A battery-powered fan is switched on.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the main energy transfer?",
+          "options": [
+            "chemical store → (electrically) → kinetic store of the blades",
+            "kinetic store → chemical store",
+            "thermal store → electrical store",
+            "nuclear store → kinetic store"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bouncing ball rises to a lower height after each bounce.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement explains this?",
+          "options": [
+            "Some energy is transferred to thermal stores of the ball and surroundings at each bounce.",
+            "Energy is destroyed at each bounce.",
+            "The ball’s mass decreases.",
+            "Gravity becomes stronger."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "A child slides down a slide in a playground.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the energy store that decreases as she slides down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gravitational potential."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the two stores that increase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Kinetic."
+            },
+            {
+              "code": "B1",
+              "text": "Thermal (internal) of child and slide."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how energy is transferred to the thermal store.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mechanically, by friction (work done against friction)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "The Sankey diagram shows the energy transfers in a filament lamp each second.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              44.5,
+              270,
+              49.0,
+              231.0,
+              49.0,
+              231.0,
+              210,
+              190.5,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "electrical 100 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "light 10 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              237.0,
+              200
+            ],
+            "s": "thermal 90 J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for a filament lamp: 100 J of electrical energy in, 10 J useful light out to the right, 90 J wasted as thermal energy downwards."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the lamp.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10 ÷ 100 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "10.0 %"
+            }
+          ],
+          "working": "10 ÷ 100 × 100 = 10.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the width of the arrows in a Sankey diagram is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The width is proportional to the amount of energy."
+            },
+            {
+              "code": "B1",
+              "text": "So it shows at a glance how much is useful and how much is wasted."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why LED lamps are replacing filament lamps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "LEDs waste much less energy as thermal energy / are more efficient, so use less electricity."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-027",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Complete"
+      ],
+      "stem": "The Sankey diagram shows the energy transfers in an electric motor.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              71.5,
+              270,
+              103.0,
+              177.0,
+              103.0,
+              177.0,
+              210,
+              163.5,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "electrical 500 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "kinetic 350 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              183.0,
+              200
+            ],
+            "s": "thermal + sound ? J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for an electric motor: 500 J of electrical energy in, 350 J useful kinetic energy to the right, the rest wasted downwards as thermal and sound energy."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the energy wasted.",
+          "answer": 150,
+          "points": [
+            {
+              "code": "A1",
+              "text": "150 J"
+            }
+          ],
+          "working": "500 − 350 = 150 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the motor.",
+          "answer": 70,
+          "points": [
+            {
+              "code": "M1",
+              "text": "350 ÷ 500 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "70.0 %"
+            }
+          ],
+          "working": "350 ÷ 500 × 100 = 70.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what eventually happens to the wasted energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It spreads out (dissipates) into the surroundings as thermal energy."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a pendulum swinging from X through Y to Z.",
+      "diagram": {
+        "kind": "figure",
+        "w": 260,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              100,
+              22,
+              60,
+              8
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              195.0,
+              142.58330249197704
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              195.0,
+              142.58330249197704,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              130,
+              170
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              30,
+              65,
+              142.6
+            ],
+            "dash": true,
+            "thin": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              65,
+              142.6,
+              8
+            ],
+            "dash": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              160,
+              8
+            ],
+            "dash": true
+          },
+          {
+            "t": "arc",
+            "p": [
+              130,
+              30,
+              130,
+              240,
+              300
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              212,
+              146
+            ],
+            "s": "X",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              130,
+              186
+            ],
+            "s": "Y",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              48,
+              146
+            ],
+            "s": "Z",
+            "size": "s"
+          }
+        ],
+        "alt": "A pendulum bob released from position X, swinging through the lowest point Y to position Z on the other side."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the energy changes as the bob swings from X to Y to Z.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X to Y: gravitational potential → kinetic."
+            },
+            {
+              "code": "B1",
+              "text": "Y to Z: kinetic → gravitational potential."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the pendulum eventually stops.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is transferred to the thermal store of the surroundings by air resistance/friction at the pivot."
+            },
+            {
+              "code": "B1",
+              "text": "The energy is dissipated and cannot be used to keep it swinging."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-029",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sprinter of mass 65 kg runs at 9.0 m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate her kinetic energy.",
+          "answer": 2632.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 65 × 9.0²"
+            },
+            {
+              "code": "A1",
+              "text": "2600 J"
+            }
+          ],
+          "working": "½ × 65 × 9.0² = 2600 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "She slows to 4.5 m/s. Calculate her new kinetic energy.",
+          "answer": 658.125,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 65 × 4.5²"
+            },
+            {
+              "code": "A1",
+              "text": "660 J"
+            }
+          ],
+          "working": "½ × 65 × 4.5² = 660 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Comment on the ratio of the two answers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Halving the speed reduces Ek to one quarter (Ek ∝ v²)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-030",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A ball is released from rest at A at the top of a smooth ramp, as shown. Its mass is 0.40 kg. g = 9.8 N/kg.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 170,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              10,
+              150,
+              310,
+              150
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              150,
+              3,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              22,
+              150,
+              15,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              34,
+              150,
+              27,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              46,
+              150,
+              39,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              58,
+              150,
+              51,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              150,
+              63,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              82,
+              150,
+              75,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              94,
+              150,
+              87,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              106,
+              150,
+              99,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              118,
+              150,
+              111,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              150,
+              123,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              142,
+              150,
+              135,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              154,
+              150,
+              147,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              166,
+              150,
+              159,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              178,
+              150,
+              171,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              183,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              202,
+              150,
+              195,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              214,
+              150,
+              207,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              226,
+              150,
+              219,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              238,
+              150,
+              231,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              150,
+              243,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              262,
+              150,
+              255,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              274,
+              150,
+              267,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              286,
+              150,
+              279,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              298,
+              150,
+              291,
+              157
+            ],
+            "thin": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              80,
+              150,
+              80,
+              40,
+              290,
+              150
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              92,
+              32,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              92,
+              18
+            ],
+            "s": "A",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              62,
+              40,
+              62,
+              150
+            ],
+            "arrow": "both"
+          },
+          {
+            "t": "text",
+            "p": [
+              56,
+              98
+            ],
+            "s": "1.8 m",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              300,
+              142
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A ball at point A at the top of a smooth ramp of height 1.8 m; point B is at the bottom."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the loss in gravitational potential energy from A to B.",
+          "answer": 7.056000000000001,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.40 × 9.8 × 1.8"
+            },
+            {
+              "code": "A1",
+              "text": "7.1 J"
+            }
+          ],
+          "working": "0.40 × 9.8 × 1.8 = 7.1 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 3,
+          "prompt": "Calculate the speed of the ball at B, assuming no energy is wasted.",
+          "answer": 5.939696961966999,
+          "points": [
+            {
+              "code": "M1",
+              "text": "Ek = 7.06 J"
+            },
+            {
+              "code": "M1",
+              "text": "v = √(2 × 7.06 ÷ 0.40)"
+            },
+            {
+              "code": "A1",
+              "text": "5.9 m/s"
+            }
+          ],
+          "working": "Ek = 7.06 J, v = √(2 × 7.06 ÷ 0.40) = 5.9 m/s",
+          "unit": "m/s"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the actual speed at B is slightly less.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some energy is transferred to thermal stores by friction / air resistance."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A climber of mass 72 kg climbs a cliff 45 m high. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the gain in her gravitational potential energy.",
+          "answer": 31752.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "72 × 9.8 × 45"
+            },
+            {
+              "code": "A1",
+              "text": "32 000 J"
+            }
+          ],
+          "working": "72 × 9.8 × 45 = 32 000 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the chemical energy she uses is more than this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Her body is not 100% efficient."
+            },
+            {
+              "code": "B1",
+              "text": "Much energy is transferred to thermal stores (she warms up)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ball of mass 0.15 kg is thrown vertically upwards at 14 m/s. Air resistance is negligible. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the initial kinetic energy.",
+          "answer": 14.7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 0.15 × 14²"
+            },
+            {
+              "code": "A1",
+              "text": "15 J"
+            }
+          ],
+          "working": "½ × 0.15 × 14² = 15 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the maximum height reached.",
+          "answer": 10.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "mgh = Ek → h = 14.7 ÷ (0.15 × 9.8)"
+            },
+            {
+              "code": "A1",
+              "text": "10 m"
+            }
+          ],
+          "working": "mgh = Ek → h = 14.7 ÷ (0.15 × 9.8) = 10 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A wind-up toy car has a spring inside. The spring is wound up and the car is released.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the energy transfers from winding the spring to the car stopping.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chemical (person) → elastic store of the spring."
+            },
+            {
+              "code": "B1",
+              "text": "Elastic → kinetic of the car."
+            },
+            {
+              "code": "B1",
+              "text": "Kinetic → thermal of the surroundings as it slows (friction)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A pan of water is heated on a gas cooker.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the energy store of the gas.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Chemical."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the store that increases in the water and how energy reaches it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermal (internal) store."
+            },
+            {
+              "code": "B1",
+              "text": "By heating."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A roller-coaster car of mass 500 kg starts from rest at the top of a 30 m drop. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the maximum possible speed at the bottom of the drop.",
+          "answer": 24.24871130596428,
+          "points": [
+            {
+              "code": "M1",
+              "text": "v = √(2gh) = √(2 × 9.8 × 30)"
+            },
+            {
+              "code": "A1",
+              "text": "24 m/s"
+            }
+          ],
+          "working": "v = √(2gh) = √(2 × 9.8 × 30) = 24 m/s",
+          "unit": "m/s"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the next hill must be lower than 30 m.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is dissipated (friction, air resistance), so the car has less total energy than at the start."
+            },
+            {
+              "code": "B1",
+              "text": "It cannot reach the original height."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student says: “When a car brakes, its kinetic energy is used up.”",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this statement is incorrect and what happens to the energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy cannot be destroyed (conservation of energy)."
+            },
+            {
+              "code": "B1",
+              "text": "Kinetic energy is transferred to the thermal store of the brakes and surroundings."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-037",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Deduce"
+      ],
+      "stem": "A 0.50 kg ball is dropped from 2.0 m and rebounds to 1.4 m. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred to other stores during the bounce.",
+          "answer": 2.94,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.50 × 9.8 × (2.0 − 1.4)"
+            },
+            {
+              "code": "A1",
+              "text": "2.9 J"
+            }
+          ],
+          "working": "0.50 × 9.8 × (2.0 − 1.4) = 2.9 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the percentage of energy kept after the bounce.",
+          "answer": 70,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.4 ÷ 2.0 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "70 %"
+            }
+          ],
+          "working": "1.4 ÷ 2.0 × 100 = 70 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-038",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "A television transfers 200 J of electrical energy each second. 60 J is transferred as light and sound; the rest heats the surroundings.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how you would draw a Sankey diagram for the television.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An input arrow representing 200 J."
+            },
+            {
+              "code": "B1",
+              "text": "A useful arrow 60/200 of its width (light and sound)."
+            },
+            {
+              "code": "B1",
+              "text": "A wasted arrow (140 J) bending away; widths to scale."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the efficiency.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "M1",
+              "text": "60 ÷ 200 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "30.0 %"
+            }
+          ],
+          "working": "60 ÷ 200 × 100 = 30.0 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-039",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A bullet of mass 0.010 kg travelling at 400 m/s embeds in a wooden block.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the kinetic energy of the bullet.",
+          "answer": 800,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 0.010 × 400²"
+            },
+            {
+              "code": "A1",
+              "text": "800 J"
+            }
+          ],
+          "working": "½ × 0.010 × 400² = 800 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State where this energy goes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermal store of bullet and block (and some sound / deformation)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A student investigates how the drop height of a ball affects its bounce height.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to measure the bounce height accurately.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a vertical metre rule beside the drop."
+            },
+            {
+              "code": "B1",
+              "text": "Read at eye level (use a set square / video in slow motion)."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat and average."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what the results show about energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The bounce height is always less than the drop height."
+            },
+            {
+              "code": "B1",
+              "text": "So some energy is transferred to thermal/sound stores at each bounce."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "The table shows a student’s bounce results.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "drop height / cm",
+          "40",
+          "80",
+          "120",
+          "160",
+          "200"
+        ],
+        "rows": [
+          [
+            "bounce height / cm",
+            "26",
+            "51",
+            "79",
+            "103",
+            "131"
+          ]
+        ],
+        "caption": "Bounce results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot bounce height against drop height and draw a line of best fit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through origin."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bounce height is (directly) proportional to drop height."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Deduce"
+      ],
+      "stem": "Using the bounce table, a student calculates the fraction of energy kept in each bounce.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "drop height / cm",
+          "40",
+          "80",
+          "120",
+          "160",
+          "200"
+        ],
+        "rows": [
+          [
+            "bounce height / cm",
+            "26",
+            "51",
+            "79",
+            "103",
+            "131"
+          ]
+        ],
+        "caption": "Bounce results"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate bounce height ÷ drop height for the 120 cm drop.",
+          "answer": 0.6583333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "79 ÷ 120"
+            },
+            {
+              "code": "A1",
+              "text": "0.66"
+            }
+          ],
+          "working": "79 ÷ 120 = 0.66"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this ratio gives the fraction of energy kept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "GPE is proportional to height (Ep = mgh)."
+            },
+            {
+              "code": "B1",
+              "text": "So the ratio of heights equals the ratio of energies."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to check that the loss in gravitational potential energy of a trolley rolling down a ramp equals its gain in kinetic energy.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the trolley mass with a balance and the vertical height of the ramp with a metre rule."
+            },
+            {
+              "code": "B1",
+              "text": "Release from rest; measure speed at the bottom with a light gate and card."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate mgh and ½mv² and compare."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat for different heights."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-044",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Evaluate"
+      ],
+      "stem": "In a ramp experiment a 0.80 kg trolley is released from a height of 0.25 m and reaches 2.0 m/s at the bottom. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the loss in GPE.",
+          "answer": 1.9600000000000002,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.80 × 9.8 × 0.25"
+            },
+            {
+              "code": "A1",
+              "text": "2.0 J"
+            }
+          ],
+          "working": "0.80 × 9.8 × 0.25 = 2.0 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the gain in KE.",
+          "answer": 1.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 0.80 × 2.0²"
+            },
+            {
+              "code": "A1",
+              "text": "1.6 J"
+            }
+          ],
+          "working": "½ × 0.80 × 2.0² = 1.6 J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the values are different.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some energy was transferred to thermal stores by friction/air resistance."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student investigates bouncing balls made of different materials, dropped from the same height.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State the independent variable and two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: material of the ball."
+            },
+            {
+              "code": "B1",
+              "text": "Control: drop height."
+            },
+            {
+              "code": "B1",
+              "text": "Control: surface dropped onto / size of ball."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "The bounce height of a ball is hard to judge by eye.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the student could improve the measurement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Film the bounce against a metre rule and play back in slow motion / frame by frame."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the eye should be level with the top of the bounce.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To avoid parallax error."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student investigates how the angle of a ramp affects the speed of a ball at the bottom. The vertical height is kept constant.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict the result if friction is negligible, and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The speed is the same for every angle."
+            },
+            {
+              "code": "B1",
+              "text": "The loss in GPE (mgh) is the same, so the gain in KE is the same."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the measurements needed to find the speed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Length of a card on the ball/trolley and time to pass through a light gate (or distance and time)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Record"
+      ],
+      "stem": "A student records the bounce height of a ball three times for each drop height.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "drop height / cm",
+          "bounce 1 / cm",
+          "bounce 2 / cm",
+          "bounce 3 / cm"
+        ],
+        "rows": [
+          [
+            "100",
+            "64",
+            "72",
+            "65"
+          ]
+        ],
+        "caption": "Repeat readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the anomalous result and calculate the mean bounce height for 100 cm without it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "72 cm is anomalous."
+            },
+            {
+              "code": "B1",
+              "text": "Mean = (64 + 65) ÷ 2 = 64.5 cm."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student drops a ball onto a hard floor and onto a carpet from the same height.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict which surface gives the lower bounce and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carpet."
+            },
+            {
+              "code": "B1",
+              "text": "More energy is transferred to the thermal store of the carpet as it deforms."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.1-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to measure the elastic energy stored in a stretched catapult by firing a small ball vertically upwards.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she can use the height reached to estimate the energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the mass of the ball and the maximum height reached (video against a scale)."
+            },
+            {
+              "code": "B1",
+              "text": "Elastic energy ≈ mgh (assuming no losses)."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat for the same stretch and average."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why the estimate will be lower than the true elastic energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is wasted (air resistance, the catapult’s own kinetic energy, heating)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.11",
+  "questions": [
+    {
+      "id": "0580-1.11-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Amir and Bea share ${{T}} in the ratio 3 : 5.",
+      "template": {
+        "vars": [
+          {
+            "name": "T",
+            "min": 40,
+            "max": 400,
+            "step": 8
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "T * 5 / 8"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much does Bea receive?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{T}} ÷ 8"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{T}} ÷ 8 × 5 = {{ans}}",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-1.11-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A recipe for 4 people uses 300 g of flour.",
+      "template": {
+        "vars": [
+          {
+            "name": "n",
+            "min": 2,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "75 * n"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much flour is needed for {{n}} people?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "300 ÷ 4 = 75 g per person"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "75 × {{n}} = {{ans}} g",
+          "unit": "g",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-1.11-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Ratios can be simplified like fractions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Write 45 : 60 in its simplest form.",
+          "options": [
+            "3 : 4",
+            "9 : 12",
+            "4 : 3",
+            "15 : 20"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

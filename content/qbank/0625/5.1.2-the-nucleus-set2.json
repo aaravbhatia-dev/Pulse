@@ -1,0 +1,175 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.1.2",
+  "questions": [
+    {
+      "id": "0625-5.1.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A nuclide is written as ⁵⁶₂₆Fe.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many neutrons does it contain?",
+          "options": [
+            "30",
+            "26",
+            "56",
+            "82"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Chlorine has two common isotopes: chlorine-35 and chlorine-37. The proton number of chlorine is 17.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the number of protons and neutrons in each isotope.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "chlorine-35: 17 protons, 18 neutrons"
+            },
+            {
+              "code": "B1",
+              "text": "chlorine-37: 17 protons, 20 neutrons"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the two isotopes have the same chemical properties.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have the same number of protons and so the same number of electrons (same electron arrangement)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Compare"
+      ],
+      "stem": "Nuclear fusion takes place in the core of the Sun. Nuclear fission takes place in nuclear power stations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe nuclear fusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Two light nuclei join to form a heavier nucleus, releasing energy."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe nuclear fission.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A large unstable nucleus (e.g. uranium-235) absorbs a neutron and splits into two smaller nuclei."
+            },
+            {
+              "code": "B1",
+              "text": "Two or three neutrons and energy are released."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why fusion needs very high temperatures.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nuclei are both positive and repel each other."
+            },
+            {
+              "code": "B1",
+              "text": "They need very high kinetic energy (speed) to get close enough to fuse."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Nuclide notation shows the nucleon number A and the proton number Z.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the charge on a nucleus with proton number 8?",
+          "options": [
+            "+8e",
+            "−8e",
+            "0",
+            "+16e"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.1.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Four nuclei are described: P has 6 protons and 6 neutrons; Q has 6 protons and 8 neutrons; R has 7 protons and 7 neutrons; S has 8 protons and 8 neutrons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two are isotopes of the same element?",
+          "options": [
+            "P and Q",
+            "Q and R",
+            "R and S",
+            "P and S"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

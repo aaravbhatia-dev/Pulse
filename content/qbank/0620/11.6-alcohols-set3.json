@@ -1,0 +1,2167 @@
+{
+  "subject": "0620",
+  "topicId": "0620-11.6",
+  "questions": [
+    {
+      "id": "0620-11.6-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a fermentation experiment.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              130,
+              140,
+              70
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              30,
+              90,
+              30,
+              200,
+              170,
+              200,
+              170,
+              90
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              92.0,
+              50,
+              92.0,
+              72,
+              45,
+              190,
+              155,
+              190,
+              108.0,
+              72,
+              108.0,
+              50
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              76.86440677966101,
+              110,
+              45,
+              190,
+              155,
+              190,
+              123.13559322033899,
+              110
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              92,
+              42,
+              16,
+              12
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "poly",
+            "p": [
+              100,
+              42,
+              100,
+              20,
+              240,
+              20,
+              240,
+              170
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 228 100 L 228 188.0 A 12.0 12.0 0 0 0 252 188.0 L 252 100"
+          },
+          {
+            "t": "path",
+            "d": "M 229 140 L 229 188.0 A 11.0 11.0 0 0 0 251 188.0 L 251 140 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              214
+            ],
+            "s": "warm water bath",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              214
+            ],
+            "s": "limewater",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              180
+            ],
+            "s": "sugar + yeast",
+            "size": "s"
+          }
+        ],
+        "alt": "Fermentation apparatus: a conical flask containing sugar solution and yeast in a warm water bath; a delivery tube from the bung leads into a test tube of limewater."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which gas turns the limewater milky?",
+          "options": [
+            "carbon dioxide",
+            "oxygen",
+            "hydrogen",
+            "ethanol vapour"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the effect of temperature on fermentation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "volume of CO₂ in 10 min / cm³",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                5
+              ],
+              [
+                20,
+                18
+              ],
+              [
+                30,
+                38
+              ],
+              [
+                35,
+                42
+              ],
+              [
+                40,
+                30
+              ],
+              [
+                50,
+                6
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Effect of temperature on fermentation"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the best temperature for fermentation?",
+          "options": [
+            "about 35 °C",
+            "10 °C",
+            "50 °C",
+            "60 °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table compares two ways of making ethanol.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "fermentation",
+          "hydration of ethene"
+        ],
+        "rows": [
+          [
+            "raw material",
+            "sugar from crops",
+            "ethene from petroleum"
+          ],
+          [
+            "temperature",
+            "30 °C",
+            "300 °C"
+          ],
+          [
+            "rate",
+            "slow",
+            "fast"
+          ],
+          [
+            "purity of ethanol",
+            "about 15% (needs distilling)",
+            "pure"
+          ],
+          [
+            "type of process",
+            "batch",
+            "continuous"
+          ]
+        ],
+        "caption": "Two ways of making ethanol"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of fermentation?",
+          "options": [
+            "It uses a renewable raw material.",
+            "It is fast.",
+            "It gives pure ethanol.",
+            "It is continuous."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fermentation uses yeast.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must air be kept out?",
+          "options": [
+            "Otherwise ethanol is oxidised (and yeast respires aerobically).",
+            "Air kills yeast instantly.",
+            "Air contains carbon dioxide.",
+            "Air makes the mixture too cold."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ethanol has many uses.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a use of ethanol?",
+          "options": [
+            "a solvent",
+            "making roads",
+            "a fertiliser",
+            "a refrigerant gas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ethanol burns completely in air.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are the products?",
+          "options": [
+            "carbon dioxide and water",
+            "carbon monoxide and water",
+            "ethanoic acid",
+            "carbon and hydrogen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which equation shows the complete combustion of ethanol?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose one.",
+          "options": [
+            "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+            "C₂H₅OH + 2O₂ → 2CO₂ + 3H₂O",
+            "C₂H₅OH + O₂ → 2CO + 3H₂",
+            "2C₂H₅OH + 3O₂ → 4CO₂ + 6H₂O"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ethanol can be oxidised.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which reagent oxidises ethanol to ethanoic acid?",
+          "options": [
+            "acidified potassium manganate(VII)",
+            "bromine water",
+            "sodium hydroxide",
+            "limewater"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fermentation stops when the ethanol concentration reaches about 15%.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "The ethanol kills the yeast.",
+            "All the water is used up.",
+            "The temperature falls.",
+            "Carbon dioxide stops it."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ethanol is separated from the fermentation mixture.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method is used?",
+          "options": [
+            "fractional distillation",
+            "filtration",
+            "crystallisation",
+            "chromatography"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ethanol is made industrially by the hydration of ethene.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "fermentation",
+          "hydration of ethene"
+        ],
+        "rows": [
+          [
+            "raw material",
+            "sugar from crops",
+            "ethene from petroleum"
+          ],
+          [
+            "temperature",
+            "30 °C",
+            "300 °C"
+          ],
+          [
+            "rate",
+            "slow",
+            "fast"
+          ],
+          [
+            "purity of ethanol",
+            "about 15% (needs distilling)",
+            "pure"
+          ],
+          [
+            "type of process",
+            "batch",
+            "continuous"
+          ]
+        ],
+        "caption": "Two ways of making ethanol"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of this method?",
+          "options": [
+            "It uses a non-renewable raw material.",
+            "It is very slow.",
+            "The ethanol is impure.",
+            "It needs yeast."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fermentation can be summarised by a word equation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is correct?",
+          "options": [
+            "glucose → ethanol + carbon dioxide",
+            "glucose + oxygen → ethanol",
+            "ethene + water → ethanol",
+            "ethanol → glucose + carbon dioxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows apparatus for fermentation.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              130,
+              140,
+              70
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              30,
+              90,
+              30,
+              200,
+              170,
+              200,
+              170,
+              90
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              92.0,
+              50,
+              92.0,
+              72,
+              45,
+              190,
+              155,
+              190,
+              108.0,
+              72,
+              108.0,
+              50
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              76.86440677966101,
+              110,
+              45,
+              190,
+              155,
+              190,
+              123.13559322033899,
+              110
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              92,
+              42,
+              16,
+              12
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "poly",
+            "p": [
+              100,
+              42,
+              100,
+              20,
+              240,
+              20,
+              240,
+              170
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 228 100 L 228 188.0 A 12.0 12.0 0 0 0 252 188.0 L 252 100"
+          },
+          {
+            "t": "path",
+            "d": "M 229 140 L 229 188.0 A 11.0 11.0 0 0 0 251 188.0 L 251 140 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              214
+            ],
+            "s": "warm water bath",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              214
+            ],
+            "s": "limewater",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              180
+            ],
+            "s": "sugar + yeast",
+            "size": "s"
+          }
+        ],
+        "alt": "Fermentation apparatus: a conical flask containing sugar solution and yeast in a warm water bath; a delivery tube from the bung leads into a test tube of limewater."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the word equation for fermentation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "glucose → ethanol + carbon dioxide."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the flask is kept in a warm water bath.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast enzymes work best at about 30–35 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the limewater shows that fermentation is happening.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It turns milky because carbon dioxide is produced."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows how temperature affects the rate of fermentation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "volume of CO₂ in 10 min / cm³",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                5
+              ],
+              [
+                20,
+                18
+              ],
+              [
+                30,
+                38
+              ],
+              [
+                35,
+                42
+              ],
+              [
+                40,
+                30
+              ],
+              [
+                50,
+                6
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Effect of temperature on fermentation"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the effect of temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rate increases up to about 35 °C, then decreases."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why little gas is made at 55 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The yeast enzymes are denatured."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why little gas is made at 10 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzymes work slowly at low temperature."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The table compares fermentation with the hydration of ethene.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "fermentation",
+          "hydration of ethene"
+        ],
+        "rows": [
+          [
+            "raw material",
+            "sugar from crops",
+            "ethene from petroleum"
+          ],
+          [
+            "temperature",
+            "30 °C",
+            "300 °C"
+          ],
+          [
+            "rate",
+            "slow",
+            "fast"
+          ],
+          [
+            "purity of ethanol",
+            "about 15% (needs distilling)",
+            "pure"
+          ],
+          [
+            "type of process",
+            "batch",
+            "continuous"
+          ]
+        ],
+        "caption": "Two ways of making ethanol"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of hydration of ethene.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fast rate / continuous process."
+            },
+            {
+              "code": "B1",
+              "text": "Pure ethanol produced."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of fermentation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uses renewable raw materials."
+            },
+            {
+              "code": "B1",
+              "text": "Low temperature (less energy)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Ethanol is used as a fuel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the balanced equation for complete combustion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ethanol from sugar cane is described as carbon-neutral by some people.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The CO₂ released on burning was absorbed by the plants during photosynthesis."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Fermentation needs particular conditions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three conditions needed for fermentation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast."
+            },
+            {
+              "code": "B1",
+              "text": "Temperature about 25–35 °C."
+            },
+            {
+              "code": "B1",
+              "text": "Absence of air (anaerobic)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ethanol can be oxidised to ethanoic acid.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to do this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heat with acidified potassium manganate(VII)."
+            },
+            {
+              "code": "B1",
+              "text": "Bacterial oxidation in air (souring of wine)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the colour change with potassium manganate(VII).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Purple to colourless."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Ethanol is a good solvent.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one use of ethanol as a solvent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Perfumes / medicines / inks / hand sanitiser."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ethanol evaporates quickly from skin.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is volatile (low boiling point)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A country with lots of sugar cane but no oil makes ethanol.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest which method it uses and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fermentation."
+            },
+            {
+              "code": "B1",
+              "text": "Sugar cane is available and renewable; ethene from oil is not."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Ethene reacts with steam.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C₂H₄ + H₂O → C₂H₅OH."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the conditions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "300 °C, 60 atm, phosphoric acid catalyst."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The ethanol from fermentation must be distilled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fermentation only produces a dilute solution (about 15%)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how fractional distillation separates ethanol from water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol has a lower boiling point (78 °C) so it boils off first."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Alcohols have a functional group.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the functional group and the formula of ethanol.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "–OH."
+            },
+            {
+              "code": "B1",
+              "text": "C₂H₅OH."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-034",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Glucose ferments: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Use Ar: C = 12, H = 1, O = 16.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate the maximum mass of ethanol from 90 g of glucose.",
+          "answer": 46,
+          "points": [
+            {
+              "code": "M1",
+              "text": "moles glucose = 90 ÷ 180 = 0.50"
+            },
+            {
+              "code": "M1",
+              "text": "1.0 mol ethanol × 46"
+            },
+            {
+              "code": "A1",
+              "text": "46 g"
+            }
+          ],
+          "working": "moles glucose = 90 ÷ 180 = 0.50, 1.0 mol ethanol × 46 = 46 g",
+          "unit": "g"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the volume of CO₂ at r.t.p.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1.0 mol × 24"
+            },
+            {
+              "code": "A1",
+              "text": "24 dm³"
+            }
+          ],
+          "working": "1.0 mol × 24 = 24 dm³",
+          "unit": "dm³"
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Ethanol is mixed with petrol in some countries.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: renewable / reduces oil use."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: uses farmland / less energy per litre."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A wine left open to the air turns sour.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol is oxidised to ethanoic acid (vinegar) by microbes/oxygen."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a test to show the sour liquid contains an acid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add sodium carbonate – fizzes / universal indicator turns orange/red."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a fermentation flask.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              130,
+              140,
+              70
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              30,
+              90,
+              30,
+              200,
+              170,
+              200,
+              170,
+              90
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              92.0,
+              50,
+              92.0,
+              72,
+              45,
+              190,
+              155,
+              190,
+              108.0,
+              72,
+              108.0,
+              50
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              76.86440677966101,
+              110,
+              45,
+              190,
+              155,
+              190,
+              123.13559322033899,
+              110
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              92,
+              42,
+              16,
+              12
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "poly",
+            "p": [
+              100,
+              42,
+              100,
+              20,
+              240,
+              20,
+              240,
+              170
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 228 100 L 228 188.0 A 12.0 12.0 0 0 0 252 188.0 L 252 100"
+          },
+          {
+            "t": "path",
+            "d": "M 229 140 L 229 188.0 A 11.0 11.0 0 0 0 251 188.0 L 251 140 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              214
+            ],
+            "s": "warm water bath",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              214
+            ],
+            "s": "limewater",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              180
+            ],
+            "s": "sugar + yeast",
+            "size": "s"
+          }
+        ],
+        "alt": "Fermentation apparatus: a conical flask containing sugar solution and yeast in a warm water bath; a delivery tube from the bung leads into a test tube of limewater."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a bung and delivery tube are used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To keep air out but let CO₂ escape."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the rate of fermentation could be measured.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count bubbles / measure gas volume per minute."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Ethanol and ethene can both be made from the other.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how ethene is converted to ethanol and how ethanol could be converted back to ethene.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethene + steam with phosphoric acid catalyst gives ethanol."
+            },
+            {
+              "code": "B1",
+              "text": "Ethanol heated with a hot catalyst (e.g. aluminium oxide) loses water to give ethene."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-11.6-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of temperature on the rate of fermentation.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              130,
+              140,
+              70
+            ],
+            "fill": "water"
+          },
+          {
+            "t": "poly",
+            "p": [
+              30,
+              90,
+              30,
+              200,
+              170,
+              200,
+              170,
+              90
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              92.0,
+              50,
+              92.0,
+              72,
+              45,
+              190,
+              155,
+              190,
+              108.0,
+              72,
+              108.0,
+              50
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              76.86440677966101,
+              110,
+              45,
+              190,
+              155,
+              190,
+              123.13559322033899,
+              110
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              92,
+              42,
+              16,
+              12
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "poly",
+            "p": [
+              100,
+              42,
+              100,
+              20,
+              240,
+              20,
+              240,
+              170
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 228 100 L 228 188.0 A 12.0 12.0 0 0 0 252 188.0 L 252 100"
+          },
+          {
+            "t": "path",
+            "d": "M 229 140 L 229 188.0 A 11.0 11.0 0 0 0 251 188.0 L 251 140 Z",
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              214
+            ],
+            "s": "warm water bath",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              214
+            ],
+            "s": "limewater",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              180
+            ],
+            "s": "sugar + yeast",
+            "size": "s"
+          }
+        ],
+        "alt": "Fermentation apparatus: a conical flask containing sugar solution and yeast in a warm water bath; a delivery tube from the bung leads into a test tube of limewater."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up identical flasks of sugar solution and yeast in water baths at different temperatures."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the volume of CO₂ in 10 minutes (or count bubbles)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mass of yeast."
+            },
+            {
+              "code": "B1",
+              "text": "Concentration and volume of sugar solution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "A student counts bubbles from a fermentation flask at different temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "15",
+          "25",
+          "35",
+          "45",
+          "55"
+        ],
+        "rows": [
+          [
+            "bubbles per minute",
+            "4",
+            "14",
+            "25",
+            "12",
+            "1"
+          ]
+        ],
+        "caption": "Fermentation bubble counts"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot bubbles per minute against temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the optimum temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 35 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student uses bubble counting to measure the rate of fermentation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage of counting bubbles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bubbles may be different sizes / easy to miscount."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Collect the gas in a gas syringe/measuring cylinder."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student separates ethanol from a fermented mixture.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Filter off the yeast."
+            },
+            {
+              "code": "B1",
+              "text": "Fractionally distil, collecting the liquid that boils at about 78 °C."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a test to show the distillate contains ethanol.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It burns with a blue flame / boiling point 78 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the temperature rise of 100 cm³ of water when 1.0 g of different fuels burns.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "fuel",
+          "ethanol",
+          "propanol",
+          "hexane"
+        ],
+        "rows": [
+          [
+            "temperature rise / °C",
+            "35",
+            "42",
+            "58"
+          ]
+        ],
+        "caption": "Fuel comparison"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the fuel giving most energy per gram.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hexane."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ethanol gives less energy per gram than hexane.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol already contains oxygen (partly oxidised)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the fuel comparison, the student burns 1.0 g of each fuel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Volume of water."
+            },
+            {
+              "code": "B1",
+              "text": "Distance between flame and container / same container."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student weighs a fermentation flask each day.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "mass of flask / g",
+            "252.6",
+            "251.4",
+            "250.2",
+            "249.2",
+            "248.6",
+            "248.2"
+          ]
+        ],
+        "caption": "Fermentation flask mass"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the mass of carbon dioxide lost in 5 days.",
+          "answer": 4.4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4.4 g"
+            }
+          ],
+          "working": "252.6 − 248.2 = 4.4 g",
+          "unit": "g"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the mass decreases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carbon dioxide gas escapes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-046",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the fermentation mass data: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the moles of CO₂ lost (Mr 44).",
+          "answer": 0.1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.4 ÷ 44"
+            },
+            {
+              "code": "A1",
+              "text": "0.10 mol"
+            }
+          ],
+          "working": "4.4 ÷ 44 = 0.10 mol",
+          "unit": "mol"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the mass of ethanol formed (Mr 46).",
+          "answer": 4.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "moles ethanol = 0.10"
+            },
+            {
+              "code": "A1",
+              "text": "4.6 g"
+            }
+          ],
+          "working": "moles ethanol = 0.10, 0.10 × 46 = 4.6 g",
+          "unit": "g"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student tests the gas from fermentation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the test and result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bubble through limewater – turns milky."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the gas.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carbon dioxide."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures CO₂ production with different sugars.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "glucose",
+          "sucrose",
+          "fructose",
+          "lactose"
+        ],
+        "series": [
+          {
+            "values": [
+              42,
+              35,
+              38,
+              2
+            ]
+          }
+        ],
+        "xLabel": "sugar",
+        "y": {
+          "label": "CO₂ in 20 min / cm³",
+          "min": 0,
+          "max": 50,
+          "step": 10
+        },
+        "caption": "Fermentation of different sugars"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the sugar fermented fastest.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Glucose."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why lactose gives almost no gas.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yeast cannot break down lactose (no suitable enzyme)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student distils ethanol.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why a Bunsen flame should not be used directly near the collected ethanol.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ethanol is highly flammable."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-11.6-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student warms ethanol with acidified potassium manganate(VII).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the colour change and name the organic product.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Purple to colourless."
+            },
+            {
+              "code": "B1",
+              "text": "Ethanoic acid."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

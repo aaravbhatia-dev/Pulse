@@ -1,0 +1,189 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.6",
+  "questions": [
+    {
+      "id": "0625-1.6-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A ball of mass 0.40 kg hits a wall at 6.0 m/s and rebounds along the same line at 4.0 m/s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the size of the change in momentum of the ball?",
+          "options": [
+            "4.0 kg m/s",
+            "0.80 kg m/s",
+            "2.4 kg m/s",
+            "1.6 kg m/s"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Taking towards the wall as positive: 0.40 × (−4.0) − 0.40 × 6.0 = −4.0 kg m/s. The direction reverses, so the speeds add."
+    },
+    {
+      "id": "0625-1.6-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A trolley of mass {{m1}} kg moving at {{u}} m/s collides with a stationary trolley of mass {{m2}} kg. The trolleys stick together.",
+      "template": {
+        "vars": [
+          {
+            "name": "m1",
+            "min": 0.5,
+            "max": 2.0,
+            "step": 0.5
+          },
+          {
+            "name": "u",
+            "min": 2,
+            "max": 6,
+            "step": 0.5
+          },
+          {
+            "name": "m2",
+            "min": 0.5,
+            "max": 2.0,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "p",
+            "expr": "m1 * u"
+          },
+          {
+            "name": "vf",
+            "expr": "m1 * u / (m1 + m2)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the momentum of the first trolley before the collision.",
+          "answer": "p",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{p}} kg m/s"
+            }
+          ],
+          "working": "{{m1}} × {{u}} = {{p}} kg m/s",
+          "unit": "kg m/s"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the speed of the trolleys just after the collision.",
+          "answer": "vf",
+          "points": [
+            {
+              "code": "M1",
+              "text": "momentum is conserved: {{p}} = ({{m1}} + {{m2}})v"
+            },
+            {
+              "code": "A1",
+              "text": "{{vf}} m/s"
+            }
+          ],
+          "working": "{{p}} ÷ ({{m1}} + {{m2}}) = {{vf}} m/s",
+          "unit": "m/s"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Kinetic energy is not conserved in this collision. State what happens to the energy that is lost.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is transferred to thermal energy (internal energy) and sound."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.6-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A car of mass 1200 kg travelling at 15 m/s crashes and stops. Without a crumple zone it would stop in 0.10 s. With a crumple zone it stops in 0.60 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the change in momentum of the car.",
+          "answer": 18000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "18 000 kg m/s"
+            }
+          ],
+          "working": "1200 × 15 = 18 000 kg m/s",
+          "unit": "kg m/s",
+          "sf": 5
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the average force on the car with the crumple zone.",
+          "answer": 30000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "F = Δp ÷ Δt"
+            },
+            {
+              "code": "A1",
+              "text": "30 000 N"
+            }
+          ],
+          "working": "18 000 ÷ 0.60 = 30 000 N",
+          "unit": "N",
+          "sf": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the crumple zone reduces the force on the passengers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It increases the time taken for the car (and passengers) to stop."
+            },
+            {
+              "code": "B1",
+              "text": "The same change in momentum over a longer time means a smaller rate of change of momentum, so a smaller force."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

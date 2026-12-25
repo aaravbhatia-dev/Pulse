@@ -1,0 +1,93 @@
+{
+  "subject": "0580",
+  "topicId": "0580-9.7",
+  "questions": [
+    {
+      "id": "0580-9.7-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a histogram, the class 30 < t ≤ 45 has a frequency of 24.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the frequency density for this class.",
+          "answer": 1.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "24 ÷ 15"
+            },
+            {
+              "code": "A1",
+              "text": "1.6"
+            }
+          ],
+          "working": "frequency ÷ class width = 24 ÷ 15 = 1.6"
+        }
+      ]
+    },
+    {
+      "id": "0580-9.7-002",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A histogram is drawn for the data in the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "mass, m grams",
+          "0 < m ≤ 10",
+          "10 < m ≤ 30",
+          "30 < m ≤ 60"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "12",
+            "30",
+            "24"
+          ]
+        ],
+        "caption": "Masses of 66 eggs"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the frequency density for the class 10 < m ≤ 30.",
+          "answer": 1.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.5"
+            }
+          ],
+          "working": "30 ÷ 20 = 1.5"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the bars are drawn using frequency density, not frequency.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "The classes have different widths, so the area of each bar (not its height) must show the frequency."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

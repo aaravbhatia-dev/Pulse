@@ -1,0 +1,217 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.6",
+  "questions": [
+    {
+      "id": "0580-4.6-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Angles on a straight line are {{a}}°, 2x° and x°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 30,
+            "max": 90,
+            "step": 3
+          }
+        ],
+        "derived": [
+          {
+            "name": "x",
+            "expr": "(180 - a) / 3"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find x.",
+          "answer": "x",
+          "points": [
+            {
+              "code": "M1",
+              "text": "3x = 180 − {{a}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{x}}"
+            }
+          ],
+          "working": "x = {{x}}",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Between parallel lines, co-interior angles add up to 180°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "One co-interior angle is 68°. What is the other?",
+          "options": [
+            "112°",
+            "68°",
+            "22°",
+            "292°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Each interior angle of a regular polygon is 156°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many sides does it have?",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "exterior angle 24°"
+            },
+            {
+              "code": "A1",
+              "text": "15"
+            }
+          ],
+          "working": "360 ÷ 24 = 15"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a quadrilateral the angles are x°, 2x°, 3x° and 90°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find x.",
+          "answer": 45,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6x + 90 = 360"
+            },
+            {
+              "code": "A1",
+              "text": "45°"
+            }
+          ],
+          "working": "6x = 270",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An exterior angle of a triangle is equal to a sum of two angles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which two angles does the exterior angle equal the sum of?",
+          "options": [
+            "the two interior opposite angles",
+            "the adjacent interior angle and 90°",
+            "all three interior angles",
+            "the two adjacent angles"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-009",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the size of each exterior angle of a regular decagon.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "A1",
+              "text": "36°"
+            }
+          ],
+          "working": "360 ÷ 10",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.6-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Prove that the angles in a triangle add up to 180°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give reasons for each step.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "draw a line through one vertex parallel to the opposite side"
+            },
+            {
+              "code": "M1",
+              "text": "alternate angles are equal"
+            },
+            {
+              "code": "A1",
+              "text": "the three angles make a straight line, so 180°"
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    }
+  ]
+}

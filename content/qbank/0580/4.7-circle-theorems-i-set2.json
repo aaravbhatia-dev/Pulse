@@ -1,0 +1,250 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.7",
+  "questions": [
+    {
+      "id": "0580-4.7-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A tangent touches a circle at T. O is the centre. Angle OPT = 34°, where P is on the tangent.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle TOP.",
+          "answer": 56,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tangent ⟂ radius: 90°"
+            },
+            {
+              "code": "A1",
+              "text": "56°"
+            }
+          ],
+          "working": "180 − 90 − 34",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "ABCD is a cyclic quadrilateral. Angle ABC = {{a}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 65,
+            "max": 125,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "180 - a"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle ADC.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "M1",
+              "text": "opposite angles of a cyclic quadrilateral add to 180°"
+            },
+            {
+              "code": "A1",
+              "text": "{{r}}°"
+            }
+          ],
+          "working": "180 − {{a}}",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Points A, B and C lie on a circle with centre O. Angle AOB = 124°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle ACB, where C is on the major arc.",
+          "answer": 62,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle at centre = 2 × angle at circumference"
+            },
+            {
+              "code": "A1",
+              "text": "62°"
+            }
+          ],
+          "working": "124 ÷ 2",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "AB is a diameter of a circle and C is on the circumference. Angle CAB = 27°.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is angle CBA?",
+          "options": [
+            "63°",
+            "27°",
+            "90°",
+            "153°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "TA is a tangent to a circle at A. AB is a chord. Angle TAB = 71°. C is a point on the major arc AB.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find angle ACB, giving a reason.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "71°"
+            },
+            {
+              "code": "A1",
+              "text": "alternate segment theorem"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "O is the centre of a circle. A and B are on the circle. Angle OAB = 28°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle AOB.",
+          "answer": 124,
+          "points": [
+            {
+              "code": "M1",
+              "text": "isosceles triangle (radii equal)"
+            },
+            {
+              "code": "A1",
+              "text": "124°"
+            }
+          ],
+          "working": "180 − 2 × 28",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "ABCD is a cyclic quadrilateral with AB a diameter. Angle BAC = 32° and angle CAD = 25°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Find angle BCD, giving reasons.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle BAD = 57°"
+            },
+            {
+              "code": "A1",
+              "text": "BCD = 180 − 57 = 123°"
+            },
+            {
+              "code": "A1",
+              "text": "opposite angles of a cyclic quadrilateral add to 180°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A triangle is drawn in a semicircle with one side the diameter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the angle?",
+          "options": [
+            "90° at the circumference",
+            "180° at the centre only",
+            "45° at each end",
+            "60° everywhere"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

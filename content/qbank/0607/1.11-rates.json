@@ -1,0 +1,130 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.11",
+  "questions": [
+    {
+      "id": "0607-1.11-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cyclist rides at {{s}} km/h for {{m}} minutes.",
+      "template": {
+        "vars": [
+          {
+            "name": "s",
+            "min": 12,
+            "max": 24,
+            "step": 1
+          },
+          {
+            "name": "m",
+            "min": 15,
+            "max": 90,
+            "step": 15
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "s * m / 60"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far does the cyclist travel?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "speed × time in hours"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{s}} × {{m}}/60 = {{ans}} km",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.11-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert 15 m/s into kilometres per hour.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 54,
+          "points": [
+            {
+              "code": "M1",
+              "text": "15 × 3600 ÷ 1000"
+            },
+            {
+              "code": "A1",
+              "text": "54"
+            }
+          ],
+          "working": "15 × 3.6 = 54 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0607-1.11-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car uses 6.5 litres of fuel for every 100 km.",
+      "template": {
+        "vars": [
+          {
+            "name": "dist",
+            "min": 50,
+            "max": 600,
+            "step": 10
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "0.065 * dist"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How much fuel does it use on a {{dist}} km journey?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "6.5 × {{dist}} ÷ 100 = {{ans}} litres",
+          "unit": "litres"
+        }
+      ]
+    }
+  ]
+}

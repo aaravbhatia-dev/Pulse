@@ -1,0 +1,322 @@
+{
+  "subject": "0417",
+  "topicId": "0417-18.1",
+  "questions": [
+    {
+      "id": "0417-18.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A vet’s database stores each pet’s ID, name, species and date of birth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which field should be the primary key?",
+          "options": [
+            "PetID",
+            "PetName",
+            "Species",
+            "DateOfBirth"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A field stores whether a customer has agreed to receive newsletters.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data type is most suitable?",
+          "options": [
+            "Boolean",
+            "currency",
+            "date",
+            "autonumber"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A Classes table and a Students table are linked so that one class has many students.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of relationship is this?",
+          "options": [
+            "one-to-many",
+            "one-to-one",
+            "many-to-many",
+            "no relationship"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "A garden centre stores plant data in a table. The first rows are shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "PlantCode",
+          "PlantName",
+          "Price",
+          "HeightCm",
+          "Evergreen",
+          "DateArrived"
+        ],
+        "rows": [
+          [
+            "PL0031",
+            "Lavender",
+            "4.99",
+            "45",
+            "Yes",
+            "02/04/2026"
+          ],
+          [
+            "PL0032",
+            "Fuchsia",
+            "6.50",
+            "60",
+            "No",
+            "05/04/2026"
+          ]
+        ],
+        "caption": "Plants table"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 6,
+          "prompt": "State the most suitable data type for each field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "PlantCode — text."
+            },
+            {
+              "code": "B1",
+              "text": "PlantName — text."
+            },
+            {
+              "code": "B1",
+              "text": "Price — currency."
+            },
+            {
+              "code": "B1",
+              "text": "HeightCm — number (integer)."
+            },
+            {
+              "code": "B1",
+              "text": "Evergreen — Boolean."
+            },
+            {
+              "code": "B1",
+              "text": "DateArrived — date."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why PlantCode is stored as text rather than a number.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It contains letters as well as digits / it is not used in calculations."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain",
+        "Give"
+      ],
+      "stem": "A sports club stores its data in a relational database with a Members table and a Teams table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is meant by a foreign key.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A field in one table that is the primary key in another table."
+            },
+            {
+              "code": "B1",
+              "text": "Used to link the two tables."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of a relational database compared with a flat-file database.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less data duplication/redundancy."
+            },
+            {
+              "code": "B1",
+              "text": "Data only needs updating in one place."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer inconsistencies."
+            },
+            {
+              "code": "B1",
+              "text": "Easier to produce complex queries/reports."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A school imports a .csv file of exam entries into a new database table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe what must be specified when importing the file.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The delimiter (comma)."
+            },
+            {
+              "code": "B1",
+              "text": "Whether the first row contains field names."
+            },
+            {
+              "code": "B1",
+              "text": "The data type for each field."
+            },
+            {
+              "code": "B1",
+              "text": "The primary key."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why telephone numbers should be stored as text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They may start with 0 / contain + or spaces."
+            },
+            {
+              "code": "B1",
+              "text": "They are never used in calculations."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A data-entry form is created for a database table.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three features of a good data-entry form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear title and labels for each field."
+            },
+            {
+              "code": "B1",
+              "text": "Fields in a logical order."
+            },
+            {
+              "code": "B1",
+              "text": "Drop-down lists/option buttons for fixed choices."
+            },
+            {
+              "code": "B1",
+              "text": "Validation with clear error messages."
+            },
+            {
+              "code": "B1",
+              "text": "Navigation buttons (next, save, new record)."
+            },
+            {
+              "code": "B1",
+              "text": "Uncluttered, consistent layout."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

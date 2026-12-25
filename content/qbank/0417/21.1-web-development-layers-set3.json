@@ -1,0 +1,1314 @@
+{
+  "subject": "0417",
+  "topicId": "0417-21.1",
+  "questions": [
+    {
+      "id": "0417-21.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Web pages are built in layers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which layer contains the text and images of a page?",
+          "options": [
+            "content",
+            "presentation",
+            "behaviour",
+            "server"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of layers.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Layer",
+          "Language",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Content",
+            "HTML",
+            "Headings, paragraphs, images, links"
+          ],
+          [
+            "Presentation",
+            "CSS",
+            "Fonts, colours, layout"
+          ],
+          [
+            "Behaviour",
+            "JavaScript",
+            "Checking a form before it is sent"
+          ]
+        ],
+        "caption": "Three layers of a web page"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which language is used for the presentation layer?",
+          "options": [
+            "CSS",
+            "HTML",
+            "JavaScript",
+            "SQL"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Behaviour makes pages interactive.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of the behaviour layer?",
+          "options": [
+            "a menu that opens when clicked",
+            "a heading",
+            "a font size",
+            "a background colour"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "External stylesheets control many pages.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A site has 30 pages linked to one stylesheet. The heading colour is changed in the stylesheet. What happens?",
+          "options": [
+            "all 30 pages show the new colour",
+            "only the home page changes",
+            "no pages change",
+            "the HTML is deleted"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Separating layers helps maintenance.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should presentation be kept separate from content?",
+          "options": [
+            "the look can be changed without editing every page",
+            "it makes pages load slower",
+            "it stops images showing",
+            "it removes the need for HTML"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "HTML uses tags.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an HTML element?",
+          "options": [
+            "<p>Hello</p>",
+            "color: red;",
+            "function go() {}",
+            "p { margin: 0; }"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CSS uses rules.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a CSS rule?",
+          "options": [
+            "h1 { color: navy; }",
+            "<h1>Title</h1>",
+            "<script>",
+            "alert(\"Hi\")"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "JavaScript adds behaviour.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which language is used for the behaviour layer?",
+          "options": [
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "CSV"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Screen readers use content.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does a clear content layer help accessibility?",
+          "options": [
+            "screen readers rely on well-structured HTML such as headings and alt text",
+            "CSS is read aloud by screen readers",
+            "JavaScript replaces content",
+            "colours are spoken"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Inline styles mix layers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are inline styles discouraged?",
+          "options": [
+            "they mix presentation with content and must be edited one by one",
+            "they cannot change colours",
+            "they are always ignored",
+            "they need JavaScript"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Browsers interpret all three layers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a web browser do with HTML, CSS and JavaScript files?",
+          "options": [
+            "interprets them to display and run the page",
+            "compiles them into an app",
+            "prints them as code",
+            "deletes them after loading"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of layers.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Layer",
+          "Language",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Content",
+            "HTML",
+            "Headings, paragraphs, images, links"
+          ],
+          [
+            "Presentation",
+            "CSS",
+            "Fonts, colours, layout"
+          ],
+          [
+            "Behaviour",
+            "JavaScript",
+            "Checking a form before it is sent"
+          ]
+        ],
+        "caption": "Three layers of a web page"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which layer would check that an email box is filled in before a form is sent?",
+          "options": [
+            "behaviour",
+            "content",
+            "presentation",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Name"
+      ],
+      "stem": "Web pages are built using three layers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name the three layers and the language used for each. (Any 3.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Content – HTML."
+            },
+            {
+              "code": "B1",
+              "text": "Presentation – CSS."
+            },
+            {
+              "code": "B1",
+              "text": "Behaviour – JavaScript."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "All presentation is stored in an external stylesheet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent look across pages."
+            },
+            {
+              "code": "B1",
+              "text": "Change once to update all pages."
+            },
+            {
+              "code": "B1",
+              "text": "Smaller HTML files."
+            },
+            {
+              "code": "B1",
+              "text": "Faster loading (cached)."
+            },
+            {
+              "code": "B1",
+              "text": "Easier maintenance."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The behaviour layer adds interactivity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two examples of the behaviour layer. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Form validation."
+            },
+            {
+              "code": "B1",
+              "text": "Image slideshows."
+            },
+            {
+              "code": "B1",
+              "text": "Drop-down menus."
+            },
+            {
+              "code": "B1",
+              "text": "Pop-up messages."
+            },
+            {
+              "code": "B1",
+              "text": "Responding to clicks."
+            },
+            {
+              "code": "B1",
+              "text": "Live search."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student puts colour and font settings inside every HTML tag.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this is a poor method for a large website.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes must be made on every tag/page, taking time."
+            },
+            {
+              "code": "B1",
+              "text": "Inconsistencies/errors are likely."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A website must work for users who turn off JavaScript.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how separating layers helps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The content and presentation still work without the behaviour layer."
+            },
+            {
+              "code": "B1",
+              "text": "Essential information is in the HTML, not created only by scripts."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An HTML element has parts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the parts of the element <a href=\"news.html\">News</a>.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Opening tag <a> with attribute href giving the link target."
+            },
+            {
+              "code": "B1",
+              "text": "Content “News” and closing tag </a>."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A web designer and a programmer work on the same site.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how layers help them work together.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The designer edits CSS while the programmer edits JavaScript."
+            },
+            {
+              "code": "B1",
+              "text": "They do not overwrite each other’s work in the HTML."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the three layers of a web page.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Layer",
+          "Language",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Content",
+            "HTML",
+            "Headings, paragraphs, images, links"
+          ],
+          [
+            "Presentation",
+            "CSS",
+            "Fonts, colours, layout"
+          ],
+          [
+            "Behaviour",
+            "JavaScript",
+            "Checking a form before it is sent"
+          ]
+        ],
+        "caption": "Three layers of a web page"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one more example of the content layer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tables; lists; video; forms"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one more example of the presentation layer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Margins; borders; background images; positioning"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one more example of the behaviour layer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slideshow; animation on click; calculator; drop-down menu"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A website is redesigned with new colours.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain which file should be changed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The external CSS stylesheet."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the HTML files do not need to change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They link to the stylesheet, which controls the colours."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Search engines read web pages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why meaningful HTML headings help search engines.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They show the structure/topics of the page."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why text should not be placed only in images.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Search engines/screen readers cannot read text inside images."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the layer for each.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "<img src=\"logo.png\" alt=\"Logo\">",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Content"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "body { background-color: #ffffff; }",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Presentation"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Showing an alert when a button is clicked",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Behaviour"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Stylesheets can be cached.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what caching means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The browser stores a copy of the file locally."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it speeds up a website.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The stylesheet is not downloaded again for each page."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A web page uses a table for its whole layout.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this mixes layers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tables are content structure but are used for presentation/layout."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use CSS (e.g. divs with CSS layout) for positioning."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Different devices view the same page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how CSS helps a page work on phones and computers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different styles/layouts can apply for different screen sizes."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the content layer can stay the same.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only the presentation changes, not the information."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "HTML elements can be nested.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give an example of nested elements.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<p>This is <strong>bold</strong> text</p>"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why tags must be closed in the right order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Otherwise the browser may display the page incorrectly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-038",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "HTML files have an extension.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which extension is used for an HTML file?",
+          "options": [
+            ".html",
+            ".css",
+            ".js",
+            ".csv"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "JavaScript can be stored in an external file.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage of an external script file.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same script can be used by many pages."
+            },
+            {
+              "code": "B1",
+              "text": "Keeps the behaviour layer separate from the HTML."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A page’s layers are tested separately.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test the content layer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "View the page without CSS and check all content is present/logical."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test the behaviour layer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Click buttons/enter data in forms and check the expected response."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-041",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Each layer has a role.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which layer controls fonts and colours?",
+          "options": [
+            "presentation",
+            "content",
+            "behaviour",
+            "database"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A website is viewed with styles turned off.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what the page looks like.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plain text with default fonts; headings, lists and images in order."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the information is still there.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is in the content (HTML) layer."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Developers edit different files.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which file would be edited to change what happens when a button is clicked?",
+          "options": [
+            "the JavaScript file",
+            "the CSS file",
+            "the image file",
+            "the font file"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "HTML describes the meaning of content.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why <h1> should be used for a heading rather than a large bold paragraph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It marks the text as the main heading in the content structure."
+            },
+            {
+              "code": "B1",
+              "text": "Screen readers/search engines recognise it as a heading."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A news site loads stories without reloading the page.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the layer responsible.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Behaviour (JavaScript)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to users.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster/smoother experience"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "CSS files have an extension.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which extension is used for a stylesheet?",
+          "options": [
+            ".css",
+            ".html",
+            ".js",
+            ".txt"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Each layer can be stored in its own file.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the three files a simple web page might use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An .html file for content and a .css file for presentation."
+            },
+            {
+              "code": "B1",
+              "text": "A .js file for behaviour."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A company changes its logo colour.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain which layer is affected if the logo is an image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Content (the image file/HTML reference)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain which layer is affected if the colour is set in CSS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Presentation"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Layers improve accessibility.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which layer should hold alternative text for images?",
+          "options": [
+            "content",
+            "presentation",
+            "behaviour",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-21.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Developers validate their HTML and CSS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why code is validated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To find errors that may make pages display wrongly."
+            },
+            {
+              "code": "B1",
+              "text": "To make sure the page works in different browsers."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

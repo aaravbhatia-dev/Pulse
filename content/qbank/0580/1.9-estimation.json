@@ -1,0 +1,59 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.9",
+  "questions": [
+    {
+      "id": "0580-1.9-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "By rounding each number to 1 significant figure, estimate (48.7 × 3.21) ÷ 0.49.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show the rounded numbers you use.",
+          "answer": 300,
+          "points": [
+            {
+              "code": "M1",
+              "text": "50 × 3 ÷ 0.5"
+            },
+            {
+              "code": "A1",
+              "text": "300"
+            }
+          ],
+          "working": "150 ÷ 0.5 = 300"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.9-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Round"
+      ],
+      "stem": "Round 0.07462 to 2 significant figures.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the correct answer.",
+          "options": [
+            "0.075",
+            "0.074",
+            "0.07",
+            "0.0746"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

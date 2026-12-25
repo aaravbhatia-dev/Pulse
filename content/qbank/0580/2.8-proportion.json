@@ -1,0 +1,120 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.8",
+  "questions": [
+    {
+      "id": "0580-2.8-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "y is directly proportional to x. When x = {{x1}}, y = {{y1}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "x1",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          },
+          {
+            "name": "kk",
+            "min": 2,
+            "max": 9,
+            "step": 1
+          },
+          {
+            "name": "x2",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "y1",
+            "expr": "kk * x1"
+          },
+          {
+            "name": "ans",
+            "expr": "kk * x2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find y when x = {{x2}}.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = {{kk}}x"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "y = {{kk}} × {{x2}} = {{ans}}"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.8-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "y is proportional to the square of x. y = 50 when x = 5.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find y when x = 8.",
+          "answer": 128,
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = kx², k = 2"
+            },
+            {
+              "code": "A1",
+              "text": "128"
+            }
+          ],
+          "working": "2 × 64 = 128"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.8-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two quantities are in direct proportion.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the graph of one against the other look like?",
+          "options": [
+            "a straight line through the origin",
+            "a straight line that cuts the y-axis above the origin",
+            "a curve that gets closer to both axes",
+            "a horizontal straight line"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

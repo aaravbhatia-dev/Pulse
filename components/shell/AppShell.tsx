@@ -29,6 +29,7 @@ import { ShellContext, type ShellApi, type SpotlightSpec } from './ShellContext'
 import { DemoBanner, InstallPrimer, NotificationsSheet, WhatsNewSheet } from './ShellSheets';
 import { Splash } from './Splash';
 import { TabBackdrop } from './TabBackdrop';
+import { WellnessNudge } from '@/components/wellness/WellnessNudge';
 
 function ShellFrame({ children }: { children: ReactNode }) {
   const { status, data, active, debrief, actions, mode, userId } = useStudyFit();
@@ -194,6 +195,7 @@ function ShellFrame({ children }: { children: ReactNode }) {
       <WhatsNewSheet open={whatsNewOpen && !zen} onClose={() => setWhatsNewOpen(false)} />
       <InstallPrimer open={installOpen && !zen} onClose={() => setInstallOpen(false)} />
       <ResumeCard hidden={busy || tourOpen || Boolean(spotlight)} />
+      <WellnessNudge hidden={busy || tourOpen || Boolean(spotlight) || settingsOpen || checkInOpen} />
       <SpotlightTour open={tourOpen && !busy} stops={TOUR} finishRoute="/today" onClose={endTour} />
       <SpotlightTour
         open={Boolean(spotlight) && !busy && !tourOpen}

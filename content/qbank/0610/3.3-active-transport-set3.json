@@ -1,0 +1,1993 @@
+{
+  "subject": "0610",
+  "topicId": "0610-3.3",
+  "questions": [
+    {
+      "id": "0610-3.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows ions moving through a carrier protein into a cell.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              85,
+              320,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              40,
+              60
+            ],
+            "fill": "mid",
+            "r": 8
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              48,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              240,
+              50,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              300,
+              30,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              150,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              90,
+              170,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              160,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              230,
+              150,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              270,
+              175,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              310,
+              155,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              175,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              30,
+              180,
+              150
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              40
+            ],
+            "s": "outside cell",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              195
+            ],
+            "s": "inside cell",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              80,
+              260,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              264,
+              74
+            ],
+            "s": "carrier protein",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A cell membrane with a carrier protein. Ions outside the cell are at low concentration; inside the cell they are at high concentration. An ion is moved through the carrier protein into the cell using energy from respiration."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process is shown?",
+          "options": [
+            "active transport",
+            "diffusion",
+            "osmosis",
+            "transpiration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Active transport moves substances against a gradient.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does the energy for active transport come from?",
+          "options": [
+            "respiration",
+            "photosynthesis",
+            "the concentration gradient",
+            "diffusion"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows potassium uptake by barley roots at different oxygen concentrations.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "oxygen concentration / %",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "y": {
+          "label": "rate of potassium ion uptake / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                8
+              ],
+              [
+                2.5,
+                40
+              ],
+              [
+                5,
+                64
+              ],
+              [
+                10,
+                84
+              ],
+              [
+                15,
+                90
+              ],
+              [
+                20,
+                92
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Potassium uptake by barley roots"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does uptake increase with oxygen concentration?",
+          "options": [
+            "More aerobic respiration releases more energy for active transport.",
+            "Oxygen carries potassium into the cells.",
+            "Oxygen increases diffusion.",
+            "Oxygen makes the membrane thinner."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows ion concentrations in an alga and pond water.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "K⁺",
+          "NO₃⁻",
+          "Na⁺",
+          "Cl⁻"
+        ],
+        "series": [
+          {
+            "values": [
+              0.5,
+              0.2,
+              2.0,
+              2.5
+            ],
+            "label": "pond water"
+          },
+          {
+            "values": [
+              30,
+              25,
+              1.0,
+              1.5
+            ],
+            "label": "cell sap"
+          }
+        ],
+        "xLabel": "ion",
+        "y": {
+          "label": "concentration / mmol/dm³",
+          "min": 0,
+          "max": 35,
+          "step": 5
+        },
+        "caption": "Ion concentrations in an alga and the water around it"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which ions does the alga take up by active transport?",
+          "options": [
+            "K⁺ and NO₃⁻",
+            "Na⁺ and Cl⁻",
+            "all four ions",
+            "none"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Carrier proteins are involved in active transport.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do carrier proteins do?",
+          "options": [
+            "bind specific molecules and move them across the membrane using energy",
+            "make the membrane thicker",
+            "store energy",
+            "act as channels for water only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A respiratory poison is added to root cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process is affected most?",
+          "options": [
+            "uptake of mineral ions by active transport",
+            "diffusion of oxygen",
+            "osmosis",
+            "diffusion of carbon dioxide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Root hair cells contain many mitochondria.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "to release energy for active transport of mineral ions",
+            "to carry out photosynthesis",
+            "to store water",
+            "to make cellulose"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Glucose is absorbed in the small intestine even when its concentration in the gut is lower than in the blood.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How?",
+          "options": [
+            "by active transport",
+            "by diffusion",
+            "by osmosis",
+            "by filtration"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Which feature is shared by diffusion and active transport?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose one.",
+          "options": [
+            "Both move substances across membranes.",
+            "Both need energy from respiration.",
+            "Both move substances against a concentration gradient.",
+            "Both only move water."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Kidney tubule cells reabsorb glucose.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which features of these cells help active transport?",
+          "options": [
+            "many mitochondria and many carrier proteins",
+            "a cell wall and chloroplasts",
+            "a large vacuole",
+            "no nucleus"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Plants in waterlogged soil may show mineral deficiency.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Roots lack oxygen, so less respiration and less active transport.",
+            "Water dilutes the minerals completely.",
+            "Minerals diffuse out of the roots.",
+            "Roots grow too quickly."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-022",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define",
+        "Explain"
+      ],
+      "stem": "The diagram shows ions entering a cell through a carrier protein.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              85,
+              320,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              40,
+              60
+            ],
+            "fill": "mid",
+            "r": 8
+          },
+          {
+            "t": "circle",
+            "p": [
+              120,
+              48,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              240,
+              50,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              300,
+              30,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              150,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              90,
+              170,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              160,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              230,
+              150,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              270,
+              175,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              310,
+              155,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              175,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              30,
+              180,
+              150
+            ],
+            "arrow": "end",
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              40
+            ],
+            "s": "outside cell",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              20,
+              195
+            ],
+            "s": "inside cell",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              80,
+              260,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              264,
+              74
+            ],
+            "s": "carrier protein",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A cell membrane with a carrier protein. Ions outside the cell are at low concentration; inside the cell they are at high concentration. An ion is moved through the carrier protein into the cell using energy from respiration."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define active transport.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Movement of particles through a cell membrane from a region of lower concentration to a region of higher concentration, against a concentration gradient, using energy from respiration."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why carrier proteins are needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They bind the ions and move them across the membrane."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the rate of potassium uptake by barley roots.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "oxygen concentration / %",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "y": {
+          "label": "rate of potassium ion uptake / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                8
+              ],
+              [
+                2.5,
+                40
+              ],
+              [
+                5,
+                64
+              ],
+              [
+                10,
+                84
+              ],
+              [
+                15,
+                90
+              ],
+              [
+                20,
+                92
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Potassium uptake by barley roots"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the effect of oxygen concentration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uptake increases rapidly up to about 10% oxygen, then levels off."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why oxygen has this effect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oxygen is needed for aerobic respiration, which releases energy for active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why uptake levels off.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Another factor limits it, e.g. number of carrier proteins."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows ion concentrations in an alga and the pond water.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "K⁺",
+          "NO₃⁻",
+          "Na⁺",
+          "Cl⁻"
+        ],
+        "series": [
+          {
+            "values": [
+              0.5,
+              0.2,
+              2.0,
+              2.5
+            ],
+            "label": "pond water"
+          },
+          {
+            "values": [
+              30,
+              25,
+              1.0,
+              1.5
+            ],
+            "label": "cell sap"
+          }
+        ],
+        "xLabel": "ion",
+        "y": {
+          "label": "concentration / mmol/dm³",
+          "min": 0,
+          "max": 35,
+          "step": 5
+        },
+        "caption": "Ion concentrations in an alga and the water around it"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the data show that K⁺ is taken up by active transport.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "K⁺ concentration is much higher in the cell sap than the water."
+            },
+            {
+              "code": "B1",
+              "text": "It is moved against the concentration gradient."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how Na⁺ ions are kept at a low concentration in the cell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are pumped out by active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Diffusion and active transport both move substances.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two differences between them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Active transport moves against the gradient; diffusion moves down it."
+            },
+            {
+              "code": "B1",
+              "text": "Active transport needs energy from respiration (and carrier proteins); diffusion does not."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Root hair cells absorb mineral ions from the soil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ions cannot be absorbed by diffusion alone.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ion concentration is often higher inside the root hair cell than in the soil."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why root hair cells have many mitochondria.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To release energy by respiration for active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Glucose is absorbed from the small intestine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why both diffusion and active transport are involved.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "At first glucose diffuses down the gradient into the villus cells."
+            },
+            {
+              "code": "B1",
+              "text": "When the concentration in the gut falls, active transport absorbs the remaining glucose."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the advantage of this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No glucose is wasted in the faeces."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cyanide stops respiration in cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the effect of cyanide on the uptake of nitrate ions by roots.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uptake stops / falls greatly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No energy is released for active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Temperature affects active transport.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why ion uptake by roots increases from 10 °C to 30 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Respiration (enzyme-controlled) increases, releasing more energy."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why uptake falls at very high temperatures.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzymes (and carrier proteins) are denatured."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Nerve cells pump sodium ions out and potassium ions in.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this process requires energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The ions are moved against their concentration gradients."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why nerve cells have many mitochondria.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To provide energy (ATP) by respiration for active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants need nitrate ions to make proteins.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why farmers plough waterlogged fields to improve drainage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air (oxygen) can reach the roots."
+            },
+            {
+              "code": "B1",
+              "text": "Roots can respire aerobically and actively take up nitrates."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Active transport is an energy-requiring process.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the process in cells that provides the energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Respiration."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the structures in the membrane needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carrier proteins."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Carrier proteins are specific.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what this means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Each carrier protein only binds/transports one type of molecule or ion."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the shape of the carrier protein is important.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The substance must fit the binding site."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Classify"
+      ],
+      "stem": "Several processes are listed: oxygen entering a red blood cell, mineral ions entering root hairs against a gradient, water entering a root hair, glucose reabsorption in the kidney.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Classify each as diffusion, osmosis or active transport.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Oxygen: diffusion."
+            },
+            {
+              "code": "B1",
+              "text": "Minerals: active transport."
+            },
+            {
+              "code": "B1",
+              "text": "Water: osmosis; glucose: active transport."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Marine algae have high potassium and low sodium inside their cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this situation cannot be the result of diffusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Diffusion would make concentrations equal inside and outside."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the process maintaining these differences.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Active transport."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates the effect of oxygen on the uptake of potassium ions by roots.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place equal masses of roots in potassium solution of the same concentration."
+            },
+            {
+              "code": "B1",
+              "text": "Bubble air (oxygen) through one and nitrogen through another (or different O₂ levels)."
+            },
+            {
+              "code": "B1",
+              "text": "Measure potassium concentration remaining after a set time."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Mass/type of roots; volume and concentration of solution."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "A student records potassium uptake by roots at different temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "5",
+          "15",
+          "25",
+          "30",
+          "35",
+          "45"
+        ],
+        "rows": [
+          [
+            "potassium uptake / arbitrary units",
+            "8",
+            "25",
+            "48",
+            "55",
+            "50",
+            "15"
+          ]
+        ],
+        "caption": "Ion uptake"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the optimum temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 30 °C."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures potassium uptake by roots with and without a respiratory poison.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "no poison",
+          "with poison"
+        ],
+        "series": [
+          {
+            "values": [
+              80,
+              6
+            ]
+          }
+        ],
+        "xLabel": "treatment",
+        "y": {
+          "label": "potassium uptake / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "caption": "Effect of a respiratory poison"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The poison stops respiration, so little energy is available for active transport."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a small amount of uptake still occurs with poison.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some potassium enters by diffusion."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes from one root sample that oxygen increases ion uptake.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat with several samples and calculate a mean."
+            },
+            {
+              "code": "B1",
+              "text": "Use a control without oxygen / control temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the root uptake experiment, the student measures the concentration of potassium left in the solution.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how this shows the amount taken up.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uptake = starting concentration − final concentration."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures ion concentrations in root cells and the soil solution.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "ion",
+          "nitrate",
+          "phosphate",
+          "sodium"
+        ],
+        "rows": [
+          [
+            "concentration in soil / mmol/dm³",
+            "2",
+            "0.5",
+            "4"
+          ],
+          [
+            "concentration in root cells / mmol/dm³",
+            "20",
+            "6",
+            "1"
+          ]
+        ],
+        "caption": "Ion concentrations"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the ions absorbed by active transport.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nitrate and phosphate (higher inside)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain your answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are at higher concentration in cells than soil."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Use the ion data.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "ion",
+          "nitrate",
+          "sodium"
+        ],
+        "rows": [
+          [
+            "soil / mmol/dm³",
+            "2",
+            "4"
+          ],
+          [
+            "root cells / mmol/dm³",
+            "20",
+            "1"
+          ]
+        ],
+        "caption": "Selected ion data"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate how many times more concentrated nitrate is in the root cells than in the soil.",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10"
+            }
+          ],
+          "working": "20 ÷ 2 = 10"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why sodium is not taken up by active transport.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is lower inside the cells than outside (moves down its gradient or is pumped out)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that respiration is needed for ion uptake.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a suitable experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Compare ion uptake by living roots in aerated solution with roots in solution containing a respiratory inhibitor (or no oxygen)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Much less uptake without respiration."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows potassium uptake at different oxygen concentrations.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "oxygen concentration / %",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "y": {
+          "label": "rate of potassium ion uptake / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                8
+              ],
+              [
+                2.5,
+                40
+              ],
+              [
+                5,
+                64
+              ],
+              [
+                10,
+                84
+              ],
+              [
+                15,
+                90
+              ],
+              [
+                20,
+                92
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Potassium uptake by barley roots"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the uptake at 5% oxygen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 64 units."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why there is some uptake at 0% oxygen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some energy from anaerobic respiration / some diffusion."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare mineral uptake by roots of plants grown in aerated and waterlogged soil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to set up the comparison.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grow identical plants in pots with the same soil; keep one well drained and one flooded."
+            },
+            {
+              "code": "B1",
+              "text": "Measure growth/mineral content after several weeks."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student handles a respiratory poison in an experiment.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wear gloves and eye protection; follow teacher’s instructions."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student finds that potassium uptake stops when roots are boiled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cells are killed; no respiration and carrier proteins denatured."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what would happen to potassium if the solution was more concentrated than the cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some potassium would diffuse in passively."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-3.3-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some cells absorb substances against a concentration gradient.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which cells would contain the most mitochondria?",
+          "options": [
+            "cells carrying out a lot of active transport",
+            "cells that only allow diffusion",
+            "dead xylem cells",
+            "red blood cells"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Active transport is important in the small intestine and kidneys.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one example of active transport in each organ.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small intestine: absorption of glucose/amino acids into villi."
+            },
+            {
+              "code": "B1",
+              "text": "Kidney: reabsorption of glucose into the blood."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-3.3-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A student measures the uptake of nitrate by roots in the light and in the dark.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "light",
+          "dark"
+        ],
+        "rows": [
+          [
+            "nitrate uptake in 4 hours / arbitrary units",
+            "42",
+            "18"
+          ]
+        ],
+        "caption": "Nitrate uptake"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why uptake is lower in the dark.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Less photosynthesis, so less glucose for respiration and less energy for active transport."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature / concentration of nitrate solution."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

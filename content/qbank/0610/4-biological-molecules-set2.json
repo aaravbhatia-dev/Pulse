@@ -1,0 +1,173 @@
+{
+  "subject": "0610",
+  "topicId": "0610-4",
+  "questions": [
+    {
+      "id": "0610-4-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Deduce"
+      ],
+      "stem": "A student tests four foods. Her results are shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "food",
+          "iodine",
+          "Benedict's (heated)",
+          "biuret",
+          "ethanol emulsion"
+        ],
+        "rows": [
+          [
+            "A",
+            "blue-black",
+            "blue",
+            "blue",
+            "clear"
+          ],
+          [
+            "B",
+            "orange-brown",
+            "brick-red",
+            "blue",
+            "clear"
+          ],
+          [
+            "C",
+            "orange-brown",
+            "blue",
+            "purple",
+            "cloudy white"
+          ],
+          [
+            "D",
+            "blue-black",
+            "green",
+            "purple",
+            "clear"
+          ]
+        ],
+        "caption": "Food test results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which food contains reducing sugar but no starch?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food B"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which food contains protein and fat?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food C"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the colour of biuret solution if no protein is present.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "blue"
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cellulose and glycogen are both carbohydrates.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which smaller molecules are they made from?",
+          "options": [
+            "glucose",
+            "amino acids",
+            "fatty acids and glycerol",
+            "nucleotides"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-4-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to test orange juice for vitamin C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the test and the positive result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add DCPIP solution drop by drop (or add juice to DCPIP)."
+            },
+            {
+              "code": "B1",
+              "text": "The blue DCPIP turns colourless."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-4-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "One strand of a DNA molecule has the base sequence ACCGTA.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the base sequence on the complementary strand?",
+          "options": [
+            "TGGCAT",
+            "ACCGTA",
+            "UGGCAU",
+            "CAATGC"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

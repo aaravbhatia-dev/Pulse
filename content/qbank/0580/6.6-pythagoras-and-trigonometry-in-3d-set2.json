@@ -1,0 +1,262 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.6",
+  "questions": [
+    {
+      "id": "0580-6.6-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A wooden crate measures {{l}} cm by {{w}} cm by {{h}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "l",
+            "min": 6,
+            "max": 15,
+            "step": 1
+          },
+          {
+            "name": "w",
+            "min": 4,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "d",
+            "expr": "sqrt(l^2 + w^2 + h^2)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the length of its longest diagonal, from one corner to the opposite corner.",
+          "answer": "d",
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(l² + w² + h²)"
+            },
+            {
+              "code": "A1",
+              "text": "{{d}}"
+            }
+          ],
+          "working": "√({{l}}² + {{w}}² + {{h}}²) = {{d}}",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cuboid is 10 cm long, 6 cm wide and 4 cm high.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle between the space diagonal and the base.",
+          "answer": 18.9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "base diagonal √136 = 11.66"
+            },
+            {
+              "code": "A1",
+              "text": "18.9°"
+            }
+          ],
+          "working": "tan⁻¹(4/11.66)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A square-based pyramid has base side 10 cm. Its apex is 12 cm vertically above the centre of the base.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of a sloping edge.",
+          "answer": 13.9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "half-diagonal 5√2 = 7.07"
+            },
+            {
+              "code": "A1",
+              "text": "13.9 cm"
+            }
+          ],
+          "working": "√(50 + 144)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A flagpole stands at the corner of a horizontal rectangular field 40 m by 30 m. The pole is 15 m tall.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle of elevation of the top of the pole from the opposite corner of the field.",
+          "answer": 16.7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "horizontal distance 50 m"
+            },
+            {
+              "code": "A1",
+              "text": "16.7°"
+            }
+          ],
+          "working": "tan⁻¹(15/50)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In cuboid ABCDEFGH, the base is ABCD and E is above A, G is above C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which angle is between the diagonal AG and the base?",
+          "options": [
+            "GAC",
+            "GAB",
+            "AGC",
+            "GCA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cone has base radius 5 cm and slant height 13 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle between the slant edge and the base.",
+          "answer": 67.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cos θ = 5/13"
+            },
+            {
+              "code": "A1",
+              "text": "67.4°"
+            }
+          ],
+          "working": "cos⁻¹(0.3846)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cube has edge length 8 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of a face diagonal.",
+          "answer": 11.3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "11.3 cm"
+            }
+          ],
+          "working": "8√2",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.6-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student finds the angle between a space diagonal of a cuboid and its base.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the steps she should take.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Find the base diagonal with Pythagoras."
+            },
+            {
+              "code": "A1",
+              "text": "Use tan (height ÷ horizontal distance) in the right-angled triangle formed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

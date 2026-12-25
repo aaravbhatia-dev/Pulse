@@ -1,0 +1,2224 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.11",
+  "questions": [
+    {
+      "id": "0417-6.11-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GPS uses satellites.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does GPS stand for?",
+          "options": [
+            "Global Positioning System",
+            "General Position Software",
+            "Global Phone Signal",
+            "Ground Positioning Satellite"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the GPS diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              48,
+              31,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              44
+            ],
+            "s": "Sat 1",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              49,
+              186,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              148,
+              16,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              29
+            ],
+            "s": "Sat 2",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              34,
+              202,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              248,
+              21,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              270,
+              34
+            ],
+            "s": "Sat 3",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              39,
+              218,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              338,
+              41,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              360,
+              54
+            ],
+            "s": "Sat 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              360,
+              59,
+              234,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              160,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              179
+            ],
+            "s": "Satnav",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              195,
+              400,
+              195
+            ]
+          }
+        ],
+        "alt": "Four GPS satellites in orbit sending signals to a satnav receiver in a car on the ground"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the minimum number of satellites needed to work out a position in three dimensions?",
+          "options": [
+            "4",
+            "1",
+            "2",
+            "6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satnav uses the time taken for signals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does a satnav calculate its distance from each satellite?",
+          "options": [
+            "from the time taken for the signal to arrive",
+            "from the colour of the signal",
+            "by measuring the satellite’s size",
+            "by asking the driver"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the GIS diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              120,
+              44,
+              300,
+              44,
+              340,
+              20,
+              160,
+              20
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              36
+            ],
+            "s": "Flood-risk areas",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              82,
+              300,
+              82,
+              340,
+              58,
+              160,
+              58
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              74
+            ],
+            "s": "Schools",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              120,
+              300,
+              120,
+              340,
+              96,
+              160,
+              96
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              112
+            ],
+            "s": "Rivers",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              158,
+              300,
+              158,
+              340,
+              134,
+              160,
+              134
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              150
+            ],
+            "s": "Roads",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              196,
+              300,
+              196,
+              340,
+              172,
+              160,
+              172
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              188
+            ],
+            "s": "Base map",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "GIS layers stacked over a map: roads, rivers, schools and flood-risk areas"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a GIS allow a planner to do?",
+          "options": [
+            "combine layers of data on a map to analyse them",
+            "send emails",
+            "print barcodes",
+            "control traffic lights directly"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Media communication satellites relay signals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a use of communication satellites?",
+          "options": [
+            "broadcasting satellite television",
+            "reading library tags",
+            "marking OMR forms",
+            "scanning barcodes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satellite signals travel long distances.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of satellite communication?",
+          "options": [
+            "a short delay (latency) because of the distance travelled",
+            "it cannot cover oceans",
+            "it works only indoors",
+            "it needs cables"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satnavs give directions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of relying on a satnav?",
+          "options": [
+            "maps may be out of date and lead drivers the wrong way",
+            "it shows the fastest route",
+            "it gives spoken directions",
+            "it estimates arrival time"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GIS stands for a type of system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does GIS stand for?",
+          "options": [
+            "Geographic Information System",
+            "Global Internet Service",
+            "General Information Software",
+            "Geographic Internet Satellite"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GPS accuracy can vary.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a satnav lose its position in a city centre?",
+          "options": [
+            "tall buildings block or reflect satellite signals",
+            "too many cars are nearby",
+            "the battery is full",
+            "the screen is too bright"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satellites help with weather.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data can satellites provide to forecasters?",
+          "options": [
+            "images of cloud cover and storms",
+            "shop prices",
+            "exam results",
+            "bank balances"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Delivery companies use GPS.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How do delivery companies use GPS?",
+          "options": [
+            "to track vans and plan routes",
+            "to print labels",
+            "to read RFID tags",
+            "to pay drivers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GIS combines many data types.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which data could be shown as a layer in a GIS?",
+          "options": [
+            "locations of hospitals",
+            "a word-processed letter",
+            "a music file",
+            "a password"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satellite phones work almost anywhere.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Who is most likely to need a satellite phone?",
+          "options": [
+            "a ship’s crew in the middle of an ocean",
+            "a student in a city",
+            "an office worker",
+            "a shop assistant"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the GIS diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              120,
+              44,
+              300,
+              44,
+              340,
+              20,
+              160,
+              20
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              36
+            ],
+            "s": "Flood-risk areas",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              82,
+              300,
+              82,
+              340,
+              58,
+              160,
+              58
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              74
+            ],
+            "s": "Schools",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              120,
+              300,
+              120,
+              340,
+              96,
+              160,
+              96
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              112
+            ],
+            "s": "Rivers",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              158,
+              300,
+              158,
+              340,
+              134,
+              160,
+              134
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              150
+            ],
+            "s": "Roads",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              196,
+              300,
+              196,
+              340,
+              172,
+              160,
+              172
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              188
+            ],
+            "s": "Base map",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "GIS layers stacked over a map: roads, rivers, schools and flood-risk areas"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many data layers are shown above the base map?",
+          "options": [
+            "4",
+            "5",
+            "3",
+            "2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A car has a satnav.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the satnav finds its position.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It receives signals from at least four GPS satellites, each with a time stamp."
+            },
+            {
+              "code": "B1",
+              "text": "It calculates its distance from each and works out its position (trilateration)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Satnavs help drivers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of using a satnav. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Spoken directions so the driver need not read a map."
+            },
+            {
+              "code": "B1",
+              "text": "Finds fastest/shortest route."
+            },
+            {
+              "code": "B1",
+              "text": "Avoids traffic."
+            },
+            {
+              "code": "B1",
+              "text": "Estimates arrival time."
+            },
+            {
+              "code": "B1",
+              "text": "Finds petrol stations."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Emergency services use GIS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways GIS helps them. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Find the quickest route."
+            },
+            {
+              "code": "B1",
+              "text": "Locate incidents/hydrants/hospitals."
+            },
+            {
+              "code": "B1",
+              "text": "Plan station locations."
+            },
+            {
+              "code": "B1",
+              "text": "Analyse where incidents happen most."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Satellites are used for television broadcasting.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage and one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: covers large/remote areas/many channels."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: affected by heavy rain/needs a dish/latency/expensive to launch."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Farmers use GPS in tractors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two benefits. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Accurate steering/planting rows."
+            },
+            {
+              "code": "B1",
+              "text": "Spread fertiliser only where needed."
+            },
+            {
+              "code": "B1",
+              "text": "Less overlap/waste."
+            },
+            {
+              "code": "B1",
+              "text": "Can work at night/automatically."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "GIS is used by many organisations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two organisations that use GIS and one use for each. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Councils: planning."
+            },
+            {
+              "code": "B1",
+              "text": "Police: crime mapping."
+            },
+            {
+              "code": "B1",
+              "text": "Utility companies: locating pipes/cables."
+            },
+            {
+              "code": "B1",
+              "text": "Retailers: choosing shop locations."
+            },
+            {
+              "code": "B1",
+              "text": "Environmental agencies: flood risk."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Satellites are used for communication.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two types of communication that use satellites. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Satellite TV."
+            },
+            {
+              "code": "B1",
+              "text": "Satellite phones."
+            },
+            {
+              "code": "B1",
+              "text": "Internet in remote areas."
+            },
+            {
+              "code": "B1",
+              "text": "GPS."
+            },
+            {
+              "code": "B1",
+              "text": "International news links."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows GPS satellites and a satnav.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              48,
+              31,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              44
+            ],
+            "s": "Sat 1",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              49,
+              186,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              148,
+              16,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              29
+            ],
+            "s": "Sat 2",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              34,
+              202,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              248,
+              21,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              270,
+              34
+            ],
+            "s": "Sat 3",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              39,
+              218,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              338,
+              41,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              360,
+              54
+            ],
+            "s": "Sat 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              360,
+              59,
+              234,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              160,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              179
+            ],
+            "s": "Satnav",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              195,
+              400,
+              195
+            ]
+          }
+        ],
+        "alt": "Four GPS satellites in orbit sending signals to a satnav receiver in a car on the ground"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why signals from several satellites are needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "One distance only gives a sphere/circle of positions; several are needed to find a single point."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what data each satellite signal contains.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Its position and the time the signal was sent."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason the satnav may be inaccurate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Signals blocked by tunnels/buildings; weather; fewer satellites visible"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows layers in a GIS.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              120,
+              44,
+              300,
+              44,
+              340,
+              20,
+              160,
+              20
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              36
+            ],
+            "s": "Flood-risk areas",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              82,
+              300,
+              82,
+              340,
+              58,
+              160,
+              58
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              74
+            ],
+            "s": "Schools",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              120,
+              300,
+              120,
+              340,
+              96,
+              160,
+              96
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              112
+            ],
+            "s": "Rivers",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              158,
+              300,
+              158,
+              340,
+              134,
+              160,
+              134
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              150
+            ],
+            "s": "Roads",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120,
+              196,
+              300,
+              196,
+              340,
+              172,
+              160,
+              172
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              188
+            ],
+            "s": "Base map",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "GIS layers stacked over a map: roads, rivers, schools and flood-risk areas"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a planner could choose a site for a new school.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Overlay the layers on the base map."
+            },
+            {
+              "code": "B1",
+              "text": "Choose an area outside flood risk, near roads and away from existing schools."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one other layer that would help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Population/housing; bus routes; land prices"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hiker uses a GPS device in the mountains.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two benefits. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Know exact position."
+            },
+            {
+              "code": "B1",
+              "text": "Follow routes."
+            },
+            {
+              "code": "B1",
+              "text": "Find way in fog."
+            },
+            {
+              "code": "B1",
+              "text": "Share location in emergency."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one risk of relying only on GPS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Battery runs out/signal lost/device fails"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Parcel companies track vans using satellites.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the company knows where each van is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A GPS device in each van sends its position over the mobile network to the company."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit to customers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Live delivery tracking/accurate time slots"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Satellite internet is used in remote villages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Available where there are no cables"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Latency/expensive/weather affects signal"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the satellite system used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Finding the route to a hotel",
+          "points": [
+            {
+              "code": "B1",
+              "text": "GPS/satnav"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Mapping crime hotspots in a city",
+          "points": [
+            {
+              "code": "B1",
+              "text": "GIS"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Watching a live match from another continent",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Media communication satellites"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Satnav apps can change route during a journey.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how the app knows about traffic.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It receives live traffic data from other users/road sensors over the internet."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shorter journey time/avoid accidents"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A council uses GIS to plan bus routes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two data layers it would use. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Roads."
+            },
+            {
+              "code": "B1",
+              "text": "Population density."
+            },
+            {
+              "code": "B1",
+              "text": "Schools/hospitals/shops."
+            },
+            {
+              "code": "B1",
+              "text": "Existing routes."
+            },
+            {
+              "code": "B1",
+              "text": "Passenger numbers."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of GIS over paper maps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Layers can be combined/analysed and updated quickly"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Satellites orbit the Earth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one advantage of communication satellites over ground-based masts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cover very large areas including oceans/remote regions"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one problem with satellites.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Very expensive to launch/repair; space debris; limited lifespan"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Phones can share their location with friends.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how this works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The phone’s GPS position is sent over the internet to the friend’s app."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one risk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Strangers/stalkers could know where the user is"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Shipping companies use satellites.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two uses of satellites at sea. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Navigation (GPS)."
+            },
+            {
+              "code": "B1",
+              "text": "Communication/phones/internet."
+            },
+            {
+              "code": "B1",
+              "text": "Weather information."
+            },
+            {
+              "code": "B1",
+              "text": "Tracking ships."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why satellites are essential far from land.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There are no mobile masts or cables in the open ocean."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the GPS diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              48,
+              31,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              70,
+              44
+            ],
+            "s": "Sat 1",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              70,
+              49,
+              186,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              148,
+              16,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              170,
+              29
+            ],
+            "s": "Sat 2",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              34,
+              202,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              248,
+              21,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              270,
+              34
+            ],
+            "s": "Sat 3",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              270,
+              39,
+              218,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              338,
+              41,
+              44,
+              18
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              360,
+              54
+            ],
+            "s": "Sat 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              360,
+              59,
+              234,
+              160
+            ],
+            "arrow": "end",
+            "dash": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              170,
+              160,
+              80,
+              30
+            ],
+            "r": 4
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              179
+            ],
+            "s": "Satnav",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              20,
+              195,
+              400,
+              195
+            ]
+          }
+        ],
+        "alt": "Four GPS satellites in orbit sending signals to a satnav receiver in a car on the ground"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many satellites are shown?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of device in the car.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "GPS receiver/satnav"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GIS output can be shared.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which output would a GIS typically produce?",
+          "options": [
+            "a map with selected data layers shown",
+            "a spreadsheet formula",
+            "a printed receipt",
+            "an MP3 file"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Running watches use GPS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two pieces of information a runner can get. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distance run."
+            },
+            {
+              "code": "B1",
+              "text": "Speed/pace."
+            },
+            {
+              "code": "B1",
+              "text": "Route map."
+            },
+            {
+              "code": "B1",
+              "text": "Elevation."
+            },
+            {
+              "code": "B1",
+              "text": "Split times."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Satellites monitor the environment.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of environmental data collected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Deforestation; ice cover; sea temperature; pollution; wildfires"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why satellites are useful for this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They can observe large/remote areas regularly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "GPS works anywhere outdoors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do GPS receivers need a clear view of the sky?",
+          "options": [
+            "to receive signals from enough satellites",
+            "to charge the battery",
+            "to connect to Wi-Fi",
+            "to read RFID tags"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Taxi apps use GPS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two ways GPS is used in a taxi app. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Find the customer’s location."
+            },
+            {
+              "code": "B1",
+              "text": "Show nearby taxis."
+            },
+            {
+              "code": "B1",
+              "text": "Track the journey."
+            },
+            {
+              "code": "B1",
+              "text": "Calculate fare from distance."
+            },
+            {
+              "code": "B1",
+              "text": "Estimate arrival time."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A mobile phone company uses GIS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one use of GIS for the company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plan where to put new masts by mapping coverage and population"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one data layer it would use.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Existing masts/coverage; population; terrain; buildings"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Satellites are in orbit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are GPS satellites located?",
+          "options": [
+            "in orbit around the Earth",
+            "on top of tall buildings",
+            "under the sea",
+            "inside mobile phones"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.11-051",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Satnav systems can give speed camera warnings.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the satnav knows when to warn the driver.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It stores the locations of speed cameras in its database."
+            },
+            {
+              "code": "B1",
+              "text": "It compares them with the car’s GPS position and warns as the car approaches."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

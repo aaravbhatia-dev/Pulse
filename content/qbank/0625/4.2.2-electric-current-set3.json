@@ -1,0 +1,1620 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.2",
+  "questions": [
+    {
+      "id": "0625-4.2.2-103",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An electric current is a flow of something.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an electric current?",
+          "options": [
+            "a flow of charge",
+            "a flow of energy only",
+            "a flow of protons in a metal",
+            "a flow of atoms"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-104",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Current is measured with an ammeter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is an ammeter connected?",
+          "options": [
+            "in series with the component",
+            "in parallel with the component",
+            "across the battery only",
+            "it does not need connecting"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-105",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a lamp with an ammeter on each side.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ammeter",
+            "label": "A₁"
+          },
+          {
+            "el": "lamp"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₂"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Lamp with an ammeter on each side"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Ammeter A₁ reads 0.30 A. What does A₂ read?",
+          "options": [
+            "0.30 A",
+            "0.15 A",
+            "0.60 A",
+            "0 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-106",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "The diagram shows an ammeter dial.",
+      "diagram": {
+        "kind": "meter",
+        "label": "A",
+        "unit": "A",
+        "min": 0,
+        "max": 1,
+        "major": 0.2,
+        "minor": 0.02,
+        "value": 0.46,
+        "caption": "Ammeter reading"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the reading?",
+          "options": [
+            "0.46 A",
+            "0.43 A",
+            "0.56 A",
+            "4.6 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-107",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Read"
+      ],
+      "stem": "The diagram shows a milliammeter dial.",
+      "diagram": {
+        "kind": "meter",
+        "label": "mA",
+        "unit": "mA",
+        "min": 0,
+        "max": 50,
+        "major": 10,
+        "minor": 1,
+        "value": 34,
+        "caption": "Milliammeter reading"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the current?",
+          "options": [
+            "34 mA",
+            "3.4 mA",
+            "0.34 mA",
+            "43 mA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-108",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Conventional current and electron flow are both used to describe circuits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Conventional current flows from + to −; electrons flow from − to +.",
+            "Both flow from + to −.",
+            "Both flow from − to +.",
+            "Electrons flow from + to −."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-109",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Current has a unit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the unit of current?",
+          "options": [
+            "ampere (A)",
+            "volt (V)",
+            "coulomb (C)",
+            "watt (W)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-110",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a circuit in which an ammeter has been connected across a resistor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor"
+              },
+              {
+                "el": "ammeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ],
+        "caption": "An ammeter connected across a resistor"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is this connection wrong?",
+          "options": [
+            "An ammeter must be in series; in parallel it short-circuits the resistor.",
+            "Ammeters only work across lamps.",
+            "The ammeter will read the voltage.",
+            "Nothing is wrong."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-111",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A charge of 30 C flows through a lamp in 60 s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the current?",
+          "options": [
+            "0.50 A",
+            "2.0 A",
+            "1800 A",
+            "90 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-112",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A current of 2.5 A flows for 4.0 minutes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How much charge flows?",
+          "options": [
+            "600 C",
+            "10 C",
+            "96 C",
+            "0.010 C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-113",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Current in a metal wire is carried by particular particles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which particles carry the current?",
+          "options": [
+            "free electrons",
+            "protons",
+            "positive ions",
+            "neutrons"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-114",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows two lamps in parallel. The ammeter reads 0.80 A and each lamp is identical.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Two lamps in parallel"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the current in L₁?",
+          "options": [
+            "0.40 A",
+            "0.80 A",
+            "1.6 A",
+            "0.20 A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-115",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A digital ammeter reads 0.250 A.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this current in milliamperes?",
+          "options": [
+            "250 mA",
+            "25 mA",
+            "2.5 mA",
+            "2500 mA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-116",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "State"
+      ],
+      "stem": "Electric circuits carry current.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is meant by an electric current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The rate of flow of charge."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the instrument used to measure current and how it is connected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An ammeter."
+            },
+            {
+              "code": "B1",
+              "text": "In series with the component."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-117",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "The diagram shows a lamp with an ammeter on each side.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ammeter",
+            "label": "A₁"
+          },
+          {
+            "el": "lamp"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₂"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Lamp with an ammeter on each side"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the readings on A₁ and A₂ compare.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are equal."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current is not used up in a series circuit."
+            },
+            {
+              "code": "B1",
+              "text": "The same charge flows through every point each second."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-118",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A current of 0.40 A flows through a lamp for 5.0 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the charge that flows.",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.40 × 300"
+            },
+            {
+              "code": "A1",
+              "text": "120 C"
+            }
+          ],
+          "working": "0.40 × 300 = 120 C",
+          "unit": "C"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the time for 300 C to flow at the same current.",
+          "answer": 750,
+          "points": [
+            {
+              "code": "M1",
+              "text": "300 ÷ 0.40"
+            },
+            {
+              "code": "A1",
+              "text": "750 s"
+            }
+          ],
+          "working": "300 ÷ 0.40 = 750 s",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-119",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Read",
+        "Describe"
+      ],
+      "stem": "The diagram shows the dial of an ammeter.",
+      "diagram": {
+        "kind": "meter",
+        "label": "A",
+        "unit": "A",
+        "min": 0,
+        "max": 5,
+        "major": 1,
+        "minor": 0.1,
+        "value": 2.7,
+        "caption": "Ammeter reading"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Write down the reading.",
+          "answer": 2.7,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2.7 A"
+            }
+          ],
+          "working": "read the needle = 2.7 A",
+          "unit": "A"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to avoid parallax error when reading the meter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Look straight at the needle, perpendicular to the scale (use a mirror strip if present)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-120",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Current can be described as conventional current or electron flow.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the direction of each in a circuit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Conventional current: from the positive terminal to the negative terminal."
+            },
+            {
+              "code": "B1",
+              "text": "Electrons: from the negative terminal to the positive terminal."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-121",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A metal wire is connected to a cell.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a current flows in the wire.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metals contain free electrons."
+            },
+            {
+              "code": "B1",
+              "text": "The cell provides an electric field/push, making the electrons drift towards the positive terminal."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a plastic wire would not carry a current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plastic has no free electrons (electrons are bound to atoms)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-122",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The diagram shows two identical lamps in parallel. The ammeter reads 0.80 A.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Two lamps in parallel"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the current in each lamp.",
+          "answer": 0.4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.40 A"
+            }
+          ],
+          "working": "0.80 ÷ 2 = 0.40 A",
+          "unit": "A"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the rule for current at a junction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The current into a junction equals the total current out of it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-123",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows an ammeter connected across a resistor.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "lamp"
+          },
+          {
+            "parallel": [
+              {
+                "el": "resistor"
+              },
+              {
+                "el": "ammeter"
+              }
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          }
+        ],
+        "caption": "An ammeter connected across a resistor"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what is wrong with the circuit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The ammeter is in parallel with the resistor."
+            },
+            {
+              "code": "B1",
+              "text": "An ammeter has very low resistance, so it would take almost all the current / short-circuit the resistor."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how it should be connected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In series with the resistor (in the main loop)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-124",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A charge of 900 C flows through a heater in 2.5 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the current.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "900 ÷ 150"
+            },
+            {
+              "code": "A1",
+              "text": "6.0 A"
+            }
+          ],
+          "working": "900 ÷ 150 = 6.0 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-125",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Small currents are measured in milliamperes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Convert 45 mA to amperes.",
+          "answer": 0.045,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.045 A"
+            }
+          ],
+          "working": "45 ÷ 1000 = 0.045 A",
+          "unit": "A"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Convert 0.6 A to milliamperes.",
+          "answer": 600,
+          "points": [
+            {
+              "code": "A1",
+              "text": "600 mA"
+            }
+          ],
+          "working": "0.6 × 1000 = 600 mA",
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-126",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A battery can deliver a total charge of 7200 C.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate how long it lasts in hours at a current of 0.50 A.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "7200 ÷ 0.50 = 14 400 s"
+            },
+            {
+              "code": "A1",
+              "text": "4.0 hours"
+            }
+          ],
+          "working": "7200 ÷ 0.50 = 14 400 s = 4.0 hours",
+          "unit": "hours"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current if it lasts 20 minutes.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "7200 ÷ 1200"
+            },
+            {
+              "code": "A1",
+              "text": "6.0 A"
+            }
+          ],
+          "working": "7200 ÷ 1200 = 6.0 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-127",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Ammeters may be analogue or digital.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage of each type.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Analogue: shows changes/trends clearly; no battery needed."
+            },
+            {
+              "code": "B1",
+              "text": "Digital: easy to read precisely / no parallax error."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-128",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student says “the current gets used up by a lamp, so there is less current after it”.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the student is wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Charge is not used up; the same current flows all round a series circuit."
+            },
+            {
+              "code": "B1",
+              "text": "It is energy that is transferred in the lamp, not charge."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-129",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a lightning strike, 25 C of charge flows in 0.0010 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the average current.",
+          "answer": 25000,
+          "points": [
+            {
+              "code": "M1",
+              "text": "25 ÷ 0.0010"
+            },
+            {
+              "code": "A1",
+              "text": "25 000 A"
+            }
+          ],
+          "working": "25 ÷ 0.0010 = 25 000 A",
+          "unit": "A"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-130",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to measure the current through a lamp and in the main circuit of a parallel circuit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe where to place the ammeters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "One ammeter in series with the lamp, in its branch."
+            },
+            {
+              "code": "B1",
+              "text": "One ammeter in the main part of the circuit next to the cell."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-131",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Predict"
+      ],
+      "stem": "The diagram shows two lamps in parallel. Lamp L₂ blows.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "parallel": [
+              {
+                "el": "lamp",
+                "label": "L₁"
+              },
+              {
+                "el": "lamp",
+                "label": "L₂"
+              }
+            ]
+          },
+          {
+            "el": "ammeter",
+            "label": "A"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "battery"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Two lamps in parallel"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Predict what happens to the ammeter reading and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It halves (to 0.40 A)."
+            },
+            {
+              "code": "B1",
+              "text": "Only one branch now carries current."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.2-132",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to show that current is the same at all points in a series circuit.",
+      "diagram": {
+        "kind": "circuit",
+        "top": [
+          {
+            "el": "ammeter",
+            "label": "A₁"
+          },
+          {
+            "el": "lamp"
+          },
+          {
+            "el": "ammeter",
+            "label": "A₂"
+          }
+        ],
+        "bottom": [
+          {
+            "el": "cell"
+          },
+          {
+            "el": "switch"
+          }
+        ],
+        "caption": "Lamp with an ammeter on each side"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up a series circuit of a cell, switch and lamps."
+            },
+            {
+              "code": "B1",
+              "text": "Connect an ammeter in series at different positions in turn and record the readings."
+            },
+            {
+              "code": "B1",
+              "text": "Compare the readings."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-133",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Read",
+        "Record"
+      ],
+      "stem": "A student reads the ammeter shown.",
+      "diagram": {
+        "kind": "meter",
+        "label": "A",
+        "unit": "A",
+        "min": 0,
+        "max": 1,
+        "major": 0.2,
+        "minor": 0.02,
+        "value": 0.46,
+        "caption": "Ammeter reading"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Write down the reading.",
+          "answer": 0.46,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.46 A"
+            }
+          ],
+          "working": "read the needle = 0.46 A",
+          "unit": "A"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the size of one small division.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.02 A."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-134",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student chooses an ammeter for a circuit with a current of about 30 mA.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which range is most suitable: 0–5 A, 0–1 A or 0–50 mA, and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0–50 mA."
+            },
+            {
+              "code": "B1",
+              "text": "It gives the most precise reading without exceeding the range."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-135",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "When the switch is first closed, an ammeter needle moves to the left of zero.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest the cause and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The ammeter is connected the wrong way round."
+            },
+            {
+              "code": "B1",
+              "text": "Swap the connections so current enters the + terminal."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-136",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows ammeter readings at different points in a parallel circuit with two lamps.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "position",
+          "main circuit",
+          "branch with lamp 1",
+          "branch with lamp 2"
+        ],
+        "rows": [
+          [
+            "current / A",
+            "0.48",
+            "0.18",
+            "0.30"
+          ]
+        ],
+        "caption": "Currents in a parallel circuit"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the results support the rule for currents at a junction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.18 + 0.30 = 0.48 A, equal to the main current."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the branch currents are different.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamps have different resistances."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-137",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the number of cells affects the current through a lamp.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set up a lamp, ammeter and 1 cell in series; record the current."
+            },
+            {
+              "code": "B1",
+              "text": "Add identical cells one at a time in series; record the current each time."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the same lamp and wires; switch off between readings so the lamp does not overheat."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-138",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "The table shows the current through a lamp for different numbers of cells.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of cells",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "rows": [
+          [
+            "current / A",
+            "0.15",
+            "0.24",
+            "0.30",
+            "0.35"
+          ]
+        ],
+        "caption": "Current through a lamp"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a graph of current against number of cells.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve through the points."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current increases with number of cells, but by smaller amounts each time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-139",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student’s ammeter readings fluctuate slightly when the circuit is first switched on.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to obtain a reliable reading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lamp filament is heating up and its resistance changing / loose connections."
+            },
+            {
+              "code": "B1",
+              "text": "Wait for a steady reading; check connections; repeat."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-140",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the investigation of number of cells and current, a student records the current for each number of cells.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: number of cells."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: current."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-141",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a digital multimeter to measure current.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two things she must check before connecting it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is set to the current (A or mA) setting with a suitable range."
+            },
+            {
+              "code": "B1",
+              "text": "The leads are in the correct current sockets; connect in series."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-142",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Two ammeters in series in the same circuit read 0.32 A and 0.35 A.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this does not mean the current is different at the two points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The ammeters have different calibrations/zero errors."
+            },
+            {
+              "code": "B1",
+              "text": "Current in a series circuit is the same everywhere."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to check.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Swap the ammeters round / check zero readings / use the same ammeter at both points."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.2.2-143",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In an experiment, an ammeter reads a steady 0.25 A for 8.0 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the charge that flows.",
+          "answer": 120,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.25 × 480"
+            },
+            {
+              "code": "A1",
+              "text": "120 C"
+            }
+          ],
+          "working": "0.25 × 480 = 120 C",
+          "unit": "C"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

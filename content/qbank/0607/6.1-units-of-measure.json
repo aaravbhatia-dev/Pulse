@@ -1,0 +1,77 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.1",
+  "questions": [
+    {
+      "id": "0607-6.1-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A bottle holds {{vol}} cm³ of water.",
+      "template": {
+        "vars": [
+          {
+            "name": "vol",
+            "min": 500,
+            "max": 5000,
+            "step": 250
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "vol / 1000"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many litres is this?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "÷ 1000"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{vol}} ÷ 1000 = {{ans}} litres",
+          "unit": "litres",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0607-6.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert 2.5 tonnes to kilograms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is correct?",
+          "options": [
+            "2500 kg",
+            "250 kg",
+            "25 000 kg",
+            "25 kg"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

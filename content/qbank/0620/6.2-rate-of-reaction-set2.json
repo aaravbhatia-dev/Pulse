@@ -1,0 +1,174 @@
+{
+  "subject": "0620",
+  "topicId": "0620-6.2",
+  "questions": [
+    {
+      "id": "0620-6.2-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A student adds marble chips to excess hydrochloric acid on a balance and records the loss in mass over time.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "1",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "rows": [
+          [
+            "loss in mass / g",
+            "0.00",
+            "0.42",
+            "0.70",
+            "0.98",
+            "1.08",
+            "1.10",
+            "1.10"
+          ]
+        ],
+        "caption": "Loss in mass"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the rate of reaction changes during the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fastest at the start, then slows down."
+            },
+            {
+              "code": "B1",
+              "text": "Stops after about 8 minutes."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the reaction slows down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The marble chips are used up / the surface area of marble decreases."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the mass decreases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carbon dioxide gas escapes from the flask."
+            }
+          ],
+          "label": "c"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Sketch (describe) the curve that would be obtained with the same mass of powdered marble.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Steeper at the start (faster rate), levelling off at the same final loss in mass, sooner."
+            }
+          ],
+          "label": "d"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-6.2-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hydrogen peroxide decomposes slowly into water and oxygen. When manganese(IV) oxide is added, oxygen is produced very quickly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the role of manganese(IV) oxide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "catalyst"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it increases the rate of reaction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It provides an alternative reaction pathway with a lower activation energy."
+            },
+            {
+              "code": "B1",
+              "text": "So a greater proportion of collisions have enough energy to react."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how you could show that the manganese(IV) oxide is unchanged at the end.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Filter it off, dry it and weigh it: the mass is the same as at the start (and it still speeds up fresh hydrogen peroxide)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0620-6.2-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The temperature of a reaction mixture is increased from 20 °C to 40 °C.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the rate increase?",
+          "options": [
+            "Particles collide more often and more collisions have energy greater than the activation energy.",
+            "The activation energy decreases.",
+            "The concentration of reactants increases.",
+            "The particles become larger, so they collide more often."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

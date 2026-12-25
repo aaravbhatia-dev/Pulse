@@ -1,0 +1,309 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.2",
+  "questions": [
+    {
+      "id": "0417-7.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A field called StudentAge must only accept values from 11 to 18.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check should be used?",
+          "options": [
+            "a range check",
+            "a format check",
+            "a presence check",
+            "a check digit"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A registration form must not be saved unless the email field has been filled in.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check is needed?",
+          "options": [
+            "a presence check",
+            "a range check",
+            "a length check",
+            "a type check"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A product code must be two letters followed by four digits, such as KT2045.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which validation check is most suitable?",
+          "options": [
+            "a format check",
+            "a range check",
+            "a presence check",
+            "a lookup check"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Validation and verification are both used when data is entered.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between validation and verification.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Validation is an automatic check that data is sensible/reasonable/follows rules."
+            },
+            {
+              "code": "B1",
+              "text": "Verification checks that data has been entered or copied accurately from the source (double entry, visual check)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Complete",
+        "Name"
+      ],
+      "stem": "A systems analyst is designing the Members table for a gym.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Field name",
+          "Example data"
+        ],
+        "rows": [
+          [
+            "MemberID",
+            "M0451"
+          ],
+          [
+            "Surname",
+            "Okafor"
+          ],
+          [
+            "DateJoined",
+            "14/03/2026"
+          ],
+          [
+            "MonthlyFee",
+            "32.50"
+          ],
+          [
+            "PaidUp",
+            "Yes"
+          ]
+        ],
+        "caption": "Members table design"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 5,
+          "prompt": "Complete the design: for each field give a suitable data type.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "MemberID — text/autonumber."
+            },
+            {
+              "code": "B1",
+              "text": "Surname — text."
+            },
+            {
+              "code": "B1",
+              "text": "DateJoined — date."
+            },
+            {
+              "code": "B1",
+              "text": "MonthlyFee — currency."
+            },
+            {
+              "code": "B1",
+              "text": "PaidUp — Boolean (yes/no)."
+            }
+          ],
+          "label": "a",
+          "lines": 6
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name a suitable validation check for MonthlyFee and describe it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Range check."
+            },
+            {
+              "code": "B1",
+              "text": "Fee must be between, e.g., 15.00 and 80.00."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-7.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A dentist’s receptionist will enter new patients using an on-screen data capture form.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe four features of a well-designed on-screen data capture form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Clear title and instructions."
+            },
+            {
+              "code": "B1",
+              "text": "Fields in a logical order."
+            },
+            {
+              "code": "B1",
+              "text": "Drop-down lists / option buttons / tick boxes to limit choices."
+            },
+            {
+              "code": "B1",
+              "text": "Text boxes of a suitable size."
+            },
+            {
+              "code": "B1",
+              "text": "Navigation buttons such as Save and Next."
+            },
+            {
+              "code": "B1",
+              "text": "Validation messages / clear error messages."
+            },
+            {
+              "code": "B1",
+              "text": "Not cluttered, consistent fonts."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why drop-down lists help to reduce errors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The user can only choose from set valid options."
+            },
+            {
+              "code": "B1",
+              "text": "Spelling/typing mistakes are avoided."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Barcodes and ISBNs include a check digit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what a check digit is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "An extra digit calculated from the other digits in the code."
+            },
+            {
+              "code": "B1",
+              "text": "It is added to the end of the code."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a check digit detects errors.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When the code is entered the digit is recalculated."
+            },
+            {
+              "code": "B1",
+              "text": "If it does not match the stored check digit, an error has occurred (e.g. digits swapped)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.3",
+  "questions": [
+    {
+      "id": "0625-4.5.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A plotting compass is placed beside a long straight wire. A large current is switched on in the wire.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens to the compass needle?",
+          "options": [
+            "It turns to point along a circle around the wire.",
+            "It points along the wire.",
+            "It does not move.",
+            "It spins continuously."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "State"
+      ],
+      "stem": "A solenoid carries a current.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the magnetic field inside and outside the solenoid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Inside: strong and uniform, with parallel field lines along the axis."
+            },
+            {
+              "code": "B1",
+              "text": "Outside: like the field of a bar magnet."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two ways to reverse the direction of the field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reverse the current."
+            },
+            {
+              "code": "B1",
+              "text": "Wind the coil in the opposite direction."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.3-008",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student investigates how the number of turns on an electromagnet affects the number of paper clips it can pick up. The current is kept at 2.0 A.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "number of turns",
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "rows": [
+          [
+            "clips picked up",
+            "3",
+            "7",
+            "10",
+            "14"
+          ]
+        ],
+        "caption": "Electromagnet results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend in the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More turns lets the electromagnet pick up more clips (stronger field)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the current must be kept the same.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current also affects the strength, so it must be controlled for a fair test."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one problem with using paper clips to measure strength.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Counts are only whole numbers / clips may hang in chains / clips vary in size, so the measurement is not precise."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.3-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An electric bell uses an electromagnet, a soft-iron armature and a contact screw.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how the bell rings continuously when the switch is pressed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current flows through the electromagnet, which attracts the soft-iron armature, so the hammer hits the gong."
+            },
+            {
+              "code": "B1",
+              "text": "Movement of the armature breaks the circuit at the contact screw, so the electromagnet switches off."
+            },
+            {
+              "code": "B1",
+              "text": "The spring pulls the armature back, the circuit is remade, and the cycle repeats."
+            }
+          ],
+          "lines": 6
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An electromagnet has a core.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which core material makes the strongest temporary electromagnet?",
+          "options": [
+            "soft iron",
+            "steel",
+            "copper",
+            "aluminium"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

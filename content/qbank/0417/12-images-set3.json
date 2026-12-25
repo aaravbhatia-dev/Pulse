@@ -1,0 +1,1941 @@
+{
+  "subject": "0417",
+  "topicId": "0417-12",
+  "questions": [
+    {
+      "id": "0417-12-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images can be resized.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When resizing an image, what must be kept so it does not look stretched?",
+          "options": [
+            "the aspect ratio",
+            "the file name",
+            "the colour depth",
+            "the file format"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the image diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              40,
+              180,
+              120
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              32
+            ],
+            "s": "6 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              104
+            ],
+            "s": "4 cm",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              185,
+              85,
+              14
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              99,
+              185,
+              135
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              112,
+              200,
+              112
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              172,
+              155
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              198,
+              155
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              60,
+              65,
+              100
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              187,
+              180
+            ],
+            "s": "crop area",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              156,
+              8,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              164,
+              270,
+              186
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              276,
+              190
+            ],
+            "s": "corner handle",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An image 6 cm wide and 4 cm high, with a dashed crop rectangle around a person on the right, and an arrow showing it being resized from a corner handle"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The image is resized to 9 cm wide keeping its aspect ratio. What is its new height?",
+          "options": [
+            "6 cm",
+            "4 cm",
+            "7 cm",
+            "9 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the image diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              40,
+              180,
+              120
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              32
+            ],
+            "s": "6 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              104
+            ],
+            "s": "4 cm",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              185,
+              85,
+              14
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              99,
+              185,
+              135
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              112,
+              200,
+              112
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              172,
+              155
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              198,
+              155
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              60,
+              65,
+              100
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              187,
+              180
+            ],
+            "s": "crop area",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              156,
+              8,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              164,
+              270,
+              186
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              276,
+              190
+            ],
+            "s": "corner handle",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An image 6 cm wide and 4 cm high, with a dashed crop rectangle around a person on the right, and an arrow showing it being resized from a corner handle"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool removes everything outside the dashed rectangle?",
+          "options": [
+            "crop",
+            "rotate",
+            "flip",
+            "resize"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Text wrapping controls how text flows.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which wrapping option places text above and below an image but not beside it?",
+          "options": [
+            "top and bottom",
+            "square",
+            "tight",
+            "behind text"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images can be flipped.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A photo of a runner facing left must face right. Which tool is needed?",
+          "options": [
+            "flip horizontally (reflect)",
+            "rotate 90°",
+            "crop",
+            "resize"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images can be rotated.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool turns a portrait photo on its side?",
+          "options": [
+            "rotate 90°",
+            "flip vertically",
+            "crop",
+            "adjust brightness"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Brightness and contrast change appearance.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A photo is too dark. Which adjustment should be made?",
+          "options": [
+            "increase brightness",
+            "decrease brightness",
+            "crop",
+            "reduce resolution"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images have resolution.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does image resolution describe?",
+          "options": [
+            "the number of pixels in the image",
+            "the file name",
+            "the folder it is stored in",
+            "the number of colours only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Resizing can reduce quality.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does a small image look blurred when enlarged a lot?",
+          "options": [
+            "there are not enough pixels, so each pixel becomes larger",
+            "enlarging adds new detail",
+            "the colour depth increases",
+            "the file becomes compressed"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images can be placed in documents.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which wrapping option lets text flow closely around the outline of an irregular image?",
+          "options": [
+            "tight",
+            "in line with text",
+            "top and bottom",
+            "behind text"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Watermark images sit behind text.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which wrapping option is used for a faint logo behind a page of text?",
+          "options": [
+            "behind text",
+            "in front of text",
+            "square",
+            "tight"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Aspect ratio is width to height.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "An image is 800 × 600 pixels. What is its aspect ratio?",
+          "options": [
+            "4 : 3",
+            "16 : 9",
+            "3 : 4",
+            "8 : 3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the image diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              40,
+              180,
+              120
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              32
+            ],
+            "s": "6 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              104
+            ],
+            "s": "4 cm",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              185,
+              85,
+              14
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              99,
+              185,
+              135
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              112,
+              200,
+              112
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              172,
+              155
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              198,
+              155
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              60,
+              65,
+              100
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              187,
+              180
+            ],
+            "s": "crop area",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              156,
+              8,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              164,
+              270,
+              186
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              276,
+              190
+            ],
+            "s": "corner handle",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An image 6 cm wide and 4 cm high, with a dashed crop rectangle around a person on the right, and an arrow showing it being resized from a corner handle"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which part of the image should be dragged to resize it without distortion?",
+          "options": [
+            "a corner handle",
+            "the middle of the top edge only",
+            "the middle of a side edge only",
+            "the file name"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A photo for a club website is too big and shows a car park at one edge.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how cropping and resizing would each change the photo.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cropping removes unwanted parts of the image."
+            },
+            {
+              "code": "B1",
+              "text": "Resizing changes the size of the whole image (keeping all its content)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student stretched a photo by dragging only its side handle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what went wrong and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The aspect ratio changed, so the image is distorted."
+            },
+            {
+              "code": "B1",
+              "text": "Undo/reset and resize using a corner handle or lock the aspect ratio."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Rotating and flipping are different.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rotating turns the image around a point by an angle, e.g. 90°."
+            },
+            {
+              "code": "B1",
+              "text": "Flipping makes a mirror image horizontally or vertically."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Contrast can be adjusted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what increasing contrast does to an image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light areas become lighter and dark areas darker."
+            },
+            {
+              "code": "B1",
+              "text": "Details stand out more clearly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A logo must appear in the same place on every page of a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the best way to place it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Insert it in the header/footer (or master page)."
+            },
+            {
+              "code": "B1",
+              "text": "It then appears in the same position on every page automatically."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Images may need to be precisely sized for a brochure.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to set an image to exactly 5 cm wide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open the image size/format options and lock the aspect ratio."
+            },
+            {
+              "code": "B1",
+              "text": "Type 5 cm in the width box so the height changes in proportion."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Images can be grouped with shapes and text.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one benefit of grouping.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The items move/resize together as one object."
+            },
+            {
+              "code": "B1",
+              "text": "Their positions relative to each other stay the same."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-031",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows an image 6 cm wide and 4 cm high.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              40,
+              180,
+              120
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              32
+            ],
+            "s": "6 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              104
+            ],
+            "s": "4 cm",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              185,
+              85,
+              14
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              99,
+              185,
+              135
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              112,
+              200,
+              112
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              172,
+              155
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              198,
+              155
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              60,
+              65,
+              100
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              187,
+              180
+            ],
+            "s": "crop area",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              156,
+              8,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              164,
+              270,
+              186
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              276,
+              190
+            ],
+            "s": "corner handle",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An image 6 cm wide and 4 cm high, with a dashed crop rectangle around a person on the right, and an arrow showing it being resized from a corner handle"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "The image is resized to a height of 10 cm, keeping the aspect ratio. Calculate the new width.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10 × 6/4"
+            },
+            {
+              "code": "A1",
+              "text": "15 cm"
+            }
+          ],
+          "working": "10 × 6/4 = 15 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to crop the image to show only the person.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the image, choose the crop tool and drag the crop handles to the dashed area."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why cropping is better than covering the unwanted area with a white box.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The unwanted part is removed (and file size reduced) rather than hidden."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A travel brochure needs a photo of a beach placed to the right of a paragraph.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to position the image on the right with text beside it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set text wrapping to square/tight."
+            },
+            {
+              "code": "B1",
+              "text": "Align/drag the image to the right margin."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to add a thin border to the image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use picture/format border/outline options and choose a thin line."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-033",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An image is 1600 × 1200 pixels.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "It is resized to 400 pixels wide keeping the aspect ratio. Calculate the new height.",
+          "answer": 300,
+          "points": [
+            {
+              "code": "M1",
+              "text": "400 × 1200/1600"
+            },
+            {
+              "code": "A1",
+              "text": "300 pixels"
+            }
+          ],
+          "working": "400 × 1200/1600 = 300 pixels",
+          "unit": "pixels"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one effect on the file size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The file size is reduced because there are fewer pixels."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Text wrapping options are used with images.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe “in line with text”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The image sits on a line of text like a large character."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe “square” wrapping.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text flows around the rectangular boundary of the image."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the image tool for each task.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Remove the edges of a photo",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Crop"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Make a mirror image",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Flip/reflect"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Turn an image upside down by 180°",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rotate"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A poster design uses three images that overlap.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make one image appear on top of the others.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bring to front/change the layer order."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the images should be grouped once arranged.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So they move together without changing their arrangement."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A designer must enlarge a small company logo for a large banner.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the problem with enlarging a small bitmap image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It becomes pixelated/blurred."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a vector version (e.g. SVG)/high-resolution original"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student edits a photo for a school magazine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two adjustments that could improve a dull photo. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increase brightness."
+            },
+            {
+              "code": "B1",
+              "text": "Increase contrast."
+            },
+            {
+              "code": "B1",
+              "text": "Adjust colour saturation."
+            },
+            {
+              "code": "B1",
+              "text": "Sharpen."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the original should be kept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Edits can be undone/changed later without losing quality."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Images in documents should have alt text.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what alt text is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A text description of the image."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain who it helps.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Visually impaired users with screen readers."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An image 5 cm by 3 cm must fit a space 8 cm wide without distortion.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the new height.",
+          "answer": 4.8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "8 × 3/5"
+            },
+            {
+              "code": "A1",
+              "text": "4.8 cm"
+            }
+          ],
+          "working": "8 × 3/5 = 4.8 cm",
+          "unit": "cm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make sure the aspect ratio stays the same.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lock aspect ratio/resize from a corner handle/enter only the width."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Images can be layered.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what “send to back” does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Places the image behind other objects."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one situation where this is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Background image behind text/shapes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Resampling changes the number of pixels.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which action reduces the number of pixels stored in an image?",
+          "options": [
+            "resampling it to smaller dimensions",
+            "increasing the brightness",
+            "rotating it",
+            "adding a border"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A company inserts a photo of its building in a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two checks before printing. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Image is not distorted (aspect ratio)."
+            },
+            {
+              "code": "B1",
+              "text": "Positioned/aligned correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Good resolution for print."
+            },
+            {
+              "code": "B1",
+              "text": "Text wraps neatly."
+            },
+            {
+              "code": "B1",
+              "text": "Caption correct."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the image diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              50,
+              40,
+              180,
+              120
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              140,
+              32
+            ],
+            "s": "6 cm",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              44,
+              104
+            ],
+            "s": "4 cm",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              185,
+              85,
+              14
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              99,
+              185,
+              135
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              112,
+              200,
+              112
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              172,
+              155
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              185,
+              135,
+              198,
+              155
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              60,
+              65,
+              100
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              187,
+              180
+            ],
+            "s": "crop area",
+            "size": "s",
+            "italic": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              156,
+              8,
+              8
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              234,
+              164,
+              270,
+              186
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              276,
+              190
+            ],
+            "s": "corner handle",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "An image 6 cm wide and 4 cm high, with a dashed crop rectangle around a person on the right, and an arrow showing it being resized from a corner handle"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the aspect ratio of the image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 : 2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what would happen if the image were resized to 8 cm by 4 cm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would be stretched/distorted because the aspect ratio changes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Pictures can be flipped vertically.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does flipping an image vertically do?",
+          "options": [
+            "turns it upside down as a mirror image",
+            "turns it to face the other way left to right",
+            "makes it larger",
+            "crops it"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A photo is cropped in a word processor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the file size may not change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The cropped parts may still be stored in the document."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to remove the cropped areas permanently.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use “delete cropped areas”/compress pictures option"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Colour can be adjusted.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which adjustment turns a colour photo into shades of grey?",
+          "options": [
+            "greyscale",
+            "crop",
+            "flip",
+            "rotate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "An image has distracting background detail.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to make the main subject stand out. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Crop closer to the subject."
+            },
+            {
+              "code": "B1",
+              "text": "Blur/remove background."
+            },
+            {
+              "code": "B1",
+              "text": "Increase contrast on subject."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce background brightness."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-12-049",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A company logo is 300 × 100 pixels.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "It is resized to 150 pixels wide keeping the aspect ratio. Calculate the new height.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "150 × 100/300"
+            },
+            {
+              "code": "A1",
+              "text": "50 pixels"
+            }
+          ],
+          "working": "150 × 100/300 = 50 pixels",
+          "unit": "pixels"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the logo should not be resized to 150 × 150.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It would be distorted (stretched vertically)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-12-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Images can be positioned.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool lines up an image exactly with the left margin?",
+          "options": [
+            "align left",
+            "crop",
+            "flip",
+            "brightness"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "subject": "0610",
+  "topicId": "0610-14.1",
+  "questions": [
+    {
+      "id": "0610-14.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A person steps on a sharp object and lifts their foot.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the effector in this reflex?",
+          "options": [
+            "a leg muscle",
+            "a pain receptor in the skin",
+            "the spinal cord",
+            "a sensory neurone"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.1-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "Students measure reaction time using a ruler drop. One student holds a ruler; another catches it as soon as it falls. The distance fallen is converted to a time.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "student",
+          "trial 1 / s",
+          "trial 2 / s",
+          "trial 3 / s"
+        ],
+        "rows": [
+          [
+            "P",
+            "0.17",
+            "0.19",
+            "0.18"
+          ],
+          [
+            "Q",
+            "0.22",
+            "0.21",
+            "0.23"
+          ]
+        ],
+        "caption": "Reaction times"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the mean reaction time for student P.",
+          "answer": 0.18,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.18 s"
+            }
+          ],
+          "working": "(0.17 + 0.19 + 0.18) ÷ 3 = 0.18 s",
+          "unit": "s"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why catching the ruler is not a reflex action.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is a voluntary (conscious) response involving the brain, not an automatic reflex."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest two variables that should be controlled.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same hand used / same starting position of fingers / same ruler / no warning given / same person dropping."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-14.1-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The nervous system is made of two parts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the two parts of the nervous system and what each contains.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "central nervous system: brain and spinal cord"
+            },
+            {
+              "code": "B1",
+              "text": "peripheral nervous system: nerves"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-14.1-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A nerve impulse reaches the end of a neurone at a synapse.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What crosses the synaptic gap?",
+          "options": [
+            "neurotransmitter molecules",
+            "an electrical impulse",
+            "red blood cells",
+            "hormones in the blood"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.1-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Impulses travel in only one direction across a synapse.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Neurotransmitter is released only from vesicles in the neurone before the synapse."
+            },
+            {
+              "code": "B1",
+              "text": "Receptor proteins are only on the membrane of the next neurone."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-14.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a reflex arc, one type of neurone connects the sensory and motor neurones.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is it called and where is it?",
+          "options": [
+            "relay neurone, in the spinal cord",
+            "motor neurone, in the muscle",
+            "sensory neurone, in the skin",
+            "relay neurone, in the effector"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

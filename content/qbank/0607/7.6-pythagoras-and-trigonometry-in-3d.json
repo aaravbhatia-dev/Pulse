@@ -1,0 +1,66 @@
+{
+  "subject": "0607",
+  "topicId": "0607-7.6",
+  "questions": [
+    {
+      "id": "0607-7.6-001",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A box is 12 cm long, 4 cm wide and 3 cm high.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of the longest rod that fits inside the box.",
+          "answer": 13,
+          "points": [
+            {
+              "code": "M1",
+              "text": "√(12² + 4² + 3²)"
+            },
+            {
+              "code": "A1",
+              "text": "13"
+            }
+          ],
+          "working": "√169 = 13 cm",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-7.6-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A pyramid has a square base of side 10 cm. Its vertex is 12 cm vertically above the centre of the base.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the length of a sloping edge.",
+          "answer": 13.928,
+          "points": [
+            {
+              "code": "M1",
+              "text": "half the base diagonal = 5√2 = 7.07"
+            },
+            {
+              "code": "A1",
+              "text": "13.9"
+            }
+          ],
+          "working": "√(12² + 50) = 13.9 cm",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

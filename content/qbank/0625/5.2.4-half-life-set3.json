@@ -1,0 +1,2149 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.4",
+  "questions": [
+    {
+      "id": "0625-5.2.4-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Every radioactive isotope has a half-life.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life of an isotope?",
+          "options": [
+            "the time taken for half the nuclei in a sample to decay",
+            "half the time for all the nuclei to decay",
+            "the time for the mass to halve by evaporation",
+            "the time for one nucleus to decay"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the count rate from a radioactive source.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "count rate / counts per min",
+          "min": 0,
+          "max": 800,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                800.0
+              ],
+              [
+                2,
+                635.0
+              ],
+              [
+                4,
+                504.0
+              ],
+              [
+                6,
+                400.0
+              ],
+              [
+                8,
+                317.5
+              ],
+              [
+                10,
+                252.0
+              ],
+              [
+                12,
+                200.0
+              ],
+              [
+                14,
+                158.7
+              ],
+              [
+                16,
+                126.0
+              ],
+              [
+                18,
+                100.0
+              ],
+              [
+                20,
+                79.4
+              ],
+              [
+                22,
+                63.0
+              ],
+              [
+                24,
+                50.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Decay curve"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life?",
+          "options": [
+            "6 min",
+            "12 min",
+            "3 min",
+            "24 min"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "The count rate falls from 800 to 400 counts per min in 6 minutes."
+    },
+    {
+      "id": "0625-5.2.4-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample has an activity of 800 Bq and a half-life of 2 hours.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its activity after 6 hours?",
+          "options": [
+            "100 Bq",
+            "200 Bq",
+            "400 Bq",
+            "133 Bq"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A radioactive sample contains 4000 undecayed nuclei. Its half-life is 10 minutes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many undecayed nuclei remain after 20 minutes?",
+          "options": [
+            "1000",
+            "2000",
+            "500",
+            "0"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The count rate of a sample falls from 640 to 40 counts per minute in 12 hours.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life?",
+          "options": [
+            "3 hours",
+            "4 hours",
+            "6 hours",
+            "1.5 hours"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "640 → 320 → 160 → 80 → 40 is 4 half-lives in 12 hours."
+    },
+    {
+      "id": "0625-5.2.4-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph includes background radiation of 40 counts per minute.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "measured count rate / counts per min",
+          "min": 0,
+          "max": 700,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                640.0
+              ],
+              [
+                1,
+                544.5
+              ],
+              [
+                2,
+                464.3
+              ],
+              [
+                3,
+                396.8
+              ],
+              [
+                4,
+                340.0
+              ],
+              [
+                5,
+                292.3
+              ],
+              [
+                6,
+                252.1
+              ],
+              [
+                7,
+                218.4
+              ],
+              [
+                8,
+                190.0
+              ],
+              [
+                9,
+                166.1
+              ],
+              [
+                10,
+                146.1
+              ],
+              [
+                11,
+                129.2
+              ],
+              [
+                12,
+                115.0
+              ],
+              [
+                13,
+                103.1
+              ],
+              [
+                14,
+                93.0
+              ],
+              [
+                15,
+                84.6
+              ],
+              [
+                16,
+                77.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Decay curve with background included (background 40 counts per min)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life of the source?",
+          "options": [
+            "4 min",
+            "5 min",
+            "8 min",
+            "2 min"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Corrected count rate falls from 600 to 300 (measured 640 to 340) in 4 minutes."
+    },
+    {
+      "id": "0625-5.2.4-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table lists some isotopes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "isotope",
+          "emission",
+          "half-life"
+        ],
+        "rows": [
+          [
+            "americium-241",
+            "α",
+            "432 years"
+          ],
+          [
+            "cobalt-60",
+            "γ",
+            "5.3 years"
+          ],
+          [
+            "strontium-90",
+            "β",
+            "29 years"
+          ],
+          [
+            "technetium-99m",
+            "γ",
+            "6 hours"
+          ],
+          [
+            "radon-222",
+            "α",
+            "3.8 days"
+          ]
+        ],
+        "caption": "Some radioactive isotopes"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which isotope is most suitable for a medical tracer injected into a patient?",
+          "options": [
+            "technetium-99m",
+            "americium-241",
+            "strontium-90",
+            "cobalt-60"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table lists some isotopes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "isotope",
+          "emission",
+          "half-life"
+        ],
+        "rows": [
+          [
+            "americium-241",
+            "α",
+            "432 years"
+          ],
+          [
+            "cobalt-60",
+            "γ",
+            "5.3 years"
+          ],
+          [
+            "strontium-90",
+            "β",
+            "29 years"
+          ],
+          [
+            "technetium-99m",
+            "γ",
+            "6 hours"
+          ],
+          [
+            "radon-222",
+            "α",
+            "3.8 days"
+          ]
+        ],
+        "caption": "Some radioactive isotopes"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which isotope is used in smoke alarms?",
+          "options": [
+            "americium-241",
+            "technetium-99m",
+            "cobalt-60",
+            "radon-222"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A factory monitors the thickness of aluminium foil using a radioactive source and detector.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which source is most suitable?",
+          "options": [
+            "a beta source with a long half-life",
+            "an alpha source with a short half-life",
+            "a gamma source with a short half-life",
+            "an alpha source with a long half-life"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the activity of a radioactive sample.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / days",
+          "min": 0,
+          "max": 40,
+          "step": 6
+        },
+        "y": {
+          "label": "activity / Bq",
+          "min": 0,
+          "max": 1600,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1600.0
+              ],
+              [
+                3,
+                1233.8
+              ],
+              [
+                6,
+                951.4
+              ],
+              [
+                9,
+                733.6
+              ],
+              [
+                12,
+                565.7
+              ],
+              [
+                15,
+                436.2
+              ],
+              [
+                18,
+                336.4
+              ],
+              [
+                21,
+                259.4
+              ],
+              [
+                24,
+                200.0
+              ],
+              [
+                27,
+                154.2
+              ],
+              [
+                30,
+                118.9
+              ],
+              [
+                33,
+                91.7
+              ],
+              [
+                36,
+                70.7
+              ],
+              [
+                39,
+                54.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Activity of a radioactive sample"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the half-life?",
+          "options": [
+            "8 days",
+            "16 days",
+            "4 days",
+            "40 days"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A source has a half-life of 5 years.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What fraction of the original nuclei remain after 15 years?",
+          "options": [
+            "1/8",
+            "1/3",
+            "1/4",
+            "1/16"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cobalt-60 emits gamma rays and has a half-life of 5.3 years.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "isotope",
+          "emission",
+          "half-life"
+        ],
+        "rows": [
+          [
+            "americium-241",
+            "α",
+            "432 years"
+          ],
+          [
+            "cobalt-60",
+            "γ",
+            "5.3 years"
+          ],
+          [
+            "strontium-90",
+            "β",
+            "29 years"
+          ],
+          [
+            "technetium-99m",
+            "γ",
+            "6 hours"
+          ],
+          [
+            "radon-222",
+            "α",
+            "3.8 days"
+          ]
+        ],
+        "caption": "Some radioactive isotopes"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is it suitable for sterilising medical equipment?",
+          "options": [
+            "Gamma penetrates packaging, and the long half-life means the source lasts years.",
+            "Its short half-life makes it safe.",
+            "It emits alpha, which kills bacteria.",
+            "It does not emit ionising radiation."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Activity is measured in a particular unit.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the unit of activity?",
+          "options": [
+            "becquerel (Bq)",
+            "hertz (Hz)",
+            "joule (J)",
+            "volt (V)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-024",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample has a measured count rate of 520 counts per minute, including background of 20 counts per minute. Its half-life is 3 hours.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What will the measured count rate be after 6 hours?",
+          "options": [
+            "145 counts per minute",
+            "130 counts per minute",
+            "125 counts per minute",
+            "260 counts per minute"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Corrected 500 → 125 after two half-lives; add background 20 → 145."
+    },
+    {
+      "id": "0625-5.2.4-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "Use"
+      ],
+      "stem": "The graph shows how the count rate from a radioactive source changes with time.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 24,
+          "step": 4
+        },
+        "y": {
+          "label": "count rate / counts per min",
+          "min": 0,
+          "max": 800,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                800.0
+              ],
+              [
+                2,
+                635.0
+              ],
+              [
+                4,
+                504.0
+              ],
+              [
+                6,
+                400.0
+              ],
+              [
+                8,
+                317.5
+              ],
+              [
+                10,
+                252.0
+              ],
+              [
+                12,
+                200.0
+              ],
+              [
+                14,
+                158.7
+              ],
+              [
+                16,
+                126.0
+              ],
+              [
+                18,
+                100.0
+              ],
+              [
+                20,
+                79.4
+              ],
+              [
+                22,
+                63.0
+              ],
+              [
+                24,
+                50.0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Decay curve"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define half-life.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The time taken for half the undecayed nuclei in a sample to decay (or for the activity/count rate to halve)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Use the graph to find the half-life.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6.00 min"
+            }
+          ],
+          "working": "800 → 400 counts per min = 6.00 min",
+          "unit": "min"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 2,
+          "prompt": "Predict the count rate after 30 minutes.",
+          "answer": 25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "800 ÷ 2⁵"
+            },
+            {
+              "code": "A1",
+              "text": "25.0 counts/min"
+            }
+          ],
+          "working": "800 ÷ 2⁵ = 25.0 counts/min",
+          "unit": "counts/min"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample of iodine-131 has an activity of 3200 Bq. Its half-life is 8 days.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the activity after 32 days.",
+          "answer": 200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3200 → 1600 → 800 → 400 → 200"
+            },
+            {
+              "code": "A1",
+              "text": "200 Bq"
+            }
+          ],
+          "working": "3200 → 1600 → 800 → 400 → 200 = 200 Bq",
+          "unit": "Bq"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the time for the activity to fall to 100 Bq.",
+          "answer": 40,
+          "points": [
+            {
+              "code": "M1",
+              "text": "5 half-lives × 8 days"
+            },
+            {
+              "code": "A1",
+              "text": "40.0 days"
+            }
+          ],
+          "working": "5 half-lives × 8 days = 40.0 days",
+          "unit": "days"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table gives the count rate of a source at different times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "15",
+          "30",
+          "45",
+          "60"
+        ],
+        "rows": [
+          [
+            "count rate / counts per min",
+            "480",
+            "240",
+            "120",
+            "60",
+            "30"
+          ]
+        ],
+        "caption": "Count rate readings"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the half-life.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "A1",
+              "text": "15.0 min"
+            }
+          ],
+          "working": "480 → 240 in 15 min = 15.0 min",
+          "unit": "min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Predict the count rate at 75 minutes.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "480 ÷ 2⁵"
+            },
+            {
+              "code": "A1",
+              "text": "15.0 counts/min"
+            }
+          ],
+          "working": "480 ÷ 2⁵ = 15.0 counts/min",
+          "unit": "counts/min"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-028",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use",
+        "Calculate"
+      ],
+      "stem": "The graph shows the measured count rate from a source. Background radiation of 40 counts per minute has not been subtracted.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "measured count rate / counts per min",
+          "min": 0,
+          "max": 700,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                640.0
+              ],
+              [
+                1,
+                544.5
+              ],
+              [
+                2,
+                464.3
+              ],
+              [
+                3,
+                396.8
+              ],
+              [
+                4,
+                340.0
+              ],
+              [
+                5,
+                292.3
+              ],
+              [
+                6,
+                252.1
+              ],
+              [
+                7,
+                218.4
+              ],
+              [
+                8,
+                190.0
+              ],
+              [
+                9,
+                166.1
+              ],
+              [
+                10,
+                146.1
+              ],
+              [
+                11,
+                129.2
+              ],
+              [
+                12,
+                115.0
+              ],
+              [
+                13,
+                103.1
+              ],
+              [
+                14,
+                93.0
+              ],
+              [
+                15,
+                84.6
+              ],
+              [
+                16,
+                77.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Decay curve with background included (background 40 counts per min)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the corrected count rate at time 0.",
+          "answer": 600,
+          "points": [
+            {
+              "code": "A1",
+              "text": "600 counts/min"
+            }
+          ],
+          "working": "640 − 40 = 600 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the half-life of the source.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "corrected 600 → 300 (measured 340) at 4 min"
+            },
+            {
+              "code": "A1",
+              "text": "4.00 min"
+            }
+          ],
+          "working": "corrected 600 → 300 (measured 340) at 4 min = 4.00 min",
+          "unit": "min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the curve levels off at 40 counts per minute rather than zero.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The detector still records background radiation after the source has decayed."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-029",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The table lists radioactive isotopes and their properties.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "isotope",
+          "emission",
+          "half-life"
+        ],
+        "rows": [
+          [
+            "americium-241",
+            "α",
+            "432 years"
+          ],
+          [
+            "cobalt-60",
+            "γ",
+            "5.3 years"
+          ],
+          [
+            "strontium-90",
+            "β",
+            "29 years"
+          ],
+          [
+            "technetium-99m",
+            "γ",
+            "6 hours"
+          ],
+          [
+            "radon-222",
+            "α",
+            "3.8 days"
+          ]
+        ],
+        "caption": "Some radioactive isotopes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why americium-241 is used in smoke alarms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It emits alpha, which ionises air strongly but has a short range (safe)."
+            },
+            {
+              "code": "B1",
+              "text": "Its long half-life means the alarm works for many years."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why technetium-99m is used as a medical tracer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It emits gamma, which passes out of the body to be detected."
+            },
+            {
+              "code": "B1",
+              "text": "Its short half-life (6 hours) means the patient’s dose is small."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Gamma radiation from cobalt-60 is used to irradiate food.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this kills bacteria but does not make the food radioactive.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gamma rays ionise and damage the bacteria’s cells."
+            },
+            {
+              "code": "B1",
+              "text": "The food is not contaminated with radioactive material; gamma does not make nuclei unstable."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Radiotherapy uses gamma rays to treat cancer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why gamma is used and how damage to healthy tissue is reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gamma penetrates deep into the body to reach the tumour."
+            },
+            {
+              "code": "B1",
+              "text": "Beams are aimed from several directions so they overlap only at the tumour."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-032",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A radioactive sample contains 8.0 × 10⁶ undecayed nuclei and has a half-life of 25 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the number of undecayed nuclei after 75 minutes, in units of 10⁶.",
+          "answer": 1.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "8.0 ÷ 2³"
+            },
+            {
+              "code": "A1",
+              "text": "1.0 × 10⁶"
+            }
+          ],
+          "working": "8.0 ÷ 2³ = 1.0 × 10⁶",
+          "unit": "× 10⁶"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate how many nuclei have decayed in this time, in units of 10⁶.",
+          "answer": 7.0,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7.0 × 10⁶"
+            }
+          ],
+          "working": "8.0 − 1.0 = 7.0 × 10⁶",
+          "unit": "× 10⁶"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the activity of a radioactive sample.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / days",
+          "min": 0,
+          "max": 40,
+          "step": 6
+        },
+        "y": {
+          "label": "activity / Bq",
+          "min": 0,
+          "max": 1600,
+          "step": 100
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                1600.0
+              ],
+              [
+                3,
+                1233.8
+              ],
+              [
+                6,
+                951.4
+              ],
+              [
+                9,
+                733.6
+              ],
+              [
+                12,
+                565.7
+              ],
+              [
+                15,
+                436.2
+              ],
+              [
+                18,
+                336.4
+              ],
+              [
+                21,
+                259.4
+              ],
+              [
+                24,
+                200.0
+              ],
+              [
+                27,
+                154.2
+              ],
+              [
+                30,
+                118.9
+              ],
+              [
+                33,
+                91.7
+              ],
+              [
+                36,
+                70.7
+              ],
+              [
+                39,
+                54.5
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Activity of a radioactive sample"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the half-life.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8.00 days"
+            }
+          ],
+          "working": "1600 → 800 Bq = 8.00 days",
+          "unit": "days"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the activity after 24 days.",
+          "answer": 200,
+          "points": [
+            {
+              "code": "A1",
+              "text": "200 Bq"
+            }
+          ],
+          "working": "1600 ÷ 2³ = 200 Bq",
+          "unit": "Bq"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Radioactive decay is random, but half-life is constant for a given isotope.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this can be true.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Individual decays cannot be predicted."
+            },
+            {
+              "code": "B1",
+              "text": "But with huge numbers of nuclei, a fixed fraction decays in a given time."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A source of strontium-90 has a half-life of 29 years.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the fraction of the source left after 87 years.",
+          "answer": 0.125,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(1/2)³"
+            },
+            {
+              "code": "A1",
+              "text": "1/8"
+            }
+          ],
+          "working": "(1/2)³ = 1/8"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why strontium-90 is used to monitor paper thickness.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It emits beta, which is partly absorbed by paper."
+            },
+            {
+              "code": "B1",
+              "text": "Its long half-life means the count rate stays steady for years."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-036",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A sample’s activity falls from 1200 Bq to 150 Bq in 36 hours.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the number of half-lives.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.00"
+            }
+          ],
+          "working": "1200 → 600 → 300 → 150 = 3.00"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the half-life.",
+          "answer": 12,
+          "points": [
+            {
+              "code": "M1",
+              "text": "36 ÷ 3"
+            },
+            {
+              "code": "A1",
+              "text": "12.0 hours"
+            }
+          ],
+          "working": "36 ÷ 3 = 12.0 hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-037",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Radon-222 has a half-life of 3.8 days and emits alpha particles.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "isotope",
+          "emission",
+          "half-life"
+        ],
+        "rows": [
+          [
+            "americium-241",
+            "α",
+            "432 years"
+          ],
+          [
+            "cobalt-60",
+            "γ",
+            "5.3 years"
+          ],
+          [
+            "strontium-90",
+            "β",
+            "29 years"
+          ],
+          [
+            "technetium-99m",
+            "γ",
+            "6 hours"
+          ],
+          [
+            "radon-222",
+            "α",
+            "3.8 days"
+          ]
+        ],
+        "caption": "Some radioactive isotopes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why radon is a health hazard in homes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radon gas is breathed in, so the alpha source is inside the lungs."
+            },
+            {
+              "code": "B1",
+              "text": "Alpha is strongly ionising and damages lung tissue (cancer risk)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Some isotopes have half-lives of seconds; others have half-lives of billions of years.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what a short half-life tells us about the activity of a sample.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A short half-life means the activity falls quickly (high activity at first)."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-039",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A wooden object has a carbon-14 activity one quarter of that of living wood. Carbon-14 has a half-life of 5700 years.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate the age of the object.",
+          "answer": 11400,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 half-lives × 5700"
+            },
+            {
+              "code": "A1",
+              "text": "11 400 years"
+            }
+          ],
+          "working": "2 half-lives × 5700 = 11 400 years",
+          "unit": "years"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.4-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A teacher measures the half-life of protactinium-234 using a GM tube.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the measurements taken.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the background count rate first."
+            },
+            {
+              "code": "B1",
+              "text": "Record the count rate at regular intervals (e.g. every 10 s) after starting."
+            },
+            {
+              "code": "B1",
+              "text": "Subtract background, plot corrected count rate against time and find the half-life."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Determine"
+      ],
+      "stem": "The table shows the corrected count rate from a source at different times.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / s",
+          "0",
+          "30",
+          "60",
+          "90",
+          "120",
+          "150",
+          "180"
+        ],
+        "rows": [
+          [
+            "corrected count rate / counts per min",
+            "400",
+            "297",
+            "221",
+            "164",
+            "122",
+            "91",
+            "67"
+          ]
+        ],
+        "caption": "Decay readings"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot count rate against time and draw a smooth curve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth decay curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the graph to find the half-life, showing two values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From 400 to 200 counts/min and from 200 to 100 counts/min both take about 70 s; half-life ≈ 70 s."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "When finding half-life from a graph, a student measures several half-lives and takes the mean.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this improves the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Random fluctuations in count rate make each reading slightly different."
+            },
+            {
+              "code": "B1",
+              "text": "Averaging several values reduces the effect of random error."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-043",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student’s readings are: background 30 counts/min; measured count rate at t = 0 is 830 counts/min and at t = 50 s is 430 counts/min.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the corrected count rates at both times.",
+          "answer": 800,
+          "points": [
+            {
+              "code": "M1",
+              "text": "830 − 30 = 800"
+            },
+            {
+              "code": "A1",
+              "text": "800 counts/min"
+            }
+          ],
+          "working": "830 − 30 = 800, 430 − 30 = 400 = 800 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "State the half-life.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "A1",
+              "text": "50.0 s"
+            }
+          ],
+          "working": "corrected rate halves in 50 s = 50.0 s",
+          "unit": "s"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "In a half-life experiment, count rate is recorded at regular times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: time."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: count rate."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "In a dice simulation of half-life, 600 dice are thrown and sixes removed each throw.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "throw",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "dice remaining",
+            "600",
+            "498",
+            "417",
+            "345",
+            "290",
+            "240"
+          ]
+        ],
+        "caption": "Dice half-life model"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the table to estimate the half-life in throws.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 3.8 throws (600 → 300 between throws 3 and 4)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to make the estimate more reliable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use more dice / repeat and average / plot a graph."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-046",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student uses a computer simulation to show that half-life does not depend on the number of nuclei.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Run the simulation with different starting numbers of nuclei (e.g. 100, 1000, 10 000)."
+            },
+            {
+              "code": "B1",
+              "text": "Record the time for the number to halve in each case."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat runs and compare mean half-lives."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student finds that the decay curve from her data is not smooth.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why and how to improve it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radioactive decay is random, so counts fluctuate."
+            },
+            {
+              "code": "B1",
+              "text": "Count for longer at each point / draw a smooth best-fit curve rather than joining points."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-048",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student finds the half-life of a source is 58 s, but the data book gives 70 s.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why her value is too low.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "She did not subtract the background count / timing errors / too few readings."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure background carefully and subtract it; take readings over several half-lives."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-049",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student records the following count rates: 0 min 320, 5 min 160, 10 min 80 counts per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "State the half-life.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5.00 min"
+            }
+          ],
+          "working": "320 → 160 in 5 min = 5.00 min",
+          "unit": "min"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-050",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the measured count rate from a source that has not been corrected for background.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / hours",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8",
+          "20"
+        ],
+        "rows": [
+          [
+            "measured count rate / counts per min",
+            "340",
+            "180",
+            "100",
+            "60",
+            "40",
+            "20"
+          ]
+        ],
+        "caption": "Uncorrected readings"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Estimate the background count rate.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "A1",
+              "text": "20.0 counts/min"
+            }
+          ],
+          "working": "the count rate levels off at about 20 = 20.0 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the half-life of the source.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "corrected 320 → 160 (measured 340 → 180) in 2 hours"
+            },
+            {
+              "code": "A1",
+              "text": "2.00 hours"
+            }
+          ],
+          "working": "corrected 320 → 160 (measured 340 → 180) in 2 hours = 2.00 hours",
+          "unit": "hours"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.4-051",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "A student draws a decay curve on graph paper.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two features of a good decay graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Labelled axes with units and suitable scales using most of the paper."
+            },
+            {
+              "code": "B1",
+              "text": "A smooth curve of best fit (not dot-to-dot)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

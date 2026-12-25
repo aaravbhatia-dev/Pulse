@@ -1,0 +1,83 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.7",
+  "questions": [
+    {
+      "id": "0580-1.7-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Simplify"
+      ],
+      "stem": "Use the rules of indices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Simplify 3⁴ × 3⁵.",
+          "options": [
+            "3⁹",
+            "3²⁰",
+            "9⁹",
+            "3¹"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.7-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the value of 2⁻³.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Give your answer as a decimal.",
+          "answer": 0.125,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2⁻³ = 1/2³ = 1/8"
+            },
+            {
+              "code": "A1",
+              "text": "0.125"
+            }
+          ],
+          "working": "1/8 = 0.125"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.7-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Any non-zero number raised to the power 0 has the same value.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 9⁰?",
+          "options": [
+            "1",
+            "0",
+            "9",
+            "90"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1708 @@
+{
+  "subject": "0417",
+  "topicId": "0417-19",
+  "questions": [
+    {
+      "id": "0417-19-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Master slides control design.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which feature puts the same logo and fonts on every slide?",
+          "options": [
+            "slide master",
+            "transition",
+            "animation",
+            "speaker notes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the slide master diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              220
+            ],
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              20,
+              60,
+              30
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              40
+            ],
+            "s": "Logo",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              20,
+              260,
+              34
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              155,
+              42
+            ],
+            "s": "Title placeholder",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              66,
+              335,
+              120
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              192,
+              130
+            ],
+            "s": "Content placeholder",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              198,
+              370,
+              198
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              25,
+              218
+            ],
+            "s": "Footer text",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              355,
+              218
+            ],
+            "s": "Slide #",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A slide master layout: logo top right, title placeholder at the top, content placeholder in the middle and a footer with slide number at the bottom"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where will the logo appear?",
+          "options": [
+            "top right of every slide using this layout",
+            "only on the first slide",
+            "only when printed",
+            "in the speaker notes"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Transitions and animations differ.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a transition?",
+          "options": [
+            "an effect when moving from one slide to the next",
+            "movement of an object on a slide",
+            "a note for the speaker",
+            "a type of chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Animations move objects.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an animation in a presentation?",
+          "options": [
+            "an effect applied to an object on a slide",
+            "an effect between slides",
+            "a printed handout",
+            "a master slide"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Speaker notes help the presenter.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where should reminders for the speaker that the audience cannot see go?",
+          "options": [
+            "speaker notes",
+            "slide title",
+            "footer",
+            "slide master"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Kiosk presentations loop.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A presentation runs unattended in a shop window. Which settings are needed?",
+          "options": [
+            "automatic timings and loop until Esc",
+            "manual advance only",
+            "speaker notes view",
+            "hidden slides"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hyperlinks allow navigation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How can a presenter jump to the last slide during a talk?",
+          "options": [
+            "use a hyperlink or action button to that slide",
+            "delete the other slides",
+            "add a transition",
+            "change the theme"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Text should be readable.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is good slide design?",
+          "options": [
+            "a few key points in a large font",
+            "long paragraphs in small text",
+            "many fonts on each slide",
+            "low contrast colours"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Hidden slides stay in the file.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why might a presenter hide a slide?",
+          "options": [
+            "to keep extra data available without showing it in the normal sequence",
+            "to delete it permanently",
+            "to print it only",
+            "to reduce file size"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Handouts help audiences.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are audience notes (handouts)?",
+          "options": [
+            "printed copies of slides, often with space for notes",
+            "the presenter’s private notes",
+            "transitions",
+            "master slides"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Media can be added.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of embedding large videos in a presentation?",
+          "options": [
+            "the file becomes very large",
+            "videos cannot play",
+            "slides cannot be printed",
+            "text disappears"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Consistent design helps.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should all slides use the same theme?",
+          "options": [
+            "it looks professional and consistent",
+            "it reduces the number of slides",
+            "it removes the need for content",
+            "it makes animations faster"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the slide master diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              220
+            ],
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              20,
+              60,
+              30
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              40
+            ],
+            "s": "Logo",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              20,
+              260,
+              34
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              155,
+              42
+            ],
+            "s": "Title placeholder",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              66,
+              335,
+              120
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              192,
+              130
+            ],
+            "s": "Content placeholder",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              198,
+              370,
+              198
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              25,
+              218
+            ],
+            "s": "Footer text",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              355,
+              218
+            ],
+            "s": "Slide #",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A slide master layout: logo top right, title placeholder at the top, content placeholder in the middle and a footer with slide number at the bottom"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which item appears at the bottom right of each slide?",
+          "options": [
+            "slide number",
+            "logo",
+            "title",
+            "content placeholder"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student creates a presentation for her class.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two features of good slide design. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large readable font."
+            },
+            {
+              "code": "B1",
+              "text": "Few bullet points."
+            },
+            {
+              "code": "B1",
+              "text": "High contrast."
+            },
+            {
+              "code": "B1",
+              "text": "Relevant images."
+            },
+            {
+              "code": "B1",
+              "text": "Consistent theme/master."
+            },
+            {
+              "code": "B1",
+              "text": "Limited animation."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Too many animations are used in a presentation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two reasons why this is a problem. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Distracts the audience from the content."
+            },
+            {
+              "code": "B1",
+              "text": "Looks unprofessional."
+            },
+            {
+              "code": "B1",
+              "text": "Slows the presentation."
+            },
+            {
+              "code": "B1",
+              "text": "May annoy viewers."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A presenter uses speaker notes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what speaker notes are and how they help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Notes added below each slide visible only to the presenter."
+            },
+            {
+              "code": "B1",
+              "text": "They remind the presenter what to say without cluttering the slides."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A school makes a presentation about a trip for parents.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to make the design consistent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a slide master/theme with fixed fonts, colours and logo."
+            },
+            {
+              "code": "B1",
+              "text": "Apply the same layouts and transition style throughout."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A presentation for a trade fair must run by itself all day.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it should be set up.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Set automatic slide timings/rehearse timings."
+            },
+            {
+              "code": "B1",
+              "text": "Set the show to loop continuously until Esc (kiosk mode)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Action buttons can be added to slides.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one use of an action button.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Link to a specific slide/the menu/next slide/a website or file."
+            },
+            {
+              "code": "B1",
+              "text": "Lets the viewer/presenter navigate non-linearly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Charts can be added to slides.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a chart may be better than a table of numbers on a slide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easier to see trends/comparisons quickly."
+            },
+            {
+              "code": "B1",
+              "text": "Large tables are hard to read on screen."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a slide master layout.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              220
+            ],
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              20,
+              60,
+              30
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              40
+            ],
+            "s": "Logo",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              20,
+              260,
+              34
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              155,
+              42
+            ],
+            "s": "Title placeholder",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              66,
+              335,
+              120
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              192,
+              130
+            ],
+            "s": "Content placeholder",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              198,
+              370,
+              198
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              25,
+              218
+            ],
+            "s": "Footer text",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              355,
+              218
+            ],
+            "s": "Slide #",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A slide master layout: logo top right, title placeholder at the top, content placeholder in the middle and a footer with slide number at the bottom"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to add the logo to the master.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Open slide master view and insert the logo image at the top right."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to make slide numbers appear.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Header & footer → tick slide number (apply to all)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of using the master instead of editing each slide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes apply to all slides at once/consistent."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A presentation needs a contents slide linking to each section.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to create the links.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select text/shape on the contents slide and insert a hyperlink to the chosen slide."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to return to the contents slide from each section.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add an action button/hyperlink back to the contents slide (on the master)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A presenter puts full paragraphs on every slide and reads them out.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is ineffective.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Audience reads instead of listening/slides are hard to read."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two improvements. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Short bullet points."
+            },
+            {
+              "code": "B1",
+              "text": "Images/charts."
+            },
+            {
+              "code": "B1",
+              "text": "Put detail in speaker notes/handouts."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A presenter wants bullet points to appear one at a time.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to do this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Apply an entrance animation to the text box, set “by paragraph” and “on click”."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one benefit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Audience focuses on one point at a time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Name the presentation feature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "An effect when the next slide appears",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Transition"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A printed copy of slides for the audience",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Handouts/audience notes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A template that controls all slide layouts",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slide master"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-19-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A presentation includes a video clip.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of embedding the video.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It plays even if the presentation is moved to another computer."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one advantage of linking to it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smaller presentation file"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Slides can be printed in different ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one print layout for audiences.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 slides per page with lines for notes"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one print layout for the presenter.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Notes pages with slide and speaker notes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-19-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Colours are chosen for slides.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why yellow text on a white background is poor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Low contrast makes text hard to read."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better colour combination.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dark text on light background or vice versa"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A presentation will be shown in a large hall with a projector.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a suitable minimum font size for body text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 24–28 pt or larger"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two other design decisions for this setting. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "High contrast."
+            },
+            {
+              "code": "B1",
+              "text": "Few words."
+            },
+            {
+              "code": "B1",
+              "text": "Large images."
+            },
+            {
+              "code": "B1",
+              "text": "Avoid fine detail."
+            },
+            {
+              "code": "B1",
+              "text": "Test in the room."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Rehearse timings is used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what rehearse timings does.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Records how long each slide is shown during a practice run."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how it helps an automatic presentation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sets realistic automatic advance times."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Presentations can be exported.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason to save a presentation as PDF.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Share/print with layout kept; viewers without presentation software"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one feature lost when saving as PDF.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Animations/transitions/videos"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-19-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Alt text helps accessibility.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should images in a presentation have alternative text?",
+          "options": [
+            "screen readers can describe them to visually impaired users",
+            "they print faster",
+            "they become animations",
+            "they are hidden"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Presenter view is used during a talk.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two things presenter view shows the speaker. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current slide."
+            },
+            {
+              "code": "B1",
+              "text": "Next slide."
+            },
+            {
+              "code": "B1",
+              "text": "Speaker notes."
+            },
+            {
+              "code": "B1",
+              "text": "Timer/clock."
+            },
+            {
+              "code": "B1",
+              "text": "Slide thumbnails."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the slide master diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10,
+              10,
+              360,
+              220
+            ],
+            "r": 4
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              20,
+              60,
+              30
+            ],
+            "r": 3
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              40
+            ],
+            "s": "Logo",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              20,
+              260,
+              34
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              155,
+              42
+            ],
+            "s": "Title placeholder",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              25,
+              66,
+              335,
+              120
+            ],
+            "dash": true
+          },
+          {
+            "t": "text",
+            "p": [
+              192,
+              130
+            ],
+            "s": "Content placeholder",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              10,
+              198,
+              370,
+              198
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              25,
+              218
+            ],
+            "s": "Footer text",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              355,
+              218
+            ],
+            "s": "Slide #",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "A slide master layout: logo top right, title placeholder at the top, content placeholder in the middle and a footer with slide number at the bottom"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the dashed boxes represent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Placeholders for title and content"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one item for the footer text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Organisation name/presentation title/date"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Slides can be reordered.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which view is easiest for changing the order of many slides?",
+          "options": [
+            "slide sorter view",
+            "notes page view",
+            "reading view",
+            "slide master view"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A presentation is shared online for students to view on their own.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one feature to add so it makes sense without a speaker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Narration/recorded audio; more text notes; captions"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why automatic transitions may not be suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Students read at different speeds."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-19-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Slides need consistent layouts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which layout should be used for the opening slide of a presentation?",
+          "options": [
+            "title slide layout",
+            "blank layout",
+            "two-content layout",
+            "picture with caption only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-19-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Audio narration can be recorded.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage and one disadvantage of recording narration for a presentation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: can be viewed without a presenter/consistent explanation."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: larger file/harder to update/needs speakers."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-19-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A presentation has 30 slides but only 20 minutes to present.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to skip some slides without deleting them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hide the slides (or create a custom show)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why hiding is better than deleting.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The slides can be shown later if needed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-19-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Slide numbers help navigation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are slide numbers usually set for all slides?",
+          "options": [
+            "header and footer settings or the slide master",
+            "speaker notes",
+            "transition panel",
+            "animation pane"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

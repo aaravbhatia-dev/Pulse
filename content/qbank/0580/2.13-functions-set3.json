@@ -1,0 +1,1800 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.13",
+  "questions": [
+    {
+      "id": "0580-2.13-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "f(x) is the output when the input is x.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If f(x) = 2x + 5, what is f(3)?",
+          "options": [
+            "11",
+            "10",
+            "16",
+            "8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the function machine.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "text",
+            "p": [
+              30,
+              95
+            ],
+            "s": "x",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              75,
+              130,
+              75,
+              130,
+              115,
+              60,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              95,
+              100
+            ],
+            "s": "× 3",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              170,
+              75,
+              240,
+              75,
+              240,
+              115,
+              170,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              100
+            ],
+            "s": "− 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              38,
+              95,
+              60,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              95,
+              170,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              95,
+              268,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              99
+            ],
+            "s": "f(x)",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Function machine: input x, then × 3, then − 4, gives output f(x)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the output when the input is 6?",
+          "options": [
+            "14",
+            "10",
+            "18",
+            "22"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Substitute a negative input.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If g(x) = x² − 3x, what is g(−2)?",
+          "options": [
+            "10",
+            "−2",
+            "2",
+            "−10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A composite function fg(x) means do g first, then f.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If f(x) = x + 4 and g(x) = 3x, what is fg(2)?",
+          "options": [
+            "10",
+            "18",
+            "9",
+            "14"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the inverse by swapping x and y and rearranging.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is f⁻¹(x) if f(x) = 5x − 2?",
+          "options": [
+            "(x + 2)/5",
+            "5x + 2",
+            "(x − 2)/5",
+            "1/(5x − 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Work out a composite function algebraically.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If f(x) = x² and g(x) = x − 3, what is fg(x)?",
+          "options": [
+            "(x − 3)²",
+            "x² − 3",
+            "x² − 3x",
+            "(x + 3)²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The inverse undoes the function.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If h(x) = (x + 1)/4, what is h⁻¹(3)?",
+          "options": [
+            "11",
+            "1",
+            "13",
+            "0.75"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Solve f(x) = k.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If f(x) = 4x − 7 and f(a) = 13, what is a?",
+          "options": [
+            "5",
+            "1.5",
+            "45",
+            "−5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the function machine in reverse to find the inverse.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "text",
+            "p": [
+              30,
+              95
+            ],
+            "s": "x",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              75,
+              130,
+              75,
+              130,
+              115,
+              60,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              95,
+              100
+            ],
+            "s": "× 3",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              170,
+              75,
+              240,
+              75,
+              240,
+              115,
+              170,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              100
+            ],
+            "s": "− 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              38,
+              95,
+              60,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              95,
+              170,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              95,
+              268,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              99
+            ],
+            "s": "f(x)",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Function machine: input x, then × 3, then − 4, gives output f(x)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the inverse function of the machine shown?",
+          "options": [
+            "(x + 4)/3",
+            "3x + 4",
+            "(x − 4)/3",
+            "3(x + 4)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "ff(x) means apply f twice.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "If f(x) = 2x − 1, what is ff(x)?",
+          "options": [
+            "4x − 3",
+            "4x − 1",
+            "4x² − 1",
+            "2x − 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A function subtracts double the input from 7, so f(x) = 7 − 2x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Work out the output for an input of −4.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "A1",
+              "text": "15"
+            }
+          ],
+          "working": "7 + 8 = 15"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the function machine.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "text",
+            "p": [
+              30,
+              95
+            ],
+            "s": "x",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              75,
+              130,
+              75,
+              130,
+              115,
+              60,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              95,
+              100
+            ],
+            "s": "× 3",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              170,
+              75,
+              240,
+              75,
+              240,
+              115,
+              170,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              100
+            ],
+            "s": "− 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              38,
+              95,
+              60,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              95,
+              170,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              95,
+              268,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              99
+            ],
+            "s": "f(x)",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Function machine: input x, then × 3, then − 4, gives output f(x)"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the input when the output is 23.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(23 + 4) ÷ 3"
+            },
+            {
+              "code": "A1",
+              "text": "9"
+            }
+          ],
+          "working": "(23 + 4) ÷ 3 = 9"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x² + 1 and g(x) = 2x − 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find gf(2).",
+          "answer": 7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "f(2) = 5"
+            },
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "f(2) = 5, g(5) = 7 = 7"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x² + 1 and g(x) = 2x − 3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find fg(2).",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "g(2) = 1"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "g(2) = 1, f(1) = 2 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = 3x + 2.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the value of x for which f(x) = f⁻¹(x).",
+          "answer": -1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3x + 2 = (x − 2)/3"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "-1"
+            }
+          ],
+          "working": "3x + 2 = (x − 2)/3 = -1"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "g(x) = (2x + 1)/(x − 3).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find g(5).",
+          "answer": 5.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5.50"
+            }
+          ],
+          "working": "11 ÷ 2 = 5.50"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "h(x) = 10/(x + 2).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find h⁻¹(4).",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10/(x + 2) = 4"
+            },
+            {
+              "code": "A1",
+              "text": "0.500"
+            }
+          ],
+          "working": "10/(x + 2) = 4 = 0.500"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = 4 − 3x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find f⁻¹(x), showing your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 4 − 3x, so x = (4 − y)/3"
+            },
+            {
+              "code": "B1",
+              "text": "f⁻¹(x) = (4 − x)/3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x + 5 and g(x) = x².",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find gf(x) and fg(x) and show they are different.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "gf(x) = (x + 5)² = x² + 10x + 25"
+            },
+            {
+              "code": "B1",
+              "text": "fg(x) = x² + 5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = (x − 4)/2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find f⁻¹(x) and check that f⁻¹f(6) = 6.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "f⁻¹(x) = 2x + 4"
+            },
+            {
+              "code": "B1",
+              "text": "f(6) = 1, f⁻¹(1) = 6"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why x = 3 must be excluded from the domain of g(x) = 1/(x − 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give your reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "At x = 3 the denominator is 0."
+            },
+            {
+              "code": "B1",
+              "text": "Division by zero is undefined."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "f(x) = 2x + 3 and g(x) = x². Solve fg(x) = 21.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2x² + 3 = 21, x² = 9"
+            },
+            {
+              "code": "B1",
+              "text": "x = 3 or x = −3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-033",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The function machine shows the function f.",
+      "diagram": {
+        "kind": "figure",
+        "w": 320,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "text",
+            "p": [
+              30,
+              95
+            ],
+            "s": "x",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              60,
+              75,
+              130,
+              75,
+              130,
+              115,
+              60,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              95,
+              100
+            ],
+            "s": "× 3",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              170,
+              75,
+              240,
+              75,
+              240,
+              115,
+              170,
+              115
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              100
+            ],
+            "s": "− 4",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              38,
+              95,
+              60,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              95,
+              170,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              95,
+              268,
+              95
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              292,
+              99
+            ],
+            "s": "f(x)",
+            "size": "s",
+            "bold": true
+          }
+        ],
+        "alt": "Function machine: input x, then × 3, then − 4, gives output f(x)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write f(x) as an expression.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "f(x) = 3x − 4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find f(−2).",
+          "answer": -10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-10"
+            }
+          ],
+          "working": "−6 − 4 = -10"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x + 4)/3"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "f(x) = 2x − 1, g(x) = x² + 2 and h(x) = 1/x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(4).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find gf(1).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "g(1) = 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find hg(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/(x² + 2)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "f(x) = 5x + 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 3)/5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find ff(x) in its simplest form.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25x + 18"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve ff(x) = 68.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "g(x) = x² − 4x for all real x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find g(−1).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve g(x) = 12.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² − 4x − 12 = 0: x = 6 or −2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the range of g.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "g(x) ≥ −4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = (3x − 1)/2 and g(x) = 4x + 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find fg(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(12x + 14)/2 = 6x + 7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find (fg)⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 7)/6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-038",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A phone company charges C(m) = 12 + 0.08m dollars for m minutes per month.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find C(150).",
+          "answer": 24,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24 $"
+            }
+          ],
+          "working": "12 + 12 = 24 $",
+          "unit": "$"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what C(0) represents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The fixed monthly charge of $12."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x³ and g(x) = x − 2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find fg(4).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "∛x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve fg(x) = 27.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x − 2 = 3, x = 5"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "f(x) = 2ˣ.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(5).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "32"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(−2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve f(x) = 1/8.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = −3"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A function is defined by f(x) = 6/(x + 1), where x cannot be −1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6/x − 1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "f(x) = 3x − 6 and g(x) = x/3 + 2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find fg(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does this tell you about f and g?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are inverse functions."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = 8 − x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(3).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f(f(3)).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x² + 2x and g(x) = x − 1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find and simplify fg(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(x − 1)² + 2(x − 1) = x² − 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Solve fg(x) = 0.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 1 or x = −1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "f(x) = 4x + k and f(3) = 17.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "k = 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(25).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-046",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Domain"
+      ],
+      "stem": "h(x) = √(x − 5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the smallest value of x in the domain?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find h(14).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find h⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x² + 5 (x ≥ 0)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-047",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = 1 − 2x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find ff(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 − 2(1 − 2x) = 4x − 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find fff(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 − 2(4x − 1) = 3 − 8x"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-048",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The function T(c) = 1.8c + 32 converts Celsius to Fahrenheit.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find T(25).",
+          "answer": 77,
+          "points": [
+            {
+              "code": "A1",
+              "text": "77 °F"
+            }
+          ],
+          "working": "45 + 32 = 77 °F",
+          "unit": "°F"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the inverse function, which converts Fahrenheit to Celsius.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "T⁻¹(f) = (f − 32)/1.8"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-049",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the range from the domain.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "f(x) = 2x + 1 for 0 ≤ x ≤ 5. What is the range?",
+          "options": [
+            "1 ≤ f(x) ≤ 11",
+            "0 ≤ f(x) ≤ 5",
+            "2 ≤ f(x) ≤ 10",
+            "1 ≤ f(x) ≤ 10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "f(x) = x² − 3 and g(x) = 2x + 1.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the positive value of x for which f(x) = g(x), to 2 decimal places.",
+          "answer": 3.23606797749979,
+          "points": [
+            {
+              "code": "M1",
+              "text": "x² − 2x − 4 = 0"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "3.24"
+            }
+          ],
+          "working": "x² − 2x − 4 = 0 = 3.24"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.13-051",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "f(x) = 3 − x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find f⁻¹(x).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 − x"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What do you notice?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "f is its own inverse (self-inverse)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

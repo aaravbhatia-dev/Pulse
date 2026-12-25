@@ -1,0 +1,215 @@
+{
+  "subject": "0610",
+  "topicId": "0610-16.3",
+  "questions": [
+    {
+      "id": "0610-16.3-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Deduce",
+        "Explain"
+      ],
+      "stem": "A student sets up four test tubes of cress seeds and leaves them for five days.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "tube",
+          "conditions",
+          "number of seeds germinated (out of 20)"
+        ],
+        "rows": [
+          [
+            "A",
+            "moist cotton wool, air, 20 °C",
+            "19"
+          ],
+          [
+            "B",
+            "dry cotton wool, air, 20 °C",
+            "0"
+          ],
+          [
+            "C",
+            "moist cotton wool, no oxygen, 20 °C",
+            "0"
+          ],
+          [
+            "D",
+            "moist cotton wool, air, 4 °C",
+            "2"
+          ]
+        ],
+        "caption": "Germination results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Which conditions are needed for germination? Use the results to explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water: tube B (dry) did not germinate."
+            },
+            {
+              "code": "B1",
+              "text": "Oxygen: tube C (no oxygen) did not germinate."
+            },
+            {
+              "code": "B1",
+              "text": "Suitable temperature: tube D (4 °C) germinated very little."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why tube A is included.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is a control with all conditions present, for comparison."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-16.3-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A flower has large, brightly coloured petals, scent and nectar.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is it most likely to be pollinated?",
+          "options": [
+            "by insects",
+            "by wind",
+            "by water",
+            "by self-pollination only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.3-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Grass flowers are wind-pollinated.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three features of wind-pollinated flowers that are not found in insect-pollinated flowers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Anthers hang outside the flower."
+            },
+            {
+              "code": "B1",
+              "text": "Feathery stigmas outside the flower to catch pollen."
+            },
+            {
+              "code": "B1",
+              "text": "Large amounts of light, smooth pollen (small dull petals, no scent or nectar)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.3-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Some plants self-pollinate and others cross-pollinate.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of self-pollination.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: no need for pollinators or another plant."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: less genetic variation, so less able to adapt to change."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "After fertilisation, parts of a flower develop into new structures.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the ovary become?",
+          "options": [
+            "the fruit",
+            "the seed",
+            "the embryo",
+            "the stigma"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.3-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A pollen grain lands on a stigma of the same species.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens next?",
+          "options": [
+            "a pollen tube grows down the style to the ovule",
+            "the pollen grain enters the ovary through the petals",
+            "the anther grows towards the ovule",
+            "the stigma releases nectar"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

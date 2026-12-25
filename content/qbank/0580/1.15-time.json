@@ -1,0 +1,60 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.15",
+  "questions": [
+    {
+      "id": "0580-1.15-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "A train leaves at 09 47 and arrives at 13 22.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How long is the journey, in minutes?",
+          "answer": 215,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3 h 35 min"
+            },
+            {
+              "code": "A1",
+              "text": "215"
+            }
+          ],
+          "working": "3 h 35 min = 215 minutes",
+          "unit": "minutes"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.15-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Convert between 12-hour and 24-hour clock times.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is 4.35 pm in the 24-hour clock?",
+          "options": [
+            "16 35",
+            "04 35",
+            "14 35",
+            "16 53"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

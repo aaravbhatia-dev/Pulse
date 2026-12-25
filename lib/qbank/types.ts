@@ -178,7 +178,59 @@ export interface ScaleSpec {
   caption?: string;
 }
 
-export type DiagramSpec = CircuitSpec | GraphSpec | TableSpec | MeterSpec | ScaleSpec;
+/** Shading for closed shapes in a figure: glass, water and three greys. */
+export type FigureFill = 'none' | 'light' | 'mid' | 'dark' | 'water' | 'glass';
+
+/**
+ * One drawing instruction in a figure. Coordinates are in the figure's own units (x right,
+ * y down, like SVG). Text may use {{name}} placeholders.
+ */
+export type FigureShape =
+  | { t: 'line'; p: [number, number, number, number]; arrow?: 'end' | 'start' | 'both' | 'mid'; dash?: boolean; thin?: boolean; bold?: boolean }
+  /** A polyline or polygon through x1, y1, x2, y2, … */
+  | { t: 'poly'; p: number[]; closed?: boolean; fill?: FigureFill; dash?: boolean; arrow?: 'end' }
+  | { t: 'circle'; p: [number, number, number]; fill?: FigureFill; dash?: boolean }
+  | { t: 'rect'; p: [number, number, number, number]; fill?: FigureFill; dash?: boolean; r?: number }
+  /** An arc: centre x, centre y, radius, start and end angle in degrees (0° = right, 90° = up), drawn anticlockwise. */
+  | { t: 'arc'; p: [number, number, number, number, number]; arrow?: 'end'; dash?: boolean }
+  /** SVG path data using only M L H V C S Q T A Z and numbers. */
+  | { t: 'path'; d: string; fill?: FigureFill; dash?: boolean; arrow?: 'end' }
+  | { t: 'text'; p: [number, number]; s: string; anchor?: 'start' | 'middle' | 'end'; size?: 's' | 'm' | 'l'; bold?: boolean; italic?: boolean }
+  | { t: 'dot'; p: [number, number] };
+
+/** A drawn figure: apparatus, ray diagram, geometry figure, force diagram, food web… */
+export interface FigureSpec {
+  kind: 'figure';
+  w: number;
+  h: number;
+  shapes: FigureShape[];
+  /** What the figure shows, for screen readers and the similarity check. */
+  alt: string;
+  caption?: string;
+}
+
+/** A bar chart or histogram (equal-width classes). */
+export interface BarSpec {
+  kind: 'bar';
+  categories: string[];
+  series: { label?: string; values: number[] }[];
+  xLabel: string;
+  y: GraphAxis;
+  /** Bars touching, as in a histogram or a frequency diagram for grouped data. */
+  touching?: boolean;
+  caption?: string;
+}
+
+/** A pie chart. */
+export interface PieSpec {
+  kind: 'pie';
+  slices: { label: string; value: number }[];
+  /** Show each slice's angle (e.g. for "measure the angle") or percentage. */
+  show?: 'none' | 'angle' | 'percent';
+  caption?: string;
+}
+
+export type DiagramSpec = CircuitSpec | GraphSpec | TableSpec | MeterSpec | ScaleSpec | FigureSpec | BarSpec | PieSpec;
 
 /** Which paper a question is written for: multiple choice, theory, or alternative to practical. */
 export type PaperStyle = 'mcq' | 'theory' | 'practical';

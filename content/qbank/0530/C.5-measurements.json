@@ -1,0 +1,80 @@
+{
+  "subject": "0530",
+  "topicId": "0530-C.5",
+  "questions": [
+    {
+      "id": "0530-C.5-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Las cantidades.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «un cuarto de kilo»?",
+          "options": [
+            "a quarter of a kilo",
+            "four kilos",
+            "half a kilo",
+            "a kilo and a quarter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.5-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calcula"
+      ],
+      "stem": "En el mercado, un kilo de naranjas cuesta dos euros.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "¿Cuánto cuestan tres kilos y medio?",
+          "answer": 7,
+          "points": [
+            {
+              "code": "A1",
+              "text": "7 euros"
+            }
+          ],
+          "working": "3,5 × 2 = 7 euros",
+          "unit": "euros"
+        }
+      ]
+    },
+    {
+      "id": "0530-C.5-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Las medidas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Mi hermano mide un metro ochenta. Es …",
+          "options": [
+            "alto",
+            "bajo",
+            "gordo",
+            "joven"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,15 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '2.1',
+    date: '2026-12-21',
+    highlights: [
+      { icon: 'Bell', title: 'Water and sleep reminders', body: 'Gentle nudges to drink water and wind down on time. Set them in Progress → Wellness.' },
+      { icon: 'BookOpen', title: 'Every science topic', body: 'Physics, Chemistry and Biology now have practice questions for the whole syllabus.' },
+      { icon: 'Sparkles', title: 'Biology and Chemistry Match Sims', body: 'Full exam-style papers, timed like the real thing.' },
+    ],
+  },
+  {
     version: '2.0',
     date: '2026-12-08',
     highlights: [

@@ -1,0 +1,1417 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.2",
+  "questions": [
+    {
+      "id": "0580-8.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Relative frequency = frequency ÷ number of trials.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A coin lands heads 46 times in 80 throws. What is the relative frequency of heads?",
+          "options": [
+            "0.575",
+            "0.46",
+            "0.8",
+            "0.425"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of dice results.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of throws",
+          "10",
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "rows": [
+          [
+            "Number of 6s",
+            "3",
+            "11",
+            "19",
+            "35",
+            "84"
+          ]
+        ],
+        "caption": "Results of throwing a dice"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relative frequency of a 6 after 100 throws?",
+          "options": [
+            "0.19",
+            "0.1",
+            "0.6",
+            "19"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "More trials give a more reliable estimate.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of throws",
+          "10",
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "rows": [
+          [
+            "Number of 6s",
+            "3",
+            "11",
+            "19",
+            "35",
+            "84"
+          ]
+        ],
+        "caption": "Results of throwing a dice"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which relative frequency gives the best estimate of P(6)?",
+          "options": [
+            "After 500 throws",
+            "After 10 throws",
+            "After 50 throws",
+            "After 100 throws"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expected frequency = probability × number of trials.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair dice is rolled 240 times. How many 4s would you expect?",
+          "options": [
+            "40",
+            "60",
+            "24",
+            "6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Look at what the relative frequency approaches.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Number of throws",
+          "min": 0,
+          "max": 500,
+          "step": 100
+        },
+        "y": {
+          "label": "Relative frequency of a 6",
+          "min": 0,
+          "max": 0.4,
+          "step": 0.1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                0.3
+              ],
+              [
+                50,
+                0.22
+              ],
+              [
+                100,
+                0.19
+              ],
+              [
+                200,
+                0.175
+              ],
+              [
+                500,
+                0.168
+              ]
+            ],
+            "style": "line",
+            "label": "Relative frequency"
+          }
+        ],
+        "caption": "Relative frequency of throwing a 6"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the graph suggest about the dice?",
+          "options": [
+            "It may be biased towards 6 slightly (≈ 0.17)",
+            "It is certainly fair",
+            "It never lands on 6",
+            "It always lands on 6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use an estimated probability to predict.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A shop finds that 0.15 of customers buy a newspaper. Out of 600 customers, how many would you expect to buy one?",
+          "options": [
+            "90",
+            "15",
+            "400",
+            "9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use relative frequency to estimate a probability, then multiply.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A biased coin landed heads 140 times in 200 throws. How many heads would you expect in 50 throws?",
+          "options": [
+            "35",
+            "70",
+            "25",
+            "14"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Theoretical probability comes from equally likely outcomes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the theoretical probability of rolling an even number on a fair dice?",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/6",
+            "2/3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expected frequency with a spinner.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A spinner has P(red) = 0.3. It is spun 150 times. How many reds are expected?",
+          "options": [
+            "45",
+            "30",
+            "50",
+            "105"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare expected and observed results.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A coin is thrown 100 times and gives 52 heads. What can you conclude?",
+          "options": [
+            "This is consistent with a fair coin",
+            "The coin is definitely biased",
+            "The coin will give 48 tails next time",
+            "P(heads) is exactly 0.52"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Divide the number of 6s by the number of throws in the final column of the table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of throws",
+          "10",
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "rows": [
+          [
+            "Number of 6s",
+            "3",
+            "11",
+            "19",
+            "35",
+            "84"
+          ]
+        ],
+        "caption": "Results of throwing a dice"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "What relative frequency do you get after 500 throws?",
+          "answer": 0.168,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.168"
+            }
+          ],
+          "working": "84 ÷ 500 = 0.168"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner landed on blue 36 times in 120 spins.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate how many times it lands on blue in 450 spins.",
+          "answer": 135,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.3 × 450"
+            },
+            {
+              "code": "A1",
+              "text": "135"
+            }
+          ],
+          "working": "0.3 × 450 = 135"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-023",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability a seed germinates is 0.85.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many seeds would you expect to germinate from 260?",
+          "answer": 221,
+          "points": [
+            {
+              "code": "A1",
+              "text": "221"
+            }
+          ],
+          "working": "0.85 × 260 = 221"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair spinner has 5 equal sections numbered 1 to 5. It is spun 400 times.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many times would you expect an even number?",
+          "answer": 160,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2/5 × 400"
+            },
+            {
+              "code": "A1",
+              "text": "160"
+            }
+          ],
+          "working": "2/5 × 400 = 160"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a survey, 18 out of 75 cars were red. A car park has 1250 cars.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate how many cars in the car park are red.",
+          "answer": 300,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.24 × 1250"
+            },
+            {
+              "code": "A1",
+              "text": "300"
+            }
+          ],
+          "working": "0.24 × 1250 = 300"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A factory tests 400 bulbs and finds 14 faulty.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Estimate the number of faulty bulbs in a batch of 10 000.",
+          "answer": 350,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.035 × 10 000"
+            },
+            {
+              "code": "A1",
+              "text": "350"
+            }
+          ],
+          "working": "0.035 × 10 000 = 350"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Sara throws a coin 10 times and gets 7 heads. She says P(heads) = 0.7.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this may not be a good estimate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10 throws is a small number of trials."
+            },
+            {
+              "code": "B1",
+              "text": "More trials would give a more reliable estimate."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Jo throws a dice 300 times and gets 49 fives.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare this with the expected number for a fair dice.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Expected 300 × 1/6 = 50."
+            },
+            {
+              "code": "B1",
+              "text": "49 is very close, so the dice seems fair."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Decide"
+      ],
+      "stem": "A spinner has 4 equal sections. In 200 spins, section A comes up 80 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Is the spinner fair? Explain using expected frequency.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Expected 200 × 1/4 = 50."
+            },
+            {
+              "code": "B1",
+              "text": "80 is much more than 50, so it is probably biased towards A."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-030",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the results of throwing a dice.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Number of throws",
+          "10",
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "rows": [
+          [
+            "Number of 6s",
+            "3",
+            "11",
+            "19",
+            "35",
+            "84"
+          ]
+        ],
+        "caption": "Results of throwing a dice"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency of a 6 after 50 throws.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.22"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency after 200 throws.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.175"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the results to estimate how many 6s in 1000 throws.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 168"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows the relative frequency of a 6 as more throws are made.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "Number of throws",
+          "min": 0,
+          "max": 500,
+          "step": 100
+        },
+        "y": {
+          "label": "Relative frequency of a 6",
+          "min": 0,
+          "max": 0.4,
+          "step": 0.1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                10,
+                0.3
+              ],
+              [
+                50,
+                0.22
+              ],
+              [
+                100,
+                0.19
+              ],
+              [
+                200,
+                0.175
+              ],
+              [
+                500,
+                0.168
+              ]
+            ],
+            "style": "line",
+            "label": "Relative frequency"
+          }
+        ],
+        "caption": "Relative frequency of throwing a 6"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What happens to the relative frequency as the number of throws increases?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It settles down, approaching about 0.17."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "For a fair dice, what value would it approach?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/6 ≈ 0.167"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A biased spinner has P(red) = 0.4, P(blue) = 0.25 and P(green) = 0.35. It is spun 80 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many reds are expected?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "32"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many blues are expected?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "20"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many greens are expected?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "28"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A survey of 200 students found 46 walk to school.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency of walking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.23"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many of the school’s 1100 students walk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "253"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A dice is thrown 120 times. The results are: 1: 18, 2: 22, 3: 17, 4: 21, 5: 20, 6: 22.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency of each score.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.15, 0.183, 0.142, 0.175, 0.167, 0.183"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is the dice fair? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Probably: all frequencies are close to the expected 20."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair coin is thrown 90 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many heads are expected?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Would exactly 45 heads definitely happen? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No: results vary; 45 is an average."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In a game, the probability of winning is 0.08. Each game costs $1 and a win pays $10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many wins are expected in 200 games?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "16"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the expected profit or loss over 200 games.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pay $200, win $160: loss $40"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Ben and Cara test a coin. Ben gets 13 heads in 20 throws. Cara gets 248 heads in 500 throws.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find each relative frequency.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ben 0.65; Cara 0.496"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Whose estimate is more reliable and why?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cara’s: many more trials."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag contains red and blue counters. A counter is taken and replaced 80 times; red appears 32 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate P(red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "There are 30 counters in the bag. Estimate the number of red counters.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The probability that a train is late is 0.12.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many late trains would you expect out of 250?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many would you expect to be on time?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "220"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner was spun 160 times: A 52, B 39, C 41, D 28.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate P(A).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.325"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate how many Ds in 1000 spins.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "175"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In a quality check, 6 out of 150 phones were faulty.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency of a fault.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.04"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many faulty phones would be expected in 4500?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "180"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair dice is rolled 180 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many 1s would you expect?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "30"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many numbers greater than 4 would you expect?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Relative frequency from a percentage.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A basketball player scores 72% of free throws. How many would you expect him to score from 50?",
+          "options": [
+            "36",
+            "72",
+            "28",
+            "35"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-044",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The relative frequency of an event is 0.35 after n trials, and the event happened 63 times.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find n.",
+          "answer": 180,
+          "points": [
+            {
+              "code": "M1",
+              "text": "63 ÷ 0.35"
+            },
+            {
+              "code": "A1",
+              "text": "180"
+            }
+          ],
+          "working": "63 ÷ 0.35 = 180"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain the difference between theoretical probability and relative frequency.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give an example of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Theoretical uses equally likely outcomes, e.g. P(head) = 1/2."
+            },
+            {
+              "code": "B1",
+              "text": "Relative frequency uses experiment results, e.g. 23 heads in 50 throws gives 0.46."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Expected frequency for a coin.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair coin is thrown 70 times. How many tails would you expect?",
+          "options": [
+            "35",
+            "70",
+            "7",
+            "30"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A survey found that 3 out of every 20 students cycle to school.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many of 840 students would you expect to cycle?",
+          "answer": 126,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.15 × 840"
+            },
+            {
+              "code": "A1",
+              "text": "126"
+            }
+          ],
+          "working": "0.15 × 840 = 126"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-048",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A biased dice gives a 3 with relative frequency 0.28 after many throws.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "How many 3s would you expect in 350 throws?",
+          "answer": 98,
+          "points": [
+            {
+              "code": "A1",
+              "text": "98"
+            }
+          ],
+          "working": "0.28 × 350 = 98"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "In 80 games, a team won 52.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Estimate the probability that the team wins its next game, and the number of wins expected in 30 games.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "52/80 = 0.65"
+            },
+            {
+              "code": "B1",
+              "text": "0.65 × 30 = 19.5, about 20 wins"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner has five colours. After 250 spins, red has come up 60 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the relative frequency of red.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.24"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "If the spinner were fair, how many reds would be expected?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

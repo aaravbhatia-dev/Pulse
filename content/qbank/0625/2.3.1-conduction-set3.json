@@ -1,0 +1,2319 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.3.1",
+  "questions": [
+    {
+      "id": "0625-2.3.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some materials are good thermal conductors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which material is the best thermal conductor?",
+          "options": [
+            "copper",
+            "wood",
+            "plastic",
+            "air"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Saucepan handles are often made of plastic.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Plastic is a poor thermal conductor (insulator).",
+            "Plastic is a good thermal conductor.",
+            "Plastic is very heavy.",
+            "Plastic melts easily."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows rods heated at one end, with pins fixed by wax at the other.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              140,
+              110,
+              40,
+              30
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              138,
+              194,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              160,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 154 158 Q 160 130 166 158 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              30,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              52
+            ],
+            "s": "copper",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              110,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              110,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              22
+            ],
+            "s": "aluminium",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              210,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              22
+            ],
+            "s": "iron",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              290,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              52
+            ],
+            "s": "glass",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              132
+            ],
+            "s": "heated block",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              232
+            ],
+            "s": "pins fixed with wax at the far ends",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Four rods of copper, aluminium, iron and glass arranged like spokes from a central block that is heated by a Bunsen burner. A drawing pin is stuck with wax to the far end of each rod."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "On which rod will the pin fall first?",
+          "options": [
+            "copper",
+            "aluminium",
+            "iron",
+            "glass"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the results of a conduction experiment.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rod material",
+          "time for pin to fall / s"
+        ],
+        "rows": [
+          [
+            "copper",
+            "42"
+          ],
+          [
+            "aluminium",
+            "65"
+          ],
+          [
+            "iron",
+            "160"
+          ],
+          [
+            "glass",
+            "did not fall"
+          ]
+        ],
+        "caption": "Conduction along rods"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which conclusion is correct?",
+          "options": [
+            "Copper is the best conductor and glass is the worst.",
+            "Glass is the best conductor.",
+            "Iron conducts better than aluminium.",
+            "All the materials conduct equally well."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows water boiling at the top of a test tube while ice at the bottom does not melt.",
+      "diagram": {
+        "kind": "figure",
+        "w": 280,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              27,
+              144,
+              227,
+              44,
+              233,
+              56,
+              33,
+              156
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              38,
+              136,
+              14,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              180
+            ],
+            "s": "ice (weighed down)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              168,
+              144,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              185,
+              110,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 108 Q 190 80 196 108 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              28
+            ],
+            "s": "water boiling here",
+            "anchor": "middle",
+            "size": "s"
+          }
+        ],
+        "alt": "A test tube of water held at an angle with a Bunsen flame heating it near the top; a lump of ice is held at the bottom of the tube by a wire gauze weight. The water at the top boils while the ice does not melt."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this show?",
+          "options": [
+            "Water is a poor thermal conductor.",
+            "Water is a good thermal conductor.",
+            "Ice is a good conductor.",
+            "Glass is a perfect insulator."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Thermal conduction in a non-metal solid happens by a particular process.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is energy transferred?",
+          "options": [
+            "by vibrating particles passing energy to neighbouring particles",
+            "by free electrons only",
+            "by the particles moving from the hot end to the cold end",
+            "by electromagnetic waves only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Metals are much better thermal conductors than non-metals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What extra mechanism do metals have?",
+          "options": [
+            "free (delocalised) electrons that move through the metal, carrying energy",
+            "larger atoms",
+            "stronger lattice vibrations only",
+            "air pockets"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A metal spoon and a wooden spoon are at the same room temperature.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the metal spoon feel colder?",
+          "options": [
+            "It conducts energy away from the hand faster.",
+            "It is at a lower temperature.",
+            "It is a poorer conductor.",
+            "It absorbs less energy."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Solids, liquids and gases conduct thermal energy differently.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which list is in order from best to worst conductor?",
+          "options": [
+            "solid, liquid, gas",
+            "gas, liquid, solid",
+            "liquid, solid, gas",
+            "gas, solid, liquid"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Gases are very poor thermal conductors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main reason?",
+          "options": [
+            "The particles are far apart, so collisions that pass on energy are infrequent.",
+            "Gas particles do not move.",
+            "Gas particles are very heavy.",
+            "Gases contain too many free electrons."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Wool clothing keeps you warm.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main reason?",
+          "options": [
+            "It traps air, which is a poor conductor.",
+            "Wool produces heat.",
+            "Wool is a good conductor.",
+            "Wool reflects all radiation."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cooking pans are often made of metal with a copper base.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is copper used for the base?",
+          "options": [
+            "It is an excellent thermal conductor.",
+            "It is a good insulator.",
+            "It is light.",
+            "It is shiny."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-023",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A block of copper and a block of glass are heated at one end.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does energy travel much faster through the copper?",
+          "options": [
+            "Copper has free electrons, which move quickly and transfer energy as well as lattice vibrations.",
+            "Glass has more free electrons.",
+            "Copper has no lattice.",
+            "Glass particles do not vibrate."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows an experiment to compare how well different rods conduct.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              140,
+              110,
+              40,
+              30
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              138,
+              194,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              160,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 154 158 Q 160 130 166 158 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              30,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              52
+            ],
+            "s": "copper",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              110,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              110,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              22
+            ],
+            "s": "aluminium",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              210,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              22
+            ],
+            "s": "iron",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              290,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              52
+            ],
+            "s": "glass",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              132
+            ],
+            "s": "heated block",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              232
+            ],
+            "s": "pins fixed with wax at the far ends",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Four rods of copper, aluminium, iron and glass arranged like spokes from a central block that is heated by a Bunsen burner. A drawing pin is stuck with wax to the far end of each rod."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is observed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The pins fall off at different times as the wax melts."
+            },
+            {
+              "code": "B1",
+              "text": "The pin on the best conductor falls first."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two things that must be kept the same for a fair test.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rod length and thickness."
+            },
+            {
+              "code": "B1",
+              "text": "Amount of wax / distance from the heat / same starting temperature."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Conduction occurs in all solids.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how thermal energy is conducted through a non-metal such as glass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Particles at the hot end vibrate more."
+            },
+            {
+              "code": "B1",
+              "text": "They pass the energy on to neighbouring particles by collisions/bonds (lattice vibrations)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why metals conduct much better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metals have free electrons."
+            },
+            {
+              "code": "B1",
+              "text": "These gain energy and move rapidly through the metal, transferring energy to other particles."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows how long it took for a pin, fixed with wax, to fall from the end of each rod.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rod material",
+          "time for pin to fall / s"
+        ],
+        "rows": [
+          [
+            "copper",
+            "42"
+          ],
+          [
+            "aluminium",
+            "65"
+          ],
+          [
+            "iron",
+            "160"
+          ],
+          [
+            "glass",
+            "did not fall"
+          ]
+        ],
+        "caption": "Conduction along rods"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Put the materials in order from best to worst conductor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Copper, aluminium, iron, glass."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the pin on the glass rod did not fall.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Glass is a poor conductor, so the wax did not reach its melting point."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest which metal would be best for the base of a saucepan.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Copper."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows water boiling at the top of a test tube while ice at the bottom stays solid.",
+      "diagram": {
+        "kind": "figure",
+        "w": 280,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              27,
+              144,
+              227,
+              44,
+              233,
+              56,
+              33,
+              156
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              38,
+              136,
+              14,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              180
+            ],
+            "s": "ice (weighed down)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              168,
+              144,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              185,
+              110,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 108 Q 190 80 196 108 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              28
+            ],
+            "s": "water boiling here",
+            "anchor": "middle",
+            "size": "s"
+          }
+        ],
+        "alt": "A test tube of water held at an angle with a Bunsen flame heating it near the top; a lump of ice is held at the bottom of the tube by a wire gauze weight. The water at the top boils while the ice does not melt."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what this shows about water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Water is a poor thermal conductor."
+            },
+            {
+              "code": "B1",
+              "text": "Energy is not conducted down to the ice."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the ice is weighed down.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ice floats; it must be kept at the bottom so convection does not carry warm water to it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Solids are better thermal conductors than liquids, and liquids are better than gases.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain this order.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In solids particles are close and strongly bonded, so vibrations pass on quickly."
+            },
+            {
+              "code": "B1",
+              "text": "In liquids particles are close but not fixed, so energy passes less efficiently."
+            },
+            {
+              "code": "B1",
+              "text": "In gases particles are far apart, so collisions are rare and conduction is very poor."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Double-glazed windows have two panes of glass with a gap of air (or a vacuum) between them.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the gap reduces energy loss by conduction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air is a very poor conductor (a vacuum cannot conduct at all)."
+            },
+            {
+              "code": "B1",
+              "text": "So less energy passes through the window."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "On a cold morning a metal door handle feels much colder than a wooden door, although both are at the same temperature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Metal is a good conductor, so it conducts energy away from the hand quickly."
+            },
+            {
+              "code": "B1",
+              "text": "Wood is a poor conductor, so the hand loses energy slowly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Materials can be classed as conductors or insulators.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two good thermal conductors and two good thermal insulators.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Conductors: any two metals (copper, aluminium, iron, silver)."
+            },
+            {
+              "code": "B1",
+              "text": "Insulators: two of wood, plastic, air, wool, polystyrene, glass."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Birds fluff up their feathers in winter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this keeps them warm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fluffed feathers trap more air."
+            },
+            {
+              "code": "B1",
+              "text": "Air is a poor conductor, so less energy is lost from the bird."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A metal saucepan has a wooden handle and a copper base.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the choice of each material.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Copper base: excellent conductor, so energy reaches the food quickly."
+            },
+            {
+              "code": "B1",
+              "text": "Wooden handle: poor conductor, so it stays cool enough to hold."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A gauze is held a few centimetres above a Bunsen burner. The gas above the gauze does not light.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The metal gauze conducts energy away quickly."
+            },
+            {
+              "code": "B1",
+              "text": "So the gas above the gauze does not reach its ignition temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cool-boxes for picnics are made with walls of plastic filled with polystyrene foam.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the walls keep the food cold.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Polystyrene foam contains trapped air."
+            },
+            {
+              "code": "B1",
+              "text": "Plastic and trapped air are poor conductors, reducing energy flow into the box."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "When one end of a copper rod is heated, energy is transferred by two mechanisms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe both mechanisms.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lattice vibrations: atoms vibrate more and pass energy to their neighbours."
+            },
+            {
+              "code": "B1",
+              "text": "Free electrons: gain kinetic energy and move through the metal, colliding with atoms far away."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which mechanism is more important in metals.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Free (delocalised) electrons."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "Some saucepans have a layer of air trapped in the handle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air is a poor conductor, so the handle stays cool."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why a pan with a thin copper base heats faster than a thick steel base.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Copper is a better conductor (and the base is thinner), so energy passes through faster."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Snow on a roof melts faster on a poorly insulated house than on a well-insulated one.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More energy is conducted through the roof of the poorly insulated house."
+            },
+            {
+              "code": "B1",
+              "text": "This energy melts the snow."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Gases are poor conductors but can still transfer energy quickly by another method.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the method and explain why it does not work in solids.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Convection."
+            },
+            {
+              "code": "B1",
+              "text": "In solids, particles cannot move from place to place (they are fixed), so there are no currents."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Tiles feel colder than carpet to bare feet, even in the same room.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tiles are better conductors than carpet."
+            },
+            {
+              "code": "B1",
+              "text": "So they conduct energy away from the feet faster."
+            },
+            {
+              "code": "B1",
+              "text": "Carpet traps air, a poor conductor."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-2.3.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare the thermal conductivity of four rods using the apparatus shown.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              140,
+              110,
+              40,
+              30
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              138,
+              194,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              160,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 154 158 Q 160 130 166 158 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              30,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              52
+            ],
+            "s": "copper",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              110,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              110,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              22
+            ],
+            "s": "aluminium",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              210,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              22
+            ],
+            "s": "iron",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              290,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              52
+            ],
+            "s": "glass",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              132
+            ],
+            "s": "heated block",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              232
+            ],
+            "s": "pins fixed with wax at the far ends",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Four rods of copper, aluminium, iron and glass arranged like spokes from a central block that is heated by a Bunsen burner. A drawing pin is stuck with wax to the far end of each rod."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use rods of the same length and thickness, fixed into the same heated block."
+            },
+            {
+              "code": "B1",
+              "text": "Fix a pin with the same amount of wax at the same distance from the hot end of each."
+            },
+            {
+              "code": "B1",
+              "text": "Heat the block and time how long each pin takes to fall."
+            }
+          ],
+          "label": "a",
+          "lines": 5
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use a heatproof mat / let rods cool before touching / eye protection."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Interpret"
+      ],
+      "stem": "The table shows the times for the pins to fall in a conduction experiment.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "rod material",
+          "time for pin to fall / s"
+        ],
+        "rows": [
+          [
+            "copper",
+            "42"
+          ],
+          [
+            "aluminium",
+            "65"
+          ],
+          [
+            "iron",
+            "160"
+          ],
+          [
+            "glass",
+            "did not fall"
+          ]
+        ],
+        "caption": "Conduction along rods"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of time for each metal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bars with gaps, material on the x-axis."
+            },
+            {
+              "code": "B1",
+              "text": "Labelled time axis with a suitable scale."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct heights."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a bar chart and not a line graph is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The independent variable (material) is categoric."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to compare how well different materials insulate a beaker of hot water.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wrap identical beakers in equal thicknesses of each material."
+            },
+            {
+              "code": "B1",
+              "text": "Fill each with the same volume of water at the same starting temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Record the temperature every minute for 10 minutes."
+            },
+            {
+              "code": "B1",
+              "text": "The smallest fall in temperature shows the best insulator."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the temperature of water in beakers wrapped in different materials after 10 minutes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "wrapping",
+          "start temperature / °C",
+          "temperature after 10 min / °C"
+        ],
+        "rows": [
+          [
+            "none",
+            "80",
+            "62"
+          ],
+          [
+            "newspaper",
+            "80",
+            "68"
+          ],
+          [
+            "wool",
+            "80",
+            "74"
+          ],
+          [
+            "aluminium foil",
+            "80",
+            "64"
+          ]
+        ],
+        "caption": "Insulating materials"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State which material is the best insulator and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wool."
+            },
+            {
+              "code": "B1",
+              "text": "The temperature fell the least, so the least energy was lost."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the purpose of the unwrapped beaker.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A control, for comparison."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "In the insulation experiment the starting temperatures of the beakers were 78 °C, 81 °C and 85 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why this is a problem and how to fix it.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hotter water loses energy faster, so it is not a fair test."
+            },
+            {
+              "code": "B1",
+              "text": "Start all beakers at the same temperature / compare temperature drop over the same range."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the rod experiment a student measures the time taken for each pin to fall.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 240,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              140,
+              110,
+              40,
+              30
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              138,
+              194,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              155,
+              160,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 154 158 Q 160 130 166 158 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              30,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              52
+            ],
+            "s": "copper",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              110,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              110,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              110,
+              22
+            ],
+            "s": "aluminium",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              210,
+              30
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              36,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              210,
+              22
+            ],
+            "s": "iron",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              120,
+              290,
+              60
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              66,
+              4
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              290,
+              52
+            ],
+            "s": "glass",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              132
+            ],
+            "s": "heated block",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              330,
+              232
+            ],
+            "s": "pins fixed with wax at the far ends",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Four rods of copper, aluminium, iron and glass arranged like spokes from a central block that is heated by a Bunsen burner. A drawing pin is stuck with wax to the far end of each rod."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Identify the independent variable, the dependent variable and one control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: material of the rod."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: time for pin to fall."
+            },
+            {
+              "code": "B1",
+              "text": "Control: rod length / diameter / amount of wax."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wraps a strip of paper tightly around a rod that is half wood and half brass, then holds it briefly in a flame.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe and explain what she observes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The paper over the wood scorches; the paper over the brass does not."
+            },
+            {
+              "code": "B1",
+              "text": "Brass conducts energy away from the paper quickly; wood does not."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hold it only briefly / use tongs / have water nearby."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student’s rod experiment gave copper 42 s on one run and 58 s on another.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different amounts of wax."
+            },
+            {
+              "code": "B1",
+              "text": "Pin not at the same distance / rod not at room temperature at the start / flame size different."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses temperature sensors at the far ends of a copper rod and a steel rod heated at one end.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the readings show which is the better conductor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The temperature at the end of the copper rod rises faster / reaches a higher value in the same time."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one advantage of using sensors and a data logger.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Continuous readings / no reaction-time error / more precise."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.3.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A teacher demonstrates that water is a poor conductor using the apparatus shown.",
+      "diagram": {
+        "kind": "figure",
+        "w": 280,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              27,
+              144,
+              227,
+              44,
+              233,
+              56,
+              33,
+              156
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "rect",
+            "p": [
+              38,
+              136,
+              14,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              30,
+              180
+            ],
+            "s": "ice (weighed down)",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              168,
+              144,
+              44,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              185,
+              110,
+              10,
+              34
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 108 Q 190 80 196 108 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              28
+            ],
+            "s": "water boiling here",
+            "anchor": "middle",
+            "size": "s"
+          }
+        ],
+        "alt": "A test tube of water held at an angle with a Bunsen flame heating it near the top; a lump of ice is held at the bottom of the tube by a wire gauze weight. The water at the top boils while the ice does not melt."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the top of the tube, not the bottom, is heated.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heating the bottom would cause convection currents that carry energy to the ice."
+            },
+            {
+              "code": "B1",
+              "text": "Heating at the top means energy can only reach the ice by conduction."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

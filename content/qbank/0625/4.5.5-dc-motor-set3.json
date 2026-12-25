@@ -1,0 +1,3117 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.5",
+  "questions": [
+    {
+      "id": "0625-4.5.5-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A coil carrying a current is placed in a magnetic field.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What effect does the field have on the coil?",
+          "options": [
+            "It produces a turning effect.",
+            "It stops the current.",
+            "It heats the magnet.",
+            "It has no effect."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The turning effect on a motor coil can be increased.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change increases the turning effect?",
+          "options": [
+            "increasing the current",
+            "using fewer turns",
+            "using a weaker magnet",
+            "reversing the current"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a simple d.c. motor.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the energy transfer in the motor?",
+          "options": [
+            "electrical → kinetic",
+            "kinetic → electrical",
+            "chemical → kinetic",
+            "thermal → electrical"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A d.c. motor spins clockwise.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change makes it spin anticlockwise?",
+          "options": [
+            "reversing the current",
+            "increasing the current",
+            "adding more turns",
+            "using a stronger magnet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a d.c. motor with a split-ring commutator.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the purpose of the split-ring commutator?",
+          "options": [
+            "to reverse the current in the coil every half turn",
+            "to stop the coil from turning",
+            "to increase the voltage",
+            "to keep the current in the coil in the same direction always"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Side AB of the motor coil has current flowing from A to B. The field is from N (left) to S (right).",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which way is the force on side AB?",
+          "options": [
+            "There is no force, because AB is parallel to the field.",
+            "up the page",
+            "into the page",
+            "out of the page"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "AB runs left to right, parallel to the field lines, so no force acts on it; the forces act on the sides perpendicular to the field."
+    },
+    {
+      "id": "0625-4.5.5-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Carbon brushes are used in d.c. motors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the brushes do?",
+          "options": [
+            "They make electrical contact with the rotating commutator.",
+            "They reverse the magnetic field.",
+            "They insulate the coil.",
+            "They clean the magnets."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows how the speed of a motor depends on current.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "current / A",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0",
+          "2.5"
+        ],
+        "rows": [
+          [
+            "speed / revolutions per minute",
+            "120",
+            "240",
+            "355",
+            "480",
+            "590"
+          ]
+        ],
+        "caption": "Motor speed and current"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the relationship?",
+          "options": [
+            "Speed is approximately proportional to current.",
+            "Speed decreases as current increases.",
+            "Speed does not depend on current.",
+            "Speed is inversely proportional to current."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Electric motors are found in many devices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device contains an electric motor?",
+          "options": [
+            "an electric fan",
+            "a filament lamp",
+            "a thermistor",
+            "a transformer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A motor coil’s turning effect is zero at one position.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When is this?",
+          "options": [
+            "when the plane of the coil is perpendicular to the field",
+            "when the plane of the coil is parallel to the field",
+            "when the current is largest",
+            "never"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A motor coil is wound on a soft iron core.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "to make the magnetic field through the coil stronger",
+            "to insulate the coil",
+            "to reduce the current",
+            "to make the coil lighter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A motor keeps rotating past the vertical position.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does it carry on turning in the same direction?",
+          "options": [
+            "Its momentum carries it past, and the commutator then reverses the current.",
+            "The magnet reverses.",
+            "The brushes push it.",
+            "The current stops."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A battery-powered toy car slows down as the battery runs down.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "The current in the motor decreases, reducing the turning effect.",
+            "The magnet weakens.",
+            "The coil gets more turns.",
+            "The commutator stops working."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A coil carrying a current in a magnetic field turns.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "State three ways to increase the turning effect on the coil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increase the current."
+            },
+            {
+              "code": "B1",
+              "text": "Increase the number of turns."
+            },
+            {
+              "code": "B1",
+              "text": "Use a stronger magnet."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way to reverse the direction of rotation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reverse the current / reverse the magnetic field."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-025",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a simple d.c. motor.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the coil starts to rotate when the current is switched on.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sides AD and BC are perpendicular to the field and carry currents in opposite directions."
+            },
+            {
+              "code": "B1",
+              "text": "So they experience equal and opposite forces (one up, one down), producing a turning effect."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the split-ring commutator is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Every half turn the commutator reverses the current in the coil."
+            },
+            {
+              "code": "B1",
+              "text": "This keeps the turning effect in the same direction, so the coil rotates continuously."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-026",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows the brushes and split-ring commutator of a d.c. motor.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the function of the brushes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They press on the commutator to make a sliding electrical contact between the supply and the rotating coil."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why brushes are made of carbon.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Carbon conducts electricity and is soft/slippery (low friction), and wears instead of the commutator."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows how the speed of a small motor changes with current.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "current / A",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0",
+          "2.5"
+        ],
+        "rows": [
+          [
+            "speed / revolutions per minute",
+            "120",
+            "240",
+            "355",
+            "480",
+            "590"
+          ]
+        ],
+        "caption": "Motor speed and current"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Speed increases in proportion to the current (approximately)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Predict the speed at a current of 3.0 A.",
+          "answer": 710,
+          "points": [
+            {
+              "code": "A1",
+              "text": "710 rpm"
+            }
+          ],
+          "working": "extend the pattern (≈ 240 per A) = 710 rpm",
+          "unit": "rpm",
+          "tolerance": 0.04
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why the motor should not be run at very high currents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The coil would overheat / insulation could melt."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Electric motors are used in washing machines, fans and drills.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the energy transfers in a motor, including wasted energy.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Electrical → kinetic (useful)."
+            },
+            {
+              "code": "B1",
+              "text": "Some wasted as thermal energy (in coil resistance, friction) and sound."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Commercial motors use many coils at different angles and curved pole pieces.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this improves the motor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is always a coil near the position of maximum turning effect."
+            },
+            {
+              "code": "B1",
+              "text": "So the motor turns more smoothly and with a larger, steadier turning effect."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The turning effect on a motor coil varies as it rotates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the position of the coil for maximum turning effect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When the plane of the coil is parallel to the magnetic field."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the turning effect is zero when the coil is perpendicular to the field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The forces on the sides then act along the same line through the axle (no perpendicular distance), so no moment."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "A motor and a generator look very similar.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State one difference in their structure and one in their energy transfer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Structure: a d.c. motor has a split-ring commutator; an a.c. generator has slip rings."
+            },
+            {
+              "code": "B1",
+              "text": "Energy: motor electrical → kinetic; generator kinetic → electrical."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A d.c. motor contains several parts.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name the parts that produce the magnetic field and that carry current through the coil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Permanent magnets (or field coils)."
+            },
+            {
+              "code": "B1",
+              "text": "Brushes and commutator."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Side AD of the motor coil carries current downwards (from A to D) in a field from left to right.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              47,
+              114
+            ],
+            "s": "N",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              285,
+              60,
+              55,
+              100
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              312,
+              114
+            ],
+            "s": "S",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              110,
+              70,
+              250,
+              70,
+              250,
+              150,
+              110,
+              150
+            ],
+            "closed": true
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              66
+            ],
+            "s": "A",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              66
+            ],
+            "s": "B",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              256,
+              162
+            ],
+            "s": "C",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              104,
+              162
+            ],
+            "s": "D",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              170,
+              150,
+              170,
+              182
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              190,
+              150,
+              190,
+              182
+            ]
+          },
+          {
+            "t": "path",
+            "d": "M 160 182 L 176 182 L 176 210 L 160 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 184 182 L 200 182 L 200 210 L 184 210 Z",
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              223
+            ],
+            "s": "split ring",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              140,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "rect",
+            "p": [
+              208,
+              190,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              296,
+              182
+            ],
+            "s": "brushes",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              294,
+              180,
+              222,
+              192
+            ],
+            "thin": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              196,
+              100,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              196,
+              100,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              196,
+              260,
+              196
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              196,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              236,
+              160,
+              236
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              236,
+              260,
+              236
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              228,
+              40,
+              16
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              240
+            ],
+            "s": "+  −",
+            "size": "s"
+          }
+        ],
+        "alt": "A simple d.c. motor: a rectangular coil ABCD between the N pole (left) and S pole (right) of a magnet, mounted on an axle with a split-ring commutator. Two carbon brushes press on the commutator halves and connect to a d.c. supply."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use Fleming’s left-hand rule to find the direction of the force on AD.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Field to the right, current downwards → force out of the page (towards the viewer)."
+            },
+            {
+              "code": "B1",
+              "text": "The force on BC is in the opposite direction (into the page)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A model motor turns too slowly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Suggest three changes to make it turn faster.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increase the current / use a higher voltage supply."
+            },
+            {
+              "code": "B1",
+              "text": "Add more turns to the coil."
+            },
+            {
+              "code": "B1",
+              "text": "Use stronger magnets (or reduce friction)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A motor stops when the brushes wear down and lose contact.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No current can reach the coil."
+            },
+            {
+              "code": "B1",
+              "text": "So there is no force/turning effect."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A coil without a commutator, connected directly to a d.c. supply, rocks back and forth and then stops.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why it does not rotate continuously.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "After half a turn the forces on the sides are in the opposite sense."
+            },
+            {
+              "code": "B1",
+              "text": "The turning effect reverses, so the coil swings back and settles perpendicular to the field."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Motors are used in electric cars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the speed of the car’s motor can be controlled.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "By changing the current (the p.d. supplied), e.g. using a controller/variable resistor."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State how the motor can be made to run backwards.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reverse the direction of the current."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A d.c. motor draws a large current when it starts but a smaller current when it is running at full speed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As the coil rotates in the field an e.m.f. is induced in it (generator effect)."
+            },
+            {
+              "code": "B1",
+              "text": "This opposes the supply p.d., reducing the current at high speed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student builds a simple motor from a coil, a magnet and a battery.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what she should observe and how she can check the effect of reversing the battery.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The coil spins."
+            },
+            {
+              "code": "B1",
+              "text": "Reversing the battery makes it spin the other way."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the current affects the speed of a small d.c. motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Connect the motor in series with an ammeter and variable resistor to a d.c. supply."
+            },
+            {
+              "code": "B1",
+              "text": "Set different currents; measure speed using a light gate/tachometer or a reflective strip."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the load on the motor the same; repeat readings."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Evaluate"
+      ],
+      "stem": "The table shows the speed of a motor at different currents.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "current / A",
+          "0.5",
+          "1.0",
+          "1.5",
+          "2.0",
+          "2.5"
+        ],
+        "rows": [
+          [
+            "speed / revolutions per minute",
+            "120",
+            "240",
+            "355",
+            "480",
+            "590"
+          ]
+        ],
+        "caption": "Motor speed and current"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot speed against current and draw the best-fit line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line through the origin (approximately)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Comment on whether speed is proportional to current.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Approximately – the line is close to straight through the origin; the last point is slightly low."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a motor to lift a mass to compare its useful power at different voltages.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the measurements needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mass lifted (balance), height (metre rule), time (stop-watch)."
+            },
+            {
+              "code": "B1",
+              "text": "Useful power = mgh ÷ t at each voltage."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the number of turns on a model motor coil affects its speed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Current / supply voltage."
+            },
+            {
+              "code": "B1",
+              "text": "Same magnets / same load."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student counts revolutions of a motor by eye and finds the results unreliable.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest a better method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Attach a card that breaks a light-gate beam each turn and use a data logger."
+            },
+            {
+              "code": "B1",
+              "text": "Or use a strobe / tachometer."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the mass a motor can lift at different supply voltages.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "supply voltage / V",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "rows": [
+          [
+            "maximum mass lifted / g",
+            "40",
+            "95",
+            "150",
+            "190",
+            "210"
+          ]
+        ],
+        "caption": "Motor lifting"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A higher voltage lets the motor lift a larger mass."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the trend levels off at high voltage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy losses (heating, friction) increase / the motor reaches its design limit."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to measure the efficiency of a small motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the input power with an ammeter and voltmeter (P = IV) and the time."
+            },
+            {
+              "code": "B1",
+              "text": "Use the motor to lift a known mass a measured height; useful energy = mgh."
+            },
+            {
+              "code": "B1",
+              "text": "Efficiency = useful energy ÷ input energy × 100%."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A motor uses 3.0 V and 0.60 A for 5.0 s to lift a 0.10 kg mass through 0.80 m. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the input energy.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3.0 × 0.60 × 5.0"
+            },
+            {
+              "code": "A1",
+              "text": "9.0 J"
+            }
+          ],
+          "working": "3.0 × 0.60 × 5.0 = 9.0 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the efficiency.",
+          "answer": 8.711111111111112,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.784 ÷ 9.0 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "8.7 %"
+            }
+          ],
+          "working": "0.784 ÷ 9.0 × 100 = 8.7 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "In the motor efficiency experiment, the motor jerks as it starts lifting.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the time should be measured over the middle part of the lift.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the mass is moving at a steady speed; start and stop effects are avoided."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to measure this time accurately.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use two light gates a known distance apart."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student reverses the connections to a d.c. motor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State what she observes and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The motor turns the other way."
+            },
+            {
+              "code": "B1",
+              "text": "The current (and force on each side) is reversed."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-4.5.5-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student finds that her motor’s efficiency is only 8%.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the low efficiency.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy wasted heating the coil (resistance)."
+            },
+            {
+              "code": "B1",
+              "text": "Friction at the axle/brushes and air resistance; sound."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement to the motor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lubricate the bearings / use thicker wire / stronger magnets."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

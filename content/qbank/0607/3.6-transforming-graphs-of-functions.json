@@ -1,0 +1,82 @@
+{
+  "subject": "0607",
+  "topicId": "0607-3.6",
+  "questions": [
+    {
+      "id": "0607-3.6-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The graph of y = f(x) is transformed to the graph of y = f(x − 3).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which transformation is this?",
+          "options": [
+            "a translation 3 units to the right",
+            "a translation 3 units to the left",
+            "a translation 3 units down",
+            "a stretch with factor 3 parallel to the x-axis"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-3.6-002",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The graph of y = f(x) is mapped onto the graph of y = 2f(x).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe fully the single transformation.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "a stretch"
+            },
+            {
+              "code": "A1",
+              "text": "scale factor 2, parallel to the y-axis (x-axis invariant)"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-3.6-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "The graph of y = x² is translated 4 units up.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the equation of the new graph?",
+          "options": [
+            "y = x² + 4",
+            "y = (x + 4)²",
+            "y = (x − 4)²",
+            "y = 4x²"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

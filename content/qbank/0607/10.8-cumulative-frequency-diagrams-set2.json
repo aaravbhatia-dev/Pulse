@@ -1,0 +1,336 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.8",
+  "questions": [
+    {
+      "id": "0607-10.8-002",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Complete"
+      ],
+      "stem": "The table shows the times taken by 60 students to complete a puzzle.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time t (min)",
+          "0 < t ≤ 5",
+          "5 < t ≤ 10",
+          "10 < t ≤ 15",
+          "15 < t ≤ 20",
+          "20 < t ≤ 25"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "4",
+            "14",
+            "22",
+            "15",
+            "5"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the cumulative frequencies.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "4, 18, 40, 55, 60"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the points to plot for the cumulative frequency curve.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(5, 4), (10, 18), (15, 40), (20, 55), (25, 60) and (0, 0)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-003",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "A cumulative frequency graph for the scores of 200 students passes through (0, 0), (20, 20), (40, 70), (60, 140), (80, 185), (100, 200).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "score",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "y": {
+          "label": "cumulative frequency",
+          "min": 0,
+          "max": 200,
+          "step": 40
+        },
+        "series": [
+          {
+            "style": "curve",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                40,
+                70
+              ],
+              [
+                60,
+                140
+              ],
+              [
+                80,
+                185
+              ],
+              [
+                100,
+                200
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Estimate the median.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "A1",
+              "text": "about 50"
+            }
+          ],
+          "working": "read at 100",
+          "tolerance": 0.05
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Estimate the interquartile range.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "M1",
+              "text": "LQ at 50 ≈ 33, UQ at 150 ≈ 64"
+            },
+            {
+              "code": "A1",
+              "text": "about 31"
+            }
+          ],
+          "working": "UQ − LQ",
+          "tolerance": 0.15
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-004",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cumulative frequency curve is drawn for 80 values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At which cumulative frequency do you read the lower quartile?",
+          "options": [
+            "20",
+            "40",
+            "60",
+            "25"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-005",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Two machines fill bags. Machine X: median 502 g, IQR 4 g. Machine Y: median 500 g, IQR 11 g.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare the two distributions.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "Machine X fills slightly more on average (higher median)."
+            },
+            {
+              "code": "A1",
+              "text": "Machine X is more consistent (smaller IQR)."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "From a cumulative frequency curve for 150 runners, 117 finished in 45 minutes or less.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "What percentage took longer than 45 minutes?",
+          "answer": 22,
+          "points": [
+            {
+              "code": "A1",
+              "text": "22%"
+            }
+          ],
+          "working": "33 ÷ 150 × 100",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-007",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A cumulative frequency curve is drawn for grouped continuous data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the steepest part of the curve show?",
+          "options": [
+            "where the data is most concentrated",
+            "the median",
+            "the smallest value",
+            "the range"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box-and-whisker plot shows: smallest 3, LQ 7, median 10, UQ 16, largest 22.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the range and the interquartile range.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "range 19"
+            },
+            {
+              "code": "A1",
+              "text": "IQR 9"
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "For 120 batteries, the cumulative frequency curve shows that 12 lasted 20 hours or less.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Which percentile is 20 hours?",
+          "answer": 10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "10th percentile"
+            }
+          ],
+          "working": "12/120 = 10%"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.8-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Two data sets have the same range but very different interquartile ranges.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what this tells you about the data.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "The set with the smaller IQR has its middle 50% more tightly clustered; the extremes are similar."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

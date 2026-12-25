@@ -1,0 +1,1446 @@
+{
+  "subject": "0417",
+  "topicId": "0417-11.2",
+  "questions": [
+    {
+      "id": "0417-11.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Large files take time to send.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why should a photo be made smaller before putting it on a web page?",
+          "options": [
+            "so the page loads faster",
+            "so the photo is brighter",
+            "so it can be printed larger",
+            "so it uses more storage"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of photo versions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Version",
+          "Dimensions (pixels)",
+          "Format",
+          "Size"
+        ],
+        "rows": [
+          [
+            "A",
+            "4000 × 3000",
+            ".png",
+            "18.2 MB"
+          ],
+          [
+            "B",
+            "4000 × 3000",
+            ".jpg (high quality)",
+            "4.1 MB"
+          ],
+          [
+            "C",
+            "1200 × 900",
+            ".jpg (high quality)",
+            "420 KB"
+          ],
+          [
+            "D",
+            "1200 × 900",
+            ".jpg (low quality)",
+            "95 KB"
+          ]
+        ],
+        "caption": "Four versions of the same photograph"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which version would load fastest on a web page?",
+          "options": [
+            "D",
+            "C",
+            "B",
+            "A"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lossless compression keeps all data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about lossless compression is correct?",
+          "options": [
+            "the original file can be restored exactly",
+            "some data is permanently removed",
+            "it only works on photographs",
+            "it always makes files larger"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lossy compression removes data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which file type normally uses lossy compression?",
+          "options": [
+            ".jpg",
+            ".png",
+            ".zip",
+            ".txt"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Resolution affects file size.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change reduces the file size of an image?",
+          "options": [
+            "reducing its pixel dimensions",
+            "increasing its colour depth",
+            "saving it as uncompressed bitmap",
+            "adding more layers"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some files must not lose data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why must a spreadsheet be compressed using lossless compression?",
+          "options": [
+            "every value must be restored exactly",
+            "lossy compression is too slow",
+            "spreadsheets are images",
+            "lossless files are always smaller"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Email has attachment limits.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A 30 MB video must be sent but the email limit is 25 MB. Which is the best solution?",
+          "options": [
+            "upload it to cloud storage and send a link",
+            "send it twice",
+            "rename it",
+            "change the subject line"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Zipping files saves space.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does zipping a folder do?",
+          "options": [
+            "compresses the files into one smaller archive",
+            "deletes the files",
+            "encrypts the files only",
+            "converts them to PDF"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Audio can be compressed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is lossy compression acceptable for streamed music?",
+          "options": [
+            "the removed data is mostly sounds the human ear barely notices",
+            "music has no data to lose",
+            "lossy compression improves quality",
+            "streaming needs larger files"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Colour depth is bits per pixel.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Reducing an image from 24-bit to 8-bit colour will:",
+          "options": [
+            "reduce the file size but may reduce colour quality",
+            "increase the file size",
+            "add more colours",
+            "change its dimensions"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cropping removes parts of an image.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does cropping affect file size?",
+          "options": [
+            "it usually reduces file size because fewer pixels are stored",
+            "it always increases file size",
+            "it has no effect",
+            "it doubles the size"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Video can be compressed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which change reduces a video file’s size?",
+          "options": [
+            "lowering its resolution, e.g. from 4K to 1080p",
+            "increasing the frame rate",
+            "adding more audio tracks",
+            "saving it uncompressed"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of photo versions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Version",
+          "Dimensions (pixels)",
+          "Format",
+          "Size"
+        ],
+        "rows": [
+          [
+            "A",
+            "4000 × 3000",
+            ".png",
+            "18.2 MB"
+          ],
+          [
+            "B",
+            "4000 × 3000",
+            ".jpg (high quality)",
+            "4.1 MB"
+          ],
+          [
+            "C",
+            "1200 × 900",
+            ".jpg (high quality)",
+            "420 KB"
+          ],
+          [
+            "D",
+            "1200 × 900",
+            ".jpg (low quality)",
+            "95 KB"
+          ]
+        ],
+        "caption": "Four versions of the same photograph"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which version is stored using lossless compression?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A student needs to email a large photo.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two ways to reduce the size of the photo file. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduce dimensions/resolution."
+            },
+            {
+              "code": "B1",
+              "text": "Crop."
+            },
+            {
+              "code": "B1",
+              "text": "Save as JPEG/lower quality."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce colour depth."
+            },
+            {
+              "code": "B1",
+              "text": "Zip it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Lossy and lossless compression are both used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossy permanently removes some data, so the original cannot be restored exactly."
+            },
+            {
+              "code": "B1",
+              "text": "Lossless reduces size without losing data, so the original can be restored exactly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A web designer reduces image sizes on a website.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two benefits. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pages load faster."
+            },
+            {
+              "code": "B1",
+              "text": "Less bandwidth/data used."
+            },
+            {
+              "code": "B1",
+              "text": "Less server storage."
+            },
+            {
+              "code": "B1",
+              "text": "Better for mobile users."
+            },
+            {
+              "code": "B1",
+              "text": "Better search ranking."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A school’s video of sports day is too large to upload.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two ways to reduce its size. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lower resolution."
+            },
+            {
+              "code": "B1",
+              "text": "Compress using a video codec/lower bit rate."
+            },
+            {
+              "code": "B1",
+              "text": "Trim unwanted parts."
+            },
+            {
+              "code": "B1",
+              "text": "Reduce frame rate."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A photographer wants to send clients sample images but keep the high-quality originals.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how she should reduce file sizes and why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Save copies at lower resolution/JPEG quality for sending."
+            },
+            {
+              "code": "B1",
+              "text": "Keep originals unchanged so quality is not lost permanently."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Text documents can also be compressed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe why lossless compression is used for documents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Every character must be restored exactly."
+            },
+            {
+              "code": "B1",
+              "text": "Lossy compression would change/lose text."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An online form limits uploads to 2 MB.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a user could make a 6 MB scanned document fit.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Scan at lower resolution/in greyscale; save as compressed PDF/JPEG."
+            },
+            {
+              "code": "B1",
+              "text": "Or zip the file/split into parts if allowed."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows four versions of the same photograph.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Version",
+          "Dimensions (pixels)",
+          "Format",
+          "Size"
+        ],
+        "rows": [
+          [
+            "A",
+            "4000 × 3000",
+            ".png",
+            "18.2 MB"
+          ],
+          [
+            "B",
+            "4000 × 3000",
+            ".jpg (high quality)",
+            "4.1 MB"
+          ],
+          [
+            "C",
+            "1200 × 900",
+            ".jpg (high quality)",
+            "420 KB"
+          ],
+          [
+            "D",
+            "1200 × 900",
+            ".jpg (low quality)",
+            "95 KB"
+          ]
+        ],
+        "caption": "Four versions of the same photograph"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why version A is much larger than version B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "PNG is lossless; JPEG uses lossy compression."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why version C is smaller than version B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It has fewer pixels (lower resolution)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Recommend a version for a school website, with a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "C: small file but still good quality for screens."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student has a 12 MB photo to put in a presentation that will be emailed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to reduce the image size in the presentation software.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use compress pictures/resize/crop and delete cropped areas"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to check the new file size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Look at file properties/size in the file manager"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Music streaming services use compression.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why streaming services compress audio.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smaller files stream faster and use less data/bandwidth."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why some services offer “lossless” audio.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "For listeners who want the best quality/all data kept."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Files can be zipped before sending.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages of zipping files. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Smaller size."
+            },
+            {
+              "code": "B1",
+              "text": "Several files in one archive."
+            },
+            {
+              "code": "B1",
+              "text": "Faster to send/upload."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Receiver must unzip; some file types barely compress; may hide malware"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "State whether each uses lossy or lossless compression.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": ".zip",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossless"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": ".jpg",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossy"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": ".png",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossless"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An image is 4000 by 3000 pixels but will be shown 400 pixels wide on a website.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why it should be resized before uploading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The extra pixels are not needed and make the file larger/page slower."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the aspect ratio must be kept.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the image is not distorted."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A hospital stores X-ray images.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why lossy compression is unsuitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lost detail could affect diagnosis."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a suitable method to save storage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lossless compression/archive older images"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A website loads slowly because of large images.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two changes to the images. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Resize to display size."
+            },
+            {
+              "code": "B1",
+              "text": "Compress/JPEG quality."
+            },
+            {
+              "code": "B1",
+              "text": "Use web formats."
+            },
+            {
+              "code": "B1",
+              "text": "Crop."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to test the improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Time page loading before and after/check file sizes"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Lossy compression can be applied many times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what happens if a JPEG is edited and saved repeatedly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Quality gets worse each time as more data is lost."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to avoid this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Edit a lossless original and export JPEG once"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student’s presentation is 85 MB because of embedded videos.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways to reduce its size. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Compress/trim the videos."
+            },
+            {
+              "code": "B1",
+              "text": "Link to videos instead of embedding."
+            },
+            {
+              "code": "B1",
+              "text": "Lower video resolution."
+            },
+            {
+              "code": "B1",
+              "text": "Compress images."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one disadvantage of linking to videos.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Links break if files are moved/internet needed"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Colour depth affects image size.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what colour depth means.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The number of bits used to store the colour of each pixel."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why reducing colour depth reduces file size.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer bits are stored for every pixel."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some formats are designed for small size.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which format is usually smallest for a photograph with similar visible quality?",
+          "options": [
+            ".jpg",
+            ".bmp",
+            ".png",
+            ".tiff (uncompressed)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Cloud links are used instead of attachments.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one advantage and one disadvantage of sharing a large file by link.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: no attachment size limit/recipient downloads when needed."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: needs internet/link may be shared with others/expires."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the table of photo versions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Version",
+          "Dimensions (pixels)",
+          "Format",
+          "Size"
+        ],
+        "rows": [
+          [
+            "A",
+            "4000 × 3000",
+            ".png",
+            "18.2 MB"
+          ],
+          [
+            "B",
+            "4000 × 3000",
+            ".jpg (high quality)",
+            "4.1 MB"
+          ],
+          [
+            "C",
+            "1200 × 900",
+            ".jpg (high quality)",
+            "420 KB"
+          ],
+          [
+            "D",
+            "1200 × 900",
+            ".jpg (low quality)",
+            "95 KB"
+          ]
+        ],
+        "caption": "Four versions of the same photograph"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Of the two full-size (4000 × 3000) versions, identify the smaller file.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why version D may look blurry or blocky when enlarged.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Low quality lossy compression and fewer pixels"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compression changes file size.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main purpose of compressing a file?",
+          "options": [
+            "to reduce its size",
+            "to increase its quality",
+            "to change its name",
+            "to print it"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A business backs up files every night.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the backup software compresses the files.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uses less storage space/faster transfer"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why lossless compression must be used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All files must be restored exactly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Web images need small sizes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which image width is most suitable for a full-width image on a typical web page?",
+          "options": [
+            "about 1200–1920 pixels",
+            "12 000 pixels",
+            "20 pixels",
+            "50 000 pixels"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student compresses a folder of coursework.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to create a compressed folder.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Select the files/folder."
+            },
+            {
+              "code": "B1",
+              "text": "Right-click → Send to/Compress → compressed (zipped) folder."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-11.2-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A scanned document is 15 MB because it was scanned at 1200 dpi in colour.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two scanner settings that would reduce the size. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lower resolution (e.g. 300 dpi)."
+            },
+            {
+              "code": "B1",
+              "text": "Greyscale/black and white."
+            },
+            {
+              "code": "B1",
+              "text": "Save as compressed PDF/JPEG."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why 300 dpi is usually enough for text.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Text is still clear to read at that resolution."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-11.2-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Smaller files transfer faster.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a benefit of reducing file size?",
+          "options": [
+            "files upload and download faster",
+            "files become higher quality",
+            "files are harder to open",
+            "files use more storage"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1412 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.6",
+  "questions": [
+    {
+      "id": "0580-3.6-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lines that never meet have equal gradients.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Choose the line that runs alongside y = 3x + 2 without meeting it.",
+          "options": [
+            "y = 3x − 5",
+            "y = −3x + 2",
+            "y = 2x + 3",
+            "y = (1/3)x + 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows two lines.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                3.5,
+                8
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 4"
+          }
+        ],
+        "caption": "Two parallel lines y = 2x + 1 and y = 2x − 4"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the lines parallel?",
+          "options": [
+            "They both have gradient 2",
+            "They both cross the y-axis",
+            "They have different intercepts",
+            "They both pass through (0, 0)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the same gradient and a new intercept.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is parallel to y = −x + 4 and passes through (0, 1)?",
+          "options": [
+            "y = −x + 1",
+            "y = x + 1",
+            "y = −x + 4",
+            "y = 4x + 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange before comparing gradients.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is parallel to 2x + y = 5?",
+          "options": [
+            "y = −2x + 9",
+            "y = 2x + 5",
+            "y = 0.5x + 5",
+            "y = −0.5x"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Compare gradients of lines in ax + by = c form.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pair of lines is parallel?",
+          "options": [
+            "3x − 6y = 1 and y = 0.5x + 4",
+            "y = 2x and y = −2x",
+            "x + y = 3 and x − y = 3",
+            "y = 4 and x = 4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the equation of a parallel line through a point.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the line parallel to y = 4x − 1 through (1, 7)?",
+          "options": [
+            "y = 4x + 3",
+            "y = 4x + 7",
+            "y = 7x − 3",
+            "y = 4x − 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Horizontal lines are all parallel to each other.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is parallel to the x-axis?",
+          "options": [
+            "y = −6",
+            "x = −6",
+            "y = −6x",
+            "y = x − 6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Parallel lines never meet.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many solutions do y = 5x + 2 and y = 5x − 3 have together?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Infinitely many"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use a gradient from two points.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A line is parallel to the line through (0, 2) and (3, 8). What is its gradient?",
+          "options": [
+            "2",
+            "6",
+            "0.5",
+            "−2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Vertical lines are parallel to the y-axis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is parallel to x = 3?",
+          "options": [
+            "x = −1",
+            "y = 3",
+            "y = x",
+            "y = −1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-021",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line is parallel to y = 5x + 1 and passes through (2, 3).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its y-intercept.",
+          "answer": -7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3 = 10 + c"
+            },
+            {
+              "code": "A1",
+              "text": "-7"
+            }
+          ],
+          "working": "3 = 10 + c = -7"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A road on a plan runs alongside the line y = −2x + 6 and goes through the junction (−3, 4).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Where does the road cross the y-axis? Give the y-value.",
+          "answer": -2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4 = 6 + c"
+            },
+            {
+              "code": "A1",
+              "text": "-2"
+            }
+          ],
+          "working": "4 = 6 + c = -2"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line is parallel to 3x + 2y = 8 and passes through (4, 1).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its y-intercept.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "m = −1.5"
+            },
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "m = −1.5, 1 = −6 + c = 7"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two lines with equations 2y = kx + 6 and y = 4x − 2 never meet.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the value of k.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "k/2 = 4"
+            },
+            {
+              "code": "A1",
+              "text": "8"
+            }
+          ],
+          "working": "k/2 = 4 = 8"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-025",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line through (1, a) and (3, 10) is parallel to y = 3x − 7.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find a.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(10 − a)/2 = 3"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "(10 − a)/2 = 3 = 4"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the graph of the two parallel lines.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                3.5,
+                8
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 4"
+          }
+        ],
+        "caption": "Two parallel lines y = 2x + 1 and y = 2x − 4"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the vertical distance between the lines.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "1 − (−4) = 5"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line parallel to y = 2x − 4 through (5, 2) crosses the x-axis at P.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the x-coordinate of P.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = 2x − 8"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "y = 2x − 8 = 4"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why y = 6x + 1 and y = 6x − 9 are parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Refer to the equations.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both have gradient 6."
+            },
+            {
+              "code": "B1",
+              "text": "Different intercepts, so they are distinct parallel lines."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line parallel to y = 3x + 5 through the origin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain your answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same gradient 3; passes through (0, 0) so c = 0."
+            },
+            {
+              "code": "B1",
+              "text": "y = 3x"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the lines 4x − 2y = 7 and y = 2x + 3 are parallel.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Rearrange the first equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4x − 2y = 7 gives y = 2x − 3.5"
+            },
+            {
+              "code": "B1",
+              "text": "Both gradients are 2, so parallel."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Prove"
+      ],
+      "stem": "A(0, 1), B(4, 3), C(5, 6) and D(1, 4) form a quadrilateral.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show that ABCD is a parallelogram.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "AB and DC both have gradient 1/2."
+            },
+            {
+              "code": "B1",
+              "text": "BC and AD both have gradient 3, so both pairs of opposite sides are parallel."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the simultaneous equations y = 2x + 3 and 4x − 2y = −6 have infinitely many solutions.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Rearrange the second equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4x − 2y = −6 gives y = 2x + 3."
+            },
+            {
+              "code": "B1",
+              "text": "They are the same line."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows y = 2x + 1 and y = 2x − 4.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -4,
+          "max": 8,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                3.5,
+                8
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 4"
+          }
+        ],
+        "caption": "Two parallel lines y = 2x + 1 and y = 2x − 4"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the gradient of each line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both 2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the equation of the line parallel to both that passes through (0, 3).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x + 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Do the two lines ever meet? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No: they are parallel."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line parallel to the given line through the given point.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 4x − 3 through (0, 2)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 4x + 2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = −x + 8 through (2, 5)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x + 7"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 7 through (3, −1)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −1"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line L passes through (−2, 3) and (2, 11).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of L.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the line parallel to L through (1, −4).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 2x − 6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where this new line crosses the x-axis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(3, 0)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "The points P(1, 2), Q(5, 4), R(7, 9) and S(3, 7) form a quadrilateral.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradients of PQ and SR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both 1/2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradients of QR and PS.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both 5/2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What type of quadrilateral is PQRS?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A parallelogram"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Which of these lines are parallel? A: y = 3x − 1, B: 6x − 2y = 5, C: y = −3x + 4, D: 3y = x + 6.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of each line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: 3, B: 3, C: −3, D: 1/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which lines are parallel?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A and B"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Two railway tracks are modelled by parallel lines. One has equation y = 0.5x + 2 and the other passes through (4, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the second track.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 0.5x − 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the vertical distance between the tracks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 units"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line M is parallel to x + 3y = 9 and passes through (6, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of M.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of M.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/3 + 6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Write down a line parallel to each of these.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 9x + 2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. y = 9x − 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = −0.5x",
+          "points": [
+            {
+              "code": "B1",
+              "text": "e.g. y = −0.5x + 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line y = mx + c is parallel to y = −4x + 1 and passes through the point where y = x + 2 meets the y-axis.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find m.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A trapezium ABCD has AB parallel to DC. A is (0, 0), B is (6, 3) and D is (1, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the line through D parallel to AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 0.5x + 3.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "C has x-coordinate 5. Find C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(5, 6)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Kim says that y = 2x + 3 and y = 3x + 2 are parallel because they use the same numbers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why she is wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Their gradients are 2 and 3, which are different."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where the lines meet.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1, 5)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line parallel to y = 3x passes through (2, k) and (4, 13).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write an equation for k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(13 − k)/2 = 3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find k.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The lines y = 2x + c pass through each of the points (0, 0), (1, 5) and (−2, 1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find c for each line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0, 3, 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why these three lines never meet.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are all parallel (gradient 2) with different intercepts."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use parallel gradients.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A line is parallel to y = 7 − 2x. What is its gradient?",
+          "options": [
+            "−2",
+            "7",
+            "2",
+            "−7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Copy the slope of y = 0.5x + 1 to draw a new line through the point (6, 2).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "What is the constant term c in the new line’s equation?",
+          "answer": -1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 = 3 + c"
+            },
+            {
+              "code": "A1",
+              "text": "-1"
+            }
+          ],
+          "working": "2 = 3 + c = -1"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line parallel to y = x − 4 passing through (−2, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient 1: 3 = −2 + c, c = 5"
+            },
+            {
+              "code": "B1",
+              "text": "y = x + 5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the parallel line through the origin.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line through (0, 0) is parallel to y = −4x + 9?",
+          "options": [
+            "y = −4x",
+            "y = 4x",
+            "y = 9x",
+            "y = −x/4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.6-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line through (0, 3) and (2, 11) is parallel to y = mx − 6.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find m.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "8 ÷ 2 = 4"
+        }
+      ]
+    }
+  ]
+}

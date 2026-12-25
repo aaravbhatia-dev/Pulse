@@ -29,7 +29,29 @@ export interface QuestionSet {
   paperCode?: string;
 }
 
-export interface PaperSpec {
+/**
+ * Which questions a paper (or one of its sections) may use. Every field is optional: by
+ * default a paper takes every question in its own style from the whole syllabus.
+ */
+export interface PaperFilter {
+  /** Question types allowed, e.g. ['reading', 'mcq'] for a reading paper. */
+  types?: QuestionDoc['type'][];
+  /** Paper styles allowed (default: the paper's format). */
+  styles?: PaperStyle[];
+  /** Syllabus topic numbers allowed, without the subject code: '20' covers 20.1, 20.2…; '13.1' is one topic. */
+  topics?: string[];
+}
+
+/** A part of a paper with its own question pool, e.g. Section A Directed Writing. */
+export interface PaperSection extends PaperFilter {
+  name: string;
+  /** Build the section to this many questions… */
+  questions?: number;
+  /** …or to this many marks. */
+  marks?: number;
+}
+
+export interface PaperSpec extends PaperFilter {
   code: string;
   name: string;
   minutes: number;
@@ -39,6 +61,8 @@ export interface PaperSpec {
   questions?: number;
   /** Theory papers: total marks. */
   marks?: number;
+  /** Papers in parts, built section by section in this order. Section filters fall back to the paper's. */
+  sections?: PaperSection[];
 }
 
 type Random = () => number;
@@ -47,6 +71,40 @@ type Random = () => number;
 export function styleOf(question: QuestionDoc): PaperStyle {
   if (question.style) return question.style;
   return question.type === 'mcq' ? 'mcq' : 'theory';
+}
+
+/** The syllabus topic number of a topic id: '0417-20.1' → '20.1'. */
+export function topicNumber(topicId: string): string {
+  const dash = topicId.indexOf('-');
+  return dash >= 0 ? topicId.slice(dash + 1) : topicId;
+}
+
+/** Whether a topic id falls under one of the listed topic numbers (no list = every topic). */
+export function inTopics(topicId: string, topics?: readonly string[]): boolean {
+  if (!topics) return true;
+  const number = topicNumber(topicId);
+  return topics.some((t) => number === t || number.startsWith(`${t}.`));
+}
+
+/** Whether a question fits a section (or the whole paper when no section is given). */
+export function fitsPaper(paper: PaperSpec, question: QuestionDoc, section?: PaperSection): boolean {
+  const types = section?.types ?? paper.types;
+  const styles = section?.styles ?? paper.styles ?? [paper.format];
+  const topics = section?.topics ?? paper.topics;
+  return styles.includes(styleOf(question)) && (!types || types.includes(question.type)) && inTopics(question.topicId, topics);
+}
+
+/** Whether a question can appear anywhere on a paper (in at least one of its sections). */
+export function paperAccepts(paper: PaperSpec, question: QuestionDoc): boolean {
+  return paper.sections?.length ? paper.sections.some((s) => fitsPaper(paper, question, s)) : fitsPaper(paper, question);
+}
+
+/** The topic weights that apply to a paper: all of them, or only the topics the paper can use. */
+export function paperWeights(paper: PaperSpec, weights: Record<string, number>): Record<string, number> {
+  const lists = paper.sections?.length ? paper.sections.map((s) => s.topics ?? paper.topics) : [paper.topics];
+  if (lists.some((list) => !list)) return weights;
+  const topics = lists.flatMap((list) => list ?? []);
+  return Object.fromEntries(Object.entries(weights).filter(([id]) => inTopics(id, topics)));
 }
 
 /** Deterministic random numbers (Park–Miller), e.g. so a printed worksheet rebuilds identically. */
@@ -158,9 +216,10 @@ export function allocate(weights: Record<string, number>, total: number): Record
 }
 
 /** A StudyFit mock paper matching the real paper's structure and topic weighting. */
-export function planMock(bank: readonly QuestionDoc[], paper: PaperSpec, weights: Record<string, number>, random: Random = Math.random): MockPlan {
+export function planMock(bank: readonly QuestionDoc[], paper: PaperSpec, allWeights: Record<string, number>, random: Random = Math.random): MockPlan {
   const tier = paper.tier === 'all' ? undefined : paper.tier;
-  const pool = forTier(bank, tier).filter((q) => styleOf(q) === paper.format);
+  const pool = forTier(bank, tier).filter((q) => paperAccepts(paper, q));
+  const weights = paperWeights(paper, allWeights);
   const totalWeight = Object.values(weights).reduce((s, w) => s + w, 0) || 1;
   const covered = new Set(pool.map((q) => q.topicId));
   const coverage = Object.entries(weights).reduce((s, [id, w]) => s + (covered.has(id) ? w : 0), 0) / totalWeight;

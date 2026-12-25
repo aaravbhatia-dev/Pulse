@@ -1,0 +1,1491 @@
+{
+  "subject": "0580",
+  "topicId": "0580-3.2",
+  "questions": [
+    {
+      "id": "0580-3.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Substitute x into the equation.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "x",
+          "−1",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "y = 2x + 1",
+            "−1",
+            "p",
+            "3",
+            "q",
+            "7"
+          ]
+        ],
+        "caption": "Table of values for y = 2x + 1"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "For y = 2x + 1, what is the value of p in the table (x = 0)?",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Each pair (x, y) gives a point to plot.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point lies on y = 3x − 2?",
+          "options": [
+            "(2, 4)",
+            "(4, 2)",
+            "(1, 3)",
+            "(0, 2)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Horizontal lines have equations y = k.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line passes through (3, −2) and (−5, −2)?",
+          "options": [
+            "y = −2",
+            "x = −2",
+            "y = 3",
+            "x = 3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Vertical lines have equations x = k.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the equation of the y-axis?",
+          "options": [
+            "x = 0",
+            "y = 0",
+            "y = x",
+            "x = y"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Read where the two lines cross.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 6,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 3"
+          },
+          {
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "style": "line",
+            "label": "y = 3 − x/2"
+          }
+        ],
+        "caption": "Graphs of y = 2x − 3 and y = 3 − x/2"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "At which point do y = 2x − 3 and y = 3 − x/2 intersect?",
+          "options": [
+            "(2.4, 1.8)",
+            "(2, 1)",
+            "(1.8, 2.4)",
+            "(3, 3)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line with equation y = mx + c crosses the y-axis at (0, c).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does y = 5 − 2x cross the y-axis?",
+          "options": [
+            "(0, 5)",
+            "(5, 0)",
+            "(0, −2)",
+            "(2.5, 0)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Set y = 0 to find where a line crosses the x-axis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does y = 2x − 6 cross the x-axis?",
+          "options": [
+            "(3, 0)",
+            "(−6, 0)",
+            "(0, −6)",
+            "(−3, 0)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Lines of the form y = x pass through the origin.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point lies on y = −x?",
+          "options": [
+            "(4, −4)",
+            "(4, 4)",
+            "(0, 4)",
+            "(−4, −4)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange to the form y = mx + c.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is 2y − 4x = 6 in the form y = mx + c?",
+          "options": [
+            "y = 2x + 3",
+            "y = 4x + 6",
+            "y = −2x + 3",
+            "y = 2x + 6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the cover-up method for ax + by = c.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does 3x + 4y = 12 cross the axes?",
+          "options": [
+            "(4, 0) and (0, 3)",
+            "(3, 0) and (0, 4)",
+            "(12, 0) and (0, 12)",
+            "(0, 0) and (4, 3)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Complete"
+      ],
+      "stem": "Complete the table for y = 2x + 1.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "x",
+          "−1",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "y = 2x + 1",
+            "−1",
+            "p",
+            "3",
+            "q",
+            "7"
+          ]
+        ],
+        "caption": "Table of values for y = 2x + 1"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find q (when x = 2).",
+          "answer": 5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "4 + 1 = 5"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-022",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the graphs of y = 2x − 3 and y = 3 − x/2.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 6,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 3"
+          },
+          {
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "style": "line",
+            "label": "y = 3 − x/2"
+          }
+        ],
+        "caption": "Graphs of y = 2x − 3 and y = 3 − x/2"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the y-intercept of y = 2x − 3.",
+          "answer": -3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-3"
+            }
+          ],
+          "working": "c = −3 = -3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the graphs of y = 2x − 3 and y = 3 − x/2.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 6,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 3"
+          },
+          {
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "style": "line",
+            "label": "y = 3 − x/2"
+          }
+        ],
+        "caption": "Graphs of y = 2x − 3 and y = 3 − x/2"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find where y = 3 − x/2 crosses the x-axis.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "3 − x/2 = 0 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line 5x − 2y = 20 is drawn.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the y-intercept.",
+          "answer": -10,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-10"
+            }
+          ],
+          "working": "−2y = 20 = -10"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The point (k, 11) lies on the line y = 4x − 1.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find k.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "4k − 1 = 11 = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-026",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The line x + y = 9 meets the line y = 2x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the x-coordinate of the point of intersection.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "M1",
+              "text": "x + 2x = 9"
+            },
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "x + 2x = 9 = 3"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Describe how to draw the graph of y = 3x − 2 for −1 ≤ x ≤ 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give at least three points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Make a table: (−1, −5), (0, −2), (1, 1), (2, 4), (3, 7)."
+            },
+            {
+              "code": "B1",
+              "text": "Plot the points and join with a ruler."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Use a graph to solve the simultaneous equations y = x + 1 and y = 7 − x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain your method and give the solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Draw both lines and find where they cross."
+            },
+            {
+              "code": "B1",
+              "text": "x = 3, y = 4"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain why the graph of y = 4 is a horizontal line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use points.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Every point has y-coordinate 4, whatever x is."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. (−2, 4), (0, 4), (5, 4) are all on it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "Describe how to draw 2x + 5y = 10 using its intercepts.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the intercepts.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x-intercept (5, 0); y-intercept (0, 2)."
+            },
+            {
+              "code": "B1",
+              "text": "Plot these and join with a straight line."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The lines y = 2x + 1 and y = 2x − 3 are drawn.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the simultaneous equations have no solution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The lines have the same gradient, so they are parallel."
+            },
+            {
+              "code": "B1",
+              "text": "Parallel lines never meet."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table gives values for y = 2x + 1.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "x",
+          "−1",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "y = 2x + 1",
+            "−1",
+            "p",
+            "3",
+            "q",
+            "7"
+          ]
+        ],
+        "caption": "Table of values for y = 2x + 1"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find p and q.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "p = 1, q = 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A straight line with gradient 2 crossing the y-axis at 1."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use your table to find x when y = 6.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = 2.5"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graphs of y = 2x − 3 and y = 3 − x/2 are drawn.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -2,
+          "max": 4,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -6,
+          "max": 6,
+          "step": 2
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -1,
+                -5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x − 3"
+          },
+          {
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "style": "line",
+            "label": "y = 3 − x/2"
+          }
+        ],
+        "caption": "Graphs of y = 2x − 3 and y = 3 − x/2"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down where each line crosses the y-axis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−3 and 3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the point of intersection.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2.4, 1.8)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Check your answer by substitution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2(2.4) − 3 = 1.8 and 3 − 1.2 = 1.8 ✓"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Complete a table for y = 4 − x for x = −1, 0, 1, 2, 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the y-values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5, 4, 3, 2, 1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Where does the line cross the x-axis?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, 0)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-035",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A plumber charges C = 25 + 30h dollars for h hours.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find C when h = 0, 2 and 4.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25, 85, 145"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the graph of C against h.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Straight line, intercept 25, gradient 30."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Use the formula to find h when C = 130.",
+          "answer": 3.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3.50 hours"
+            }
+          ],
+          "working": "105 ÷ 30 = 3.50 hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Draw"
+      ],
+      "stem": "The line 3x − 2y = 6.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the intercepts with the axes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 0) and (0, −3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Rearrange to the form y = mx + c.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 1.5x − 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Write down the equation of each line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A horizontal line through (2, 6)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = 6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A vertical line through (−3, 1)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x = −3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Draw y = 2x and x + y = 6 on the same axes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where they intersect.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 4)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which equations does this point satisfy?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both y = 2x and x + y = 6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The region below y = x + 2, above y = 0 and to the left of x = 3 is shaded.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the inequalities for the region.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y ≤ x + 2, y ≥ 0, x ≤ 3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the vertices of the region.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−2, 0), (3, 0), (3, 5)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Complete a table for y = ½x + 2 for x = −4, −2, 0, 2, 4.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the y-values.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0, 1, 2, 3, 4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Where does the line cross the axes?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(−4, 0) and (0, 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A phone battery shows 100% and falls by 8% per hour, so B = 100 − 8t.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find B after 5 hours.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60%"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "After how long is the battery empty?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12.5 hours"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Solve"
+      ],
+      "stem": "Solve graphically: x + 2y = 8 and 3x − y = 3.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find two points on each line.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x + 2y = 8: (0, 4), (8, 0); 3x − y = 3: (0, −3), (1, 0)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the point of intersection.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(2, 3)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the line y = 3x − 1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find y when x = 4.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "11"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find x when y = −7.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "The lines y = 2x + 3 and y = −x + 3 are drawn.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Where do they meet?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0, 3)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which line slopes downwards? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x + 3, because its gradient is negative."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-045",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The line y = 6 − 2x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the intercepts with the axes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0, 6) and (3, 0)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find the area of the triangle formed with the axes.",
+          "answer": 9,
+          "points": [
+            {
+              "code": "A1",
+              "text": "9 square units"
+            }
+          ],
+          "working": "½ × 3 × 6 = 9 square units",
+          "unit": "square units"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Points on a line satisfy its equation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which point is NOT on y = x + 4?",
+          "options": [
+            "(2, 5)",
+            "(0, 4)",
+            "(−4, 0)",
+            "(3, 7)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-047",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The point (−2, m) lies on y = 5 − 3x.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find m.",
+          "answer": 11,
+          "points": [
+            {
+              "code": "A1",
+              "text": "11"
+            }
+          ],
+          "working": "5 + 6 = 11"
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student draws y = 2x + 1 and the line misses the point (1, 3).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how they can check their graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Substitute x = 1: y = 3, so (1, 3) should be on the line."
+            },
+            {
+              "code": "B1",
+              "text": "Re-plot the points from the table and redraw."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the intercepts to draw a line.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line passes through (0, −4) and (2, 0)?",
+          "options": [
+            "y = 2x − 4",
+            "y = −2x + 4",
+            "y = 4x − 2",
+            "y = x − 4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-3.2-050",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A straight-line graph with y-intercept 3 goes through the point (2, 11).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Work out its gradient m.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "2m + 3 = 11 = 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1713 @@
+{
+  "subject": "0610",
+  "topicId": "0610-18.1",
+  "questions": [
+    {
+      "id": "0610-18.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the heights of students in a class.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "150–154",
+          "155–159",
+          "160–164",
+          "165–169",
+          "170–174",
+          "175–179"
+        ],
+        "series": [
+          {
+            "values": [
+              2,
+              6,
+              12,
+              10,
+              5,
+              1
+            ]
+          }
+        ],
+        "xLabel": "height / cm",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "touching": true,
+        "caption": "Heights of 36 students in a class."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of variation does it show?",
+          "options": [
+            "continuous",
+            "discontinuous",
+            "no variation",
+            "mutation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the heights of students in a class.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "150–154",
+          "155–159",
+          "160–164",
+          "165–169",
+          "170–174",
+          "175–179"
+        ],
+        "series": [
+          {
+            "values": [
+              2,
+              6,
+              12,
+              10,
+              5,
+              1
+            ]
+          }
+        ],
+        "xLabel": "height / cm",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "touching": true,
+        "caption": "Heights of 36 students in a class."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which height group is the most common?",
+          "options": [
+            "160–164 cm",
+            "165–169 cm",
+            "155–159 cm",
+            "170–174 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the blood groups of students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              4,
+              2,
+              16
+            ]
+          }
+        ],
+        "xLabel": "blood group",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 18,
+          "step": 2
+        },
+        "caption": "Blood groups of 36 students."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the bars separate?",
+          "options": [
+            "Blood group shows discontinuous variation with distinct categories.",
+            "Blood group shows continuous variation.",
+            "The data are measured in cm.",
+            "There are too many students."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the blood groups of students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              4,
+              2,
+              16
+            ]
+          }
+        ],
+        "xLabel": "blood group",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 18,
+          "step": 2
+        },
+        "caption": "Blood groups of 36 students."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage of students have blood group A?",
+          "options": [
+            "about 39%",
+            "about 14%",
+            "about 44%",
+            "about 11%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows mutations in cells exposed to ionising radiation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "dose of radiation / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "number of mutations per million cells",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                6,
+                30
+              ],
+              [
+                8,
+                40
+              ],
+              [
+                10,
+                50
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Mutations in cells exposed to ionising radiation."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the graph show?",
+          "options": [
+            "The number of mutations increases with radiation dose.",
+            "Radiation prevents mutations.",
+            "Mutations only happen without radiation.",
+            "Mutation rate is not affected by radiation."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Variation exists between individuals.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is variation?",
+          "options": [
+            "differences between individuals of the same species",
+            "differences between species only",
+            "the change of a species over time",
+            "the transfer of genes between bacteria"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some features show discontinuous variation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an example of discontinuous variation?",
+          "options": [
+            "ABO blood group",
+            "body mass",
+            "height",
+            "hand span"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Continuous variation is caused by several factors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What causes continuous variation?",
+          "options": [
+            "both genes and the environment",
+            "genes only",
+            "the environment only",
+            "mutation only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A gene mutation is a type of change in DNA.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a gene mutation?",
+          "options": [
+            "a random change in the base sequence of DNA",
+            "the swapping of chromosomes between species",
+            "a change caused by diet",
+            "the loss of a whole cell"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mutation rate can be increased.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which factor increases the rate of mutation?",
+          "options": [
+            "ionising radiation",
+            "eating fruit",
+            "regular exercise",
+            "drinking water"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Genetic variation arises in several ways.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is NOT a source of genetic variation?",
+          "options": [
+            "mitosis",
+            "mutation",
+            "meiosis",
+            "random fertilisation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Identical twins have the same genes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What causes differences between identical twins?",
+          "options": [
+            "the environment",
+            "mutation in every cell",
+            "meiosis",
+            "different alleles"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the heights of 36 students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "150–154",
+          "155–159",
+          "160–164",
+          "165–169",
+          "170–174",
+          "175–179"
+        ],
+        "series": [
+          {
+            "values": [
+              2,
+              6,
+              12,
+              10,
+              5,
+              1
+            ]
+          }
+        ],
+        "xLabel": "height / cm",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "touching": true,
+        "caption": "Heights of 36 students in a class."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the type of variation shown and give a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Continuous."
+            },
+            {
+              "code": "B1",
+              "text": "There is a range of values / data in classes with no gaps."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two causes of variation in height.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genes (inherited)."
+            },
+            {
+              "code": "B1",
+              "text": "Environment, e.g. diet."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows the blood groups of 36 students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              4,
+              2,
+              16
+            ]
+          }
+        ],
+        "xLabel": "blood group",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 18,
+          "step": 2
+        },
+        "caption": "Blood groups of 36 students."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of variation shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Discontinuous."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the environment does not affect blood group.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Blood group is controlled only by genes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Variation can be continuous or discontinuous.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare continuous and discontinuous variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Continuous: range of phenotypes between two extremes; genes and environment."
+            },
+            {
+              "code": "B1",
+              "text": "Discontinuous: limited number of distinct phenotypes; genes only."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-026",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows mutations in cells exposed to ionising radiation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "dose of radiation / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "number of mutations per million cells",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                6,
+                30
+              ],
+              [
+                8,
+                40
+              ],
+              [
+                10,
+                50
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Mutations in cells exposed to ionising radiation."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Number of mutations is proportional to radiation dose / increases by 10 per 2 units."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why there are some mutations at zero dose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mutations happen randomly / naturally."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why radiographers stand behind a screen when taking X-rays.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To reduce exposure to ionising radiation, which increases the risk of mutation."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-027",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Genetic variation within a population comes from several sources.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Name four sources of genetic variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mutation."
+            },
+            {
+              "code": "B1",
+              "text": "Meiosis."
+            },
+            {
+              "code": "B1",
+              "text": "Random mating."
+            },
+            {
+              "code": "B1",
+              "text": "Random fertilisation."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Mutation is the way new alleles are formed.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a mutation can produce a new allele.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A change in the base sequence of a gene."
+            },
+            {
+              "code": "B1",
+              "text": "Produces a different version of the gene that may code for a different protein."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Identical twins can have different body masses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have the same genes."
+            },
+            {
+              "code": "B1",
+              "text": "Differences are caused by the environment, e.g. diet and exercise."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Hydrangea flowers can be blue or pink depending on the soil.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of factor that causes this variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Environmental."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the variation would not be passed to offspring.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is not caused by genes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Continuous variation and discontinuous variation are presented on different graphs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the type of graph used for each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Continuous: histogram."
+            },
+            {
+              "code": "B1",
+              "text": "Discontinuous: bar chart."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Some chemicals in tobacco smoke increase the rate of mutation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this may lead to cancer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mutations in genes that control cell division."
+            },
+            {
+              "code": "B1",
+              "text": "Cells divide uncontrollably."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Mutation is a source of variation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define mutation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A genetic change."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The bar chart shows the heights of 36 students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "150–154",
+          "155–159",
+          "160–164",
+          "165–169",
+          "170–174",
+          "175–179"
+        ],
+        "series": [
+          {
+            "values": [
+              2,
+              6,
+              12,
+              10,
+              5,
+              1
+            ]
+          }
+        ],
+        "xLabel": "height / cm",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "touching": true,
+        "caption": "Heights of 36 students in a class."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage of students between 160 and 169 cm tall.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "22 ÷ 36 × 100 = 61%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the graph is drawn with touching bars.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Height is continuous data."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Sickle-cell anaemia is caused by a gene mutation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a change in one base can cause a disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Changes one amino acid in haemoglobin."
+            },
+            {
+              "code": "B1",
+              "text": "Protein shape changes so it does not work properly."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants grown from seeds of one plant vary in height.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest one genetic and one environmental cause of the variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genetic: different alleles from sexual reproduction."
+            },
+            {
+              "code": "B1",
+              "text": "Environmental: light / water / nutrients."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates variation in hand span in her class.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how she collects the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure from tip of thumb to tip of little finger with hand stretched, using a ruler."
+            },
+            {
+              "code": "B1",
+              "text": "Measure all students in the same way."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she presents the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group into classes and draw a histogram."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why each hand span should be measured twice.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To check for errors / calculate a mean."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the hand spans of 30 students.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "hand span / cm",
+          "16.0–16.9",
+          "17.0–17.9",
+          "18.0–18.9",
+          "19.0–19.9",
+          "20.0–20.9"
+        ],
+        "rows": [
+          [
+            "number of students",
+            "2",
+            "7",
+            "11",
+            "7",
+            "3"
+          ]
+        ],
+        "caption": "Hand spans"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a histogram of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct heights."
+            },
+            {
+              "code": "B1",
+              "text": "Bars touching."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The bar chart shows the blood groups of 36 students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "A",
+          "B",
+          "AB",
+          "O"
+        ],
+        "series": [
+          {
+            "values": [
+              14,
+              4,
+              2,
+              16
+            ]
+          }
+        ],
+        "xLabel": "blood group",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 18,
+          "step": 2
+        },
+        "caption": "Blood groups of 36 students."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the ratio of group O to group B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "16 : 4 = 4 : 1."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the results may differ in another country.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different populations have different frequencies of alleles."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student measures the length of 50 leaves from one tree.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she should select the leaves.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Randomly / from all parts of the tree."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of variation expected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Continuous."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-041",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Five leaves measured 62, 58, 71, 66 and 53 mm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the mean length.",
+          "answer": 62,
+          "points": [
+            {
+              "code": "A1",
+              "text": "62 mm"
+            }
+          ],
+          "working": "(62 + 58 + 71 + 66 + 53) ÷ 5 = 62 mm",
+          "unit": "mm"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the range.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "71 − 53 = 18 mm."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes that tall people have longer feet, using data from five friends.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two weaknesses.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small sample."
+            },
+            {
+              "code": "B1",
+              "text": "Friends may not be representative / measurement method not standard."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Students recorded whether they had attached or free earlobes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "earlobe",
+          "attached",
+          "free"
+        ],
+        "rows": [
+          [
+            "number of students",
+            "9",
+            "21"
+          ]
+        ],
+        "caption": "Earlobes"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct heights."
+            },
+            {
+              "code": "B1",
+              "text": "Separate bars."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Measuring students’ body mass in class needs care.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one ethical consideration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Get consent / keep results anonymous / be sensitive."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The heights of pea plants grown in two conditions are shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "condition",
+          "full light",
+          "shade"
+        ],
+        "rows": [
+          [
+            "mean height after 4 weeks / cm",
+            "32",
+            "21"
+          ]
+        ],
+        "caption": "Pea plant heights"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Compare the mean heights.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plants in full light are taller (32 cm compared with 21 cm)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what this shows about the cause of variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The environment (light) affects height."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the pea plant investigation, seeds from the same parent plants are used.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To reduce genetic differences, so the effect of the environment can be seen."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-047",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows mutations in cells exposed to ionising radiation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "dose of radiation / arbitrary units",
+          "min": 0,
+          "max": 10,
+          "step": 2
+        },
+        "y": {
+          "label": "number of mutations per million cells",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                6,
+                30
+              ],
+              [
+                8,
+                40
+              ],
+              [
+                10,
+                50
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Mutations in cells exposed to ionising radiation."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the number of mutations at a dose of 5 units.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25 per million cells."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the increase in mutations per unit dose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5 per million cells per unit."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses a tally chart to record eye colour in her class.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe why a tally chart is useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Easy to count individuals in each category as you go."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the type of variation shown by eye colour.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Discontinuous."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-18.1-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows the heights of 36 students.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "150–154",
+          "155–159",
+          "160–164",
+          "165–169",
+          "170–174",
+          "175–179"
+        ],
+        "series": [
+          {
+            "values": [
+              2,
+              6,
+              12,
+              10,
+              5,
+              1
+            ]
+          }
+        ],
+        "xLabel": "height / cm",
+        "y": {
+          "label": "number of students",
+          "min": 0,
+          "max": 14,
+          "step": 2
+        },
+        "touching": true,
+        "caption": "Heights of 36 students in a class."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many students are 170 cm or taller?",
+          "options": [
+            "6",
+            "5",
+            "1",
+            "11"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-18.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Tongue rolling is an example of discontinuous variation.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why tongue rolling is described as discontinuous variation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There are only two distinct categories (can or cannot)."
+            },
+            {
+              "code": "B1",
+              "text": "No intermediates."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

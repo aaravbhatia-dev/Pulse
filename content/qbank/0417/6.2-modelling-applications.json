@@ -1,0 +1,58 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.2",
+  "questions": [
+    {
+      "id": "0417-6.2-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Pilots train on flight simulators before flying real aircraft.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons for using a computer model like a flight simulator.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "it is safer: mistakes do not put lives at risk"
+            },
+            {
+              "code": "B1",
+              "text": "it is cheaper / situations can be repeated / dangerous scenarios such as engine failure can be practised"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.2-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A shop uses a spreadsheet model to plan its prices.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a “what if” question in a model?",
+          "options": [
+            "changing input values to see the effect on the results",
+            "printing the model",
+            "backing up the data",
+            "deleting the formulas"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "subject": "0610",
+  "topicId": "0610-14.5",
+  "questions": [
+    {
+      "id": "0610-14.5-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A plant is placed on its side. After two days the shoot has curved upwards.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What response is this?",
+          "options": [
+            "negative gravitropism",
+            "positive phototropism",
+            "positive gravitropism",
+            "negative phototropism"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.5-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Groups of oat seedlings are treated in different ways and lit from one side.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "seedling",
+          "treatment",
+          "light",
+          "result"
+        ],
+        "rows": [
+          [
+            "A",
+            "none",
+            "from one side",
+            "bends towards light"
+          ],
+          [
+            "B",
+            "tip removed",
+            "from one side",
+            "grows straight up"
+          ],
+          [
+            "C",
+            "tip covered with foil cap",
+            "from one side",
+            "grows straight up"
+          ],
+          [
+            "D",
+            "none",
+            "from above (all round)",
+            "grows straight up"
+          ]
+        ],
+        "caption": "Phototropism results"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the results for seedlings A and B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A (untreated) bends towards the light."
+            },
+            {
+              "code": "B1",
+              "text": "B (tip removed) does not bend."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what the results show about the tip.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The tip detects light / produces the substance (auxin) that causes bending."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the purpose of seedling D.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To show bending is caused by light direction: with even light, no bending (a control)."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-14.5-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A root is placed horizontally. It grows downwards.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the role of auxin in this response.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Auxin collects on the lower side of the root (due to gravity)."
+            },
+            {
+              "code": "B1",
+              "text": "In roots, auxin inhibits cell elongation, so the upper side grows faster and the root bends down."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-14.5-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Shoots show positive phototropism.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the advantage of positive phototropism to a plant.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The leaves receive more light."
+            },
+            {
+              "code": "B1",
+              "text": "So more photosynthesis can take place."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-14.5-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Auxin is made in the tip of a shoot.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does auxin do in shoot cells on the shaded side?",
+          "options": [
+            "stimulates cell elongation",
+            "inhibits cell elongation",
+            "stops photosynthesis",
+            "causes cell death"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-14.5-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A clinostat slowly rotates seedlings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is it used in a gravitropism experiment?",
+          "options": [
+            "to cancel out the effect of gravity, as a control",
+            "to give extra light",
+            "to increase gravity",
+            "to warm the seedlings"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

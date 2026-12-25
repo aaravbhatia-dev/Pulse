@@ -1,0 +1,258 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.12",
+  "questions": [
+    {
+      "id": "0580-1.12-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A runner covers 400 m in {{t}} seconds.",
+      "template": {
+        "vars": [
+          {
+            "name": "t",
+            "min": 50,
+            "max": 80,
+            "step": 2
+          }
+        ],
+        "derived": [
+          {
+            "name": "s",
+            "expr": "400 / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find her average speed in m/s.",
+          "answer": "s",
+          "points": [
+            {
+              "code": "M1",
+              "text": "400 ÷ {{t}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{s}}"
+            }
+          ],
+          "working": "400 ÷ {{t}} = {{s}} m/s",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A block of gold has a density of 19.3 g/cm³ and a volume of {{V}} cm³.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "19.3 * V"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the mass of the block.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "M1",
+              "text": "mass = density × volume"
+            },
+            {
+              "code": "A1",
+              "text": "{{r}}"
+            }
+          ],
+          "working": "19.3 × {{V}} = {{r}} g",
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A family drives 120 km at 60 km/h and then 120 km at 40 km/h.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the average speed for the whole journey.",
+          "answer": 48,
+          "points": [
+            {
+              "code": "M1",
+              "text": "total time 2 + 3 = 5 h"
+            },
+            {
+              "code": "A1",
+              "text": "48 km/h"
+            }
+          ],
+          "working": "240 ÷ 5 = 48 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-007",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "A train travels at 25 m/s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Convert this speed to km/h.",
+          "answer": 90,
+          "points": [
+            {
+              "code": "M1",
+              "text": "25 × 3600 ÷ 1000"
+            },
+            {
+              "code": "A1",
+              "text": "90"
+            }
+          ],
+          "working": "= 90 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-008",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A force of {{F}} N acts on an area of 0.5 m².",
+      "template": {
+        "vars": [
+          {
+            "name": "F",
+            "min": 100,
+            "max": 400,
+            "step": 25
+          }
+        ],
+        "derived": [
+          {
+            "name": "p",
+            "expr": "F / 0.5"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the pressure in N/m².",
+          "answer": "p",
+          "points": [
+            {
+              "code": "M1",
+              "text": "pressure = force ÷ area"
+            },
+            {
+              "code": "A1",
+              "text": "{{p}}"
+            }
+          ],
+          "working": "{{F}} ÷ 0.5 = {{p}}",
+          "unit": "N/m²"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Shop A sells 3 kg of rice for $4.20. Shop B sells 5 kg for $6.75.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the better value, and why?",
+          "options": [
+            "Shop B: $1.35 per kg",
+            "Shop A: $1.40 per kg",
+            "Shop A: $1.35 per kg",
+            "They are the same"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-010",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A swimming pool holds 450 000 litres. It is filled at 75 litres per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many hours does it take to fill the pool?",
+          "answer": 100,
+          "points": [
+            {
+              "code": "M1",
+              "text": "450 000 ÷ 75 = 6000 min"
+            },
+            {
+              "code": "A1",
+              "text": "100 hours"
+            }
+          ],
+          "working": "6000 ÷ 60 = 100 h",
+          "unit": "hours"
+        }
+      ]
+    }
+  ]
+}

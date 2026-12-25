@@ -1,0 +1,97 @@
+{
+  "subject": "0530",
+  "topicId": "0530-A.4",
+  "questions": [
+    {
+      "id": "0530-A.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Los transportes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa «el aeropuerto»?",
+          "options": [
+            "the airport",
+            "the railway station",
+            "the port",
+            "the motorway"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nEl autobús número 12 va al centro cada veinte minutos. El billete sencillo cuesta un euro con cincuenta.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cada cuánto tiempo pasa el autobús?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "cada veinte minutos"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuánto cuesta el billete sencillo?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "un euro con cincuenta (1,50 €)"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0530-A.4-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "En la estación.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Escribe una frase para preguntar a qué hora sale el tren para Madrid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "pregunta correcta con «¿A qué hora …?»"
+            },
+            {
+              "code": "B1",
+              "text": "menciona el tren y Madrid"
+            }
+          ],
+          "model": "¿A qué hora sale el tren para Madrid, por favor?",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "subject": "0580",
+  "topicId": "0580-5.5",
+  "questions": [
+    {
+      "id": "0580-5.5-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A shape is made from a rectangle 10 cm by 6 cm with a semicircle of diameter 6 cm joined to one short side.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the total area.",
+          "answer": 74.137,
+          "points": [
+            {
+              "code": "M1",
+              "text": "semicircle area ½ × π × 3²"
+            },
+            {
+              "code": "A1",
+              "text": "74.1"
+            }
+          ],
+          "working": "60 + 14.137 = 74.1 cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0580-5.5-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A frustum is made by cutting a cone of height 4 cm and radius 2 cm from the top of a cone of height 12 cm and radius 6 cm. The volume of a cone is (1/3)πr²h.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the volume of the solid.",
+          "answer": 435.63,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(1/3)π × 36 × 12"
+            },
+            {
+              "code": "M1",
+              "text": "subtracts (1/3)π × 4 × 4"
+            },
+            {
+              "code": "A1",
+              "text": "436"
+            }
+          ],
+          "working": "(416/3)π = 436 cm³",
+          "unit": "cm³"
+        }
+      ]
+    }
+  ]
+}

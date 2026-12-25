@@ -1,0 +1,238 @@
+{
+  "subject": "0607",
+  "topicId": "0607-2.8",
+  "questions": [
+    {
+      "id": "0607-2.8-004",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The time taken t hours for a journey is inversely proportional to the speed s km/h. When s = {{x1}}, t = {{y1}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "x1",
+            "min": 40,
+            "max": 80,
+            "step": 10
+          },
+          {
+            "name": "y1",
+            "min": 2,
+            "max": 5,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "r",
+            "expr": "x1 * y1 / 100"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find t when s = 100.",
+          "answer": "r",
+          "points": [
+            {
+              "code": "M1",
+              "text": "k = {{x1}} × {{y1}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{r}}"
+            }
+          ],
+          "working": "t = k/s: {{r}}",
+          "unit": "hours"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "y is inversely proportional to x².",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When x is doubled, y is…",
+          "options": [
+            "divided by 4",
+            "divided by 2",
+            "multiplied by 4",
+            "multiplied by ½ then squared"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The power P watts of a wind turbine is proportional to the cube of the wind speed v m/s. P = 2000 when v = 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find a formula for P in terms of v.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "2000 = k × 125"
+            },
+            {
+              "code": "A1",
+              "text": "P = 16v³"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Find P when v = 8.",
+          "answer": 8192,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8192 W"
+            }
+          ],
+          "working": "16 × 512 = 8192",
+          "unit": "W",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The brightness B of a lamp is inversely proportional to the square of the distance d. B = 400 when d = 2.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find B when d = 5.",
+          "answer": 64,
+          "points": [
+            {
+              "code": "M1",
+              "text": "k = 400 × 4 = 1600"
+            },
+            {
+              "code": "A1",
+              "text": "64"
+            }
+          ],
+          "working": "1600 ÷ 25 = 64"
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A table shows x = 1, 2, 4, 8 and y = 16, 8, 4, 2.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which relationship is shown?",
+          "options": [
+            "y is inversely proportional to x",
+            "y is directly proportional to x",
+            "y is proportional to x²",
+            "y is inversely proportional to x²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "p is inversely proportional to q³. When q = 2, p = 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find q when p = 0.625.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "p = 80/q³"
+            },
+            {
+              "code": "A1",
+              "text": "q = 5.04 (∛128)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-2.8-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Hooke’s law says a spring stretches in direct proportion to the load on it. A 6 N load stretches a spring by 4.5 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How far will a 10 N load stretch it?",
+          "answer": 7.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "k = 0.75"
+            },
+            {
+              "code": "A1",
+              "text": "7.5 cm"
+            }
+          ],
+          "working": "0.75 × 10",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

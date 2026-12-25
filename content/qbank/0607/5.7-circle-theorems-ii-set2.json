@@ -1,0 +1,230 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.7",
+  "questions": [
+    {
+      "id": "0607-5.7-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Tangents from T touch a circle with centre O at X and Y. Angle XOY = 130°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle XTY.",
+          "answer": 50,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angles OXT and OYT are 90°"
+            },
+            {
+              "code": "A1",
+              "text": "50°"
+            }
+          ],
+          "working": "360 − 90 − 90 − 130",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A circle has radius 10 cm. A chord is 6 cm from the centre.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of the chord.",
+          "answer": 16,
+          "points": [
+            {
+              "code": "M1",
+              "text": "perpendicular from centre bisects the chord"
+            },
+            {
+              "code": "A1",
+              "text": "16 cm"
+            }
+          ],
+          "working": "2 × √(10² − 6²)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-005",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The perpendicular bisector of a chord is drawn.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is true?",
+          "options": [
+            "It passes through the centre of the circle.",
+            "It is a tangent.",
+            "It is parallel to the chord.",
+            "It is half the length of the chord."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "From a point T, 17 cm from the centre O of a circle of radius 8 cm, two tangents TA and TB are drawn.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of each tangent.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "tangent ⟂ radius"
+            },
+            {
+              "code": "A1",
+              "text": "15 cm"
+            }
+          ],
+          "working": "√(289 − 64)",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A kite is formed by the centre of a circle, two tangent points and the point where the tangents meet.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the angles at the two tangent points are both 90°, and hence why the other two angles add to 180°.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "angles OAP and OBP are 90° (tangent ⟂ radius)"
+            },
+            {
+              "code": "A1",
+              "text": "angles in a quadrilateral add to 360°, so the other two add to 180°"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-008",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two parallel chords of lengths 16 cm and 12 cm are on the same side of the centre of a circle of radius 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance between the chords.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "distances √(100 − 64) = 6 and √(100 − 36) = 8"
+            },
+            {
+              "code": "A1",
+              "text": "2 cm"
+            }
+          ],
+          "working": "8 − 6 = 2",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A line from the centre meets a chord at right angles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "It cuts the chord into two equal parts.",
+            "It is parallel to the chord.",
+            "It is a tangent.",
+            "It cuts the chord in the ratio 1 : 2."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The perpendicular bisectors of two chords of a circle meet at (1, −2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "What does the point (1, −2) represent, and why?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "the centre of the circle"
+            },
+            {
+              "code": "A1",
+              "text": "the perpendicular bisector of every chord passes through the centre"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

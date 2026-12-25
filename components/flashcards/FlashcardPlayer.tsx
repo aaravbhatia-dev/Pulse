@@ -6,9 +6,10 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import { Button } from '@/components/ui/Button';
 import { useToast } from '@/components/ui/Toast';
 import { cn } from '@/lib/cn';
-import { GRADE_LABEL, highlightTerms, reviewCard, studyQueue, termsUsed, type Card, type Grade } from '@/lib/flashcards';
+import { dueDeck, GRADE_LABEL, highlightTerms, reviewCard, studyQueue, termsUsed, type Card, type Grade } from '@/lib/flashcards';
 import { SPRING } from '@/lib/motion';
 import { useStudyFit } from '@/lib/state/studyfit-store';
+import type { SubjectCode } from '@/lib/types';
 import { useDecks } from './useDecks';
 
 const GRADE_STYLE: Record<Grade, string> = {
@@ -27,7 +28,12 @@ export function FlashcardPlayer({ deckKey, mode, onFinish }: { deckKey: string; 
   const toast = useToast();
   const reduced = useReducedMotion();
   const { decks, reviews, error, setReviews } = useDecks();
-  const deck = decks?.find((d) => d.key === deckKey) ?? null;
+  // "due:<subject>" is every due card in a subject (the library's Review button).
+  const deck = useMemo(() => {
+    if (!decks) return null;
+    if (deckKey.startsWith('due:')) return dueDeck(decks, reviews, deckKey.slice(4) as SubjectCode);
+    return decks.find((d) => d.key === deckKey) ?? null;
+  }, [decks, deckKey, reviews]);
   const [queue, setQueue] = useState<Card[] | null>(null);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -39,7 +45,7 @@ export function FlashcardPlayer({ deckKey, mode, onFinish }: { deckKey: string; 
 
   // Build the queue once, when the deck first loads.
   useEffect(() => {
-    if (deck && queue === null) setQueue(studyQueue(deck, reviews, 15));
+    if (deck && queue === null) setQueue(studyQueue(deck, reviews, deck.key.startsWith('due:') ? 0 : 15).slice(0, 60));
   }, [deck, queue, reviews]);
 
   const card = queue?.[index] ?? null;

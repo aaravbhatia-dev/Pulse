@@ -1,0 +1,1438 @@
+{
+  "subject": "0607",
+  "topicId": "0607-4.6",
+  "questions": [
+    {
+      "id": "0607-4.6-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Perpendicular gradients multiply to −1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of a line perpendicular to y = 3x + 1?",
+          "options": [
+            "−1/3",
+            "3",
+            "−3",
+            "1/3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find the negative reciprocal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient perpendicular to a line with gradient −2/5?",
+          "options": [
+            "5/2",
+            "−5/2",
+            "2/5",
+            "−2/5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The two lines on the graph meet at right angles.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -3,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -3,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                2.5,
+                6
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                -3,
+                3.5
+              ],
+              [
+                5,
+                -0.5
+              ]
+            ],
+            "style": "line",
+            "label": "y = −x/2 + 2"
+          }
+        ],
+        "caption": "Lines y = 2x + 1 and y = −x/2 + 2 crossing at right angles"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the product of their gradients?",
+          "options": [
+            "−1",
+            "1",
+            "0",
+            "−2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-014",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the perpendicular gradient and a point.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to y = 2x − 3 and passes through (0, 4)?",
+          "options": [
+            "y = −x/2 + 4",
+            "y = 2x + 4",
+            "y = −2x + 4",
+            "y = x/2 + 4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Rearrange to find the gradient first.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to 3x + 4y = 12?",
+          "options": [
+            "y = (4/3)x − 1",
+            "y = −(3/4)x + 2",
+            "y = (3/4)x",
+            "y = −(4/3)x + 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A perpendicular bisector passes through the midpoint at right angles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the gradient of the perpendicular bisector of A(1, 2) and B(5, 4)?",
+          "options": [
+            "−2",
+            "0.5",
+            "2",
+            "−0.5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Horizontal and vertical lines are perpendicular.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to y = 5?",
+          "options": [
+            "x = 2",
+            "y = −5",
+            "y = 5x",
+            "y = x + 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Check whether two lines are perpendicular.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pair of lines is perpendicular?",
+          "options": [
+            "y = 4x + 1 and y = −x/4 + 3",
+            "y = 4x and y = −4x",
+            "y = 4x and y = x/4",
+            "y = 4x + 1 and y = 4x − 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-019",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use m₁ × m₂ = −1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A line has gradient 1. What is the gradient of a line perpendicular to it?",
+          "options": [
+            "−1",
+            "1",
+            "0",
+            "undefined"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Find a perpendicular line through a given point.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the line perpendicular to y = −3x + 2 through (3, 5)?",
+          "options": [
+            "y = x/3 + 4",
+            "y = 3x − 4",
+            "y = −x/3 + 6",
+            "y = x/3 + 5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-021",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line is perpendicular to y = 4x − 7.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Write down its gradient as a decimal.",
+          "answer": -0.25,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-0.250"
+            }
+          ],
+          "working": "−1/4 = -0.250"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-022",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line is perpendicular to y = 2x + 5 and passes through (6, 1).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its y-intercept.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "m = −1/2"
+            },
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "m = −1/2, 1 = −3 + c = 4"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-023",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line is perpendicular to 2x − 5y = 10 and passes through (2, 3).",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its y-intercept.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "M1",
+              "text": "m = −5/2"
+            },
+            {
+              "code": "A1",
+              "text": "8"
+            }
+          ],
+          "working": "m = −5/2, 3 = −5 + c = 8"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-024",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The lines y = kx + 1 and y = 3x − 2 are perpendicular.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find k as a decimal to 3 s.f.",
+          "answer": -0.3333333333333333,
+          "points": [
+            {
+              "code": "A1",
+              "text": "-0.333"
+            }
+          ],
+          "working": "k × 3 = −1 = -0.333"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-025",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the two lines on the graph.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -3,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -3,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                2.5,
+                6
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                -3,
+                3.5
+              ],
+              [
+                5,
+                -0.5
+              ]
+            ],
+            "style": "line",
+            "label": "y = −x/2 + 2"
+          }
+        ],
+        "caption": "Lines y = 2x + 1 and y = −x/2 + 2 crossing at right angles"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the x-coordinate of the point where they cross.",
+          "answer": 0.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2x + 1 = −x/2 + 2"
+            },
+            {
+              "code": "A1",
+              "text": "0.400"
+            }
+          ],
+          "working": "2x + 1 = −x/2 + 2 = 0.400"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-026",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The perpendicular bisector of P(−2, 1) and Q(4, 5) has equation y = mx + c.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find c.",
+          "answer": 4.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "midpoint (1, 3), m = −1.5"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "4.50"
+            }
+          ],
+          "working": "midpoint (1, 3), m = −1.5 = 4.50"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A segment from (1, 1) to (4, t) meets the line y = −3x + 2 at a right angle.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Work out the value of t.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(t − 1)/3 = 1/3"
+            },
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "(t − 1)/3 = 1/3 = 2"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Explain how to find the gradient of a line perpendicular to y = −5x + 2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give the answer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Take the negative reciprocal of −5."
+            },
+            {
+              "code": "B1",
+              "text": "1/5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that y = 3x − 1 and x + 3y = 6 are perpendicular.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find both gradients.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "x + 3y = 6 gives gradient −1/3."
+            },
+            {
+              "code": "B1",
+              "text": "3 × (−1/3) = −1, so perpendicular."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Show that the triangle with vertices A(0, 0), B(4, 2) and C(3, 4) has a right angle at B.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Use gradients.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient AB = 1/2; gradient BC = 2/(−1) = −2."
+            },
+            {
+              "code": "B1",
+              "text": "(1/2) × (−2) = −1, so AB ⊥ BC."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the perpendicular bisector of A(2, 6) and B(8, 2).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Midpoint (5, 4); gradient AB = −2/3, so perpendicular gradient 3/2."
+            },
+            {
+              "code": "B1",
+              "text": "y = 1.5x − 3.5"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A circle has centre (2, 1) and passes through P(5, 5).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the equation of the tangent at P.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radius gradient 4/3, so tangent gradient −3/4."
+            },
+            {
+              "code": "B1",
+              "text": "y = −0.75x + 8.75"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-033",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows y = 2x + 1 and y = −x/2 + 2.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "x",
+          "min": -3,
+          "max": 5,
+          "step": 1
+        },
+        "y": {
+          "label": "y",
+          "min": -3,
+          "max": 6,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                -2,
+                -3
+              ],
+              [
+                2.5,
+                6
+              ]
+            ],
+            "style": "line",
+            "label": "y = 2x + 1"
+          },
+          {
+            "points": [
+              [
+                -3,
+                3.5
+              ],
+              [
+                5,
+                -0.5
+              ]
+            ],
+            "style": "line",
+            "label": "y = −x/2 + 2"
+          }
+        ],
+        "caption": "Lines y = 2x + 1 and y = −x/2 + 2 crossing at right angles"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that the lines are perpendicular.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2 × (−1/2) = −1"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the point of intersection.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0.4, 1.8)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down a line perpendicular to y = 2x + 1 through the origin.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/2"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two lamp posts stand at A(1, 3) and B(7, 5). A path is to be built equidistant from both.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the midpoint of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(4, 4)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the perpendicular bisector of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −3x + 16"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the gradient of a line perpendicular to each line.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 6x − 1",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1/6"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = −(2/3)x",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/2"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "4x + y = 2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/4"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-036",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Prove"
+      ],
+      "stem": "The points P(1, 1), Q(5, 3), R(4, 5) and S(0, 3) form a quadrilateral.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradients of PQ and QR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/2 and −2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Show that PQ and QR are perpendicular.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1/2)(−2) = −1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the quadrilateral, giving a reason.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rectangle: opposite sides parallel and adjacent sides perpendicular."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-037",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line L has equation y = 3x + 2. Line N is perpendicular to L and passes through (6, 0).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of N.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/3 + 2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where L and N meet.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(0, 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The shortest distance from the point (5, 0) to the line y = 2x is along a perpendicular.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the perpendicular through (5, 0).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/2 + 2.5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where it meets y = 2x.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1, 2)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the shortest distance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "√(16 + 4) = √20 ≈ 4.47"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-039",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A kite has diagonals that are perpendicular. One diagonal lies on y = 4x − 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the gradient of the other diagonal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−1/4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "The other diagonal passes through (8, 1). Find its equation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −x/4 + 3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-040",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "For each pair, decide whether the lines are parallel, perpendicular or neither.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 5x + 1 and y = 5x − 2",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Parallel"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 2x and y = −x/2 + 1",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Perpendicular"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 3x and y = −3x",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Neither"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-041",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Triangle ABC has A(−1, 2), B(3, 4) and C(1, 8).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the altitude from C (the line through C perpendicular to AB).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −2x + 10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A tangent to a circle at T(3, 4) is perpendicular to the radius OT, where O is the origin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of OT.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the equation of the tangent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −0.75x + 6.25"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-043",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line A passes through (0, 2) and (4, 4). Line B is perpendicular to A and passes through (4, 4).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient of B.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find where line B crosses the x-axis.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "y = −2x + 12: (6, 0)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-044",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Show"
+      ],
+      "stem": "Three points are (0, 4), (3, 0) and (4, 7).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient from (0, 4) to (3, 0).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−4/3"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the gradient from (0, 4) to (4, 7).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What do your answers show?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The two segments from (0, 4) are perpendicular."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-045",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the value of p for which the lines are perpendicular.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = px + 1 and y = 5x − 3",
+          "points": [
+            {
+              "code": "B1",
+              "text": "p = −1/5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "y = 2x + 7 and 3x + py = 4",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient −3/p; 2 × (−3/p) = −1, p = 6"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-046",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A perpendicular to a vertical line is horizontal.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which line is perpendicular to x = −4 and passes through (2, 7)?",
+          "options": [
+            "y = 7",
+            "x = 2",
+            "y = 2",
+            "x = 7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-047",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A line perpendicular to y = −x/4 + 1 passes through the origin.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find its gradient.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4"
+            }
+          ],
+          "working": "negative reciprocal of −1/4 = 4"
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-048",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Find the equation of the line perpendicular to y = 0.5x + 3 that passes through (2, −1).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gradient −2: −1 = −4 + c, c = 3"
+            },
+            {
+              "code": "B1",
+              "text": "y = −2x + 3"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-049",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The negative reciprocal of a fraction flips it and changes the sign.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What gradient is perpendicular to 3/4?",
+          "options": [
+            "−4/3",
+            "4/3",
+            "−3/4",
+            "3/4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-4.6-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Line L passes through (2, 5) and is perpendicular to y = x + 7.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find where L crosses the x-axis.",
+          "answer": 7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "y = −x + 7"
+            },
+            {
+              "code": "A1",
+              "text": "7"
+            }
+          ],
+          "working": "y = −x + 7 = 7"
+        }
+      ]
+    }
+  ]
+}

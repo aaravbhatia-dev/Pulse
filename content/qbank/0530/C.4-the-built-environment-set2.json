@@ -1,0 +1,266 @@
+{
+  "subject": "0530",
+  "topicId": "0530-C.4",
+  "questions": [
+    {
+      "id": "0530-C.4-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«La biblioteca está enfrente del ayuntamiento.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Dónde está la biblioteca?",
+          "options": [
+            "opposite the town hall",
+            "next to the town hall",
+            "behind the town hall",
+            "inside the town hall"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Quieres comprar pan. ¿Adónde vas?",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Elige la tienda correcta.",
+          "options": [
+            "a la panadería",
+            "a la farmacia",
+            "a la librería",
+            "a la carnicería"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«El centro de la ciudad es una zona peatonal.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿Qué significa?",
+          "options": [
+            "cars are not allowed in the town centre",
+            "the town centre is very old",
+            "there is a big car park",
+            "the town centre is closed at night"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-006",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee el texto.\n\nEn mi barrio hay un centro comercial nuevo con más de cincuenta tiendas, un cine y un aparcamiento gratuito. A los jóvenes les encanta ir los sábados, pero las tiendas pequeñas del centro han perdido muchos clientes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuántas tiendas hay en el centro comercial?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "más de cincuenta"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Qué es gratuito?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "el aparcamiento"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Cuál es el problema para las tiendas pequeñas?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "han perdido muchos clientes"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-007",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lee"
+      ],
+      "stem": "Lee las direcciones.\n\nPara ir al museo, sal de la estación y gira a la derecha. Cruza el puente y toma la segunda calle a la izquierda. El museo está al lado de la iglesia, en la plaza mayor.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Qué hay que hacer al salir de la estación?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "girar a la derecha"
+            }
+          ],
+          "lines": 1,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Qué hay que cruzar?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "el puente"
+            }
+          ],
+          "lines": 1,
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "¿Al lado de qué edificio está el museo?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "la iglesia"
+            }
+          ],
+          "lines": 1,
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-008",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Un turista te pregunta dónde está la piscina en tu ciudad.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Escribe dos frases para explicarle el camino.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "al menos dos instrucciones (gire / siga todo recto / tome…)"
+            },
+            {
+              "code": "B1",
+              "text": "un punto de referencia (al lado de / enfrente de…)"
+            }
+          ],
+          "model": "Siga todo recto y tome la primera calle a la izquierda. La piscina está enfrente del estadio.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-009",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 2,
+      "commandWords": [
+        "Escribe"
+      ],
+      "stem": "Escribes un artículo para la revista del instituto.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Escribe tres frases: un edificio que te gusta en tu ciudad, por qué, y un edificio que te gustaría tener.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "un edificio que le gusta"
+            },
+            {
+              "code": "B1",
+              "text": "una razón"
+            },
+            {
+              "code": "B1",
+              "text": "un deseo (me gustaría / haría falta…)"
+            }
+          ],
+          "model": "Me gusta mucho la biblioteca antigua de mi ciudad. Es tranquila y hay muchos libros. Me gustaría tener una pista de hielo porque no hay ninguna.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0530-C.4-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "«Mi edificio tiene diez plantas.»",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "¿De qué habla la persona?",
+          "options": [
+            "her building has ten floors",
+            "her house has ten rooms",
+            "her school has ten classrooms",
+            "her street has ten shops"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

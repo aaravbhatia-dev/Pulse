@@ -1,0 +1,139 @@
+{
+  "subject": "0607",
+  "topicId": "0607-10.4",
+  "questions": [
+    {
+      "id": "0607-10.4-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Six students scored 12, 15, 9, 18, 15 and 21 in a quiz.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the median score.",
+          "answer": 15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "order: 9, 12, 15, 15, 18, 21"
+            },
+            {
+              "code": "A1",
+              "text": "15"
+            }
+          ],
+          "working": "middle two are 15 and 15"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The mean mass of 8 parcels is {{m}} kg. A parcel of {{p}} kg is added.",
+      "template": {
+        "vars": [
+          {
+            "name": "m",
+            "min": 2,
+            "max": 6,
+            "step": 0.5
+          },
+          {
+            "name": "p",
+            "min": 1,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "(8 * m + p) / 9"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the new mean mass.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "total = 8 × {{m}} + {{p}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "(8 × {{m}} + {{p}}) ÷ 9 = {{ans}} kg",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "0607-10.4-003",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows how long 20 students spent on homework.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time, t minutes",
+          "0 < t ≤ 10",
+          "10 < t ≤ 20",
+          "20 < t ≤ 30"
+        ],
+        "rows": [
+          [
+            "frequency",
+            "4",
+            "9",
+            "7"
+          ]
+        ],
+        "caption": "Time spent on homework"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate an estimate of the mean time.",
+          "answer": 16.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "midpoints 5, 15, 25"
+            },
+            {
+              "code": "M1",
+              "text": "Σfx = 330, ÷ 20"
+            },
+            {
+              "code": "A1",
+              "text": "16.5"
+            }
+          ],
+          "working": "330 ÷ 20 = 16.5 minutes",
+          "unit": "minutes"
+        }
+      ]
+    }
+  ]
+}

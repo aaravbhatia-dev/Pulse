@@ -1,0 +1,93 @@
+{
+  "subject": "0607",
+  "topicId": "0607-9.3",
+  "questions": [
+    {
+      "id": "0607-9.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Two fair six-sided dice are rolled and the scores are added.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that the total is 7.",
+          "answer": 0.16666666666666666,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 out of 36 outcomes"
+            },
+            {
+              "code": "A1",
+              "text": "1/6 or 0.167"
+            }
+          ],
+          "working": "6 ÷ 36 = 0.167"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.3-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that Ana’s bus is late is 0.2 each day, independently.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that the bus is late on neither of two days.",
+          "answer": 0.64,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.8 × 0.8"
+            },
+            {
+              "code": "A1",
+              "text": "0.64"
+            }
+          ],
+          "working": "0.8 × 0.8 = 0.64"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.3-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A drawer has 4 white and 6 black socks. Two socks are taken at random, one after the other, without replacement.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Find the probability that the socks are different colours.",
+          "answer": 0.5333333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4/10 × 6/9 + 6/10 × 4/9"
+            },
+            {
+              "code": "A1",
+              "text": "48/90 = 0.533"
+            }
+          ],
+          "working": "48/90 = 8/15"
+        }
+      ]
+    }
+  ]
+}

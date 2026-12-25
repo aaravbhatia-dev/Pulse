@@ -1,0 +1,117 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.10",
+  "questions": [
+    {
+      "id": "0580-1.10-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "A length is 8.4 cm, correct to 1 decimal place.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the lower bound of the length?",
+          "options": [
+            "8.35 cm",
+            "8.45 cm",
+            "8.3 cm",
+            "8.4 cm"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.10-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A rectangle measures {{a}} cm by {{b}} cm, each correct to the nearest centimetre.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 10,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 4,
+            "max": 9,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ub",
+            "expr": "(a + 0.5) * (b + 0.5)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the upper bound of the area.",
+          "answer": "ub",
+          "points": [
+            {
+              "code": "M1",
+              "text": "uses {{a}}.5 and {{b}}.5"
+            },
+            {
+              "code": "A1",
+              "text": "{{ub}}"
+            }
+          ],
+          "working": "({{a}} + 0.5) × ({{b}} + 0.5) = {{ub}} cm²",
+          "unit": "cm²",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-1.10-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "x = 40, correct to the nearest 10, and y = 8, correct to the nearest whole number.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 3,
+          "prompt": "Calculate the upper bound of x ÷ y.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "upper bound of x is 45"
+            },
+            {
+              "code": "M1",
+              "text": "lower bound of y is 7.5"
+            },
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "45 ÷ 7.5 = 6"
+        }
+      ],
+      "explanation": "To make a quotient as large as possible, divide the largest top by the smallest bottom."
+    }
+  ]
+}

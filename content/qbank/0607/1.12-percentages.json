@@ -1,0 +1,141 @@
+{
+  "subject": "0607",
+  "topicId": "0607-1.12",
+  "questions": [
+    {
+      "id": "0607-1.12-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A phone costs ${{x}}. In a sale the price is reduced by {{p}}%.",
+      "template": {
+        "vars": [
+          {
+            "name": "x",
+            "min": 40,
+            "max": 400,
+            "step": 4
+          },
+          {
+            "name": "p",
+            "min": 5,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "x * (1 - p / 100)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the new price.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "multiplier 1 − {{p}}/100"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{x}} × (1 − {{p}}/100) = {{ans}}",
+          "sf": 5
+        }
+      ]
+    },
+    {
+      "id": "0607-1.12-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a sale, a jacket is reduced by {{p}}%. It now costs ${{y:5}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "o",
+            "min": 40,
+            "max": 200,
+            "step": 4
+          },
+          {
+            "name": "p",
+            "min": 5,
+            "max": 40,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "y",
+            "expr": "o * (1 - p / 100)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the original price.",
+          "answer": "o",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{y:5}} ÷ (1 − {{p}}/100)"
+            },
+            {
+              "code": "A1",
+              "text": "{{o}}"
+            }
+          ],
+          "working": "original = {{o}}",
+          "sf": 4
+        }
+      ],
+      "explanation": "Reverse percentage: divide by the multiplier. Never take the percentage of the new price."
+    },
+    {
+      "id": "0607-1.12-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A school had 2400 students. The next year it had 2100.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage decrease.",
+          "answer": 12.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "300 ÷ 2400 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "12.5"
+            }
+          ],
+          "working": "300 ÷ 2400 × 100 = 12.5%",
+          "unit": "%"
+        }
+      ]
+    }
+  ]
+}

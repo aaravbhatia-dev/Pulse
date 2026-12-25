@@ -1,0 +1,2216 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.3",
+  "questions": [
+    {
+      "id": "0417-6.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Computer-controlled systems use sensors and actuators.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which device produces movement in a control system?",
+          "options": [
+            "actuator",
+            "sensor",
+            "ADC",
+            "keyboard"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the control system diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              77.0
+            ],
+            "s": "Sensor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              77.0
+            ],
+            "s": "ADC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Micro-",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "processor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              77.0
+            ],
+            "s": "DAC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              77.0
+            ],
+            "s": "Actuator",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              398,
+              96,
+              398,
+              120,
+              42,
+              120,
+              42,
+              96
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              136
+            ],
+            "s": "feedback",
+            "size": "s",
+            "italic": true
+          }
+        ],
+        "alt": "Control system: sensor, ADC, microprocessor, DAC and actuator, with feedback"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the ADC do?",
+          "options": [
+            "converts analogue sensor signals into digital data",
+            "converts digital data into movement",
+            "stores the preset value",
+            "prints the readings"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the control system diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              77.0
+            ],
+            "s": "Sensor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              77.0
+            ],
+            "s": "ADC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Micro-",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "processor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              77.0
+            ],
+            "s": "DAC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              77.0
+            ],
+            "s": "Actuator",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              398,
+              96,
+              398,
+              120,
+              42,
+              120,
+              42,
+              96
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              136
+            ],
+            "s": "feedback",
+            "size": "s",
+            "italic": true
+          }
+        ],
+        "alt": "Control system: sensor, ADC, microprocessor, DAC and actuator, with feedback"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a DAC needed before some actuators?",
+          "options": [
+            "some actuators need an analogue signal",
+            "the sensor needs power",
+            "the microprocessor cannot store data",
+            "to connect to the internet"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Robots are used in manufacturing.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of using robots on a production line?",
+          "options": [
+            "they can work continuously without breaks",
+            "they are cheap to buy",
+            "they can deal with any unexpected problem",
+            "they never need maintenance"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Control systems compare readings with preset values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In an automatic oven, what is the preset value?",
+          "options": [
+            "the temperature chosen by the user",
+            "the current oven temperature",
+            "the time of day",
+            "the oven door position"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Smart traffic lights use sensors.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sensor detects cars waiting at a traffic light?",
+          "options": [
+            "pressure or induction loop sensor in the road",
+            "pH sensor",
+            "humidity sensor",
+            "temperature sensor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Greenhouses can be computer controlled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which sensor would be used to decide when to water plants?",
+          "options": [
+            "moisture sensor",
+            "light sensor",
+            "sound sensor",
+            "infrared motion sensor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Control systems run continuously.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a control system do after switching on an actuator?",
+          "options": [
+            "keeps reading the sensor and repeats the process",
+            "shuts down permanently",
+            "prints a report and stops",
+            "deletes its program"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Feedback keeps conditions steady.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which example shows feedback in a control system?",
+          "options": [
+            "the heater is switched off when the sensor shows the room has reached the preset temperature",
+            "a user typing a document",
+            "a printer running out of paper",
+            "a file being saved"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Burglar alarms are control systems.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which output device is used in a burglar alarm?",
+          "options": [
+            "siren or buzzer",
+            "motion sensor",
+            "keypad",
+            "ADC"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Robots are programmed to repeat tasks.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a disadvantage of robots for a factory?",
+          "options": [
+            "high initial cost",
+            "they work at night",
+            "they give consistent quality",
+            "they work in dangerous areas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Air-conditioning is computer controlled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens if the temperature sensor reads higher than the preset value in an air-conditioned room?",
+          "options": [
+            "the cooling system is switched on",
+            "the heater is switched on",
+            "the system shuts down",
+            "the lights turn off"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sensors measure physical quantities.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is a sensor alone not a control system?",
+          "options": [
+            "it only measures; a processor must decide and actuators must act",
+            "sensors cannot measure temperature",
+            "sensors are output devices",
+            "sensors print results"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-024",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the control system diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              77.0
+            ],
+            "s": "Sensor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              77.0
+            ],
+            "s": "ADC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Micro-",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "processor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              77.0
+            ],
+            "s": "DAC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              77.0
+            ],
+            "s": "Actuator",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              398,
+              96,
+              398,
+              120,
+              42,
+              120,
+              42,
+              96
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              136
+            ],
+            "s": "feedback",
+            "size": "s",
+            "italic": true
+          }
+        ],
+        "alt": "Control system: sensor, ADC, microprocessor, DAC and actuator, with feedback"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which component makes the decisions?",
+          "options": [
+            "microprocessor",
+            "sensor",
+            "actuator",
+            "ADC"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A computer controls the lights in a car park.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how a light sensor and microprocessor switch the lights on.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The light sensor measures light levels and sends readings (via ADC) to the microprocessor."
+            },
+            {
+              "code": "B1",
+              "text": "If the reading is below the preset value, the microprocessor switches the lights on."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Car factories use robots to paint cars.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two advantages of using robots for painting. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Consistent/even finish."
+            },
+            {
+              "code": "B1",
+              "text": "No danger to workers from fumes."
+            },
+            {
+              "code": "B1",
+              "text": "Work 24/7."
+            },
+            {
+              "code": "B1",
+              "text": "Less paint wasted."
+            },
+            {
+              "code": "B1",
+              "text": "Faster."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "Robots replace some factory workers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two disadvantages for the workers. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Job losses."
+            },
+            {
+              "code": "B1",
+              "text": "Deskilling."
+            },
+            {
+              "code": "B1",
+              "text": "Need to retrain."
+            },
+            {
+              "code": "B1",
+              "text": "Jobs become boring/supervisory."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A burglar alarm system is computer controlled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how it works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Motion/door sensors send data to the microprocessor when the alarm is set."
+            },
+            {
+              "code": "B1",
+              "text": "If a sensor is triggered, the microprocessor sounds the siren/alerts the owner."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Control systems use a preset value.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the role of the preset value in a heating system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is the required temperature stored by the system."
+            },
+            {
+              "code": "B1",
+              "text": "Sensor readings are compared with it to decide whether to switch the heater on or off."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Smart traffic lights respond to traffic.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two benefits of smart traffic lights. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Shorter waiting times."
+            },
+            {
+              "code": "B1",
+              "text": "Less congestion/pollution."
+            },
+            {
+              "code": "B1",
+              "text": "Give priority to emergency vehicles/buses."
+            },
+            {
+              "code": "B1",
+              "text": "Adapt to busy times."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Washing machines are computer controlled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a sensor helps the machine fill with the right amount of water.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A water level/pressure sensor measures the level."
+            },
+            {
+              "code": "B1",
+              "text": "When the preset level is reached, the microprocessor closes the valve."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows the parts of a computer control system.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              77.0
+            ],
+            "s": "Sensor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              77.0
+            ],
+            "s": "ADC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Micro-",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "processor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              77.0
+            ],
+            "s": "DAC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              77.0
+            ],
+            "s": "Actuator",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              398,
+              96,
+              398,
+              120,
+              42,
+              120,
+              42,
+              96
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              136
+            ],
+            "s": "feedback",
+            "size": "s",
+            "italic": true
+          }
+        ],
+        "alt": "Control system: sensor, ADC, microprocessor, DAC and actuator, with feedback"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the ADC is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The sensor gives an analogue signal but the microprocessor needs digital data."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one example of an actuator.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Motor; heater; pump; valve; buzzer; light"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what the feedback arrow shows.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The actuator changes conditions, which the sensor measures again so the system keeps adjusting."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A computer controls a greenhouse.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two sensors it would use. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature."
+            },
+            {
+              "code": "B1",
+              "text": "Light."
+            },
+            {
+              "code": "B1",
+              "text": "Moisture."
+            },
+            {
+              "code": "B1",
+              "text": "Humidity."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two actuators it would use. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Heater."
+            },
+            {
+              "code": "B1",
+              "text": "Motor to open windows."
+            },
+            {
+              "code": "B1",
+              "text": "Sprinklers/pump."
+            },
+            {
+              "code": "B1",
+              "text": "Lights."
+            },
+            {
+              "code": "B1",
+              "text": "Fans."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An automatic barrier controls entry to a car park.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how sensors detect a car.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A pressure/induction loop or infrared sensor detects the car at the barrier."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the barrier is raised and lowered. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "After a valid ticket/number plate is read, the microprocessor sends a signal to a motor to raise the barrier."
+            },
+            {
+              "code": "B1",
+              "text": "A sensor detects the car has passed and the barrier is lowered."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chemical factory uses robots.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons for using robots in a chemical factory. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Dangerous chemicals/fumes."
+            },
+            {
+              "code": "B1",
+              "text": "Precise measurements."
+            },
+            {
+              "code": "B1",
+              "text": "Work continuously."
+            },
+            {
+              "code": "B1",
+              "text": "No human health risk."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one reason humans are still needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To program/maintain/supervise robots and deal with unexpected problems"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A computer controls the temperature of a fish tank.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens if the water is too warm.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The microprocessor compares the reading with the preset; switches the heater off (or cooler on)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this process repeats continuously.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Conditions change, so readings must be checked all the time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Classify each device as a sensor or an actuator.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Motor",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Actuator"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Thermistor/temperature sensor",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sensor"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Heater",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Actuator"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Automatic doors open when someone approaches.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the sensor used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Infrared/motion sensor (or pressure mat)"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the actuator used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Motor"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens when no one is detected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "After a set time the microprocessor tells the motor to close the doors."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A farmer is considering a computer-controlled irrigation system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two advantages. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Waters only when needed/saves water."
+            },
+            {
+              "code": "B1",
+              "text": "Works without farmer."
+            },
+            {
+              "code": "B1",
+              "text": "Accurate."
+            },
+            {
+              "code": "B1",
+              "text": "Can be monitored remotely."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Expensive to install; sensor failure could damage crops; needs maintenance/power"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A street lighting system is computer controlled.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how it decides when to switch on.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The light sensor reading falls below the preset value at dusk."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one benefit of computer control over a timer.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Responds to actual light levels, e.g. on dark cloudy days/changing seasons"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Robots are used in warehouses to pick items.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage for the company.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster/24-hour picking; fewer errors; lower wage costs"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one effect on employment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer picking jobs; new jobs maintaining robots"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A microprocessor controls an air-conditioning unit.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the role of the temperature sensor.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measures room temperature and sends readings to the microprocessor."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the unit does not switch on and off every second.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A range/tolerance is used around the preset value to avoid constant switching."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Robotic arms are used in car assembly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two tasks a robotic arm could do. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Welding."
+            },
+            {
+              "code": "B1",
+              "text": "Painting."
+            },
+            {
+              "code": "B1",
+              "text": "Lifting heavy parts."
+            },
+            {
+              "code": "B1",
+              "text": "Fitting windscreens."
+            },
+            {
+              "code": "B1",
+              "text": "Tightening bolts."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why robots give consistent quality.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They repeat the programmed movements exactly each time."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-044",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Control systems need to act on readings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the microprocessor do with each sensor reading?",
+          "options": [
+            "compares it with the preset value",
+            "prints it on paper",
+            "converts it into an analogue signal",
+            "deletes it immediately"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "An oven keeps a steady temperature using computer control.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how it uses feedback.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The temperature sensor keeps measuring after the heater changes the temperature."
+            },
+            {
+              "code": "B1",
+              "text": "The heater is switched on/off as needed to stay at the preset temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the control system diagram.",
+      "diagram": {
+        "kind": "figure",
+        "w": 440,
+        "h": 150,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              10.0,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              42.4,
+              77.0
+            ],
+            "s": "Sensor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              74.8,
+              73,
+              98.8,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              98.8,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              131.2,
+              77.0
+            ],
+            "s": "ADC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              163.6,
+              73,
+              187.6,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              187.6,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              70.5
+            ],
+            "s": "Micro-",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              220.0,
+              83.5
+            ],
+            "s": "processor",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              252.4,
+              73,
+              276.4,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              276.4,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              308.8,
+              77.0
+            ],
+            "s": "DAC",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              341.2,
+              73,
+              365.2,
+              73
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "rect",
+            "p": [
+              365.2,
+              50,
+              64.8,
+              46
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              397.6,
+              77.0
+            ],
+            "s": "Actuator",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              398,
+              96,
+              398,
+              120,
+              42,
+              120,
+              42,
+              96
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              220,
+              136
+            ],
+            "s": "feedback",
+            "size": "s",
+            "italic": true
+          }
+        ],
+        "alt": "Control system: sensor, ADC, microprocessor, DAC and actuator, with feedback"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the part that measures conditions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sensor"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the part that changes conditions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Actuator"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Robots can work in hazardous places.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a suitable use of a robot?",
+          "options": [
+            "inspecting the inside of a nuclear reactor",
+            "comforting a hospital patient",
+            "judging an art competition",
+            "negotiating a contract"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-048",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sensors send continuous readings.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of signal does a temperature sensor usually produce?",
+          "options": [
+            "analogue",
+            "digital text",
+            "a printed number",
+            "a barcode"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A computer controls the water level in a reservoir.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how the system works.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A level sensor sends readings to the microprocessor, which compares them with preset limits."
+            },
+            {
+              "code": "B1",
+              "text": "If too high, it opens a valve/sluice gate using an actuator; if too low, it closes it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hospital uses robots to deliver medicines.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Staff freed for patient care; deliveries tracked; work 24/7"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Expensive; may get stuck/need maintenance; cannot deal with unexpected situations"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-6.3-051",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Control systems use actuators.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which actuator would open a greenhouse window?",
+          "options": [
+            "motor",
+            "temperature sensor",
+            "light sensor",
+            "keyboard"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

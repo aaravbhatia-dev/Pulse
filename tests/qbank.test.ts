@@ -3,13 +3,13 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { checkBank } from '../lib/qbank/checks';
-import { buildMatchSim, buildTopicDrill, buildWarmUp, inferMarkLossTags, setResult, topicReviews, weakTopics } from '../lib/qbank/drills';
+import { buildMatchSim, buildTopicDrill, buildWarmUp, inferMarkLossTags, paperTarget, setResult, topicReviews, weakTopics } from '../lib/qbank/drills';
 import { evalRpn, toRpn } from '../lib/qbank/expr';
 import { markQuestion } from '../lib/qbank/marking';
 import { numericCorrect, parseNumber } from '../lib/qbank/numeric';
 import { redoEntries, splitRedo } from '../lib/qbank/redo';
 import { estimateGrade, gradeForPaper, subjectReference } from '../lib/qbank/reference';
-import { allocate, pickQuickQuiz, pickTopicSet, planMock, styleOf } from '../lib/qbank/sets';
+import { allocate, inTopics, paperAccepts, pickQuickQuiz, pickTopicSet, planMock, seededRandom, styleOf, topicNumber } from '../lib/qbank/sets';
 import { fromRow, toRow } from '../lib/qbank/split';
 import { fillText, formatValue, optionOrder, templateValues } from '../lib/qbank/template';
 import type { QuestionAttempt, QuestionDoc, QuestionFile, TemplateSpec } from '../lib/qbank/types';
@@ -182,6 +182,61 @@ test('set builders mix types, respect tiers and wait for coverage before mocks',
   assert.equal(planMock(oneTopic, { code: '0625/22', name: 'P2', minutes: 45, tier: 'extended', format: 'mcq', questions: 40 }, weights).questions, null);
   const slots = allocate({ a: 1, b: 2, c: 3 }, 40);
   assert.equal(Object.values(slots).reduce((s, n) => s + n, 0), 40);
+});
+
+test('Match Sims: every subject has papers with the real structure, built to the real total', () => {
+  const bank = loadBank();
+  const subjects = ['0417', '0450', '0500', '0520', '0530', '0580', '0607', '0610', '0620', '0625'] as const;
+  for (const subject of subjects) {
+    const ref = subjectReference(subject);
+    assert.ok(ref, `${subject} has a reference file`);
+    const own = bank.filter((q) => q.subject === subject);
+    const topics = new Set(own.map((q) => q.topicId));
+    for (const id of Object.keys(ref!.topicWeights)) assert.ok(topics.has(id), `${subject}: weight for unknown topic ${id}`);
+    for (const code of Object.keys(ref!.gradeThresholds?.papers ?? {})) assert.ok(ref!.papers.some((p) => p.code === code), `${subject}: thresholds for unknown paper ${code}`);
+    for (const paper of ref!.papers) {
+      const plan = buildMatchSim(own, paper, ref!.topicWeights, { kind: 'syllabus' }, seededRandom(3));
+      // The seven newer subjects all have enough questions for whole-syllabus papers.
+      if (!['0610', '0620', '0625'].includes(subject)) assert.ok(plan.questions, `${paper.code}: ${plan.reason}`);
+      if (!plan.questions) continue;
+      assert.ok(plan.questions.every((q) => paperAccepts(paper, q)), `${paper.code}: only questions the paper can use`);
+      assert.equal(new Set(plan.questions.map((q) => q.id)).size, plan.questions.length, `${paper.code}: no repeats`);
+      if (!paper.sections && paper.format !== 'mcq') {
+        assert.ok(Math.abs(plan.marks - paperTarget(paper)) <= 3 && !plan.short, `${paper.code}: ${plan.marks} of ${paperTarget(paper)} marks`);
+        assert.equal(plan.minutes, paper.minutes);
+      }
+    }
+  }
+
+  // ICT Paper 3 stays on spreadsheets, websites and the skills they use; no multiple choice.
+  const ict = subjectReference('0417')!;
+  const p3 = buildMatchSim(bank.filter((q) => q.subject === '0417'), ict.papers.find((p) => p.code === '0417/32')!, ict.topicWeights, { kind: 'syllabus' }, seededRandom(5));
+  assert.ok(p3.questions!.every((q) => inTopics(q.topicId, ['11', '12', '16', '20', '21']) && q.type !== 'mcq'));
+  assert.ok(p3.questions!.some((q) => inTopics(q.topicId, ['20'])) && p3.questions!.some((q) => inTopics(q.topicId, ['21'])));
+
+  // English Paper 1 is built question by question in paper order; Paper 2 is one directed writing task and one composition.
+  const english = subjectReference('0500')!;
+  const own = bank.filter((q) => q.subject === '0500');
+  const reading = buildMatchSim(own, english.papers.find((p) => p.code === '0500/12')!, english.topicWeights, { kind: 'syllabus' }, seededRandom(7));
+  assert.ok(reading.questions && !reading.short && Math.abs(reading.marks - 80) <= 3, `English Paper 1: ${reading.marks} marks`);
+  const chapters = reading.questions.map((q) => Number(topicNumber(q.topicId).split('.')[0]));
+  assert.deepEqual(chapters, [...chapters].sort((a, b) => a - b), 'sections come in paper order');
+  assert.ok(chapters.every((c) => c <= 4), 'no writing-paper questions on the reading paper');
+  const writing = buildMatchSim(own, english.papers.find((p) => p.code === '0500/22')!, english.topicWeights, { kind: 'syllabus' }, seededRandom(7));
+  assert.equal(writing.questions?.length, 2);
+  assert.ok(writing.questions!.every((q) => q.type === 'writing'));
+  assert.ok(inTopics(writing.questions![0].topicId, ['5']) && inTopics(writing.questions![1].topicId, ['6.1', '6.2']));
+  assert.ok(!writing.short && writing.minutes === 120);
+  assert.equal(gradeForPaper('0500', '0500/22', 8, writing.marks), null, 'no grade for a paper without published-scale marks');
+
+  // Language Writing papers use writing tasks only; Reading papers never do.
+  const french = subjectReference('0520')!;
+  const fr = bank.filter((q) => q.subject === '0520');
+  const frWriting = buildMatchSim(fr, french.papers.find((p) => p.code === '0520/42')!, french.topicWeights, { kind: 'syllabus' }, seededRandom(2));
+  const frReading = buildMatchSim(fr, french.papers.find((p) => p.code === '0520/22')!, french.topicWeights, { kind: 'syllabus' }, seededRandom(2));
+  assert.ok(frWriting.questions!.every((q) => q.type === 'writing') && frReading.questions!.every((q) => q.type !== 'writing'));
+  assert.equal(estimateGrade('0520', '0520/22', 100), 'A');
+  assert.equal(estimateGrade('0580', '0580/42', 46), 'C');
 });
 
 test('Training drills: Warm-Up starts with Redo, Drill stays on topic, Match Sim keeps the paper structure', () => {

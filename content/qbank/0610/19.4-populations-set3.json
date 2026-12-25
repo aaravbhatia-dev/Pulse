@@ -1,0 +1,2586 @@
+{
+  "subject": "0610",
+  "topicId": "0610-19.4",
+  "questions": [
+    {
+      "id": "0610-19.4-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the number of sheep after they were introduced to an island.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / years",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "number of sheep",
+          "min": 0,
+          "max": 1800,
+          "step": 300
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                10,
+                70
+              ],
+              [
+                15,
+                150
+              ],
+              [
+                20,
+                380
+              ],
+              [
+                25,
+                800
+              ],
+              [
+                30,
+                1250
+              ],
+              [
+                35,
+                1450
+              ],
+              [
+                40,
+                1500
+              ],
+              [
+                50,
+                1520
+              ],
+              [
+                60,
+                1500
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Sheep introduced to an island with no predators."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "During which period is the population in the exponential (log) phase?",
+          "options": [
+            "15–30 years",
+            "0–10 years",
+            "40–60 years",
+            "30–40 years"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the number of sheep after they were introduced to an island.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / years",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "number of sheep",
+          "min": 0,
+          "max": 1800,
+          "step": 300
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                10,
+                70
+              ],
+              [
+                15,
+                150
+              ],
+              [
+                20,
+                380
+              ],
+              [
+                25,
+                800
+              ],
+              [
+                30,
+                1250
+              ],
+              [
+                35,
+                1450
+              ],
+              [
+                40,
+                1500
+              ],
+              [
+                50,
+                1520
+              ],
+              [
+                60,
+                1500
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Sheep introduced to an island with no predators."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the population stop increasing after about 40 years?",
+          "options": [
+            "Birth rate equals death rate because of limited food.",
+            "All the sheep die.",
+            "Predators were introduced.",
+            "The sheep stop reproducing completely."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the world human population.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1000,
+          "max": 2000,
+          "step": 200
+        },
+        "y": {
+          "label": "world human population / billions",
+          "min": 0,
+          "max": 7,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1000,
+                0.3
+              ],
+              [
+                1200,
+                0.4
+              ],
+              [
+                1400,
+                0.35
+              ],
+              [
+                1600,
+                0.55
+              ],
+              [
+                1800,
+                1.0
+              ],
+              [
+                1900,
+                1.6
+              ],
+              [
+                1950,
+                2.5
+              ],
+              [
+                2000,
+                6.1
+              ]
+            ],
+            "style": "curve"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When did the population first reach 1 billion?",
+          "options": [
+            "about 1800",
+            "about 1000",
+            "about 1950",
+            "about 2000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the numbers of hares and lynx over 30 years.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1900,
+          "max": 1930,
+          "step": 5
+        },
+        "y": {
+          "label": "number of animals / thousands",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1900,
+                20
+              ],
+              [
+                1903,
+                60
+              ],
+              [
+                1905,
+                100
+              ],
+              [
+                1907,
+                120
+              ],
+              [
+                1909,
+                60
+              ],
+              [
+                1911,
+                20
+              ],
+              [
+                1913,
+                30
+              ],
+              [
+                1915,
+                80
+              ],
+              [
+                1917,
+                130
+              ],
+              [
+                1919,
+                70
+              ],
+              [
+                1921,
+                20
+              ],
+              [
+                1925,
+                60
+              ],
+              [
+                1927,
+                110
+              ],
+              [
+                1930,
+                40
+              ]
+            ],
+            "style": "curve",
+            "label": "hares"
+          },
+          {
+            "points": [
+              [
+                1900,
+                10
+              ],
+              [
+                1904,
+                20
+              ],
+              [
+                1906,
+                40
+              ],
+              [
+                1908,
+                60
+              ],
+              [
+                1910,
+                40
+              ],
+              [
+                1912,
+                15
+              ],
+              [
+                1914,
+                15
+              ],
+              [
+                1916,
+                35
+              ],
+              [
+                1918,
+                65
+              ],
+              [
+                1920,
+                45
+              ],
+              [
+                1922,
+                15
+              ],
+              [
+                1926,
+                30
+              ],
+              [
+                1928,
+                55
+              ],
+              [
+                1930,
+                30
+              ]
+            ],
+            "style": "curve",
+            "label": "lynx"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why do lynx numbers rise after hare numbers rise?",
+          "options": [
+            "More food is available for the lynx.",
+            "Lynx eat grass.",
+            "Hares eat lynx.",
+            "Lynx numbers are not linked to hares."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows daisies counted in ten 1 m² quadrats in a 50 m × 40 m field.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "quadrat",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "rows": [
+          [
+            "number of daisies",
+            "3",
+            "0",
+            "5",
+            "2",
+            "4",
+            "1",
+            "0",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Daisies counted in ten 1 m² quadrats placed randomly in a 50 m × 40 m field"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the estimated number of daisies in the field?",
+          "options": [
+            "5200",
+            "2600",
+            "26",
+            "2000"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ecologists study groups of organisms.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a population?",
+          "options": [
+            "a group of organisms of one species living in the same area at the same time",
+            "all the species in an area",
+            "the living and non-living parts of an area",
+            "organisms that can interbreed anywhere"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An ecosystem has many parts.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a community?",
+          "options": [
+            "all the populations of different species in an ecosystem",
+            "one species in an area",
+            "the non-living parts of an area",
+            "a group of food chains"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Several factors affect population growth.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which factor would increase the growth rate of a population?",
+          "options": [
+            "more food supply",
+            "more predators",
+            "more disease",
+            "more competition"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The human population has increased rapidly.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the main reason?",
+          "options": [
+            "improved medicine and food supply reduced the death rate",
+            "the birth rate fell",
+            "more predators",
+            "less food"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-020",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A population grows in a sigmoid pattern.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What happens in the lag phase?",
+          "options": [
+            "The population grows slowly as organisms adapt and mature.",
+            "The population falls.",
+            "Birth rate equals death rate.",
+            "The population grows at its fastest rate."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An ecosystem includes living and non-living things.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is an ecosystem?",
+          "options": [
+            "a unit containing the community of organisms and their environment, interacting together",
+            "a single population",
+            "only the non-living factors",
+            "a food chain"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Yeast is grown in a flask of sugar solution.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What causes the death phase?",
+          "options": [
+            "Food runs out and toxic waste builds up.",
+            "Too much food.",
+            "The yeast stops respiring for no reason.",
+            "Predators arrive."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-023",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the number of sheep after they were introduced to an island with no predators.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / years",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "number of sheep",
+          "min": 0,
+          "max": 1800,
+          "step": 300
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                10,
+                70
+              ],
+              [
+                15,
+                150
+              ],
+              [
+                20,
+                380
+              ],
+              [
+                25,
+                800
+              ],
+              [
+                30,
+                1250
+              ],
+              [
+                35,
+                1450
+              ],
+              [
+                40,
+                1500
+              ],
+              [
+                50,
+                1520
+              ],
+              [
+                60,
+                1500
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Sheep introduced to an island with no predators."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name the phases of growth shown.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lag phase (0–10 years)."
+            },
+            {
+              "code": "B1",
+              "text": "Exponential (log) phase (15–30 years)."
+            },
+            {
+              "code": "B1",
+              "text": "Stationary phase (40–60 years)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the shape of the curve in the stationary phase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food/space is limited, so birth rate equals death rate."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the world human population from 1000 to 2000.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1000,
+          "max": 2000,
+          "step": 200
+        },
+        "y": {
+          "label": "world human population / billions",
+          "min": 0,
+          "max": 7,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1000,
+                0.3
+              ],
+              [
+                1200,
+                0.4
+              ],
+              [
+                1400,
+                0.35
+              ],
+              [
+                1600,
+                0.55
+              ],
+              [
+                1800,
+                1.0
+              ],
+              [
+                1900,
+                1.6
+              ],
+              [
+                1950,
+                2.5
+              ],
+              [
+                2000,
+                6.1
+              ]
+            ],
+            "style": "curve"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the change in population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Very slow growth until about 1600."
+            },
+            {
+              "code": "B1",
+              "text": "Very rapid increase after 1800, from 1 to 6.1 billion."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the rapid increase after 1900.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Better medicine/vaccines and hygiene reduced deaths."
+            },
+            {
+              "code": "B1",
+              "text": "Improved food supply / agriculture."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the numbers of hares and lynx over 30 years.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1900,
+          "max": 1930,
+          "step": 5
+        },
+        "y": {
+          "label": "number of animals / thousands",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1900,
+                20
+              ],
+              [
+                1903,
+                60
+              ],
+              [
+                1905,
+                100
+              ],
+              [
+                1907,
+                120
+              ],
+              [
+                1909,
+                60
+              ],
+              [
+                1911,
+                20
+              ],
+              [
+                1913,
+                30
+              ],
+              [
+                1915,
+                80
+              ],
+              [
+                1917,
+                130
+              ],
+              [
+                1919,
+                70
+              ],
+              [
+                1921,
+                20
+              ],
+              [
+                1925,
+                60
+              ],
+              [
+                1927,
+                110
+              ],
+              [
+                1930,
+                40
+              ]
+            ],
+            "style": "curve",
+            "label": "hares"
+          },
+          {
+            "points": [
+              [
+                1900,
+                10
+              ],
+              [
+                1904,
+                20
+              ],
+              [
+                1906,
+                40
+              ],
+              [
+                1908,
+                60
+              ],
+              [
+                1910,
+                40
+              ],
+              [
+                1912,
+                15
+              ],
+              [
+                1914,
+                15
+              ],
+              [
+                1916,
+                35
+              ],
+              [
+                1918,
+                65
+              ],
+              [
+                1920,
+                45
+              ],
+              [
+                1922,
+                15
+              ],
+              [
+                1926,
+                30
+              ],
+              [
+                1928,
+                55
+              ],
+              [
+                1930,
+                30
+              ]
+            ],
+            "style": "curve",
+            "label": "lynx"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the relationship between the two populations.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both rise and fall in cycles."
+            },
+            {
+              "code": "B1",
+              "text": "Lynx peaks come shortly after hare peaks."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the hare population falls after a peak.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More lynx eat more hares / hares run out of food."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the lynx population then falls.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer hares, so less food for lynx."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows daisies counted in ten randomly placed 1 m² quadrats in a 50 m × 40 m field.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "quadrat",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "rows": [
+          [
+            "number of daisies",
+            "3",
+            "0",
+            "5",
+            "2",
+            "4",
+            "1",
+            "0",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Daisies counted in ten 1 m² quadrats placed randomly in a 50 m × 40 m field"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean number of daisies per quadrat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "26 ÷ 10 = 2.6."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the total number of daisies in the field.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Area = 2000 m²; 2.6 × 2000 = 5200."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the quadrats are placed randomly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To avoid bias / get a representative sample."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Population size depends on several factors.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "State four factors that affect the rate of population growth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food supply."
+            },
+            {
+              "code": "B1",
+              "text": "Competition."
+            },
+            {
+              "code": "B1",
+              "text": "Predation."
+            },
+            {
+              "code": "B1",
+              "text": "Disease."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Ecologists use several terms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Define community and ecosystem.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Community: all the populations of different species in an ecosystem."
+            },
+            {
+              "code": "B1",
+              "text": "Ecosystem: a unit containing the community and its environment, interacting together."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Bacteria introduced into fresh nutrient broth grow slowly at first.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why there is a lag phase.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bacteria are adjusting / making enzymes before reproducing quickly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why growth is then exponential.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plenty of food and space; each cell divides repeatedly."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A disease kills many rabbits in an area.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the effect on the population of foxes that eat rabbits.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fox population decreases – less food."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the effect on grass.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grass increases – fewer rabbits eating it."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Two species of barnacle compete for space on rocks.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how competition affects population growth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Limited resources (space/food)."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer individuals survive and reproduce."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-032",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows the number of sheep after they were introduced to an island.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / years",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "number of sheep",
+          "min": 0,
+          "max": 1800,
+          "step": 300
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                10,
+                70
+              ],
+              [
+                15,
+                150
+              ],
+              [
+                20,
+                380
+              ],
+              [
+                25,
+                800
+              ],
+              [
+                30,
+                1250
+              ],
+              [
+                35,
+                1450
+              ],
+              [
+                40,
+                1500
+              ],
+              [
+                50,
+                1520
+              ],
+              [
+                60,
+                1500
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Sheep introduced to an island with no predators."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what would happen to the sheep population if a predator were introduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Population would fall to a lower level and may fluctuate."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of increase between 20 and 30 years.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(1250 − 380) ÷ 10 = 87 sheep per year."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A population is studied.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is meant by a population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A group of organisms of one species living in the same area at the same time."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-034",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The human population puts pressure on the environment.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1000,
+          "max": 2000,
+          "step": 200
+        },
+        "y": {
+          "label": "world human population / billions",
+          "min": 0,
+          "max": 7,
+          "step": 1
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1000,
+                0.3
+              ],
+              [
+                1200,
+                0.4
+              ],
+              [
+                1400,
+                0.35
+              ],
+              [
+                1600,
+                0.55
+              ],
+              [
+                1800,
+                1.0
+              ],
+              [
+                1900,
+                1.6
+              ],
+              [
+                1950,
+                2.5
+              ],
+              [
+                2000,
+                6.1
+              ]
+            ],
+            "style": "curve"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two effects of the increasing human population on the environment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More land cleared for farming/housing (habitat destruction)."
+            },
+            {
+              "code": "B1",
+              "text": "More pollution / use of resources."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-035",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows hares and lynx over 30 years.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1900,
+          "max": 1930,
+          "step": 5
+        },
+        "y": {
+          "label": "number of animals / thousands",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1900,
+                20
+              ],
+              [
+                1903,
+                60
+              ],
+              [
+                1905,
+                100
+              ],
+              [
+                1907,
+                120
+              ],
+              [
+                1909,
+                60
+              ],
+              [
+                1911,
+                20
+              ],
+              [
+                1913,
+                30
+              ],
+              [
+                1915,
+                80
+              ],
+              [
+                1917,
+                130
+              ],
+              [
+                1919,
+                70
+              ],
+              [
+                1921,
+                20
+              ],
+              [
+                1925,
+                60
+              ],
+              [
+                1927,
+                110
+              ],
+              [
+                1930,
+                40
+              ]
+            ],
+            "style": "curve",
+            "label": "hares"
+          },
+          {
+            "points": [
+              [
+                1900,
+                10
+              ],
+              [
+                1904,
+                20
+              ],
+              [
+                1906,
+                40
+              ],
+              [
+                1908,
+                60
+              ],
+              [
+                1910,
+                40
+              ],
+              [
+                1912,
+                15
+              ],
+              [
+                1914,
+                15
+              ],
+              [
+                1916,
+                35
+              ],
+              [
+                1918,
+                65
+              ],
+              [
+                1920,
+                45
+              ],
+              [
+                1922,
+                15
+              ],
+              [
+                1926,
+                30
+              ],
+              [
+                1928,
+                55
+              ],
+              [
+                1930,
+                30
+              ]
+            ],
+            "style": "curve",
+            "label": "lynx"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one factor other than predation that might cause hare numbers to fall.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food shortage / disease."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the lynx population is always smaller than the hare population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy is lost between trophic levels, so fewer predators can be supported."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student uses quadrats to estimate a population of plants.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why many quadrats are used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To get a more reliable/representative mean."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why quadrats are not suitable for counting animals such as rabbits.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rabbits move around."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student estimates the number of buttercups in a field.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "quadrat",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "rows": [
+          [
+            "number of daisies",
+            "3",
+            "0",
+            "5",
+            "2",
+            "4",
+            "1",
+            "0",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Daisies counted in ten 1 m² quadrats placed randomly in a 50 m × 40 m field"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she uses quadrats.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mark out the field with tape measures and use random numbers for coordinates."
+            },
+            {
+              "code": "B1",
+              "text": "Place a 1 m² quadrat at each coordinate and count buttercups."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat for at least 10 quadrats."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how she calculates the total population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mean per m² × area of the field."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows daisies counted in ten quadrats.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "quadrat",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "rows": [
+          [
+            "number of daisies",
+            "3",
+            "0",
+            "5",
+            "2",
+            "4",
+            "1",
+            "0",
+            "6",
+            "3",
+            "2"
+          ]
+        ],
+        "caption": "Daisies counted in ten 1 m² quadrats placed randomly in a 50 m × 40 m field"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Identify the median number of daisies per quadrat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2.5."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why some quadrats had no daisies.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uneven distribution / shade / trampling."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "Yeast cells were counted in a flask each day.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "yeast cells / millions per cm³",
+            "1",
+            "2",
+            "6",
+            "20",
+            "45",
+            "52",
+            "53"
+          ]
+        ],
+        "caption": "Yeast growth"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a graph of the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Label the lag, exponential and stationary phases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lag: days 0–1; exponential: days 2–4; stationary: days 5–6."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student counts yeast cells using a microscope and a counting slide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe why the yeast culture is mixed before each sample.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the cells are evenly spread and the sample is representative."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the culture may need diluting later in the experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too many cells to count accurately."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student placed quadrats only near the gate of a field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the estimate may be inaccurate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Not random – area near the gate may be trampled or different."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use random coordinates across the whole field."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-042",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows the number of sheep after they were introduced to an island.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / years",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "number of sheep",
+          "min": 0,
+          "max": 1800,
+          "step": 300
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                5,
+                40
+              ],
+              [
+                10,
+                70
+              ],
+              [
+                15,
+                150
+              ],
+              [
+                20,
+                380
+              ],
+              [
+                25,
+                800
+              ],
+              [
+                30,
+                1250
+              ],
+              [
+                35,
+                1450
+              ],
+              [
+                40,
+                1500
+              ],
+              [
+                50,
+                1520
+              ],
+              [
+                60,
+                1500
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Sheep introduced to an island with no predators."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the carrying capacity of the island.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 1500 sheep."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the factor most likely to limit the population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Food (grass) supply."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Students work in a field when sampling.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stay in groups / wash hands / watch for animals or water."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-044",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student counted 18 dandelions in five 0.25 m² quadrats.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the mean number of dandelions per m².",
+          "answer": 14.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "18 ÷ (5 × 0.25)"
+            },
+            {
+              "code": "A1",
+              "text": "14.4 per m²"
+            }
+          ],
+          "working": "18 ÷ (5 × 0.25) = 14.4 per m²",
+          "unit": "per m²"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the number of duckweed plants on a pond each week.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "number of plants",
+            "10",
+            "20",
+            "60",
+            "200",
+            "380",
+            "400"
+          ]
+        ],
+        "caption": "Duckweed"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the pattern of growth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Slow at first, then rapid, then levelling off at about 400."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why growth stops.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pond surface is covered – no more space/light."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the duckweed investigation, the pond is kept in the same place each week.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one variable that should stay the same.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light / temperature / nutrients."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Birth and death rates of a country are shown for two years.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1950",
+          "2000"
+        ],
+        "rows": [
+          [
+            "births per 1000 people",
+            "40",
+            "25"
+          ],
+          [
+            "deaths per 1000 people",
+            "20",
+            "10"
+          ]
+        ],
+        "caption": "Birth and death rates"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the change in the natural increase between the two years.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1950: 40 − 20 = 20; 2000: 25 − 10 = 15; fell by 5 per 1000."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the death rate fell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Better healthcare / food / sanitation."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student investigates competition by growing cress seeds at different densities.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict how density affects the mean mass of each seedling.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Higher density – smaller mean mass."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain your prediction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More competition for light, water and minerals."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-19.4-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the numbers of hares and lynx over 30 years.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 1900,
+          "max": 1930,
+          "step": 5
+        },
+        "y": {
+          "label": "number of animals / thousands",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                1900,
+                20
+              ],
+              [
+                1903,
+                60
+              ],
+              [
+                1905,
+                100
+              ],
+              [
+                1907,
+                120
+              ],
+              [
+                1909,
+                60
+              ],
+              [
+                1911,
+                20
+              ],
+              [
+                1913,
+                30
+              ],
+              [
+                1915,
+                80
+              ],
+              [
+                1917,
+                130
+              ],
+              [
+                1919,
+                70
+              ],
+              [
+                1921,
+                20
+              ],
+              [
+                1925,
+                60
+              ],
+              [
+                1927,
+                110
+              ],
+              [
+                1930,
+                40
+              ]
+            ],
+            "style": "curve",
+            "label": "hares"
+          },
+          {
+            "points": [
+              [
+                1900,
+                10
+              ],
+              [
+                1904,
+                20
+              ],
+              [
+                1906,
+                40
+              ],
+              [
+                1908,
+                60
+              ],
+              [
+                1910,
+                40
+              ],
+              [
+                1912,
+                15
+              ],
+              [
+                1914,
+                15
+              ],
+              [
+                1916,
+                35
+              ],
+              [
+                1918,
+                65
+              ],
+              [
+                1920,
+                45
+              ],
+              [
+                1922,
+                15
+              ],
+              [
+                1926,
+                30
+              ],
+              [
+                1928,
+                55
+              ],
+              [
+                1930,
+                30
+              ]
+            ],
+            "style": "curve",
+            "label": "lynx"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which year were hare numbers highest?",
+          "options": [
+            "1917",
+            "1907",
+            "1927",
+            "1911"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-19.4-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A new disease spreads through a population of deer.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how disease can limit population growth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases the death rate."
+            },
+            {
+              "code": "B1",
+              "text": "Spreads more easily when the population is dense."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "subject": "0625",
+  "topicId": "0625-6.2.1",
+  "questions": [
+    {
+      "id": "0625-6.2.1-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun is a medium-sized star.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What are its two main elements?",
+          "options": [
+            "hydrogen and helium",
+            "oxygen and carbon",
+            "iron and nickel",
+            "nitrogen and oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Describe"
+      ],
+      "stem": "The Sun produces energy in its core.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the process that releases energy in the Sun.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "nuclear fusion"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe this process.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hydrogen nuclei join (fuse) to form helium nuclei, releasing large amounts of energy."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Most of the energy from the Sun is radiated in a few regions of the electromagnetic spectrum.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which three regions carry most of the Sun’s radiated energy?",
+          "options": [
+            "infrared, visible light and ultraviolet",
+            "radio waves, microwaves and infrared",
+            "ultraviolet, X-rays and gamma rays",
+            "microwaves, visible light and X-rays"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Light takes about 500 s to travel from the Sun to the Earth. The speed of light is 3.0 × 10⁸ m/s.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the approximate distance from the Sun to the Earth?",
+          "options": [
+            "1.5 × 10¹¹ m",
+            "1.5 × 10⁸ m",
+            "6.0 × 10⁵ m",
+            "1.5 × 10¹⁴ m"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Life on Earth depends on the Sun.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two ways that the Sun is important for life on Earth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Light energy for photosynthesis (food chains)."
+            },
+            {
+              "code": "B1",
+              "text": "Infrared keeps the Earth warm enough for liquid water / drives the weather and water cycle."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-6.2.1-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The Sun has been shining steadily for about 4.6 billion years.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the Sun is stable and neither collapses nor expands.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gravity pulls the Sun’s matter inwards."
+            },
+            {
+              "code": "B1",
+              "text": "The outward pressure from the very hot gas (radiation from fusion) balances it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "subject": "0620",
+  "topicId": "0620-7.3",
+  "questions": [
+    {
+      "id": "0620-7.3-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to make pure, dry crystals of copper(II) sulfate from copper(II) oxide and dilute sulfuric acid.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Describe how she makes the crystals. Include the reason for each step.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Warm the acid and add copper(II) oxide a little at a time, stirring, until some solid remains (excess, so all the acid reacts)."
+            },
+            {
+              "code": "B1",
+              "text": "Filter to remove the excess copper(II) oxide."
+            },
+            {
+              "code": "B1",
+              "text": "Heat the filtrate to the point of crystallisation (crystals form on a cold glass rod), then leave to cool."
+            },
+            {
+              "code": "B1",
+              "text": "Filter off the crystals, wash with a little cold water and dry between filter papers."
+            }
+          ],
+          "lines": 8
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-7.3-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student wants to prepare sodium chloride.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method should she use?",
+          "options": [
+            "titration of hydrochloric acid with aqueous sodium hydroxide",
+            "adding excess sodium to hydrochloric acid",
+            "precipitation by mixing two solutions",
+            "adding excess sodium carbonate solid and filtering"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Sodium hydroxide is soluble, so excess cannot be filtered off; titration finds the exact volumes. Sodium is far too reactive to add to acid."
+    },
+    {
+      "id": "0620-7.3-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Lead(II) iodide is an insoluble salt.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two solutions that could be mixed to make lead(II) iodide.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "aqueous lead(II) nitrate"
+            },
+            {
+              "code": "B1",
+              "text": "aqueous potassium (or sodium) iodide"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to obtain a pure, dry sample of the solid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Filter off the precipitate."
+            },
+            {
+              "code": "B1",
+              "text": "Wash it with distilled water."
+            },
+            {
+              "code": "B1",
+              "text": "Dry it in a warm oven or between filter papers."
+            }
+          ],
+          "label": "b"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0620-7.3-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Salts have different solubilities in water.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which salt is insoluble in water?",
+          "options": [
+            "barium sulfate",
+            "potassium nitrate",
+            "sodium chloride",
+            "ammonium sulfate"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-7.3-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student makes zinc sulfate crystals, ZnSO₄·7H₂O, from 0.0200 mol of sulfuric acid and excess zinc oxide. (Mr of ZnSO₄·7H₂O = 287)",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the maximum mass of crystals she can obtain.",
+          "answer": 5.74,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.0200 mol of crystals"
+            },
+            {
+              "code": "A1",
+              "text": "5.74 g"
+            }
+          ],
+          "working": "0.0200 × 287 = 5.74 g",
+          "unit": "g"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "She obtains 4.31 g. Calculate the percentage yield.",
+          "answer": 75.1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4.31 ÷ 5.74 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "75.1%"
+            }
+          ],
+          "working": "4.31 ÷ 5.74 × 100 = 75.1%",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why the yield is less than 100%.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some solution was left in the filter paper/apparatus / some crystals stayed dissolved in the remaining solution."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    }
+  ]
+}

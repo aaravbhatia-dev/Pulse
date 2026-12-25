@@ -1,0 +1,283 @@
+{
+  "subject": "0417",
+  "topicId": "0417-7.4",
+  "questions": [
+    {
+      "id": "0417-7.4-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A small shop switches off its old till system on Friday night and starts the new one on Saturday morning.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which implementation method is this?",
+          "options": [
+            "direct changeover",
+            "parallel running",
+            "pilot running",
+            "phased implementation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bank runs its old and new systems together for three months, comparing the outputs.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the main disadvantage of this method?",
+          "options": [
+            "it is expensive and staff have to do the work twice",
+            "there is no backup if the new system fails",
+            "only one branch uses the new system",
+            "it takes no time at all"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A supermarket chain tries its new stock system in one store before using it in all 200 stores.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method is this?",
+          "options": [
+            "pilot running",
+            "direct changeover",
+            "parallel running",
+            "phased implementation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A council introduces the payroll module of a new system first, then the housing module, then the tax module.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which method is this?",
+          "options": [
+            "phased implementation",
+            "pilot running",
+            "direct changeover",
+            "parallel running"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A hospital is introducing a new patient record system that must not lose any data.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain which implementation method should be used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Parallel running."
+            },
+            {
+              "code": "B1",
+              "text": "The old system keeps running so if the new one fails nothing is lost."
+            },
+            {
+              "code": "B1",
+              "text": "Outputs can be compared to check the new system is correct."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A company is choosing how to implement its new system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of direct changeover.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: quick / cheapest / no duplication of work."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: if the new system fails there is no fallback / data may be lost."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of pilot running.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: problems only affect one area / staff there can train others."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: slow to implement everywhere / pilot site has extra work."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one advantage and one disadvantage of phased implementation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: each part can be tested and fixed before the next / staff learn gradually."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: slow / parts must work with the old system meanwhile."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Before the new system is used, staff must be trained and data must be moved.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways staff could be trained.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Training courses / classes."
+            },
+            {
+              "code": "B1",
+              "text": "Online tutorials / videos."
+            },
+            {
+              "code": "B1",
+              "text": "User manuals."
+            },
+            {
+              "code": "B1",
+              "text": "Working alongside an expert."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what must happen to the data from the old system.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It must be transferred/converted into the new file structure."
+            },
+            {
+              "code": "B1",
+              "text": "It must be checked for accuracy after transfer."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-7.4-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A chain of 40 restaurants is installing a new ordering system.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why pilot running would be suitable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The system can be tried in one restaurant first."
+            },
+            {
+              "code": "B1",
+              "text": "Problems only affect that restaurant and can be fixed."
+            },
+            {
+              "code": "B1",
+              "text": "Staff from the pilot can train others."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

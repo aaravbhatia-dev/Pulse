@@ -1,0 +1,440 @@
+{
+  "subject": "0417",
+  "topicId": "0417-18.2",
+  "questions": [
+    {
+      "id": "0417-18.2-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A bookshop database contains the Books table shown.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Genre",
+          "Price",
+          "Pages",
+          "InStock"
+        ],
+        "rows": [
+          [
+            "B101",
+            "River of Stars",
+            "Fantasy",
+            "8.99",
+            "412",
+            "Yes"
+          ],
+          [
+            "B102",
+            "The Quiet Lab",
+            "Science",
+            "12.50",
+            "230",
+            "No"
+          ],
+          [
+            "B103",
+            "Desert Run",
+            "Adventure",
+            "6.75",
+            "188",
+            "Yes"
+          ],
+          [
+            "B104",
+            "Moon Gardens",
+            "Fantasy",
+            "10.25",
+            "356",
+            "Yes"
+          ],
+          [
+            "B105",
+            "Atoms Explained",
+            "Science",
+            "15.00",
+            "298",
+            "Yes"
+          ],
+          [
+            "B106",
+            "Storm Coast",
+            "Adventure",
+            "7.40",
+            "264",
+            "No"
+          ]
+        ],
+        "caption": "Books table"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write down the BookIDs of the records found by the search: Genre = \"Fantasy\" AND InStock = Yes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B101."
+            },
+            {
+              "code": "B1",
+              "text": "B104."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The same Books table is searched using a different condition: Price < 8.00 OR Genre = \"Science\".",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Genre",
+          "Price",
+          "Pages",
+          "InStock"
+        ],
+        "rows": [
+          [
+            "B101",
+            "River of Stars",
+            "Fantasy",
+            "8.99",
+            "412",
+            "Yes"
+          ],
+          [
+            "B102",
+            "The Quiet Lab",
+            "Science",
+            "12.50",
+            "230",
+            "No"
+          ],
+          [
+            "B103",
+            "Desert Run",
+            "Adventure",
+            "6.75",
+            "188",
+            "Yes"
+          ],
+          [
+            "B104",
+            "Moon Gardens",
+            "Fantasy",
+            "10.25",
+            "356",
+            "Yes"
+          ],
+          [
+            "B105",
+            "Atoms Explained",
+            "Science",
+            "15.00",
+            "298",
+            "Yes"
+          ],
+          [
+            "B106",
+            "Storm Coast",
+            "Adventure",
+            "7.40",
+            "264",
+            "No"
+          ]
+        ],
+        "caption": "Books table"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Write down the titles of the books that would be found.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Quiet Lab."
+            },
+            {
+              "code": "B1",
+              "text": "Desert Run."
+            },
+            {
+              "code": "B1",
+              "text": "Atoms Explained."
+            },
+            {
+              "code": "B1",
+              "text": "Storm Coast."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-006",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A query on the Books table uses the summary function AVG on the Price field for books where Genre = \"Adventure\".",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Genre",
+          "Price",
+          "Pages",
+          "InStock"
+        ],
+        "rows": [
+          [
+            "B101",
+            "River of Stars",
+            "Fantasy",
+            "8.99",
+            "412",
+            "Yes"
+          ],
+          [
+            "B102",
+            "The Quiet Lab",
+            "Science",
+            "12.50",
+            "230",
+            "No"
+          ],
+          [
+            "B103",
+            "Desert Run",
+            "Adventure",
+            "6.75",
+            "188",
+            "Yes"
+          ],
+          [
+            "B104",
+            "Moon Gardens",
+            "Fantasy",
+            "10.25",
+            "356",
+            "Yes"
+          ],
+          [
+            "B105",
+            "Atoms Explained",
+            "Science",
+            "15.00",
+            "298",
+            "Yes"
+          ],
+          [
+            "B106",
+            "Storm Coast",
+            "Adventure",
+            "7.40",
+            "264",
+            "No"
+          ]
+        ],
+        "caption": "Books table"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the value returned, in pounds.",
+          "answer": 7.075,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(6.75 + 7.40) ÷ 2"
+            },
+            {
+              "code": "A1",
+              "text": "7.075 (£7.08)"
+            }
+          ],
+          "working": "(6.75 + 7.40) ÷ 2 = 7.075",
+          "tolerance": 0.006
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A database query must find all customers whose surname begins with “Mac”.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which search criterion should be used?",
+          "options": [
+            "Like \"Mac*\"",
+            "= \"Mac\"",
+            "> \"Mac\"",
+            "Like \"*Mac\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A query should find products costing from £20 to £50 inclusive.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion is correct?",
+          "options": [
+            ">=20 AND <=50",
+            ">20 AND <50",
+            ">=20 OR <=50",
+            "<20 AND >50"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Write",
+        "Describe"
+      ],
+      "stem": "A hotel database has a Bookings table with the fields BookingID, Surname, RoomType, Nights, PricePerNight and Paid.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Write the criteria needed to find all unpaid bookings for \"Double\" rooms of more than 3 nights.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RoomType = \"Double\"."
+            },
+            {
+              "code": "B1",
+              "text": "Paid = No."
+            },
+            {
+              "code": "B1",
+              "text": "Nights > 3."
+            },
+            {
+              "code": "B1",
+              "text": "All conditions joined with AND."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to create a calculated field called Total that shows the cost of each booking.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Add a new field in the query."
+            },
+            {
+              "code": "B1",
+              "text": "Total: [Nights]*[PricePerNight]."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to sort the results so the most expensive booking appears first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sort on the Total field."
+            },
+            {
+              "code": "B1",
+              "text": "In descending order."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A database search uses the operators AND, OR and NOT.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain the effect of each operator in a search.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "AND — records must meet all of the conditions."
+            },
+            {
+              "code": "B1",
+              "text": "OR — records need to meet at least one condition."
+            },
+            {
+              "code": "B1",
+              "text": "NOT — finds records that do not match the condition."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

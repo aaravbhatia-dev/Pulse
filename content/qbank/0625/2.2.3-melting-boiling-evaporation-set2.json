@@ -1,0 +1,209 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.2.3",
+  "questions": [
+    {
+      "id": "0625-2.2.3-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "A test tube of liquid stearic acid is left to cool. Its temperature is recorded every minute.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / min",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "y": {
+          "label": "temperature / °C",
+          "min": 40,
+          "max": 90,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                86
+              ],
+              [
+                1,
+                80
+              ],
+              [
+                2,
+                74
+              ],
+              [
+                3,
+                70
+              ],
+              [
+                5,
+                70
+              ],
+              [
+                8,
+                70
+              ],
+              [
+                9,
+                64
+              ],
+              [
+                10,
+                58
+              ],
+              [
+                11,
+                54
+              ],
+              [
+                12,
+                51
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Cooling curve"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the graph to state the melting (freezing) point of the substance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "about 70 °C (the flat part of the graph)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the temperature stays constant between 3 and 8 minutes, even though energy is still being lost.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The substance is solidifying."
+            },
+            {
+              "code": "B1",
+              "text": "Energy released as bonds form between particles balances the energy lost, so the temperature does not fall."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-2.2.3-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A drink is cooled by wrapping a wet cloth around the bottle and leaving it in a breeze.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of particles, how evaporation cools the bottle.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The most energetic water molecules escape from the surface of the cloth."
+            },
+            {
+              "code": "B1",
+              "text": "The average kinetic energy of the remaining molecules falls, so the water (and bottle) cools."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give two reasons why the breeze makes the cooling faster.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It removes the water vapour above the cloth, so molecules are less likely to return."
+            },
+            {
+              "code": "B1",
+              "text": "It increases the rate of evaporation (also: a larger area of wet cloth helps)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.3-009",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Boiling and evaporation are both changes from liquid to gas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about evaporation is correct?",
+          "options": [
+            "It happens only at the surface and at any temperature.",
+            "It happens throughout the liquid and only at the boiling point.",
+            "It happens only at the surface and only at the boiling point.",
+            "It happens throughout the liquid at any temperature."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.2.3-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Water boils at 100 °C. When it is heated in a pan, the temperature stays at 100 °C while it boils.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the temperature stays at 100 °C even though energy is still being supplied.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The energy is used to separate the molecules (overcome the forces of attraction)."
+            },
+            {
+              "code": "B1",
+              "text": "It increases potential energy, not kinetic energy, so the temperature does not rise."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

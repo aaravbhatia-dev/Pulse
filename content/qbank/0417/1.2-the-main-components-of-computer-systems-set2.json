@@ -1,0 +1,249 @@
+{
+  "subject": "0417",
+  "topicId": "0417-1.2",
+  "questions": [
+    {
+      "id": "0417-1.2-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "When a laptop is switched on, it needs instructions telling it how to start up and load the operating system.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are these start-up instructions stored?",
+          "options": [
+            "ROM",
+            "RAM",
+            "the graphics card",
+            "cache on the printer"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student is editing a video. The video file and the editing program are currently open.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where are the program and the video data held while they are being used?",
+          "options": [
+            "RAM",
+            "ROM",
+            "an optical disc",
+            "the monitor"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A car-park ticket machine has a touch screen where drivers type their number plate and a printer that issues a ticket.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which pair lists one input device and one output device of this machine?",
+          "options": [
+            "touch screen (input) and printer (output)",
+            "printer (input) and touch screen (output)",
+            "printer (input) and speaker (output)",
+            "processor (input) and memory (output)"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Computers have internal memory and backing storage.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a computer needs backing storage as well as RAM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM is volatile so data is lost when the power is turned off."
+            },
+            {
+              "code": "B1",
+              "text": "Backing storage keeps files and programs permanently."
+            },
+            {
+              "code": "B1",
+              "text": "RAM is limited in size / backing storage holds much more data."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe",
+        "Give"
+      ],
+      "stem": "A user interface allows people to communicate with a computer. Interfaces include command line (CLI), graphical (GUI) and dialogue-based interfaces.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe a dialogue-based interface and give one place it is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The user speaks commands / the computer responds with speech."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. car satnav / smart speaker / phone voice assistant."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one disadvantage of a dialogue-based interface.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Background noise can stop it working / accents may not be recognised / limited commands / privacy concerns when always listening."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why a GUI suits a person who is new to computers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Uses icons/pictures so no commands need to be learned."
+            },
+            {
+              "code": "B1",
+              "text": "Uses a mouse or touch to point and select."
+            },
+            {
+              "code": "B1",
+              "text": "Menus show all the choices available."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify",
+        "Describe"
+      ],
+      "stem": "A family is buying a new home computer and compares RAM and ROM in the specification.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about ROM is correct?",
+          "options": [
+            "It keeps its contents when the power is off.",
+            "It holds the files the user is currently editing.",
+            "Its contents change each time a program is opened.",
+            "It is a type of backing storage such as a USB stick."
+          ],
+          "key": 0,
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two differences between RAM and ROM.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RAM is volatile; ROM is non-volatile."
+            },
+            {
+              "code": "B1",
+              "text": "RAM can be read from and written to; ROM can only be read."
+            },
+            {
+              "code": "B1",
+              "text": "RAM stores data/programs in use; ROM stores the start-up (BIOS) instructions."
+            },
+            {
+              "code": "B1",
+              "text": "RAM is usually much larger than ROM."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-1.2-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A command line interface (CLI) and a graphical user interface (GUI) can both be used to copy a file.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of a CLI compared with a GUI?",
+          "options": [
+            "It uses less memory and processing power.",
+            "Users do not need to remember any commands.",
+            "It is easier for a beginner to use.",
+            "It shows icons for each file."
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

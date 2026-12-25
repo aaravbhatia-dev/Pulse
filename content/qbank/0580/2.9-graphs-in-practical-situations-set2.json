@@ -1,0 +1,433 @@
+{
+  "subject": "0580",
+  "topicId": "0580-2.9",
+  "questions": [
+    {
+      "id": "0580-2.9-004",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The distance–time graph shows a cyclist’s ride from home to a park and back.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time (minutes)",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "distance from home (km)",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "style": "line",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                8
+              ],
+              [
+                30,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the speed in km/h for the first 20 minutes.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "A1",
+              "text": "24 km/h"
+            }
+          ],
+          "working": "8 km in 1/3 h = 24 km/h",
+          "unit": "km/h"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What is the cyclist doing between 20 and 30 minutes?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "stopped / resting"
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Find the speed on the return journey in km/h.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "A1",
+              "text": "36 km/h"
+            }
+          ],
+          "working": "12 km in 20 min = 36 km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-005",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A speed–time graph shows a car accelerating from rest to 15 m/s in 10 s, travelling at 15 m/s for 20 s, then slowing to rest in 6 s.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time (s)",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "y": {
+          "label": "speed (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 5
+        },
+        "series": [
+          {
+            "style": "line",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                30,
+                15
+              ],
+              [
+                36,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find the acceleration in the first 10 seconds.",
+          "answer": 1.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "1.5 m/s²"
+            }
+          ],
+          "working": "15 ÷ 10",
+          "unit": "m/s²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the total distance travelled.",
+          "answer": 420,
+          "points": [
+            {
+              "code": "M1",
+              "text": "area under graph"
+            },
+            {
+              "code": "A1",
+              "text": "420 m"
+            }
+          ],
+          "working": "75 + 300 + 45 = 420 m",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "On a distance–time graph, a line slopes downwards back to the time axis.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does this show?",
+          "options": [
+            "returning to the starting point at a steady speed",
+            "accelerating away",
+            "standing still",
+            "decelerating to rest far from home"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-007",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A conversion graph shows that 0 litres = 0 gallons and 45 litres = 10 gallons (a straight line).",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "litres",
+          "min": 0,
+          "max": 50,
+          "step": 5
+        },
+        "y": {
+          "label": "gallons",
+          "min": 0,
+          "max": 12,
+          "step": 2
+        },
+        "series": [
+          {
+            "style": "line",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                45,
+                10
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Use the graph to convert 18 litres to gallons.",
+          "answer": 4,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4 gallons"
+            }
+          ],
+          "working": "18 × 10/45 = 4",
+          "unit": "gallons"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "A car tank holds 13 gallons. Use the graph to find this in litres.",
+          "answer": 58.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6.5 gallons = 29.25 L, double it"
+            },
+            {
+              "code": "A1",
+              "text": "58.5 litres"
+            }
+          ],
+          "working": "13 × 4.5 = 58.5",
+          "unit": "litres"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-008",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Estimate"
+      ],
+      "stem": "The speed–time graph of a sprinter is a curve. At t = 2 s the tangent passes through (0, 1) and (4, 11).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Estimate the acceleration of the sprinter at t = 2 s.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "gradient of tangent = (11 − 1) ÷ 4"
+            },
+            {
+              "code": "A1",
+              "text": "2.5 m/s²"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-009",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The graph shows the cost of using a mobile phone: $10 for 0 minutes, rising in a straight line to $25 at 300 minutes.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "minutes used",
+          "min": 0,
+          "max": 300,
+          "step": 50
+        },
+        "y": {
+          "label": "cost ($)",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "style": "line",
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                300,
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "What does the value $10 represent?",
+          "points": [
+            {
+              "code": "A1",
+              "text": "the fixed monthly charge (cost with no minutes)"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the cost per minute in cents.",
+          "answer": 5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "15 ÷ 300 = 0.05"
+            },
+            {
+              "code": "A1",
+              "text": "5 cents"
+            }
+          ],
+          "working": "$15 over 300 min",
+          "unit": "cents"
+        }
+      ]
+    },
+    {
+      "id": "0580-2.9-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A train accelerates uniformly from 5 m/s to 25 m/s in 40 s.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Find its acceleration.",
+          "answer": 0.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.5 m/s²"
+            }
+          ],
+          "working": "20 ÷ 40",
+          "unit": "m/s²"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Find the distance travelled in this time.",
+          "answer": 600,
+          "points": [
+            {
+              "code": "M1",
+              "text": "area of trapezium ½(5 + 25) × 40"
+            },
+            {
+              "code": "A1",
+              "text": "600 m"
+            }
+          ],
+          "working": "½ × 30 × 40 = 600 m",
+          "unit": "m"
+        }
+      ]
+    }
+  ]
+}

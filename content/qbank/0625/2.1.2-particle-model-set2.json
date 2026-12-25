@@ -1,0 +1,158 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.1.2",
+  "questions": [
+    {
+      "id": "0625-2.1.2-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Particle diagrams show the arrangement of particles in different states.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the particles in a solid?",
+          "options": [
+            "close together, in a regular pattern, vibrating about fixed positions",
+            "close together, randomly arranged, moving past each other",
+            "far apart, randomly arranged, moving quickly in all directions",
+            "far apart, in a regular pattern, vibrating about fixed positions"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Solids, liquids and gases have different properties because of how their particles are arranged and how they move.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of particles, why a liquid can flow but a solid cannot.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In a solid, strong forces hold particles in fixed positions; they can only vibrate."
+            },
+            {
+              "code": "B1",
+              "text": "In a liquid, particles are still close but can slide past each other."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of particles, why a gas can be compressed but a liquid can hardly be compressed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gas particles are far apart with large spaces between them."
+            },
+            {
+              "code": "B1",
+              "text": "Liquid particles are already touching, so there is almost no space to push them into."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Explain"
+      ],
+      "stem": "Brownian motion can be seen by looking at smoke in a small glass cell under a microscope.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what is seen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bright specks (smoke particles) moving in a random, jerky, zig-zag way."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain what causes this motion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Air molecules move fast and randomly."
+            },
+            {
+              "code": "B1",
+              "text": "They collide with the smoke particles unevenly from different sides."
+            },
+            {
+              "code": "B1",
+              "text": "This gives the smoke particles a random resultant force that keeps changing."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what this shows about air molecules.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are moving randomly at high speed, and they are too small to see."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.2-010",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The temperature of a gas is related to the motion of its particles.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the temperature of a gas measure?",
+          "options": [
+            "the average kinetic energy of its particles",
+            "the total potential energy of its particles",
+            "the number of particles in the container",
+            "the average distance between the particles"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

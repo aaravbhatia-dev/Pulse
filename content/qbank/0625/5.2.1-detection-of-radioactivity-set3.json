@@ -1,0 +1,1883 @@
+{
+  "subject": "0625",
+  "topicId": "0625-5.2.1",
+  "questions": [
+    {
+      "id": "0625-5.2.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "There is always some radiation around us.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this radiation called?",
+          "options": [
+            "background radiation",
+            "ultraviolet radiation",
+            "thermal radiation",
+            "microwave radiation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Radioactive emissions can be detected.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              70,
+              30,
+              30
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              35,
+              120
+            ],
+            "s": "source",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              85,
+              150,
+              85
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              78
+            ],
+            "s": "distance d",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              90,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              76,
+              10,
+              18
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              120
+            ],
+            "s": "GM tube",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              85,
+              280,
+              85
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              60,
+              70,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              315,
+              90
+            ],
+            "s": "counter",
+            "size": "s"
+          }
+        ],
+        "alt": "A radioactive source a distance d from a Geiger–Müller (GM) tube, which is connected to a counter."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which instrument is used to detect them?",
+          "options": [
+            "a Geiger–Müller tube and counter",
+            "a voltmeter",
+            "a thermometer",
+            "a newton-meter"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pie chart shows sources of background radiation in one country.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "radon gas",
+            "value": 50
+          },
+          {
+            "label": "rocks and buildings",
+            "value": 14
+          },
+          {
+            "label": "food and drink",
+            "value": 12
+          },
+          {
+            "label": "cosmic rays",
+            "value": 10
+          },
+          {
+            "label": "medical",
+            "value": 13
+          },
+          {
+            "label": "other",
+            "value": 1
+          }
+        ],
+        "show": "percent",
+        "caption": "Sources of background radiation in one country"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the largest source?",
+          "options": [
+            "radon gas",
+            "cosmic rays",
+            "food and drink",
+            "medical"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Background radiation comes from natural and artificial sources.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an artificial source?",
+          "options": [
+            "medical X-rays",
+            "cosmic rays",
+            "radon gas",
+            "rocks"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Count rate is used to describe the activity detected.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the unit of count rate?",
+          "options": [
+            "counts per minute",
+            "becquerels per metre",
+            "joules",
+            "grays per second"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A GM tube records 450 counts per minute near a source. The background count rate is 30 counts per minute.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the corrected count rate?",
+          "options": [
+            "420 counts per minute",
+            "480 counts per minute",
+            "450 counts per minute",
+            "15 counts per minute"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The table shows background counts in six one-minute intervals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "minute",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "count",
+            "21",
+            "18",
+            "24",
+            "19",
+            "22",
+            "16"
+          ]
+        ],
+        "caption": "Background counts"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the mean background count rate?",
+          "options": [
+            "20 counts per minute",
+            "24 counts per minute",
+            "16 counts per minute",
+            "120 counts per minute"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The counts in the table are all different, even though nothing changed.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "minute",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "count",
+            "21",
+            "18",
+            "24",
+            "19",
+            "22",
+            "16"
+          ]
+        ],
+        "caption": "Background counts"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Radioactive decay is random.",
+            "The counter is broken.",
+            "The source is getting stronger.",
+            "The temperature changed."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Radon is a radioactive gas.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where does radon come from?",
+          "options": [
+            "rocks such as granite in the ground",
+            "the Sun",
+            "mobile phones",
+            "power lines"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Cosmic rays contribute to background radiation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Where do cosmic rays come from?",
+          "options": [
+            "outer space (the Sun and beyond)",
+            "rocks",
+            "food",
+            "medical scans"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student measures a count of 1200 in 10 minutes near a source. The background count rate is 25 counts per minute.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the corrected count rate?",
+          "options": [
+            "95 counts per minute",
+            "120 counts per minute",
+            "1175 counts per minute",
+            "145 counts per minute"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Airline pilots receive a higher background dose than people on the ground.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They are exposed to more cosmic rays at high altitude.",
+            "Aircraft are radioactive.",
+            "They eat more food.",
+            "There is more radon in the air."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A GM tube detects ionising radiation.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does the counter show?",
+          "options": [
+            "the number of ionising events detected",
+            "the energy of the source",
+            "the temperature",
+            "the half-life directly"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define",
+        "State"
+      ],
+      "stem": "Background radiation is present everywhere.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is meant by background radiation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ionising radiation present in the environment all the time from natural and artificial sources."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Name three sources of background radiation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radon gas."
+            },
+            {
+              "code": "B1",
+              "text": "Rocks and buildings."
+            },
+            {
+              "code": "B1",
+              "text": "Cosmic rays / food and drink / medical."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The pie chart shows sources of background radiation in one country.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "radon gas",
+            "value": 50
+          },
+          {
+            "label": "rocks and buildings",
+            "value": 14
+          },
+          {
+            "label": "food and drink",
+            "value": 12
+          },
+          {
+            "label": "cosmic rays",
+            "value": 10
+          },
+          {
+            "label": "medical",
+            "value": 13
+          },
+          {
+            "label": "other",
+            "value": 1
+          }
+        ],
+        "show": "percent",
+        "caption": "Sources of background radiation in one country"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage from natural sources (radon, rocks and buildings, food and drink, cosmic rays).",
+          "answer": 86,
+          "points": [
+            {
+              "code": "A1",
+              "text": "86.0 %"
+            }
+          ],
+          "working": "50 + 14 + 12 + 10 = 86.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why radon levels are higher in some areas than others.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radon comes from rocks such as granite; areas with more such rocks have more radon."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to reduce exposure to radon in a house.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Improve ventilation / seal floors / use a radon sump and fan."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "The table shows the background count in six one-minute intervals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "minute",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "count",
+            "21",
+            "18",
+            "24",
+            "19",
+            "22",
+            "16"
+          ]
+        ],
+        "caption": "Background counts"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the mean background count rate.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(21 + 18 + 24 + 19 + 22 + 16) ÷ 6"
+            },
+            {
+              "code": "A1",
+              "text": "20.0 counts/min"
+            }
+          ],
+          "working": "(21 + 18 + 24 + 19 + 22 + 16) ÷ 6 = 20.0 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the counts vary.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radioactive decay is a random process."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-027",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A student measures 860 counts in 5 minutes with a source near a GM tube. The background count rate is 22 counts per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the measured count rate.",
+          "answer": 172,
+          "points": [
+            {
+              "code": "A1",
+              "text": "172 counts/min"
+            }
+          ],
+          "working": "860 ÷ 5 = 172 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the corrected count rate.",
+          "answer": 150,
+          "points": [
+            {
+              "code": "M1",
+              "text": "172 − 22"
+            },
+            {
+              "code": "A1",
+              "text": "150 counts/min"
+            }
+          ],
+          "working": "172 − 22 = 150 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the background count must be subtracted.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The detector also counts background radiation, so it must be removed to find the count from the source alone."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a source and a GM tube connected to a counter.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              70,
+              30,
+              30
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              35,
+              120
+            ],
+            "s": "source",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              85,
+              150,
+              85
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              78
+            ],
+            "s": "distance d",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              90,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              76,
+              10,
+              18
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              120
+            ],
+            "s": "GM tube",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              85,
+              280,
+              85
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              60,
+              70,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              315,
+              90
+            ],
+            "s": "counter",
+            "size": "s"
+          }
+        ],
+        "alt": "A radioactive source a distance d from a Geiger–Müller (GM) tube, which is connected to a counter."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to measure the count rate from the source.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure the background count rate first with the source away."
+            },
+            {
+              "code": "B1",
+              "text": "Place the source at a fixed distance; record the counts over a measured time."
+            },
+            {
+              "code": "B1",
+              "text": "Count rate = counts ÷ time; subtract background."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Radioactive decay is described as random and spontaneous.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what “random” means for radioactive decay.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "It is not possible to predict when a particular nucleus will decay."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why longer counting times give more reliable count rates.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Random variations average out over larger counts."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A pilot makes many long-haul flights each year.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the pilot’s annual dose from background radiation is higher than average.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "At high altitude there is less atmosphere to absorb cosmic rays."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way the airline could monitor this.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pilots wear dosimeters / record flight hours to estimate dose."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-031",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In an experiment, the count recorded in 2.0 minutes is 1150. The background is measured as 120 counts in 5.0 minutes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the background count rate.",
+          "answer": 24,
+          "points": [
+            {
+              "code": "M1",
+              "text": "120 ÷ 5.0"
+            },
+            {
+              "code": "A1",
+              "text": "24.0 counts/min"
+            }
+          ],
+          "working": "120 ÷ 5.0 = 24.0 counts/min",
+          "unit": "counts/min"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the corrected count rate from the source.",
+          "answer": 551,
+          "points": [
+            {
+              "code": "M1",
+              "text": "1150 ÷ 2.0 − 24"
+            },
+            {
+              "code": "A1",
+              "text": "551 counts/min"
+            }
+          ],
+          "working": "1150 ÷ 2.0 − 24 = 551 counts/min",
+          "unit": "counts/min"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Radiation detectors include the GM tube.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what a GM tube detects.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Ionising radiation (alpha, beta, gamma)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what the counter attached to it records.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The number of counts (ionising events)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Food such as bananas and brazil nuts is slightly radioactive.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why eating these foods contributes to background radiation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They contain small amounts of radioactive isotopes (e.g. potassium-40)."
+            },
+            {
+              "code": "B1",
+              "text": "These decay inside the body, emitting ionising radiation."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student records a background count of 15 in one minute and uses it to correct all her results.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this is not a reliable value.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radioactive decay is random, so a single one-minute count may be unrepresentative."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a better method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count for a longer time (e.g. 10 minutes) or repeat several times and take the mean."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-035",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A detector records 4500 counts in 15 minutes near a source. Background is 18 counts per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the corrected count rate in counts per second.",
+          "answer": 4.7,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(300 − 18) ÷ 60"
+            },
+            {
+              "code": "A1",
+              "text": "4.7 counts/s"
+            }
+          ],
+          "working": "(300 − 18) ÷ 60 = 4.7 counts/s",
+          "unit": "counts/s"
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Medical uses of radiation add to the average person’s dose.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two medical sources of radiation dose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "X-ray imaging / CT scans."
+            },
+            {
+              "code": "B1",
+              "text": "Radioactive tracers / radiotherapy."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Background radiation levels vary from place to place.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two reasons why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Different rocks in the ground (e.g. granite) give different radon/gamma levels."
+            },
+            {
+              "code": "B1",
+              "text": "Altitude affects cosmic ray levels."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-038",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A GM tube works because radiation ionises the gas inside it.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how ionisation produces a count.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radiation ionises gas atoms in the tube, producing charged particles."
+            },
+            {
+              "code": "B1",
+              "text": "These are accelerated, causing a pulse of current that the counter records."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Two students measure the background count rate in different rooms of a school.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the room in the basement has a higher reading.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Radon gas collects in basements / closer to the rock and less ventilation."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the students should make their measurements comparable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same detector and count for the same (long) time in each room."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-5.2.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student measures the background count rate in the laboratory.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              70,
+              30,
+              30
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              35,
+              120
+            ],
+            "s": "source",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              85,
+              150,
+              85
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              78
+            ],
+            "s": "distance d",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              90,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              76,
+              10,
+              18
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              120
+            ],
+            "s": "GM tube",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              85,
+              280,
+              85
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              60,
+              70,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              315,
+              90
+            ],
+            "s": "counter",
+            "size": "s"
+          }
+        ],
+        "alt": "A radioactive source a distance d from a Geiger–Müller (GM) tube, which is connected to a counter."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the method.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Remove all sources from the area."
+            },
+            {
+              "code": "B1",
+              "text": "Switch on the GM tube and counter; count for a measured time (e.g. 10 minutes)."
+            },
+            {
+              "code": "B1",
+              "text": "Divide the count by the time; repeat and average."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Interpret"
+      ],
+      "stem": "The table shows the background counts in six one-minute intervals.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "minute",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "count",
+            "21",
+            "18",
+            "24",
+            "19",
+            "22",
+            "16"
+          ]
+        ],
+        "caption": "Background counts"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the range of the counts.",
+          "answer": 8,
+          "points": [
+            {
+              "code": "A1",
+              "text": "8.00 counts"
+            }
+          ],
+          "working": "24 − 16 = 8.00 counts",
+          "unit": "counts"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a mean is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The counts vary randomly; the mean gives a more reliable value."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-042",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the count rate from a gamma source depends on distance (teacher demonstration).",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 160,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              20,
+              70,
+              30,
+              30
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              35,
+              120
+            ],
+            "s": "source",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              85,
+              150,
+              85
+            ],
+            "arrow": "both",
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              78
+            ],
+            "s": "distance d",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              160,
+              70,
+              90,
+              30
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              76,
+              10,
+              18
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              205,
+              120
+            ],
+            "s": "GM tube",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              85,
+              280,
+              85
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              280,
+              60,
+              70,
+              50
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              315,
+              90
+            ],
+            "s": "counter",
+            "size": "s"
+          }
+        ],
+        "alt": "A radioactive source a distance d from a Geiger–Müller (GM) tube, which is connected to a counter."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plan the investigation, including safety.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measure background first; place the source at measured distances from the GM tube on a ruler."
+            },
+            {
+              "code": "B1",
+              "text": "Count for a fixed time at each distance and correct for background."
+            },
+            {
+              "code": "B1",
+              "text": "Handle the source with tongs, keep it pointed away, minimise time of exposure."
+            }
+          ],
+          "lines": 5
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-043",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows corrected count rates at different distances from a gamma source.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance / cm",
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "rows": [
+          [
+            "corrected count rate / counts per min",
+            "1600",
+            "400",
+            "178",
+            "100"
+          ]
+        ],
+        "caption": "Count rate and distance"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count rate decreases as distance increases."
+            },
+            {
+              "code": "B1",
+              "text": "Doubling the distance reduces the count rate to about one quarter."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-044",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "A student uses a GM tube and counter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the quantity she must measure along with the count to find a count rate.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The time (with a stop-watch or timer)."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student counts for only 10 seconds at each distance and gets very scattered results.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest an improvement and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count for longer (e.g. 1–5 minutes) at each distance."
+            },
+            {
+              "code": "B1",
+              "text": "Larger counts reduce the effect of random fluctuation."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student measures the count rate at different distances from a source.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: distance."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: count rate."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-047",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "At one distance a student records counts of 312, 296 and 305 in three one-minute intervals. Background is 20 counts per minute.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the mean corrected count rate.",
+          "answer": 284.3333333333333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(312 + 296 + 305) ÷ 3 − 20"
+            },
+            {
+              "code": "A1",
+              "text": "284 counts/min"
+            }
+          ],
+          "working": "(312 + 296 + 305) ÷ 3 − 20 = 284 counts/min",
+          "unit": "counts/min"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Two students measure background radiation in the same room. One gets 18 counts/min, the other 23 counts/min.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest why the values differ.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Random nature of decay over short counting times."
+            },
+            {
+              "code": "B1",
+              "text": "Different detectors / positions."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how to get a more reliable value.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Count for longer and average the results using the same detector."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student wants to compare the background count rate inside and outside the school building.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to make the comparison fair.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the same detector and the same counting time."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat at each location and compare means."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-5.2.1-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student notices the count rate from a source is only slightly above background.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two ways to improve the measurement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Move the detector closer to the source."
+            },
+            {
+              "code": "B1",
+              "text": "Count for much longer; measure background carefully over a long time."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

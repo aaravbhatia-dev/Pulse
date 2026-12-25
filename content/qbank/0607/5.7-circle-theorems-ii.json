@@ -1,0 +1,60 @@
+{
+  "subject": "0607",
+  "topicId": "0607-5.7",
+  "questions": [
+    {
+      "id": "0607-5.7-001",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Two tangents are drawn to a circle from a point outside it.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is true about the two tangents?",
+          "options": [
+            "they are equal in length",
+            "they are perpendicular",
+            "they are parallel",
+            "they always meet at 90°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-5.7-002",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A chord of length 16 cm is drawn in a circle of radius 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance from the centre to the chord.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "the perpendicular from the centre bisects the chord: half-chord 8 cm"
+            },
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "√(10² − 8²) = 6 cm",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

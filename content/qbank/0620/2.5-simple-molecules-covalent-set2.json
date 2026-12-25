@@ -1,0 +1,151 @@
+{
+  "subject": "0620",
+  "topicId": "0620-2.5",
+  "questions": [
+    {
+      "id": "0620-2.5-006",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ammonia, NH₃, is a simple covalent molecule.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the dot-and-cross diagram of an ammonia molecule, showing outer shells only.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Three shared pairs of electrons between N and each H."
+            },
+            {
+              "code": "B1",
+              "text": "One lone (non-bonding) pair on nitrogen, so N has 8 outer electrons and each H has 2."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0620-2.5-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A substance melts at −23 °C and does not conduct electricity when solid or liquid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of structure does it have?",
+          "options": [
+            "simple molecular",
+            "giant ionic",
+            "giant metallic",
+            "giant covalent"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0620-2.5-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Covalent molecules can contain single, double or triple bonds.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many shared pairs of electrons are there in a molecule of carbon dioxide?",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "6"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "O=C=O: two double bonds, each with two shared pairs."
+    },
+    {
+      "id": "0620-2.5-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Chlorine, Cl₂, boils at −34 °C. Iodine, I₂, sublimes at about 184 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why both have low boiling points compared with ionic compounds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are simple molecules with weak intermolecular forces."
+            },
+            {
+              "code": "B1",
+              "text": "Little energy is needed to overcome these forces (covalent bonds are not broken)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why iodine has a higher boiling point than chlorine.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Iodine molecules are larger (higher Mr), so the intermolecular forces are stronger."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0620-2.5-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Ethene, C₂H₄, is an important covalent molecule.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the bonding in an ethene molecule.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A double bond (two shared pairs) between the two carbon atoms."
+            },
+            {
+              "code": "B1",
+              "text": "Each carbon forms single bonds with two hydrogen atoms, so every C has 8 outer electrons."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

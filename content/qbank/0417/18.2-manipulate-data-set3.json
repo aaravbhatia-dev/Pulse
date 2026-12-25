@@ -1,0 +1,2051 @@
+{
+  "subject": "0417",
+  "topicId": "0417-18.2",
+  "questions": [
+    {
+      "id": "0417-18.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Queries search databases.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does a query do?",
+          "options": [
+            "finds records that meet given criteria",
+            "deletes the database",
+            "prints a chart",
+            "creates a new table design"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Books table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which books match the criteria Genre = \"Fiction\" AND Stock > 0?",
+          "options": [
+            "B03 and B04",
+            "B03, B04 and B06",
+            "B04 and B06",
+            "B03 only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Books table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many books match Price < 12?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the Books table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The table is sorted by Price in descending order. Which book is first?",
+          "options": [
+            "Code Basics",
+            "Star Maps",
+            "Ocean Deep",
+            "Sky Garden"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Wildcards match patterns.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds authors whose names begin with H?",
+          "options": [
+            "Like \"H*\"",
+            "= \"H\"",
+            "> \"H\"",
+            "Like \"*H\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "OR widens a search.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does Genre = \"Science\" OR Genre = \"Computing\" find?",
+          "options": [
+            "books in either genre",
+            "books in both genres at once",
+            "no books",
+            "all books"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "NOT excludes records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds all books that are not Fiction?",
+          "options": [
+            "Not \"Fiction\"",
+            "= \"Fiction\"",
+            "Like \"Fiction*\"",
+            "> \"Fiction\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Sorting orders records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does ascending order mean for a Surname field?",
+          "options": [
+            "A to Z",
+            "Z to A",
+            "largest to smallest",
+            "newest first"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Ranges use two conditions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds prices from 10 to 20 inclusive?",
+          "options": [
+            ">=10 And <=20",
+            ">10 Or <20",
+            "Between 20 And 10 Or 5",
+            "=10 And =20"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Calculated fields create new values.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which calculated field gives the value of stock held for each book?",
+          "options": [
+            "[Price] * [Stock]",
+            "[Price] + [Stock]",
+            "[Stock] / [Title]",
+            "[BookID] * 2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Summary functions summarise data.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which function returns the number of records?",
+          "options": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "MAX"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Queries can use dates.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds books published after 2021?",
+          "options": [
+            ">2021",
+            "<2021",
+            "=2021",
+            "Like \"2021\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-023",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A shop database has a Stock field holding the number of copies in the shop.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds products that are out of stock?",
+          "options": [
+            "Stock = 0",
+            "Stock > 0",
+            "Stock Like \"*\"",
+            "Stock Is Not Null"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A database is searched using AND, OR and NOT.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of AND and OR.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "AND: a record must meet all the conditions."
+            },
+            {
+              "code": "B1",
+              "text": "OR: a record must meet at least one of the conditions."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A query uses the wildcard *.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain what the criterion Like \"*son\" finds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Records where the field ends with “son”."
+            },
+            {
+              "code": "B1",
+              "text": "The * stands for any number of characters before it."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A calculated field is added to a query.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to create a field showing Price including 10% tax.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "In a new query column type a name and expression, e.g. PriceWithTax: [Price]*1.1."
+            },
+            {
+              "code": "B1",
+              "text": "Run the query to show the calculated value for each record."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Records can be sorted on more than one field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe a two-level sort on Genre then Title.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Records are sorted by Genre first."
+            },
+            {
+              "code": "B1",
+              "text": "Within each genre, records are sorted by Title."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A query returns no results.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain two possible reasons. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Criteria are too strict/use AND where OR was needed."
+            },
+            {
+              "code": "B1",
+              "text": "Spelling/case mismatch."
+            },
+            {
+              "code": "B1",
+              "text": "Wrong field."
+            },
+            {
+              "code": "B1",
+              "text": "Wrong operator/date format."
+            },
+            {
+              "code": "B1",
+              "text": "Data type mismatch."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A parameter query asks the user for a value when it runs.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain one advantage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The same query can be reused for different values."
+            },
+            {
+              "code": "B1",
+              "text": "No need to edit the query design each time."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Summary functions are used in queries.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two summary functions and what they return. (Any 2.)",
+          "points": [
+            {
+              "code": "B1",
+              "text": "SUM: total."
+            },
+            {
+              "code": "B1",
+              "text": "AVG: mean."
+            },
+            {
+              "code": "B1",
+              "text": "COUNT: number of records."
+            },
+            {
+              "code": "B1",
+              "text": "MAX: largest."
+            },
+            {
+              "code": "B1",
+              "text": "MIN: smallest."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-031",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows books in a bookshop database.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the BookIDs found by Author = \"Ito\" OR Price > 20.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B02, B05, B06"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write down the titles found by Genre = \"Fiction\" AND Published >= 2021.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lost Valley, Silent Storm"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Calculate the value returned by SUM of Stock.",
+          "answer": 30,
+          "points": [
+            {
+              "code": "A1",
+              "text": "30"
+            }
+          ],
+          "working": "8 + 0 + 14 + 3 + 5 + 0 = 30"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-032",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bookshop wants a list of books to reorder.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the criteria to find books with fewer than 5 in stock.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stock < 5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the BookIDs that would be found.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "B02, B04, B06"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to sort the result so the cheapest is first.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sort Price ascending"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-033",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A calculated field StockValue = [Price]*[Stock] is added to the Books query.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate StockValue for Lost Valley.",
+          "answer": 139.86,
+          "points": [
+            {
+              "code": "M1",
+              "text": "9.99 × 14"
+            },
+            {
+              "code": "A1",
+              "text": "139.86 $"
+            }
+          ],
+          "working": "9.99 × 14 = 139.86 $",
+          "unit": "$"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the total StockValue of all Science books.",
+          "answer": 100,
+          "points": [
+            {
+              "code": "M1",
+              "text": "12.50 × 8 + 18.00 × 0"
+            },
+            {
+              "code": "A1",
+              "text": "100.00 $"
+            }
+          ],
+          "working": "12.50 × 8 + 18.00 × 0 = 100.00 $",
+          "unit": "$"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A query finds customers in a city.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write a criterion to find customers in Delhi or Mumbai.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "\"Delhi\" Or \"Mumbai\""
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the spelling in the criterion must match the data.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Otherwise records will not be matched."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Write the criterion for each search on a Price field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "More than 50",
+          "points": [
+            {
+              "code": "B1",
+              "text": ">50"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Exactly 9.99",
+          "points": [
+            {
+              "code": "B1",
+              "text": "=9.99"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Not more than 15",
+          "points": [
+            {
+              "code": "B1",
+              "text": "<=15"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A user searches for all titles containing the word “Storm”.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the criterion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Like \"*Storm*\""
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State which book(s) in the Books table it finds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Silent Storm (B04)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A query should find fiction books under $10 but returns Star Maps.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest the mistake in the criteria.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "OR was used instead of AND/criteria on different rows."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write the correct criteria.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genre = \"Fiction\" AND Price < 10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A query uses the AVG function on Price for each Genre.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to group the results by Genre.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use Totals/Group By on Genre with Avg on Price."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the average price of Fiction books in the Books table.",
+          "answer": 9.913333,
+          "points": [
+            {
+              "code": "M1",
+              "text": "(9.99 + 11.25 + 8.50) ÷ 3"
+            },
+            {
+              "code": "A1",
+              "text": "9.91 $"
+            }
+          ],
+          "working": "(9.99 + 11.25 + 8.50) ÷ 3 = 9.91 $",
+          "unit": "$"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Queries can show only selected fields.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a query for a till receipt might not show Stock.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Customers do not need that information."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to hide a field used in criteria.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Untick “Show” for that field."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A parameter query uses the criterion [Enter genre].",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe what happens when it runs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A box asks the user to type a genre; matching records are shown."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is shown if the user types Computing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Code Basics (B05)"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Database records can be edited and deleted.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one risk of deleting records.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Data lost permanently/linked records affected"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe one precaution.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Back up first/confirm before deleting/archive instead"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-042",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Queries can find empty fields.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds records where the Email field is blank?",
+          "options": [
+            "Is Null",
+            "= 0",
+            "Like \"*\"",
+            "Not Null"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Data can be filtered in a table view.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe one difference between a filter and a saved query.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A filter is temporary/applied to the table view."
+            },
+            {
+              "code": "B1",
+              "text": "A query is saved and can be reused/used for reports."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "Use the Books table.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the value returned by MAX of Price.",
+          "answer": 22,
+          "points": [
+            {
+              "code": "A1",
+              "text": "22.00 $"
+            }
+          ],
+          "working": "largest price = 22.00 $",
+          "unit": "$"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Calculate how many books were published before 2022.",
+          "answer": 3,
+          "points": [
+            {
+              "code": "A1",
+              "text": "3"
+            }
+          ],
+          "working": "B01, B03, B06 = 3"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-045",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Descending order reverses ascending.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does descending order mean for a numeric field?",
+          "options": [
+            "largest to smallest",
+            "smallest to largest",
+            "A to Z",
+            "oldest first"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A query joins two tables.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a query might use the Books and Sales tables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To show book details with sales data together."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name the field that would link them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "BookID"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Queries can sort and search.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds books whose title does not start with S?",
+          "options": [
+            "Not Like \"S*\"",
+            "Like \"S*\"",
+            "= \"S\"",
+            "Like \"*S\""
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A query finds records between two dates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe how to write criteria for orders in June 2025.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use Between 01/06/2025 And 30/06/2025 on the date field."
+            },
+            {
+              "code": "B1",
+              "text": "Or >=01/06/2025 And <=30/06/2025."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-18.2-049",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bookshop wants the number of books by each author.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "BookID",
+          "Title",
+          "Author",
+          "Genre",
+          "Price ($)",
+          "Stock",
+          "Published"
+        ],
+        "rows": [
+          [
+            "B01",
+            "Ocean Deep",
+            "Hale",
+            "Science",
+            "12.50",
+            "8",
+            "2019"
+          ],
+          [
+            "B02",
+            "Star Maps",
+            "Ito",
+            "Science",
+            "18.00",
+            "0",
+            "2023"
+          ],
+          [
+            "B03",
+            "Lost Valley",
+            "Moreau",
+            "Fiction",
+            "9.99",
+            "14",
+            "2021"
+          ],
+          [
+            "B04",
+            "Silent Storm",
+            "Hale",
+            "Fiction",
+            "11.25",
+            "3",
+            "2024"
+          ],
+          [
+            "B05",
+            "Code Basics",
+            "Okoro",
+            "Computing",
+            "22.00",
+            "5",
+            "2022"
+          ],
+          [
+            "B06",
+            "Sky Garden",
+            "Ito",
+            "Fiction",
+            "8.50",
+            "0",
+            "2020"
+          ]
+        ],
+        "caption": "Books table in a bookshop database"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how to set up the query.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Group by Author and Count BookID/Title."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "State the count for author Hale in the Books table.",
+          "answer": 2,
+          "points": [
+            {
+              "code": "A1",
+              "text": "2"
+            }
+          ],
+          "working": "B01, B04 = 2"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0417-18.2-050",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Criteria select records.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which criterion finds products cheaper than $5?",
+          "options": [
+            "<5",
+            ">5",
+            "=5",
+            ">=5"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

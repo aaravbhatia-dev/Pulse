@@ -1,0 +1,1809 @@
+{
+  "subject": "0610",
+  "topicId": "0610-20.2",
+  "questions": [
+    {
+      "id": "0610-20.2-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows forest cover in one country.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "values": [
+              52,
+              46,
+              39,
+              33
+            ]
+          }
+        ],
+        "xLabel": "year",
+        "y": {
+          "label": "forest cover / % of land",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "caption": "Forest cover in one tropical country."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What was the decrease in forest cover from 1990 to 2020?",
+          "options": [
+            "19%",
+            "33%",
+            "52%",
+            "6%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows bird species in three habitats.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "undisturbed forest",
+          "logged forest",
+          "oil palm plantation"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              85,
+              18
+            ],
+            "label": "forest"
+          }
+        ],
+        "xLabel": "habitat",
+        "y": {
+          "label": "number of bird species",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "caption": "Bird species recorded in three habitats of equal area."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which habitat has the lowest biodiversity?",
+          "options": [
+            "oil palm plantation",
+            "logged forest",
+            "undisturbed forest",
+            "they are equal"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows soil erosion and run-off from forest and cleared land.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "land cover",
+          "soil lost per year / tonnes per hectare",
+          "water running off after heavy rain / %"
+        ],
+        "rows": [
+          [
+            "forest",
+            "0.2",
+            "10"
+          ],
+          [
+            "cleared land",
+            "45",
+            "60"
+          ]
+        ],
+        "caption": "Soil erosion and run-off"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does more water run off cleared land?",
+          "options": [
+            "There are no roots or leaf litter to hold water and soil.",
+            "Cleared land has more trees.",
+            "Forests have harder soil.",
+            "Rain does not fall on forests."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the area of rainforest cleared each year in one region.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "area cleared per year / thousand km²",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                18
+              ],
+              [
+                2004,
+                27
+              ],
+              [
+                2008,
+                13
+              ],
+              [
+                2012,
+                5
+              ],
+              [
+                2016,
+                8
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Rainforest cleared each year in one region."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which year was the most forest cleared?",
+          "options": [
+            "2004",
+            "2000",
+            "2012",
+            "2020"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Habitats are destroyed for many reasons.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is a reason for habitat destruction?",
+          "options": [
+            "clearing land for crops and livestock",
+            "planting new forests",
+            "creating nature reserves",
+            "reducing pollution"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Deforestation reduces the number of species in an area.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What term describes the number of different species in an area?",
+          "options": [
+            "biodiversity",
+            "population",
+            "biomass",
+            "community size"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Deforestation affects the atmosphere.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does deforestation increase carbon dioxide in the air?",
+          "options": [
+            "Fewer trees photosynthesise and burning trees releases carbon dioxide.",
+            "Trees release carbon dioxide only when alive.",
+            "Soil absorbs more carbon dioxide.",
+            "More rain falls."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mining extracts natural resources.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an effect of open-cast mining?",
+          "options": [
+            "removal of habitats",
+            "more biodiversity",
+            "cleaner rivers",
+            "more soil"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "When forests are cleared, the soil becomes infertile.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Nutrients are washed out (leached) and topsoil is eroded.",
+            "More leaves fall.",
+            "Decomposers increase.",
+            "Trees add nitrates."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Marine habitats can also be destroyed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which human activity destroys marine habitats?",
+          "options": [
+            "pollution and dredging of the sea bed",
+            "creating marine reserves",
+            "limiting fishing",
+            "recycling plastics"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Deforestation can cause flooding.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Fewer roots absorb water and less water is lost by transpiration, so more runs off.",
+            "Trees cause rain.",
+            "Soil absorbs more water.",
+            "Rivers become deeper."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Deforestation can lead to extinction.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "Species lose their habitat and food sources.",
+            "Species gain more space.",
+            "More food becomes available.",
+            "Predators increase in number."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-023",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows forest cover in one tropical country.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "values": [
+              52,
+              46,
+              39,
+              33
+            ]
+          }
+        ],
+        "xLabel": "year",
+        "y": {
+          "label": "forest cover / % of land",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "caption": "Forest cover in one tropical country."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Forest cover decreased steadily from 52% to 33%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage decrease in forest cover from 1990 to 2020.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(52 − 33) ÷ 52 × 100 = 36.5%."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons for the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Land cleared for crops/livestock."
+            },
+            {
+              "code": "B1",
+              "text": "Logging / housing / mining."
+            }
+          ],
+          "label": "c",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows bird species in three habitats of equal area.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "undisturbed forest",
+          "logged forest",
+          "oil palm plantation"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              85,
+              18
+            ],
+            "label": "forest"
+          }
+        ],
+        "xLabel": "habitat",
+        "y": {
+          "label": "number of bird species",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "caption": "Bird species recorded in three habitats of equal area."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Compare the number of species in the three habitats.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Undisturbed forest has the most (120), plantation the fewest (18)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the plantation has fewer species.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Only one type of tree (monoculture)."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer niches/food sources/habitats."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows soil erosion and run-off from forest and cleared land.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "land cover",
+          "soil lost per year / tonnes per hectare",
+          "water running off after heavy rain / %"
+        ],
+        "rows": [
+          [
+            "forest",
+            "0.2",
+            "10"
+          ],
+          [
+            "cleared land",
+            "45",
+            "60"
+          ]
+        ],
+        "caption": "Soil erosion and run-off"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate how many times more soil is lost from cleared land.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45 ÷ 0.2 = 225 times."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why soil erosion increases after deforestation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No roots to hold soil."
+            },
+            {
+              "code": "B1",
+              "text": "No canopy or leaf litter to protect soil from rain."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one effect of the extra run-off on rivers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Flooding / rivers filled with sediment."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows the area of rainforest cleared each year.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "area cleared per year / thousand km²",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                18
+              ],
+              [
+                2004,
+                27
+              ],
+              [
+                2008,
+                13
+              ],
+              [
+                2012,
+                5
+              ],
+              [
+                2016,
+                8
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Rainforest cleared each year in one region."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the changes from 2000 to 2020.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rose to a peak of 27 000 km² in 2004, fell to 5000 km² in 2012, then rose again."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why clearing decreased after 2004.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Laws/protection / conservation programmes / monitoring."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Large areas of forest are cut down.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe three undesirable effects of deforestation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduced biodiversity / extinction."
+            },
+            {
+              "code": "B1",
+              "text": "Loss of soil / flooding."
+            },
+            {
+              "code": "B1",
+              "text": "Increase in carbon dioxide in the atmosphere."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-028",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "After a large forest was cleared, rainfall in the area decreased.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how removing trees can reduce rainfall.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Trees release water vapour by transpiration."
+            },
+            {
+              "code": "B1",
+              "text": "Without them, less water vapour enters the atmosphere."
+            },
+            {
+              "code": "B1",
+              "text": "So fewer clouds form and less rain falls."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Habitat destruction has several causes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State three reasons why humans destroy habitats.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Land for food crops and livestock."
+            },
+            {
+              "code": "B1",
+              "text": "Housing / extraction of natural resources / marine pollution."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-030",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Deforestation increases the risk of extinction.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why species that live only in one forest are most at risk.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have nowhere else to live."
+            },
+            {
+              "code": "B1",
+              "text": "Specialised food/habitat needs cannot be met elsewhere."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Wetlands are drained to build houses.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two effects on wildlife.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loss of habitat for water birds/amphibians."
+            },
+            {
+              "code": "B1",
+              "text": "Reduced biodiversity / food webs disrupted."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Forest soils are often thin.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why crops grow well for only a few years after a forest is cleared.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Nutrients come mainly from decaying leaves, which are no longer added."
+            },
+            {
+              "code": "B1",
+              "text": "Minerals are leached by rain."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Ecologists measure biodiversity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define biodiversity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The number of different species living in an area."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Burning forests affects the carbon cycle.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how burning forests contributes to climate change.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Releases carbon dioxide (a greenhouse gas)."
+            },
+            {
+              "code": "B1",
+              "text": "Fewer trees remove carbon dioxide by photosynthesis."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Orangutans live in rainforests that are being replaced by oil palm plantations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why orangutan populations are decreasing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loss of habitat and food (fruit trees)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way consumers could help.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Buy products with sustainable palm oil / less palm oil."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The bar chart shows bird species in three habitats.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "undisturbed forest",
+          "logged forest",
+          "oil palm plantation"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              85,
+              18
+            ],
+            "label": "forest"
+          }
+        ],
+        "xLabel": "habitat",
+        "y": {
+          "label": "number of bird species",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "caption": "Bird species recorded in three habitats of equal area."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage of forest species found in the plantation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "18 ÷ 120 × 100 = 15%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why logged forest has more species than the plantation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some original trees remain, providing varied habitats."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student compares the biodiversity of plants in a woodland and a nearby field.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could compare the number of plant species.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place quadrats randomly in each habitat."
+            },
+            {
+              "code": "B1",
+              "text": "Record the number of different species in each quadrat."
+            },
+            {
+              "code": "B1",
+              "text": "Use the same number and size of quadrats in each habitat and compare means."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way to identify the plants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use an identification key."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The bar chart shows forest cover in one country.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "values": [
+              52,
+              46,
+              39,
+              33
+            ]
+          }
+        ],
+        "xLabel": "year",
+        "y": {
+          "label": "forest cover / % of land",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "caption": "Forest cover in one tropical country."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot the data as a line graph.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct."
+            },
+            {
+              "code": "B1",
+              "text": "Line of best fit / points joined."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use your graph to predict forest cover in 2030 if the trend continues.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About 27%."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows soil erosion and run-off.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "land cover",
+          "soil lost per year / tonnes per hectare",
+          "water running off after heavy rain / %"
+        ],
+        "rows": [
+          [
+            "forest",
+            "0.2",
+            "10"
+          ],
+          [
+            "cleared land",
+            "45",
+            "60"
+          ]
+        ],
+        "caption": "Soil erosion and run-off"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the difference in run-off between the two land covers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "60 − 10 = 50%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way to reduce soil erosion on cleared land.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plant cover crops / terracing / replant trees."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student models soil erosion using two trays of soil, one with grass and one bare, tilted under a watering can.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict which tray loses more soil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The bare tray."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain your prediction.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Roots hold the soil; leaves reduce the impact of the water."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "The erosion model uses trays of soil and a watering can.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one way the model is similar to a real deforested hillside.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bare soil washed away by water."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one limitation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small scale / not real rainfall / does not include trees."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A region had 280 000 km² of forest. 11 000 km² were cleared in one year.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "area cleared per year / thousand km²",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                18
+              ],
+              [
+                2004,
+                27
+              ],
+              [
+                2008,
+                13
+              ],
+              [
+                2012,
+                5
+              ],
+              [
+                2016,
+                8
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Rainforest cleared each year in one region."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage cleared in that year.",
+          "answer": 3.93,
+          "points": [
+            {
+              "code": "M1",
+              "text": "11 000 ÷ 280 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "3.93 %"
+            }
+          ],
+          "working": "11 000 ÷ 280 000 × 100 = 3.93 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Students carry out fieldwork in a woodland.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one way to reduce damage to the habitat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stay on paths / return organisms / do not remove plants."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Numbers of a woodland butterfly were counted before and after part of the wood was cleared.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time",
+          "before clearing",
+          "after clearing"
+        ],
+        "rows": [
+          [
+            "number of butterflies counted",
+            "400",
+            "150"
+          ]
+        ],
+        "caption": "Butterfly survey"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage decrease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(400 − 150) ÷ 400 × 100 = 62.5%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the population fell.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Loss of food plants / habitat."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-045",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The number of tree species was counted in quadrats in two habitats.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "quadrat",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "rows": [
+          [
+            "species in forest",
+            "9",
+            "7",
+            "8",
+            "10",
+            "6"
+          ],
+          [
+            "species in plantation",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "caption": "Tree species in quadrats"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean number of species per quadrat in each habitat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Forest: 40 ÷ 5 = 8; plantation: 5 ÷ 5 = 1."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State a conclusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The forest has a much higher biodiversity of trees."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the biodiversity survey, quadrats of the same size are used in both habitats.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the numbers of species can be compared fairly."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Satellite images are used to monitor deforestation.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "area cleared per year / thousand km²",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                18
+              ],
+              [
+                2004,
+                27
+              ],
+              [
+                2008,
+                13
+              ],
+              [
+                2012,
+                5
+              ],
+              [
+                2016,
+                8
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Rainforest cleared each year in one region."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of using satellite images.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Large areas can be monitored quickly and regularly."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the data could help protect forests.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Illegal logging can be detected and stopped."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A survey found 120 bird species in 10 km² of forest and 18 species in 10 km² of plantation.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "undisturbed forest",
+          "logged forest",
+          "oil palm plantation"
+        ],
+        "series": [
+          {
+            "values": [
+              120,
+              85,
+              18
+            ],
+            "label": "forest"
+          }
+        ],
+        "xLabel": "habitat",
+        "y": {
+          "label": "number of bird species",
+          "min": 0,
+          "max": 140,
+          "step": 20
+        },
+        "caption": "Bird species recorded in three habitats of equal area."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage loss of species when forest is replaced by plantation.",
+          "answer": 85,
+          "points": [
+            {
+              "code": "M1",
+              "text": "120 − 18 = 102"
+            },
+            {
+              "code": "A1",
+              "text": "85 %"
+            }
+          ],
+          "working": "120 − 18 = 102, 102 ÷ 120 × 100 = 85 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-20.2-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows the area of rainforest cleared each year in one region.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "area cleared per year / thousand km²",
+          "min": 0,
+          "max": 30,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                18
+              ],
+              [
+                2004,
+                27
+              ],
+              [
+                2008,
+                13
+              ],
+              [
+                2012,
+                5
+              ],
+              [
+                2016,
+                8
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line"
+          }
+        ],
+        "caption": "Rainforest cleared each year in one region."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What area was cleared in 2012?",
+          "options": [
+            "5000 km²",
+            "13 000 km²",
+            "8000 km²",
+            "27 000 km²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-20.2-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Coral reefs are damaged by human activities.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two human activities that destroy coral reef habitats.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pollution (sewage, fertiliser run-off)."
+            },
+            {
+              "code": "B1",
+              "text": "Destructive fishing / tourism / rising sea temperatures from climate change."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

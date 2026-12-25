@@ -1,0 +1,97 @@
+{
+  "subject": "0520",
+  "topicId": "0520-A.4",
+  "questions": [
+    {
+      "id": "0520-A.4-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "En ville.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Que veut dire « la gare » ?",
+          "options": [
+            "the railway station",
+            "the airport",
+            "the bus stop",
+            "the car park"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-002",
+      "tier": "core",
+      "type": "reading",
+      "difficulty": 1,
+      "commandWords": [
+        "Lisez"
+      ],
+      "stem": "Lisez le texte.\n\nLe train pour Lyon part du quai numéro 3 à 14 h 20. Un aller-retour coûte 45 euros.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "De quel quai part le train ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "du quai numéro 3"
+            }
+          ],
+          "label": "a",
+          "lines": 1
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Combien coûte un aller-retour ?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45 euros"
+            }
+          ],
+          "label": "b",
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "id": "0520-A.4-003",
+      "tier": "core",
+      "type": "writing",
+      "difficulty": 1,
+      "commandWords": [
+        "Écrivez"
+      ],
+      "stem": "Vous êtes à la gare.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Écrivez une phrase pour acheter un billet aller simple pour Paris.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "demande poliment (je voudrais … / s’il vous plaît)"
+            },
+            {
+              "code": "B1",
+              "text": "mentionne aller simple et Paris"
+            }
+          ],
+          "model": "Je voudrais un aller simple pour Paris, s’il vous plaît.",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

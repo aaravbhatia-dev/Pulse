@@ -1,0 +1,237 @@
+{
+  "subject": "0625",
+  "topicId": "0625-2.1.3",
+  "questions": [
+    {
+      "id": "0625-2.1.3-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A sealed can contains {{V1}} cm³ of gas at a pressure of 100 kPa. The gas is compressed at constant temperature into a volume of {{V2}} cm³.",
+      "template": {
+        "vars": [
+          {
+            "name": "V1",
+            "min": 400,
+            "max": 800,
+            "step": 50
+          },
+          {
+            "name": "V2",
+            "min": 150,
+            "max": 350,
+            "step": 50
+          }
+        ],
+        "derived": [
+          {
+            "name": "p2",
+            "expr": "100 * V1 / V2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the new pressure of the gas.",
+          "answer": "p2",
+          "points": [
+            {
+              "code": "M1",
+              "text": "pV = constant: 100 × {{V1}} = p₂ × {{V2}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{p2}} kPa"
+            }
+          ],
+          "working": "100 × {{V1}} ÷ {{V2}} = {{p2}} kPa",
+          "unit": "kPa"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain, in terms of particles, why the pressure increases.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The particles have less space, so they hit the walls more often (higher collision rate)."
+            },
+            {
+              "code": "B1",
+              "text": "More collisions per second means a greater force on each unit of area of the walls."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.3-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A fixed mass of gas in a sealed container is heated. The volume of the container does not change.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the pressure of the gas increase?",
+          "options": [
+            "The particles move faster and hit the walls harder and more often.",
+            "The particles expand and take up more space.",
+            "The number of particles in the container increases.",
+            "The particles move more slowly and stick to the walls."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.3-009",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "State"
+      ],
+      "stem": "Absolute zero is the lowest possible temperature.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the value of absolute zero in °C and in K.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "−273 °C"
+            },
+            {
+              "code": "B1",
+              "text": "0 K"
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Liquid nitrogen boils at 77 K. Convert this to °C.",
+          "answer": -196,
+          "points": [
+            {
+              "code": "A1",
+              "text": "−196 °C"
+            }
+          ],
+          "working": "77 − 273 = −196 °C",
+          "unit": "°C"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the motion of particles at absolute zero.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They have the least possible kinetic energy (they are effectively not moving / minimum vibration)."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    },
+    {
+      "id": "0625-2.1.3-010",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Calculate"
+      ],
+      "stem": "A student traps air in a syringe and measures the pressure as she changes the volume slowly, keeping the temperature constant.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "volume / cm³",
+          "20",
+          "25",
+          "32",
+          "40"
+        ],
+        "rows": [
+          [
+            "pressure / kPa",
+            "200",
+            "160",
+            "125",
+            "100"
+          ]
+        ],
+        "caption": "Pressure and volume of trapped air"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate p × V for the first reading.",
+          "answer": 4000,
+          "points": [
+            {
+              "code": "A1",
+              "text": "4000 kPa cm³"
+            }
+          ],
+          "working": "200 × 20 = 4000",
+          "unit": "kPa cm³"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the relationship between pressure and volume shown by the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As the volume increases the pressure decreases."
+            },
+            {
+              "code": "B1",
+              "text": "p × V is constant (about 4000), so pressure is inversely proportional to volume."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "numeric",
+          "label": "c",
+          "marks": 1,
+          "prompt": "Use the relationship to predict the pressure when the volume is 50 cm³.",
+          "answer": 80,
+          "points": [
+            {
+              "code": "A1",
+              "text": "80 kPa"
+            }
+          ],
+          "working": "4000 ÷ 50 = 80 kPa",
+          "unit": "kPa"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

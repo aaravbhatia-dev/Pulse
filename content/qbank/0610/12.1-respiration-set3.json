@@ -1,0 +1,5718 @@
+{
+  "subject": "0610",
+  "topicId": "0610-12.1",
+  "questions": [
+    {
+      "id": "0610-12.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a respirometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A respirometer: a boiling tube with germinating seeds on a wire gauze above soda lime, closed by a bung. A capillary tube from the bung contains a drop of coloured liquid that moves along a millimetre scale."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the function of the soda lime?",
+          "options": [
+            "to absorb carbon dioxide",
+            "to absorb oxygen",
+            "to provide water for the seeds",
+            "to release heat"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a respirometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Simple respirometer. Seeds rest on gauze above soda lime in a sealed tube; the movement of a coloured liquid drop along a capillary tube is read from a scale in mm."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which direction does the coloured liquid move, and why?",
+          "options": [
+            "towards the seeds, because they take in oxygen",
+            "away from the seeds, because they release carbon dioxide",
+            "towards the seeds, because they release oxygen",
+            "it does not move"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two vacuum flasks.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              66,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              78,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 69 180 A 7 5 0 1 0 83 180 A 7 5 0 1 0 69 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 180 A 7 5 0 1 0 99 180 A 7 5 0 1 0 85 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 180 A 7 5 0 1 0 115 180 A 7 5 0 1 0 101 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 180 A 7 5 0 1 0 131 180 A 7 5 0 1 0 117 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 168 A 7 5 0 1 0 83 168 A 7 5 0 1 0 69 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 168 A 7 5 0 1 0 99 168 A 7 5 0 1 0 85 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 168 A 7 5 0 1 0 115 168 A 7 5 0 1 0 101 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 168 A 7 5 0 1 0 131 168 A 7 5 0 1 0 117 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 156 A 7 5 0 1 0 83 156 A 7 5 0 1 0 69 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 156 A 7 5 0 1 0 99 156 A 7 5 0 1 0 85 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 156 A 7 5 0 1 0 115 156 A 7 5 0 1 0 101 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 156 A 7 5 0 1 0 131 156 A 7 5 0 1 0 117 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              96,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              22,
+              100,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              222
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              238,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 180 A 7 5 0 1 0 243 180 A 7 5 0 1 0 229 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 180 A 7 5 0 1 0 259 180 A 7 5 0 1 0 245 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 180 A 7 5 0 1 0 275 180 A 7 5 0 1 0 261 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 180 A 7 5 0 1 0 291 180 A 7 5 0 1 0 277 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 168 A 7 5 0 1 0 243 168 A 7 5 0 1 0 229 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 168 A 7 5 0 1 0 259 168 A 7 5 0 1 0 245 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 168 A 7 5 0 1 0 275 168 A 7 5 0 1 0 261 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 168 A 7 5 0 1 0 291 168 A 7 5 0 1 0 277 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 156 A 7 5 0 1 0 243 156 A 7 5 0 1 0 229 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 156 A 7 5 0 1 0 259 156 A 7 5 0 1 0 245 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 156 A 7 5 0 1 0 275 156 A 7 5 0 1 0 261 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 156 A 7 5 0 1 0 291 156 A 7 5 0 1 0 277 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              256,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              22,
+              260,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              222
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              122,
+              54,
+              160,
+              30
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              164,
+              34
+            ],
+            "s": "cotton wool",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Two vacuum flasks, each with a thermometer held in a cotton wool plug. Flask A contains germinating peas; flask B contains boiled peas that have been washed in disinfectant."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the peas in flask B boiled?",
+          "options": [
+            "to kill them so they cannot respire",
+            "to make them germinate faster",
+            "to add water to them",
+            "to remove their starch"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two vacuum flasks.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              66,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              78,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 69 180 A 7 5 0 1 0 83 180 A 7 5 0 1 0 69 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 180 A 7 5 0 1 0 99 180 A 7 5 0 1 0 85 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 180 A 7 5 0 1 0 115 180 A 7 5 0 1 0 101 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 180 A 7 5 0 1 0 131 180 A 7 5 0 1 0 117 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 168 A 7 5 0 1 0 83 168 A 7 5 0 1 0 69 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 168 A 7 5 0 1 0 99 168 A 7 5 0 1 0 85 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 168 A 7 5 0 1 0 115 168 A 7 5 0 1 0 101 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 168 A 7 5 0 1 0 131 168 A 7 5 0 1 0 117 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 156 A 7 5 0 1 0 83 156 A 7 5 0 1 0 69 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 156 A 7 5 0 1 0 99 156 A 7 5 0 1 0 85 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 156 A 7 5 0 1 0 115 156 A 7 5 0 1 0 101 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 156 A 7 5 0 1 0 131 156 A 7 5 0 1 0 117 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              96,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              22,
+              100,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              222
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              238,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 180 A 7 5 0 1 0 243 180 A 7 5 0 1 0 229 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 180 A 7 5 0 1 0 259 180 A 7 5 0 1 0 245 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 180 A 7 5 0 1 0 275 180 A 7 5 0 1 0 261 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 180 A 7 5 0 1 0 291 180 A 7 5 0 1 0 277 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 168 A 7 5 0 1 0 243 168 A 7 5 0 1 0 229 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 168 A 7 5 0 1 0 259 168 A 7 5 0 1 0 245 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 168 A 7 5 0 1 0 275 168 A 7 5 0 1 0 261 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 168 A 7 5 0 1 0 291 168 A 7 5 0 1 0 277 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 156 A 7 5 0 1 0 243 156 A 7 5 0 1 0 229 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 156 A 7 5 0 1 0 259 156 A 7 5 0 1 0 245 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 156 A 7 5 0 1 0 275 156 A 7 5 0 1 0 261 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 156 A 7 5 0 1 0 291 156 A 7 5 0 1 0 277 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              256,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              22,
+              260,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              222
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              122,
+              54,
+              160,
+              30
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              164,
+              34
+            ],
+            "s": "cotton wool",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Two vacuum flasks, each with a thermometer held in a cotton wool plug. Flask A contains germinating peas; flask B contains boiled peas that have been washed in disinfectant."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the peas in flask B washed in disinfectant?",
+          "options": [
+            "to kill microorganisms that would respire",
+            "to make them grow",
+            "to keep them cool",
+            "to provide oxygen"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows gas production by yeast at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "bubbles of gas per minute",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                2
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                40,
+                36
+              ],
+              [
+                45,
+                28
+              ],
+              [
+                50,
+                12
+              ],
+              [
+                55,
+                3
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Yeast in glucose solution at different temperatures."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the optimum temperature?",
+          "options": [
+            "40 °C",
+            "35 °C",
+            "60 °C",
+            "25 °C"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows gas production by yeast at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "bubbles of gas per minute",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                2
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                40,
+                36
+              ],
+              [
+                45,
+                28
+              ],
+              [
+                50,
+                12
+              ],
+              [
+                55,
+                3
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Yeast in glucose solution at different temperatures."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does gas production stop at 60 °C?",
+          "options": [
+            "The enzymes for respiration are denatured.",
+            "There is no more glucose.",
+            "The yeast has too much oxygen.",
+            "The enzymes have too little kinetic energy."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows respirometer readings for germinating seeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "rows": [
+          [
+            "position of liquid / mm",
+            "0",
+            "9",
+            "18",
+            "27",
+            "36",
+            "45"
+          ]
+        ],
+        "caption": "Respirometer readings for germinating seeds at 20 °C"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the rate of movement of the liquid?",
+          "options": [
+            "4.5 mm per min",
+            "45 mm per min",
+            "9 mm per min",
+            "0.22 mm per min"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Respiration releases energy.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process uses energy from respiration?",
+          "options": [
+            "muscle contraction",
+            "diffusion of oxygen",
+            "osmosis",
+            "evaporation of sweat"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Respiration happens in living cells.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement about respiration is correct?",
+          "options": [
+            "It happens in all living cells all the time.",
+            "It only happens in animal cells.",
+            "It only happens when an organism is moving.",
+            "It only happens in the lungs."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Energy from respiration is used to keep body temperature constant.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which organisms is this use important?",
+          "options": [
+            "mammals and birds",
+            "plants",
+            "fish",
+            "bacteria"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Respiration is a series of chemical reactions.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What controls the rate of these reactions?",
+          "options": [
+            "enzymes",
+            "hormones only",
+            "antibodies",
+            "chlorophyll"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-022",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows the temperature in two vacuum flasks.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "temperature in flask A / °C",
+            "20",
+            "23",
+            "26",
+            "28"
+          ],
+          [
+            "temperature in flask B / °C",
+            "20",
+            "20",
+            "20",
+            "20"
+          ]
+        ],
+        "caption": "Temperature in the vacuum flasks"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What do the results show?",
+          "options": [
+            "Germinating peas release heat.",
+            "Boiled peas release heat.",
+            "Peas absorb heat.",
+            "Vacuum flasks warm up by themselves."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a respirometer used to measure respiration of germinating seeds.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A respirometer: a boiling tube with germinating seeds on a wire gauze above soda lime, closed by a bung. A capillary tube from the bung contains a drop of coloured liquid that moves along a millimetre scale."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain why the coloured liquid moves towards the seeds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Seeds take in oxygen for respiration."
+            },
+            {
+              "code": "B1",
+              "text": "Carbon dioxide released is absorbed by soda lime."
+            },
+            {
+              "code": "B1",
+              "text": "So the volume/pressure of gas in the tube decreases."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe a suitable control.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same apparatus with glass beads (or boiled seeds) of the same volume instead of germinating seeds."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-024",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows respirometer readings for germinating seeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "rows": [
+          [
+            "position of liquid / mm",
+            "0",
+            "9",
+            "18",
+            "27",
+            "36",
+            "45"
+          ]
+        ],
+        "caption": "Respirometer readings for germinating seeds at 20 °C"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the rate of movement in mm per minute.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "45 ÷ 10 = 4.5 mm per min."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict how the rate would change at 30 °C and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Faster – respiration enzymes work faster at higher temperature (up to the optimum)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows two vacuum flasks containing peas.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              66,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              78,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 69 180 A 7 5 0 1 0 83 180 A 7 5 0 1 0 69 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 180 A 7 5 0 1 0 99 180 A 7 5 0 1 0 85 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 180 A 7 5 0 1 0 115 180 A 7 5 0 1 0 101 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 180 A 7 5 0 1 0 131 180 A 7 5 0 1 0 117 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 168 A 7 5 0 1 0 83 168 A 7 5 0 1 0 69 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 168 A 7 5 0 1 0 99 168 A 7 5 0 1 0 85 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 168 A 7 5 0 1 0 115 168 A 7 5 0 1 0 101 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 168 A 7 5 0 1 0 131 168 A 7 5 0 1 0 117 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 156 A 7 5 0 1 0 83 156 A 7 5 0 1 0 69 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 156 A 7 5 0 1 0 99 156 A 7 5 0 1 0 85 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 156 A 7 5 0 1 0 115 156 A 7 5 0 1 0 101 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 156 A 7 5 0 1 0 131 156 A 7 5 0 1 0 117 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              96,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              22,
+              100,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              222
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              238,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 180 A 7 5 0 1 0 243 180 A 7 5 0 1 0 229 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 180 A 7 5 0 1 0 259 180 A 7 5 0 1 0 245 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 180 A 7 5 0 1 0 275 180 A 7 5 0 1 0 261 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 180 A 7 5 0 1 0 291 180 A 7 5 0 1 0 277 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 168 A 7 5 0 1 0 243 168 A 7 5 0 1 0 229 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 168 A 7 5 0 1 0 259 168 A 7 5 0 1 0 245 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 168 A 7 5 0 1 0 275 168 A 7 5 0 1 0 261 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 168 A 7 5 0 1 0 291 168 A 7 5 0 1 0 277 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 156 A 7 5 0 1 0 243 156 A 7 5 0 1 0 229 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 156 A 7 5 0 1 0 259 156 A 7 5 0 1 0 245 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 156 A 7 5 0 1 0 275 156 A 7 5 0 1 0 261 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 156 A 7 5 0 1 0 291 156 A 7 5 0 1 0 277 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              256,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              22,
+              260,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              222
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              122,
+              54,
+              160,
+              30
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              164,
+              34
+            ],
+            "s": "cotton wool",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Two vacuum flasks, each with a thermometer held in a cotton wool plug. Flask A contains germinating peas; flask B contains boiled peas that have been washed in disinfectant."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the temperature rises in flask A.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Germinating peas respire."
+            },
+            {
+              "code": "B1",
+              "text": "Respiration releases some energy as heat."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why vacuum flasks are used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They reduce heat loss to the surroundings."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why flask B is set up.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Control – shows the rise is due to respiration of living peas."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows temperatures in two vacuum flasks over three days.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "temperature in flask A / °C",
+            "20",
+            "23",
+            "26",
+            "28"
+          ],
+          [
+            "temperature in flask B / °C",
+            "20",
+            "20",
+            "20",
+            "20"
+          ]
+        ],
+        "caption": "Temperature in the vacuum flasks"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the mean rate of temperature rise in flask A in °C per day.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8 ÷ 3 = 2.7 °C per day."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the flasks are placed upside down in some versions of this experiment.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Warm air rises; heat escapes less through the cotton wool plug / carbon dioxide (denser) can escape."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-027",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The graph shows gas production by yeast at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "bubbles of gas per minute",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                2
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                40,
+                36
+              ],
+              [
+                45,
+                28
+              ],
+              [
+                50,
+                12
+              ],
+              [
+                55,
+                3
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Yeast in glucose solution at different temperatures."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the effect of temperature on gas production.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Increases from 5 °C to an optimum at 40 °C."
+            },
+            {
+              "code": "B1",
+              "text": "Decreases rapidly above 40 °C, reaching zero at 60 °C."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect of temperature between 5 °C and 40 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Molecules gain kinetic energy; more collisions between enzymes and substrates."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the effect above 40 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Enzymes are denatured; active site shape changes."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Energy released by respiration is used in many ways.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "State four uses of energy in the human body.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Muscle contraction."
+            },
+            {
+              "code": "B1",
+              "text": "Protein synthesis / growth."
+            },
+            {
+              "code": "B1",
+              "text": "Cell division / active transport."
+            },
+            {
+              "code": "B1",
+              "text": "Nerve impulses / maintaining body temperature."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Plants respire all the time but only photosynthesise in light.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why a plant gives out carbon dioxide at night.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "No photosynthesis in the dark."
+            },
+            {
+              "code": "B1",
+              "text": "Respiration continues, releasing carbon dioxide."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A student says that respiration is the same as breathing.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the student is wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Respiration is a chemical reaction in cells that releases energy from glucose."
+            },
+            {
+              "code": "B1",
+              "text": "Breathing is the movement of air into and out of the lungs."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Respiration is controlled by enzymes.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why body temperature affects the rate of respiration in a lizard more than in a human.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Lizard body temperature changes with the surroundings."
+            },
+            {
+              "code": "B1",
+              "text": "Enzyme activity, and so respiration rate, changes with temperature; humans keep a constant temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Germinating seeds respire faster than dry seeds.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Germinating seeds are growing/cells dividing, which needs energy."
+            },
+            {
+              "code": "B1",
+              "text": "Water activates enzymes."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Active transport uses energy from respiration.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name one example of active transport in a plant and one in a human.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Plant: uptake of mineral ions by root hair cells."
+            },
+            {
+              "code": "B1",
+              "text": "Human: absorption of glucose in the small intestine / kidney tubules."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-034",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a respirometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Simple respirometer. Seeds rest on gauze above soda lime in a sealed tube; the movement of a coloured liquid drop along a capillary tube is read from a scale in mm."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the apparatus is kept in a water bath at constant temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature affects the rate of respiration (enzymes)."
+            },
+            {
+              "code": "B1",
+              "text": "Temperature changes would also change gas volume."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student uses a respirometer to investigate the effect of temperature on respiration of germinating seeds.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A respirometer: a boiling tube with germinating seeds on a wire gauze above soda lime, closed by a bung. A capillary tube from the bung contains a drop of coloured liquid that moves along a millimetre scale."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she would carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Place the respirometer in water baths at different temperatures."
+            },
+            {
+              "code": "B1",
+              "text": "Allow time to equilibrate, then measure the distance moved by the liquid in a set time."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat at each temperature and calculate a mean."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two variables she should control.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Mass/number/type of seeds."
+            },
+            {
+              "code": "B1",
+              "text": "Mass of soda lime / time."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows respirometer readings for germinating seeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "rows": [
+          [
+            "position of liquid / mm",
+            "0",
+            "9",
+            "18",
+            "27",
+            "36",
+            "45"
+          ]
+        ],
+        "caption": "Respirometer readings for germinating seeds at 20 °C"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a graph of position of liquid against time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Straight line of best fit."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use your graph to find the position after 5 minutes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "22.5 mm."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-037",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The capillary tube of a respirometer has a cross-sectional area of 0.8 mm². The liquid moves 45 mm in 10 minutes.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Simple respirometer. Seeds rest on gauze above soda lime in a sealed tube; the movement of a coloured liquid drop along a capillary tube is read from a scale in mm."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the volume of oxygen taken in.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "A1",
+              "text": "36 mm³"
+            }
+          ],
+          "working": "0.8 × 45 = 36 mm³",
+          "unit": "mm³"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "The seeds have a mass of 5.0 g. Calculate the rate of oxygen uptake in mm³ per g per min.",
+          "answer": 0.72,
+          "points": [
+            {
+              "code": "M1",
+              "text": "36 ÷ 5.0 = 7.2"
+            },
+            {
+              "code": "A1",
+              "text": "0.72 mm³/g/min"
+            }
+          ],
+          "working": "36 ÷ 5.0 = 7.2, 7.2 ÷ 10 = 0.72 mm³/g/min",
+          "unit": "mm³/g/min"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses the vacuum flasks to show that germinating peas release heat.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 230,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              60,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              66,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              78,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 69 180 A 7 5 0 1 0 83 180 A 7 5 0 1 0 69 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 180 A 7 5 0 1 0 99 180 A 7 5 0 1 0 85 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 180 A 7 5 0 1 0 115 180 A 7 5 0 1 0 101 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 180 A 7 5 0 1 0 131 180 A 7 5 0 1 0 117 180 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 168 A 7 5 0 1 0 83 168 A 7 5 0 1 0 69 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 168 A 7 5 0 1 0 99 168 A 7 5 0 1 0 85 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 168 A 7 5 0 1 0 115 168 A 7 5 0 1 0 101 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 168 A 7 5 0 1 0 131 168 A 7 5 0 1 0 117 168 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 69 156 A 7 5 0 1 0 83 156 A 7 5 0 1 0 69 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 85 156 A 7 5 0 1 0 99 156 A 7 5 0 1 0 85 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 101 156 A 7 5 0 1 0 115 156 A 7 5 0 1 0 101 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 117 156 A 7 5 0 1 0 131 156 A 7 5 0 1 0 117 156 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              96,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              100,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              22,
+              100,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              222
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              60,
+              80,
+              140
+            ],
+            "r": 8
+          },
+          {
+            "t": "rect",
+            "p": [
+              226,
+              66,
+              68,
+              128
+            ],
+            "r": 6
+          },
+          {
+            "t": "rect",
+            "p": [
+              238,
+              46,
+              44,
+              18
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 180 A 7 5 0 1 0 243 180 A 7 5 0 1 0 229 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 180 A 7 5 0 1 0 259 180 A 7 5 0 1 0 245 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 180 A 7 5 0 1 0 275 180 A 7 5 0 1 0 261 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 180 A 7 5 0 1 0 291 180 A 7 5 0 1 0 277 180 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 168 A 7 5 0 1 0 243 168 A 7 5 0 1 0 229 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 168 A 7 5 0 1 0 259 168 A 7 5 0 1 0 245 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 168 A 7 5 0 1 0 275 168 A 7 5 0 1 0 261 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 168 A 7 5 0 1 0 291 168 A 7 5 0 1 0 277 168 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 229 156 A 7 5 0 1 0 243 156 A 7 5 0 1 0 229 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 245 156 A 7 5 0 1 0 259 156 A 7 5 0 1 0 245 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 261 156 A 7 5 0 1 0 275 156 A 7 5 0 1 0 261 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 277 156 A 7 5 0 1 0 291 156 A 7 5 0 1 0 277 156 Z",
+            "fill": "light"
+          },
+          {
+            "t": "rect",
+            "p": [
+              256,
+              10,
+              8,
+              140
+            ],
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "p": [
+              260,
+              156,
+              7
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              22,
+              260,
+              152
+            ],
+            "bold": true
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              222
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              122,
+              54,
+              160,
+              30
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              164,
+              34
+            ],
+            "s": "cotton wool",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Two vacuum flasks, each with a thermometer held in a cotton wool plug. Flask A contains germinating peas; flask B contains boiled peas that have been washed in disinfectant."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the readings she should take.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Temperature of each flask at the start and every day for several days."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why both flasks start at the same temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fair comparison – only the living peas cause a change."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows temperatures in the vacuum flasks.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "day",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "temperature in flask A / °C",
+            "20",
+            "23",
+            "26",
+            "28"
+          ],
+          [
+            "temperature in flask B / °C",
+            "20",
+            "20",
+            "20",
+            "20"
+          ]
+        ],
+        "caption": "Temperature in the vacuum flasks"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot both sets of data on the same axes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points correct for both flasks."
+            },
+            {
+              "code": "B1",
+              "text": "Lines labelled or a key."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows gas production by yeast at different temperatures.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "temperature / °C",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "y": {
+          "label": "bubbles of gas per minute",
+          "min": 0,
+          "max": 40,
+          "step": 5
+        },
+        "series": [
+          {
+            "points": [
+              [
+                5,
+                2
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                25,
+                18
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                40,
+                36
+              ],
+              [
+                45,
+                28
+              ],
+              [
+                50,
+                12
+              ],
+              [
+                55,
+                3
+              ],
+              [
+                60,
+                0
+              ]
+            ],
+            "style": "curve"
+          }
+        ],
+        "caption": "Yeast in glucose solution at different temperatures."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Read the rate at 25 °C and at 50 °C.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25 °C: 18 bubbles per min; 50 °C: 12 bubbles per min."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why counting bubbles is not an accurate measure of gas volume.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bubbles may be different sizes."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student suggests using a gas syringe instead of counting bubbles.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a gas syringe is better.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Measures the actual volume of gas."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the resolution of a typical 100 cm³ gas syringe.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 cm³."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Soda lime is used in respirometers.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one safety precaution when handling soda lime.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wear eye protection / gloves – it is corrosive."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In the respirometer, a control tube with glass beads is set up.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the glass beads must have the same volume as the seeds.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So the volume of air is the same in both tubes."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the liquid in the control tube moves slightly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small changes in temperature or atmospheric pressure."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table compares the respiration rate of germinating and dry seeds.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "seeds",
+          "germinating",
+          "dry"
+        ],
+        "rows": [
+          [
+            "rate of liquid movement / mm per min",
+            "4.5",
+            "0.3"
+          ]
+        ],
+        "caption": "Germinating and dry seeds"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate how many times faster the germinating seeds respire.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4.5 ÷ 0.3 = 15 times."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain the difference.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Germinating seeds are growing and need energy; dry seeds are dormant with little enzyme activity."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the yeast temperature investigation, the student uses the same volume of yeast suspension each time.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one other control variable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Concentration/volume of glucose solution / time allowed to equilibrate."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-12.1-046",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a respirometer.",
+      "diagram": {
+        "kind": "figure",
+        "w": 380,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "path",
+            "d": "M 40 50 L 40 166.0 A 24.0 24.0 0 0 0 88 166.0 L 88 50"
+          },
+          {
+            "t": "rect",
+            "p": [
+              34,
+              40,
+              60,
+              14
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              62,
+              166,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              76,
+              160,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              86,
+              168,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              56,
+              174,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              70,
+              176,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              82,
+              152,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "circle",
+            "p": [
+              48,
+              148,
+              5
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              41,
+              136,
+              87,
+              136
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 45 128 A 7 5 0 1 0 59 128 A 7 5 0 1 0 45 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 59 126 A 7 5 0 1 0 73 126 A 7 5 0 1 0 59 126 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 73 128 A 7 5 0 1 0 87 128 A 7 5 0 1 0 73 128 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 51 116 A 7 5 0 1 0 65 116 A 7 5 0 1 0 51 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "path",
+            "d": "M 67 116 A 7 5 0 1 0 81 116 A 7 5 0 1 0 67 116 Z",
+            "fill": "light"
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              40,
+              60,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              40,
+              68,
+              24
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              60,
+              16,
+              350,
+              16
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              68,
+              24,
+              350,
+              24
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              220,
+              17,
+              14,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              340,
+              34
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              34,
+              160,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              46
+            ],
+            "s": "0",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              180,
+              34,
+              180,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              34,
+              200,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              46
+            ],
+            "s": "10",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              34,
+              220,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              34,
+              240,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              46
+            ],
+            "s": "20",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              34,
+              260,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280,
+              34,
+              280,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              46
+            ],
+            "s": "30",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              34,
+              300,
+              30
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              34,
+              320,
+              28
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              46
+            ],
+            "s": "40",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              340,
+              34,
+              340,
+              30
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              346,
+              46
+            ],
+            "s": "mm",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              116,
+              140,
+              96
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              100
+            ],
+            "s": "germinating seeds",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              87,
+              136,
+              140,
+              126
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              130
+            ],
+            "s": "wire gauze",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              86,
+              168,
+              140,
+              170
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              144,
+              174
+            ],
+            "s": "soda lime",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              227,
+              20,
+              250,
+              70
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              254,
+              74
+            ],
+            "s": "coloured liquid",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "A respirometer: a boiling tube with germinating seeds on a wire gauze above soda lime, closed by a bung. A capillary tube from the bung contains a drop of coloured liquid that moves along a millimetre scale."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why are the seeds placed on wire gauze?",
+          "options": [
+            "so they do not touch the soda lime",
+            "so they can photosynthesise",
+            "to keep them warm",
+            "to let water reach them"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Respiration releases energy from food.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which food molecule is most commonly respired?",
+          "options": [
+            "glucose",
+            "cellulose",
+            "amino acids",
+            "DNA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Birds that live in cold climates eat a lot of food in winter.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More respiration is needed to release heat."
+            },
+            {
+              "code": "B1",
+              "text": "To maintain a constant body temperature."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Nerve cells need energy from respiration.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two processes in the body, other than movement, that need energy from respiration.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Passage of nerve impulses / active transport."
+            },
+            {
+              "code": "B1",
+              "text": "Protein synthesis / cell division / growth."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-12.1-050",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "A respirometer was set up with germinating seeds at three temperatures.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "temperature / °C",
+          "10",
+          "20",
+          "30"
+        ],
+        "rows": [
+          [
+            "distance moved by liquid in 10 min / mm",
+            "18",
+            "45",
+            "82"
+          ]
+        ],
+        "caption": "Effect of temperature on seeds"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the effect of temperature.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rate increases with temperature from 10 °C to 30 °C."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest a temperature at which the rate would fall and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Above about 40 °C – enzymes denature."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

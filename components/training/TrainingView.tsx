@@ -37,7 +37,7 @@ import { DURATION, EASE_STANDARD } from '@/lib/motion';
 import { buildMatchSim, buildTopicDrill, buildWarmUp, coverageFor, paperTarget, poolForPaper, SYLLABUS_COVERAGE_NEEDED, topicCounts, WARM_UP_MINUTES, type MatchScope } from '@/lib/qbank/drills';
 import { redoEntries, splitRedo } from '@/lib/qbank/redo';
 import { subjectReference } from '@/lib/qbank/reference';
-import { forTier, minutesFor, seededRandom } from '@/lib/qbank/sets';
+import { forTier, minutesFor, paperWeights, seededRandom } from '@/lib/qbank/sets';
 import { getBank, listAttempts } from '@/lib/qbank/source';
 import type { PaperStyle, QuestionAttempt, QuestionDoc, Tier } from '@/lib/qbank/types';
 import { useStudyFit, useStudyFitData } from '@/lib/state/studyfit-store';
@@ -210,7 +210,7 @@ export function TrainingView() {
     () =>
       papers.map((paper) => {
         const paperPool = bank ? poolForPaper(bank, paper) : [];
-        return { paper, pool: paperPool, coverage: coverageFor(paperPool, weights) };
+        return { paper, pool: paperPool, coverage: coverageFor(paperPool, paperWeights(paper, weights)) };
       }),
     // weights comes from the static reference
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -245,7 +245,11 @@ export function TrainingView() {
       return `Whole-syllabus papers open once StudyFit has questions for most of the syllabus (${coveragePct}% so far). Choose Topics to build one now.`;
     }
     if (match?.questions && match.short) {
-      const have = forPaper.format === 'mcq' ? `${match.questions.length} of ${paperTarget(forPaper)} questions` : `${match.marks} of ${paperTarget(forPaper)} marks`;
+      const have = forPaper.sections?.length
+        ? `${match.questions.length} questions, ${match.marks} marks`
+        : forPaper.format === 'mcq'
+          ? `${match.questions.length} of ${paperTarget(forPaper)} questions`
+          : `${match.marks} of ${paperTarget(forPaper)} marks`;
       return `Shorter than the real paper (${have}), so the time is cut to match. ${marked}`;
     }
     return `${marked} A StudyFit mock, not an official Cambridge paper.`;
@@ -500,7 +504,7 @@ export function TrainingView() {
                             label="Paper"
                             value={
                               match?.questions
-                                ? `${paper.format === 'mcq' ? `${match.questions.length} questions` : `${match.marks} marks`} · ${formatMinutes(match.minutes)}`
+                                ? `${paper.format === 'mcq' && !paper.sections?.length ? `${match.questions.length} questions` : `${match.marks} marks`} · ${formatMinutes(match.minutes)}`
                                 : effectiveScope === 'syllabus' && !syllabusOpen
                                   ? 'Coming soon'
                                   : '–'
@@ -661,7 +665,7 @@ export function TrainingView() {
         />
       ) : null}
       <LogSessionSheet open={logOpen} onClose={() => setLogOpen(false)} />
-      <FlashcardsSheet open={cardsOpen} onClose={() => setCardsOpen(false)} subject={subject} />
+      <FlashcardsSheet open={cardsOpen} onClose={() => setCardsOpen(false)} subject={subject} topicId={chosenTopic} />
     </>
   );
 }

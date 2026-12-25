@@ -1,0 +1,58 @@
+{
+  "subject": "0417",
+  "topicId": "0417-6.5",
+  "questions": [
+    {
+      "id": "0417-6.5-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A theatre sells seats online.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how the booking system stops two people booking the same seat.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "When a seat is selected it is temporarily locked / flagged so no one else can choose it."
+            },
+            {
+              "code": "B1",
+              "text": "When payment is complete the database marks the seat as booked immediately."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0417-6.5-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Many people book cinema tickets online.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of online booking for the customer?",
+          "options": [
+            "tickets can be booked at any time of day",
+            "they must queue at the box office",
+            "no internet connection is needed",
+            "prices are always lower"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

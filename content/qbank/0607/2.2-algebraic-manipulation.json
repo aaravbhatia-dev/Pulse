@@ -1,0 +1,114 @@
+{
+  "subject": "0607",
+  "topicId": "0607-2.2",
+  "questions": [
+    {
+      "id": "0607-2.2-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Expand"
+      ],
+      "stem": "Multiply out (x + 4)(x − 7) and collect like terms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "x² − 7x + 4x − 28"
+            },
+            {
+              "code": "A1",
+              "text": "x² − 3x − 28"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Factorise the quadratic expression x² − 5x − 24.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Write it as a product of two brackets.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "(x − 8)(x + 3)"
+            },
+            {
+              "code": "B1",
+              "text": "B1 for two numbers that multiply to −24 and add to −5"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-003",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Factorise"
+      ],
+      "stem": "Recognise the pattern a² − b² = (a + b)(a − b).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is the factorised form of 9y² − 49?",
+          "options": [
+            "(3y + 7)(3y − 7)",
+            "(3y − 7)²",
+            "(9y + 7)(y − 7)",
+            "(3y + 7)²"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-2.2-004",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Write"
+      ],
+      "stem": "Complete the square: express x² − 10x + 3 as (x − p)² − q.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find the values of the constants.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "(x − 5)²"
+            },
+            {
+              "code": "A1",
+              "text": "(x − 5)² − 22"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

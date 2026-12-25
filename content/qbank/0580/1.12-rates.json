@@ -1,0 +1,136 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.12",
+  "questions": [
+    {
+      "id": "0580-1.12-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A car travels {{dist}} km in {{t}} hours.",
+      "template": {
+        "vars": [
+          {
+            "name": "dist",
+            "min": 120,
+            "max": 360,
+            "step": 10
+          },
+          {
+            "name": "t",
+            "min": 2,
+            "max": 5,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "dist / t"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the average speed.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "distance ÷ time"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{dist}} ÷ {{t}} = {{ans}} km/h",
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Convert"
+      ],
+      "stem": "Convert 72 km/h into metres per second.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": 20,
+          "points": [
+            {
+              "code": "M1",
+              "text": "72 000 m ÷ 3600 s"
+            },
+            {
+              "code": "A1",
+              "text": "20"
+            }
+          ],
+          "working": "72 000 ÷ 3600 = 20 m/s",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "0580-1.12-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A tap fills a {{V}} litre tank at {{r}} litres per minute.",
+      "template": {
+        "vars": [
+          {
+            "name": "V",
+            "min": 60,
+            "max": 240,
+            "step": 12
+          },
+          {
+            "name": "r",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "V / r"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many minutes does it take to fill the tank?",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{V}} ÷ {{r}} = {{ans}} minutes",
+          "unit": "minutes"
+        }
+      ]
+    }
+  ]
+}

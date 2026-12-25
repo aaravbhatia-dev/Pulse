@@ -1,0 +1,253 @@
+{
+  "subject": "0610",
+  "topicId": "0610-16.1",
+  "questions": [
+    {
+      "id": "0610-16.1-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A strawberry plant produces runners that grow into new plants.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of reproduction is this?",
+          "options": [
+            "asexual",
+            "sexual",
+            "cross-pollination",
+            "fertilisation"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Offspring produced by asexual reproduction are genetically identical to the parent.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why?",
+          "options": [
+            "They are produced by mitosis from one parent.",
+            "They are produced by meiosis.",
+            "Two gametes fuse.",
+            "They come from different parents."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-005",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A farmer grows a field of banana plants that are all clones of one plant.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Give one advantage of growing clones.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All plants have the same desirable features (e.g. high yield, good flavour)."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain one risk of growing clones.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are genetically identical, so a disease that attacks one plant could kill all of them."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A single bacterium divides by binary fission every 20 minutes in ideal conditions.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "time / min",
+          "0",
+          "20",
+          "40",
+          "60"
+        ],
+        "rows": [
+          [
+            "number of bacteria",
+            "1",
+            "2",
+            "4",
+            "8"
+          ]
+        ],
+        "caption": "Binary fission"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate how many bacteria there would be after 2 hours, starting from one cell.",
+          "answer": 64,
+          "points": [
+            {
+              "code": "M1",
+              "text": "6 divisions: 2⁶"
+            },
+            {
+              "code": "A1",
+              "text": "64"
+            }
+          ],
+          "working": "120 ÷ 20 = 6 divisions; 2⁶ = 64"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why bacterial populations can become very large very quickly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Asexual reproduction is fast and needs only one parent."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Asexual reproduction has advantages in the wild.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is an advantage of asexual reproduction?",
+          "options": [
+            "It does not need a mate.",
+            "It produces variation.",
+            "It helps a species adapt to change.",
+            "It produces gametes."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A species of plant reproduces only asexually. The climate of its habitat becomes much drier.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why this species may be at risk of dying out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "There is no genetic variation in the population."
+            },
+            {
+              "code": "B1",
+              "text": "So no individuals are likely to have features suited to the drier conditions."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Potatoes can reproduce using tubers.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a potato tuber?",
+          "options": [
+            "a swollen underground stem storing starch",
+            "a seed",
+            "a flower",
+            "a root hair"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-16.1-010",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Yeast cells reproduce by growing a small outgrowth that separates.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this process called?",
+          "options": [
+            "budding",
+            "pollination",
+            "fertilisation",
+            "germination"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

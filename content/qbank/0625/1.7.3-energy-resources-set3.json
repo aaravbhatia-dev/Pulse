@@ -1,0 +1,2103 @@
+{
+  "subject": "0625",
+  "topicId": "0625-1.7.3",
+  "questions": [
+    {
+      "id": "0625-1.7.3-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some energy resources are renewable.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which energy resource is renewable?",
+          "options": [
+            "wind",
+            "coal",
+            "natural gas",
+            "uranium"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fossil fuels release energy when they are burned.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is NOT a fossil fuel?",
+          "options": [
+            "wood",
+            "coal",
+            "oil",
+            "natural gas"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The Sun releases energy by a nuclear process.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this process?",
+          "options": [
+            "nuclear fusion of light nuclei",
+            "nuclear fission of heavy nuclei",
+            "burning of hydrogen gas",
+            "radioactive decay of uranium"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The pie chart shows how a country generates its electricity.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "coal",
+            "value": 36
+          },
+          {
+            "label": "natural gas",
+            "value": 23
+          },
+          {
+            "label": "hydroelectric",
+            "value": 15
+          },
+          {
+            "label": "nuclear",
+            "value": 10
+          },
+          {
+            "label": "wind",
+            "value": 8
+          },
+          {
+            "label": "solar",
+            "value": 6
+          },
+          {
+            "label": "other",
+            "value": 2
+          }
+        ],
+        "show": "percent",
+        "caption": "Electricity generation in a country"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What percentage comes from renewable resources?",
+          "options": [
+            "29%",
+            "39%",
+            "59%",
+            "15%"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "Hydroelectric 15 + wind 8 + solar 6 = 29%."
+    },
+    {
+      "id": "0625-1.7.3-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a hydroelectric power station.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              20,
+              60,
+              140,
+              60,
+              140,
+              170,
+              20,
+              170
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              110
+            ],
+            "s": "reservoir",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              140,
+              40,
+              165,
+              40,
+              190,
+              180,
+              140,
+              180
+            ],
+            "closed": true,
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              32
+            ],
+            "s": "dam",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              150,
+              230,
+              180
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              162,
+              228,
+              192
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              186,
+              14
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "turbine",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              176,
+              50,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              295,
+              206
+            ],
+            "s": "generator",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              186,
+              336,
+              186
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "A hydroelectric power station: water stored behind a dam in a high reservoir flows down a pipe to a turbine and generator at the bottom, then out into a river."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which energy store is the energy of the water in the reservoir?",
+          "options": [
+            "gravitational potential",
+            "kinetic",
+            "chemical",
+            "elastic"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Most energy resources depend on radiation from the Sun.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which resource does NOT depend on the Sun?",
+          "options": [
+            "geothermal",
+            "wind",
+            "wave",
+            "biofuel"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Tides are used to generate electricity.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What mainly causes tides?",
+          "options": [
+            "the gravitational pull of the Moon",
+            "wind blowing over the sea",
+            "heating by the Sun",
+            "the Earth’s magnetic field"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart compares carbon dioxide released over the life of different power stations.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "coal",
+          "gas",
+          "nuclear",
+          "wind",
+          "solar"
+        ],
+        "series": [
+          {
+            "values": [
+              820,
+              490,
+              12,
+              11,
+              45
+            ]
+          }
+        ],
+        "xLabel": "energy resource",
+        "y": {
+          "label": "CO₂ per kWh / g",
+          "min": 0,
+          "max": 900,
+          "step": 100
+        },
+        "caption": "Carbon dioxide released per kWh over the life of each power station"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which resource releases about 40 times as much CO₂ per kWh as nuclear?",
+          "options": [
+            "gas",
+            "coal",
+            "solar",
+            "wind"
+          ],
+          "key": 0
+        }
+      ],
+      "explanation": "490 ÷ 12 ≈ 41, so gas."
+    },
+    {
+      "id": "0625-1.7.3-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Efficiency compares useful output with total input.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which equation is correct?",
+          "options": [
+            "efficiency = useful energy output ÷ total energy input × 100%",
+            "efficiency = total input ÷ useful output × 100%",
+            "efficiency = wasted energy ÷ useful energy",
+            "efficiency = useful output − total input"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sankey diagram shows a gas boiler.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              78.25,
+              270,
+              116.5,
+              163.5,
+              116.5,
+              163.5,
+              210,
+              156.75,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "chemical 1000 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "thermal (water) 850 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              169.5,
+              200
+            ],
+            "s": "wasted 150 J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for a gas boiler: 1000 J of chemical energy in, 850 J useful thermal energy in the water to the right, 150 J wasted downwards in hot flue gases."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its efficiency?",
+          "options": [
+            "85%",
+            "15%",
+            "1.2%",
+            "850%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Solar cells transfer energy from the Sun.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What energy transfer takes place in a solar cell?",
+          "options": [
+            "light → electrical",
+            "thermal → chemical",
+            "electrical → light",
+            "chemical → electrical"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A power station has an input power of 2000 MW and an output power of 700 MW.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is its efficiency?",
+          "options": [
+            "35%",
+            "65%",
+            "2.9%",
+            "70%"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-023",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A wind turbine is 40% efficient and produces 1.2 MW of electrical power.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the power of the wind passing through the blades?",
+          "options": [
+            "3.0 MW",
+            "0.48 MW",
+            "1.6 MW",
+            "0.80 MW"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-024",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "Energy resources are classed as renewable or non-renewable.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State what is meant by a renewable energy resource.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "One that is replaced (naturally) as quickly as it is used / will not run out."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Name two renewable and two non-renewable resources.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Renewable: two of wind, solar, hydroelectric, tidal, wave, geothermal, biofuel."
+            },
+            {
+              "code": "B1",
+              "text": "Non-renewable: two of coal, oil, natural gas, nuclear (uranium)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-025",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The diagram shows a hydroelectric power station.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 210,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              20,
+              60,
+              140,
+              60,
+              140,
+              170,
+              20,
+              170
+            ],
+            "closed": true,
+            "fill": "water"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              110
+            ],
+            "s": "reservoir",
+            "size": "s"
+          },
+          {
+            "t": "poly",
+            "p": [
+              140,
+              40,
+              165,
+              40,
+              190,
+              180,
+              140,
+              180
+            ],
+            "closed": true,
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              32
+            ],
+            "s": "dam",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              150,
+              230,
+              180
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              140,
+              162,
+              228,
+              192
+            ],
+            "bold": true
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              186,
+              14
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              168
+            ],
+            "s": "turbine",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              176,
+              50,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              295,
+              206
+            ],
+            "s": "generator",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              186,
+              336,
+              186
+            ],
+            "arrow": "end"
+          }
+        ],
+        "alt": "A hydroelectric power station: water stored behind a dam in a high reservoir flows down a pipe to a turbine and generator at the bottom, then out into a river."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the energy transfers from the water in the reservoir to electricity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Gravitational potential store of the water →"
+            },
+            {
+              "code": "B1",
+              "text": "kinetic store as it falls/flows down the pipe →"
+            },
+            {
+              "code": "B1",
+              "text": "kinetic store of the turbine → electrical (generator)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State one advantage and one disadvantage of hydroelectric power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: renewable / no CO₂ when running / output can be started quickly / reliable."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: floods valleys and destroys habitats / high building cost / needs suitable mountain location."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Evaluate"
+      ],
+      "stem": "The pie chart shows how a country generates its electricity.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "coal",
+            "value": 36
+          },
+          {
+            "label": "natural gas",
+            "value": 23
+          },
+          {
+            "label": "hydroelectric",
+            "value": 15
+          },
+          {
+            "label": "nuclear",
+            "value": 10
+          },
+          {
+            "label": "wind",
+            "value": 8
+          },
+          {
+            "label": "solar",
+            "value": 6
+          },
+          {
+            "label": "other",
+            "value": 2
+          }
+        ],
+        "show": "percent",
+        "caption": "Electricity generation in a country"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage produced from fossil fuels.",
+          "answer": 59,
+          "points": [
+            {
+              "code": "A1",
+              "text": "59.0 %"
+            }
+          ],
+          "working": "36 + 23 = 59.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two reasons why the government wants to reduce this percentage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fossil fuels are non-renewable and will run out."
+            },
+            {
+              "code": "B1",
+              "text": "Burning them releases CO₂ (global warming) / pollutants (acid rain)."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the country cannot rely on wind and solar alone.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are unreliable: no output when there is no wind / at night or when cloudy."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "In a coal-fired power station, coal is burned to produce electricity.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe the main stages in generating electricity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Burning coal heats water to make steam."
+            },
+            {
+              "code": "B1",
+              "text": "Steam turns a turbine."
+            },
+            {
+              "code": "B1",
+              "text": "The turbine turns a generator, which produces electricity."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the original source of the energy in coal.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The Sun (energy stored by plants by photosynthesis millions of years ago)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "A town is considering a wind farm or a solar farm.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Compare the two options, giving one advantage and one disadvantage of each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wind advantage: works day and night / renewable, no CO₂ when running."
+            },
+            {
+              "code": "B1",
+              "text": "Wind disadvantage: noisy, unsightly / no output on calm days."
+            },
+            {
+              "code": "B1",
+              "text": "Solar advantage: silent, low maintenance / renewable."
+            },
+            {
+              "code": "B1",
+              "text": "Solar disadvantage: no output at night, less in cloud / needs a large area."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-029",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "The Sankey diagram shows energy transfers in a gas boiler.",
+      "diagram": {
+        "kind": "figure",
+        "w": 340,
+        "h": 250,
+        "shapes": [
+          {
+            "t": "poly",
+            "p": [
+              30,
+              40,
+              270,
+              40,
+              284,
+              78.25,
+              270,
+              116.5,
+              163.5,
+              116.5,
+              163.5,
+              210,
+              156.75,
+              224,
+              150,
+              210,
+              150,
+              130.0,
+              30,
+              130.0
+            ],
+            "closed": true,
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              34,
+              32
+            ],
+            "s": "chemical 1000 J",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              266,
+              32
+            ],
+            "s": "thermal (water) 850 J",
+            "anchor": "end",
+            "size": "s"
+          },
+          {
+            "t": "text",
+            "p": [
+              169.5,
+              200
+            ],
+            "s": "wasted 150 J",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Sankey diagram for a gas boiler: 1000 J of chemical energy in, 850 J useful thermal energy in the water to the right, 150 J wasted downwards in hot flue gases."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the boiler.",
+          "answer": 85,
+          "points": [
+            {
+              "code": "M1",
+              "text": "850 ÷ 1000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "85.0 %"
+            }
+          ],
+          "working": "850 ÷ 1000 × 100 = 85.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one way the wasted energy could be reduced.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Use the hot flue gases to pre-heat incoming water (condensing boiler) / insulate the boiler."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Geothermal power stations are built in volcanic regions such as Iceland.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how a geothermal power station generates electricity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cold water is pumped down to hot rocks underground."
+            },
+            {
+              "code": "B1",
+              "text": "It returns as steam, which turns a turbine connected to a generator."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why geothermal energy is not available in most countries.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Hot rocks are only near the surface in volcanic/tectonically active regions."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the source of the energy in the hot rocks.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Decay of radioactive elements in the Earth (and heat from its formation)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Tidal and wave energy both use the sea.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why tidal power is more reliable than wave power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tides are predictable / happen twice a day whatever the weather."
+            },
+            {
+              "code": "B1",
+              "text": "Waves depend on the wind, which varies."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-032",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "A coal-fired power station has an efficiency of 38%. Its electrical power output is 950 MW.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the input power from the coal.",
+          "answer": 2500,
+          "points": [
+            {
+              "code": "M1",
+              "text": "950 ÷ 0.38"
+            },
+            {
+              "code": "A1",
+              "text": "2500 MW"
+            }
+          ],
+          "working": "950 ÷ 0.38 = 2500 MW",
+          "unit": "MW"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the power wasted.",
+          "answer": 1550,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2500 − 950"
+            },
+            {
+              "code": "A1",
+              "text": "1550 MW"
+            }
+          ],
+          "working": "2500 − 950 = 1550 MW",
+          "unit": "MW"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the main form in which this power is wasted.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Thermal energy to the surroundings (hot water/steam in cooling towers, flue gases)."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Scientists hope to build nuclear fusion power stations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the difference between nuclear fission and nuclear fusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fission: a large nucleus splits into smaller nuclei."
+            },
+            {
+              "code": "B1",
+              "text": "Fusion: small (light) nuclei join to form a larger nucleus."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why fusion is difficult to achieve on Earth.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Very high temperatures (and pressures) are needed"
+            },
+            {
+              "code": "B1",
+              "text": "to overcome the repulsion between positively charged nuclei."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "Nuclear power stations release very little carbon dioxide.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Give two advantages and two disadvantages of nuclear power.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Advantage: no CO₂ released when running."
+            },
+            {
+              "code": "B1",
+              "text": "Advantage: large output from a small mass of fuel / reliable, not weather-dependent."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: radioactive waste stays dangerous for a long time."
+            },
+            {
+              "code": "B1",
+              "text": "Disadvantage: risk of serious accidents / expensive to build and decommission."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Biofuels such as ethanol are made from plants.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why biofuels are described as renewable.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "New plants can be grown to replace those used."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why biofuels are sometimes called “carbon neutral”.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The CO₂ released when burned was absorbed by the plants as they grew."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-036",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "An electric motor is 75% efficient. It is supplied with 4800 J of electrical energy.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the useful energy output.",
+          "answer": 3600,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.75 × 4800"
+            },
+            {
+              "code": "A1",
+              "text": "3600 J"
+            }
+          ],
+          "working": "0.75 × 4800 = 3600 J",
+          "unit": "J"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy wasted.",
+          "answer": 1200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "4800 − 3600"
+            },
+            {
+              "code": "A1",
+              "text": "1200 J"
+            }
+          ],
+          "working": "4800 − 3600 = 1200 J",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The bar chart compares the carbon dioxide released over the life of different power stations, per kWh of electricity.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "coal",
+          "gas",
+          "nuclear",
+          "wind",
+          "solar"
+        ],
+        "series": [
+          {
+            "values": [
+              820,
+              490,
+              12,
+              11,
+              45
+            ]
+          }
+        ],
+        "xLabel": "energy resource",
+        "y": {
+          "label": "CO₂ per kWh / g",
+          "min": 0,
+          "max": 900,
+          "step": 100
+        },
+        "caption": "Carbon dioxide released per kWh over the life of each power station"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why wind and solar power stations release any carbon dioxide at all.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "CO₂ is released during the manufacture, transport and construction of the turbines/panels."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate how many times more CO₂ coal releases per kWh than solar.",
+          "answer": 18.22222222222222,
+          "points": [
+            {
+              "code": "M1",
+              "text": "820 ÷ 45"
+            },
+            {
+              "code": "A1",
+              "text": "18"
+            }
+          ],
+          "working": "820 ÷ 45 = 18"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-038",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Sunlight delivers 800 W per square metre to a solar panel of area 1.5 m². The panel’s electrical output is 216 W.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the total power of the sunlight on the panel.",
+          "answer": 1200,
+          "points": [
+            {
+              "code": "M1",
+              "text": "800 × 1.5"
+            },
+            {
+              "code": "A1",
+              "text": "1200 W"
+            }
+          ],
+          "working": "800 × 1.5 = 1200 W",
+          "unit": "W"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the efficiency of the panel.",
+          "answer": 18,
+          "points": [
+            {
+              "code": "M1",
+              "text": "216 ÷ 1200 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "18.0 %"
+            }
+          ],
+          "working": "216 ÷ 1200 × 100 = 18.0 %",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "0625-1.7.3-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Plot",
+        "Describe"
+      ],
+      "stem": "A student investigates how the distance from a lamp affects the output voltage of a solar cell.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance from lamp / cm",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "2.40",
+            "1.62",
+            "1.10",
+            "0.78",
+            "0.58"
+          ]
+        ],
+        "caption": "Solar cell output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Plot a graph of output voltage against distance and draw a smooth curve.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Smooth curve of best fit."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the trend.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As the distance increases, the voltage decreases (by smaller amounts)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-040",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest",
+        "State"
+      ],
+      "stem": "In the solar-cell experiment, the student measures the voltage at different distances from a lamp.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance from lamp / cm",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "2.40",
+            "1.62",
+            "1.10",
+            "0.78",
+            "0.58"
+          ]
+        ],
+        "caption": "Solar cell output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two control variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Same lamp / power of lamp."
+            },
+            {
+              "code": "B1",
+              "text": "Same solar cell, angle of cell to the lamp, room lighting."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the experiment should be done in a darkened room.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "So other light does not reach the cell and affect the readings."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student wants to investigate how the angle of a solar panel affects its output power.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 4,
+          "prompt": "Plan the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fix a lamp at a constant distance; mount the panel on a stand with a protractor."
+            },
+            {
+              "code": "B1",
+              "text": "Connect the panel to a resistor with an ammeter and voltmeter; P = IV."
+            },
+            {
+              "code": "B1",
+              "text": "Vary the angle in 15° steps from 0° to 90°, repeating each."
+            },
+            {
+              "code": "B1",
+              "text": "Keep lamp, distance and resistor the same; darkened room."
+            }
+          ],
+          "lines": 6
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student investigates how the number of blades on a model wind turbine affects the output voltage, using a fan.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how to make the test fair.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Keep the fan at the same distance and speed setting."
+            },
+            {
+              "code": "B1",
+              "text": "Use the same blade size/shape and angle."
+            },
+            {
+              "code": "B1",
+              "text": "Measure voltage across the same resistor/voltmeter."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the voltage reading should be taken after a short time.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To let the turbine reach a steady speed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-043",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot",
+        "Conclude"
+      ],
+      "stem": "The table shows the output voltage of a model wind turbine for different numbers of blades.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "2",
+          "3",
+          "4",
+          "6",
+          "8"
+        ],
+        "series": [
+          {
+            "values": [
+              1.8,
+              2.6,
+              2.4,
+              2.0,
+              1.5
+            ]
+          }
+        ],
+        "xLabel": "number of blades",
+        "y": {
+          "label": "output voltage / V",
+          "min": 0,
+          "max": 3,
+          "step": 0.5
+        },
+        "caption": "Wind turbine output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Number of blades on the x-axis (bars with gaps)."
+            },
+            {
+              "code": "B1",
+              "text": "Voltage axis labelled with a suitable scale."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the number of blades that gives the greatest output.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 blades."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-044",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A student measures the efficiency of an electric kettle. It is supplied with 180 000 J and the water gains 153 000 J.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the efficiency.",
+          "answer": 85,
+          "points": [
+            {
+              "code": "M1",
+              "text": "153 000 ÷ 180 000 × 100"
+            },
+            {
+              "code": "A1",
+              "text": "85.0 %"
+            }
+          ],
+          "working": "153 000 ÷ 180 000 × 100 = 85.0 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason why the kettle is not 100% efficient.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Energy heats the kettle itself / is lost to the surroundings by heating the air."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-045",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan",
+        "Calculate"
+      ],
+      "stem": "A student plans to measure the efficiency of a small electric motor lifting a mass.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the measurements she needs.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Voltage and current (voltmeter, ammeter) and time of the lift (stop-watch) → electrical input = VIt."
+            },
+            {
+              "code": "B1",
+              "text": "Mass lifted (balance) and height (metre rule) → useful output = mgh."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 3,
+          "prompt": "The motor uses 6.0 V, 0.50 A for 4.0 s to lift 0.20 kg through 1.5 m. Calculate its efficiency. g = 9.8 N/kg.",
+          "answer": 24.500000000000004,
+          "points": [
+            {
+              "code": "M1",
+              "text": "output 2.94 J"
+            },
+            {
+              "code": "M1",
+              "text": "input 12 J"
+            },
+            {
+              "code": "A1",
+              "text": "25 %"
+            }
+          ],
+          "working": "output 2.94 J, input 12 J = 25 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A student investigates how the speed of a fan affects the output of a model wind turbine.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the independent and dependent variables.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Independent: fan speed (setting)."
+            },
+            {
+              "code": "B1",
+              "text": "Dependent: output voltage (or current/power)."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-047",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Suggest"
+      ],
+      "stem": "A student measures the output voltage of a solar cell using a voltmeter, but the reading fluctuates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Suggest two causes and how to deal with them.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Flickering lamp / changes in room light / shadows from people moving."
+            },
+            {
+              "code": "B1",
+              "text": "Wait for a steady reading, take several readings and average, darken the room."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes from the solar cell table that “voltage is inversely proportional to distance”.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "distance from lamp / cm",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "rows": [
+          [
+            "output voltage / V",
+            "2.40",
+            "1.62",
+            "1.10",
+            "0.78",
+            "0.58"
+          ]
+        ],
+        "caption": "Solar cell output"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Use the data to test this conclusion.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "If inversely proportional, V × d would be constant."
+            },
+            {
+              "code": "B1",
+              "text": "2.40 × 20 = 48, 1.10 × 40 = 44, 0.58 × 60 = 34.8 — not constant."
+            },
+            {
+              "code": "B1",
+              "text": "So the conclusion is not supported."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student models a hydroelectric power station by letting water fall from a raised container onto a small water wheel connected to a generator.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could investigate the effect of the height of the container.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vary the height of the container above the wheel."
+            },
+            {
+              "code": "B1",
+              "text": "Measure the output voltage for each height."
+            },
+            {
+              "code": "B1",
+              "text": "Keep the volume/flow rate and tube the same."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0625-1.7.3-050",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate",
+        "Explain"
+      ],
+      "stem": "In the model hydroelectric experiment, 2.0 kg of water falls 0.80 m and the generator produces 2.4 J of electrical energy. g = 9.8 N/kg.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 3,
+          "prompt": "Calculate the efficiency of the model.",
+          "answer": 15.30612244897959,
+          "points": [
+            {
+              "code": "M1",
+              "text": "input = 2.0 × 9.8 × 0.80 = 15.7 J"
+            },
+            {
+              "code": "M1",
+              "text": "correct method"
+            },
+            {
+              "code": "A1",
+              "text": "15 %"
+            }
+          ],
+          "working": "input = 2.0 × 9.8 × 0.80 = 15.7 J = 15 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one reason for the low efficiency.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Splashing / friction in the wheel and generator / water misses the wheel."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

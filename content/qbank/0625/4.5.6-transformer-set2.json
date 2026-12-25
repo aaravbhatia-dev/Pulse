@@ -1,0 +1,131 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.6",
+  "questions": [
+    {
+      "id": "0625-4.5.6-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A transformer has more turns on the secondary coil than on the primary coil.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What type of transformer is it, and what happens to the voltage?",
+          "options": [
+            "step-up; the output voltage is higher",
+            "step-down; the output voltage is lower",
+            "step-up; the output voltage is lower",
+            "step-down; the output voltage is higher"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A transformer has a primary coil and a secondary coil wound on a soft-iron core.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how an alternating current in the primary coil produces an e.m.f. in the secondary coil.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The alternating current produces a changing (alternating) magnetic field in the core."
+            },
+            {
+              "code": "B1",
+              "text": "The iron core carries this changing field through the secondary coil."
+            },
+            {
+              "code": "B1",
+              "text": "The changing field induces an alternating e.m.f. in the secondary coil."
+            }
+          ],
+          "lines": 5
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.6-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A phone charger contains a transformer that steps 230 V down to {{Vs}} V. The secondary current is 2.0 A. Assume the transformer is 100% efficient.",
+      "template": {
+        "vars": [
+          {
+            "name": "Vs",
+            "min": 5,
+            "max": 20,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "Ns",
+            "expr": "4600 * Vs / 230"
+          },
+          {
+            "name": "Ip",
+            "expr": "Vs * 2 / 230"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "The primary coil has 4600 turns. Calculate the number of turns on the secondary coil.",
+          "answer": "Ns",
+          "points": [
+            {
+              "code": "M1",
+              "text": "Vp/Vs = Np/Ns"
+            },
+            {
+              "code": "A1",
+              "text": "{{Ns}}"
+            }
+          ],
+          "working": "4600 × {{Vs}} ÷ 230 = {{Ns}}"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the current in the primary coil.",
+          "answer": "Ip",
+          "points": [
+            {
+              "code": "M1",
+              "text": "VpIp = VsIs"
+            },
+            {
+              "code": "A1",
+              "text": "{{Ip}} A"
+            }
+          ],
+          "working": "{{Vs}} × 2.0 ÷ 230 = {{Ip}} A",
+          "unit": "A"
+        }
+      ]
+    }
+  ]
+}

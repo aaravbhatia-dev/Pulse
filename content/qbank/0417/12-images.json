@@ -1,0 +1,82 @@
+{
+  "subject": "0417",
+  "topicId": "0417-12",
+  "questions": [
+    {
+      "id": "0417-12-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An image is made bigger in a document.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What must be kept the same so that the image does not look stretched?",
+          "options": [
+            "the aspect ratio",
+            "the file name",
+            "the colour depth",
+            "the text wrapping"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-12-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Images can be cropped or resized.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain the difference between cropping and resizing an image.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cropping removes part of the image."
+            },
+            {
+              "code": "B1",
+              "text": "Resizing changes the size of the whole image without removing any part."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0417-12-003",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A picture of a car facing left needs to face right.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which tool should be used?",
+          "options": [
+            "flip horizontally",
+            "rotate 90°",
+            "crop",
+            "increase brightness"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

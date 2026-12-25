@@ -1,0 +1,62 @@
+{
+  "subject": "0417",
+  "topicId": "0417-16",
+  "questions": [
+    {
+      "id": "0417-16-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A spreadsheet shows how a company’s budget is split between five departments.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which chart best shows each department’s share of the whole budget?",
+          "options": [
+            "a pie chart",
+            "a line graph",
+            "a scatter chart",
+            "a stacked area chart"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0417-16-002",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A chart is going into a report.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Give three features the chart should have.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "a clear title"
+            },
+            {
+              "code": "B1",
+              "text": "labelled axes (with units)"
+            },
+            {
+              "code": "B1",
+              "text": "a legend when there is more than one data series"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1853 @@
+{
+  "subject": "0607",
+  "topicId": "0607-9.1",
+  "questions": [
+    {
+      "id": "0607-9.1-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Probability = number of favourable outcomes ÷ total outcomes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair dice is rolled. What is the probability of a 5?",
+          "options": [
+            "1/6",
+            "5/6",
+            "1/5",
+            "5"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Probabilities range from 0 (impossible) to 1 (certain).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which value cannot be a probability?",
+          "options": [
+            "1.2",
+            "0",
+            "0.75",
+            "1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the spinner with eight equal sections.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              120,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              20.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              93.0
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              210.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              135.0
+            ],
+            "s": "3",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              164.8
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              200.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              164.8
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              135.0
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              30.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              93.0
+            ],
+            "s": "4",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              120,
+              110
+            ]
+          }
+        ],
+        "alt": "Fair spinner with 8 equal sections: 1, 2, 3, 1, 2, 1, 4, 1"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of landing on 1?",
+          "options": [
+            "1/2",
+            "1/4",
+            "4/5",
+            "1/8"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Use the table of counters.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Colour",
+          "Red",
+          "Blue",
+          "Green",
+          "Yellow"
+        ],
+        "rows": [
+          [
+            "Number of counters",
+            "7",
+            "5",
+            "3",
+            "5"
+          ]
+        ],
+        "caption": "Counters in a bag"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A counter is taken at random. What is the probability it is blue?",
+          "options": [
+            "1/4",
+            "5/15",
+            "1/5",
+            "5/7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "P(not A) = 1 − P(A).",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "The probability that it rains tomorrow is 0.35. What is the probability it does not rain?",
+          "options": [
+            "0.65",
+            "0.35",
+            "0.75",
+            "1.35"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Mutually exclusive outcomes can be added.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "P(red) = 0.3 and P(blue) = 0.45 for one spin. What is P(red or blue)?",
+          "options": [
+            "0.75",
+            "0.135",
+            "0.15",
+            "0.25"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The probabilities of all outcomes add up to 1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A biased dice has P(6) = 0.25 and the other five scores are equally likely. What is P(2)?",
+          "options": [
+            "0.15",
+            "0.25",
+            "0.75",
+            "0.125"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Describe probabilities in words.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which word best describes a probability of 0.02?",
+          "options": [
+            "Very unlikely",
+            "Even chance",
+            "Likely",
+            "Certain"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Count carefully in a pack of 52 cards.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A card is chosen at random from a normal pack. What is the probability it is a king?",
+          "options": [
+            "1/13",
+            "1/52",
+            "4/13",
+            "1/4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A probability can be written as a fraction, decimal or percentage.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which is NOT equal to 3/5?",
+          "options": [
+            "35%",
+            "0.6",
+            "60%",
+            "6/10"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-021",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the table of counters in the bag.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Colour",
+          "Red",
+          "Blue",
+          "Green",
+          "Yellow"
+        ],
+        "rows": [
+          [
+            "Number of counters",
+            "7",
+            "5",
+            "3",
+            "5"
+          ]
+        ],
+        "caption": "Counters in a bag"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the probability of taking a green counter, as a decimal.",
+          "answer": 0.15,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.150"
+            }
+          ],
+          "working": "3 ÷ 20 = 0.150"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-022",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Use the spinner.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              120,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              20.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              93.0
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              210.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              135.0
+            ],
+            "s": "3",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              164.8
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              200.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              164.8
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              135.0
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              30.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              93.0
+            ],
+            "s": "4",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              120,
+              110
+            ]
+          }
+        ],
+        "alt": "Fair spinner with 8 equal sections: 1, 2, 3, 1, 2, 1, 4, 1"
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability of NOT landing on 1 or 2, as a decimal.",
+          "answer": 0.25,
+          "points": [
+            {
+              "code": "M1",
+              "text": "2 ÷ 8"
+            },
+            {
+              "code": "A1",
+              "text": "0.250"
+            }
+          ],
+          "working": "2 ÷ 8 = 0.250"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-023",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 4 red, 6 white and some black beads. P(black) = 1/3.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "How many black beads are there?",
+          "answer": 5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "10 beads are 2/3"
+            },
+            {
+              "code": "A1",
+              "text": "5"
+            }
+          ],
+          "working": "10 beads are 2/3 = 5"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-024",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The letters of the word PROBABILITY are put in a bag.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the probability of picking a B, as a decimal to 3 s.f.",
+          "answer": 0.18181818181818182,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.182"
+            }
+          ],
+          "working": "2 ÷ 11 = 0.182"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-025",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "P(A) = 0.4, P(B) = 0.25 and A, B and C are the only possible outcomes.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find P(C).",
+          "answer": 0.35,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.350"
+            }
+          ],
+          "working": "1 − 0.65 = 0.350"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-026",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Tom says that because there are two outcomes, win or lose, the probability of winning is 1/2.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why he may be wrong.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The two outcomes may not be equally likely."
+            },
+            {
+              "code": "B1",
+              "text": "e.g. a skilled player is more likely to win."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-027",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Mark"
+      ],
+      "stem": "Describe where each event goes on a probability scale from 0 to 1.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "(i) Rolling a 7 on an ordinary dice (ii) Getting heads on a fair coin",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(i) 0 (impossible)"
+            },
+            {
+              "code": "B1",
+              "text": "(ii) 0.5 (even chance)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-028",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag contains only red and blue sweets. P(red) = 0.6. There are 12 blue sweets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "How many sweets are in the bag? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P(blue) = 0.4, so 0.4 of the sweets = 12"
+            },
+            {
+              "code": "B1",
+              "text": "Total = 30"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-029",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the counters in a bag. One counter is taken at random.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "Colour",
+          "Red",
+          "Blue",
+          "Green",
+          "Yellow"
+        ],
+        "rows": [
+          [
+            "Number of counters",
+            "7",
+            "5",
+            "3",
+            "5"
+          ]
+        ],
+        "caption": "Counters in a bag"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "7/20"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(not yellow).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "15/20 = 3/4"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(blue or green).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "8/20 = 2/5"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The fair spinner has eight equal sections.",
+      "diagram": {
+        "kind": "figure",
+        "w": 240,
+        "h": 220,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              120,
+              110,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              20.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              93.0
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              210.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              170.8,
+              135.0
+            ],
+            "s": "3",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              183.6,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              141.0,
+              164.8
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              120.0,
+              200.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              164.8
+            ],
+            "s": "2",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              173.6
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              135.0
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              30.0,
+              110.0
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              69.2,
+              93.0
+            ],
+            "s": "4",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              120,
+              110,
+              56.4,
+              46.4
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              99.0,
+              63.2
+            ],
+            "s": "1",
+            "size": "s",
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "p": [
+              120,
+              110
+            ]
+          }
+        ],
+        "alt": "Fair spinner with 8 equal sections: 1, 2, 3, 1, 2, 1, 4, 1"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(2).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(an odd number).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "5/8"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Which number is least likely?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3 and 4 are equally least likely (1/8 each)"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair ten-sided dice is numbered 1 to 10.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(prime number).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/10 = 2/5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(multiple of 3).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(greater than 10).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0"
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Complete"
+      ],
+      "stem": "The table shows probabilities for a biased spinner: red 0.2, blue 0.35, green x, yellow 2x.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find x.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3x = 0.45, x = 0.15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(yellow).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.3"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A class has 14 boys and 16 girls. One student is chosen at random.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(girl).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "16/30 = 8/15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "3 of the boys wear glasses. Find P(boy who wears glasses).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "3/30 = 1/10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A fair coin is thrown.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(tails).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1/2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(heads or tails).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box has 25 chocolates: 8 milk, 10 dark and 7 white.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(dark).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10/25 = 2/5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(not white).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "18/25"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-036",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The numbers 1 to 20 are written on cards. One card is chosen.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(square number).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/20 = 1/5"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(factor of 20).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6/20 = 3/10"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-037",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A dice is rolled 60 times and a 6 appears 25 times.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many 6s would you expect from a fair dice?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "10"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Is the dice likely to be biased? Explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Yes: 25 is far more than expected."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "In a raffle, 500 tickets are sold. Ana buys 12 tickets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the probability she wins first prize.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12/500 = 0.024"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find the probability she does not win first prize.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.976"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A letter is chosen at random from the word MATHEMATICS.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(M).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "2/11"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(vowel).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/11"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-040",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A bag holds red, green and blue balls in the ratio 3 : 2 : 5.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(green).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.2"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "There are 15 red balls. How many balls are there in total?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "50"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner has sections A, B and C. P(A) = 0.5 and P(B) = P(C).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(B).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.25"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(not A).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.5"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-042",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "A month has 30 days. It rained on 12 of them.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Estimate the probability that it rains on a day chosen at random.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "12/30 = 0.4"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Write this as a percentage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "40%"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-043",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Equally likely outcomes.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "A fair spinner has 5 equal sections labelled A to E. What is P(A or E)?",
+          "options": [
+            "2/5",
+            "1/5",
+            "1/10",
+            "1/2"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-044",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 3 red and 9 blue counters. How many red counters must be added so that P(red) = 1/2?",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Enter the number.",
+          "answer": 6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "3 + x = 9"
+            },
+            {
+              "code": "A1",
+              "text": "6"
+            }
+          ],
+          "working": "3 + x = 9 = 6"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Bag A has 3 red and 5 blue balls. Bag B has 4 red and 7 blue balls.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Which bag gives a better chance of picking red? Show your working.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A: 3/8 = 0.375; B: 4/11 = 0.364"
+            },
+            {
+              "code": "B1",
+              "text": "Bag A"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A number from 1 to 30 is chosen at random.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(multiple of 7).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "4/30 = 2/15"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(not a multiple of 7).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13/15"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-047",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Count outcomes for a fair dice.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of rolling a number less than 3 on a fair dice?",
+          "options": [
+            "1/3",
+            "1/2",
+            "1/6",
+            "2/3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-048",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A spinner has P(red) = 0.15, P(green) = 0.4 and the rest is blue.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find P(blue).",
+          "answer": 0.45,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.450"
+            }
+          ],
+          "working": "1 − 0.55 = 0.450"
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-049",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A bag has 6 red, 4 blue and 10 yellow balls.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Find P(red) and P(not yellow), simplifying your fractions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P(red) = 6/20 = 3/10"
+            },
+            {
+              "code": "B1",
+              "text": "P(not yellow) = 10/20 = 1/2"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0607-9.1-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box of 40 pens has 15 black, 12 blue and the rest red.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "How many red pens are there?",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13"
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Find P(red).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "13/40"
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

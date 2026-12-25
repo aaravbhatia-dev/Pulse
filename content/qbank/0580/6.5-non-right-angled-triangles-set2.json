@@ -1,0 +1,274 @@
+{
+  "subject": "0580",
+  "topicId": "0580-6.5",
+  "questions": [
+    {
+      "id": "0580-6.5-003",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In triangle PQR, PQ = {{a}} cm, PR = {{b}} cm and angle QPR = {{t}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 6,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "name": "b",
+            "min": 7,
+            "max": 14,
+            "step": 1
+          },
+          {
+            "name": "t",
+            "min": 40,
+            "max": 110,
+            "step": 5
+          }
+        ],
+        "derived": [
+          {
+            "name": "c",
+            "expr": "sqrt(a^2 + b^2 - 2 * a * b * cos(t))"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate QR.",
+          "answer": "c",
+          "points": [
+            {
+              "code": "M1",
+              "text": "cosine rule"
+            },
+            {
+              "code": "A1",
+              "text": "{{c}}"
+            }
+          ],
+          "working": "c² = {{a}}² + {{b}}² − 2({{a}})({{b}}) cos {{t}}°",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-004",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A triangle has sides 7 cm, 9 cm and 12 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the largest angle.",
+          "answer": 96.4,
+          "points": [
+            {
+              "code": "M1",
+              "text": "cos C = (49 + 81 − 144)/126"
+            },
+            {
+              "code": "A1",
+              "text": "96.4°"
+            }
+          ],
+          "working": "cos⁻¹(−0.111)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-005",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In triangle ABC, angle A = 48°, angle B = 67° and AB = 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find BC.",
+          "answer": 8.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle C = 65°"
+            },
+            {
+              "code": "M1",
+              "text": "sine rule"
+            },
+            {
+              "code": "A1",
+              "text": "8.20 cm"
+            }
+          ],
+          "working": "10 sin 48° / sin 65°",
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-006",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In triangle DEF, DE = 8 cm, EF = 11 cm and angle EDF = 70°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find angle DFE.",
+          "answer": 43.1,
+          "points": [
+            {
+              "code": "M1",
+              "text": "sin F = 8 sin 70° / 11"
+            },
+            {
+              "code": "A1",
+              "text": "43.1°"
+            }
+          ],
+          "working": "sin⁻¹(0.6834)",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-007",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "Two boats leave a harbour. One sails 8 km on a bearing of 050°, the other 12 km on a bearing of 130°.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the distance between the boats.",
+          "answer": 13.2,
+          "points": [
+            {
+              "code": "M1",
+              "text": "angle between paths 80° / 90°"
+            },
+            {
+              "code": "M1",
+              "text": "cosine rule"
+            },
+            {
+              "code": "A1",
+              "text": "13.2 km"
+            }
+          ],
+          "working": "√(64 + 144 − 192 cos 80°)",
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-008",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "You know two angles and one side of a triangle.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which rule should you use to find an unknown?",
+          "options": [
+            "the sine rule",
+            "the cosine rule",
+            "Pythagoras’ theorem",
+            "SOH CAH TOA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-009",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 3,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A triangle has area 30 cm². Two of its sides are 8 cm and 10 cm.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the acute angle between these sides.",
+          "answer": 48.6,
+          "points": [
+            {
+              "code": "M1",
+              "text": "½ × 8 × 10 sin θ = 30"
+            },
+            {
+              "code": "A1",
+              "text": "48.6°"
+            }
+          ],
+          "working": "sin θ = 0.75",
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": "0580-6.5-010",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In triangle ABC, AB = 10 cm, AC = 7 cm and angle B = 40°.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why there are two possible values for angle C, and find them.",
+          "points": [
+            {
+              "code": "M1",
+              "text": "sin C = 10 sin 40° / 7 = 0.918"
+            },
+            {
+              "code": "A1",
+              "text": "C = 66.7° or 113.3° (sine is positive in both)"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

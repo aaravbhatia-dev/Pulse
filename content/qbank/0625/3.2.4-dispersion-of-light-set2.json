@@ -1,0 +1,174 @@
+{
+  "subject": "0625",
+  "topicId": "0625-3.2.4",
+  "questions": [
+    {
+      "id": "0625-3.2.4-005",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A rainbow is formed when sunlight passes through raindrops.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which process splits sunlight into colours?",
+          "options": [
+            "dispersion",
+            "diffraction",
+            "reflection only",
+            "total internal reflection only"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.4-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Red light and violet light pass from air into glass at the same angle of incidence.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is correct?",
+          "options": [
+            "Violet light is refracted more because it slows down more in glass.",
+            "Red light is refracted more because it has a longer wavelength.",
+            "Both are refracted by the same amount.",
+            "Violet light speeds up in glass."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.4-007",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A narrow beam of white light passes through a triangular glass prism and falls on a white screen.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe what is seen on the screen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A spectrum: a band of colours."
+            },
+            {
+              "code": "B1",
+              "text": "red, orange, yellow, green, blue, indigo, violet, with red deviated least and violet most."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "A second, identical prism is placed upside-down after the first. Suggest what is seen on the screen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The colours recombine to give white light (again)."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.4-008",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The colours of the visible spectrum have different wavelengths.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which colour has the highest frequency?",
+          "options": [
+            "violet",
+            "red",
+            "green",
+            "yellow"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.4-009",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "All colours of light travel at the same speed in a vacuum but at slightly different speeds in glass.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how this causes dispersion in a prism.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The refractive index of glass is different for each colour (greater for violet)."
+            },
+            {
+              "code": "B1",
+              "text": "So each colour is refracted by a different angle and the colours separate."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0625-3.2.4-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Visible light is one part of the electromagnetic spectrum.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the colour at each end of the visible spectrum and which has the longer wavelength.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "red and violet"
+            },
+            {
+              "code": "B1",
+              "text": "red has the longer wavelength"
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

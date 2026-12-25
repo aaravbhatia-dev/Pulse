@@ -1,0 +1,58 @@
+{
+  "subject": "0417",
+  "topicId": "0417-8.1",
+  "questions": [
+    {
+      "id": "0417-8.1-001",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Give"
+      ],
+      "stem": "A computer room has many cables and sockets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give two safety risks and one way to reduce each.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Tripping over trailing cables: use cable ducts / tie cables away."
+            },
+            {
+              "code": "B1",
+              "text": "Fire from overloaded sockets: do not overload sockets / have fire extinguishers (or electrocution from spilled drinks: no drinks near computers)."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0417-8.1-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Fire is a risk when many computers are used together.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which action reduces the risk of fire?",
+          "options": [
+            "not overloading electrical sockets",
+            "using cable ducts",
+            "keeping drinks away from keyboards",
+            "using an anti-glare screen"
+          ],
+          "key": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4235 @@
+{
+  "subject": "0610",
+  "topicId": "0610-17.4",
+  "questions": [
+    {
+      "id": "0610-17.4-011",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Pedigree of a family showing an inherited condition caused by a recessive allele. Generation I: 1 (unaffected male) and 2 (unaffected female). Their children: 3 (unaffected male), 4 (affected female), 5 (unaffected male). 5 and 6 (unaffected female) have children 7 (affected female) and 8 (unaffected male)."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the evidence that the condition is caused by a recessive allele?",
+          "options": [
+            "Individuals 1 and 2 are unaffected but have an affected child.",
+            "Individual 4 is female.",
+            "Individual 3 is unaffected.",
+            "Individual 8 is male."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-012",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition caused by a recessive allele (a).",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Family tree showing an inherited condition. Generation I: 1 unaffected male, 2 unaffected female; their children 3 unaffected male, 4 affected female, 5 unaffected male. 5 has children with 6, an unaffected female: 7 affected female, 8 unaffected male."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the genotype of individual 4?",
+          "options": [
+            "homozygous recessive",
+            "homozygous dominant",
+            "heterozygous",
+            "either homozygous dominant or heterozygous"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-013",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition caused by a recessive allele (a).",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Pedigree of a family showing an inherited condition caused by a recessive allele. Generation I: 1 (unaffected male) and 2 (unaffected female). Their children: 3 (unaffected male), 4 (affected female), 5 (unaffected male). 5 and 6 (unaffected female) have children 7 (affected female) and 8 (unaffected male)."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the genotype of individual 6?",
+          "options": [
+            "heterozygous",
+            "homozygous dominant",
+            "homozygous recessive",
+            "either homozygous dominant or heterozygous"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows a genetic diagram for a cross between two pea plants with genotype Tt.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "gametes",
+          "T",
+          "t"
+        ],
+        "rows": [
+          [
+            "T",
+            "TT",
+            "P"
+          ],
+          [
+            "t",
+            "Q",
+            "R"
+          ]
+        ],
+        "caption": "Genetic diagram: cross between two pea plants with genotype Tt (T = tall, t = short)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the expected ratio of tall to short plants?",
+          "options": [
+            "3 : 1",
+            "1 : 1",
+            "1 : 2 : 1",
+            "1 : 3"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-015",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pie chart shows offspring from crossing two tall pea plants.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "tall",
+            "value": 787
+          },
+          {
+            "label": "short",
+            "value": 277
+          }
+        ],
+        "show": "value",
+        "caption": "Offspring from crossing two tall pea plants."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the ratio of tall to short plants, to the nearest whole number?",
+          "options": [
+            "about 3 : 1",
+            "about 1 : 1",
+            "about 2 : 1",
+            "about 4 : 1"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-016",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows a cross between a man with blood group A (IᴬIᴼ) and a woman with blood group B (IᴮIᴼ).",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "gametes",
+          "Iᴬ",
+          "Iᴼ"
+        ],
+        "rows": [
+          [
+            "Iᴮ",
+            "IᴬIᴮ",
+            "IᴮIᴼ"
+          ],
+          [
+            "Iᴼ",
+            "IᴬIᴼ",
+            "IᴼIᴼ"
+          ]
+        ],
+        "caption": "Cross between a man with genotype IᴬIᴼ and a woman with genotype IᴮIᴼ"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability that a child has blood group AB?",
+          "options": [
+            "0.25",
+            "0.5",
+            "0.75",
+            "0"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-017",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows two test crosses with black guinea pigs.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "cross",
+          "offspring with black fur",
+          "offspring with white fur"
+        ],
+        "rows": [
+          [
+            "black guinea pig 1 × white guinea pig",
+            "12",
+            "0"
+          ],
+          [
+            "black guinea pig 2 × white guinea pig",
+            "6",
+            "5"
+          ]
+        ],
+        "caption": "Results of two test crosses (B = black, b = white)"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which describes the genotype of black guinea pig 2?",
+          "options": [
+            "heterozygous",
+            "homozygous dominant",
+            "homozygous recessive",
+            "it cannot be worked out"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-018",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pedigree shows red–green colour blindness in a family.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              150,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120.0,
+              120,
+              120.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              170,
+              160,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              170,
+              100,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              170,
+              160,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              90,
+              190,
+              20,
+              20
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              224
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              200,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "normal male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "normal female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "colour-blind male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "colour-blind female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Pedigree for red–green colour blindness, a sex-linked condition. Generation I: 1 colour-blind male and 2 female with normal vision. Their children: 3 female with normal vision and 4 male with normal vision. 3 has children with 5, a male with normal vision: 6 colour-blind male and 7 female with normal vision."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the genotype of individual 3?",
+          "options": [
+            "XᴮXᵇ",
+            "XᴮXᴮ",
+            "XᵇXᵇ",
+            "XᴮY"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Organisms can be homozygous or heterozygous.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What does homozygous mean?",
+          "options": [
+            "having two identical alleles of a gene",
+            "having two different alleles of a gene",
+            "having only one allele",
+            "having no alleles"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "An allele is only expressed if two copies are present.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is this type of allele called?",
+          "options": [
+            "recessive",
+            "dominant",
+            "codominant",
+            "heterozygous"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-021",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The phenotype of an organism is observed.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a phenotype?",
+          "options": [
+            "the observable features of an organism",
+            "the alleles an organism has",
+            "a type of gamete",
+            "a section of DNA"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Codominance occurs in human blood groups.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is codominance?",
+          "options": [
+            "both alleles in a heterozygote are expressed in the phenotype",
+            "only the dominant allele is expressed",
+            "neither allele is expressed",
+            "alleles are on the X chromosome"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-023",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition caused by a recessive allele (a). The dominant allele is A.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Pedigree of a family showing an inherited condition caused by a recessive allele. Generation I: 1 (unaffected male) and 2 (unaffected female). Their children: 3 (unaffected male), 4 (affected female), 5 (unaffected male). 5 and 6 (unaffected female) have children 7 (affected female) and 8 (unaffected male)."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the genotypes of individuals 1 and 2.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both Aa."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how you know.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "They are unaffected (have A) but have an affected child (aa), so each must carry a."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the genotype of individual 7.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "aa."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-024",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition caused by a recessive allele (a).",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Family tree showing an inherited condition. Generation I: 1 unaffected male, 2 unaffected female; their children 3 unaffected male, 4 affected female, 5 unaffected male. 5 has children with 6, an unaffected female: 7 affected female, 8 unaffected male."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why individual 5 must be heterozygous.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "He is unaffected (has A) but has an affected child (7, aa), who received a from him."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a genetic diagram to find the probability that the next child of 5 and 6 will be affected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Parents Aa × Aa."
+            },
+            {
+              "code": "B1",
+              "text": "Gametes A, a and A, a; offspring AA, Aa, Aa, aa."
+            },
+            {
+              "code": "B1",
+              "text": "Probability 0.25 (1 in 4)."
+            }
+          ],
+          "label": "b",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-025",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows a genetic diagram for a cross between two pea plants with genotype Tt.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "gametes",
+          "T",
+          "t"
+        ],
+        "rows": [
+          [
+            "T",
+            "TT",
+            "P"
+          ],
+          [
+            "t",
+            "Q",
+            "R"
+          ]
+        ],
+        "caption": "Genetic diagram: cross between two pea plants with genotype Tt (T = tall, t = short)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the genotypes P, Q and R.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "P: Tt."
+            },
+            {
+              "code": "B1",
+              "text": "Q: Tt."
+            },
+            {
+              "code": "B1",
+              "text": "R: tt."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the phenotype of R.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Short."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the expected percentage of short offspring.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "25%."
+            }
+          ],
+          "label": "c",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-026",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pie chart shows offspring from crossing two tall pea plants.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "tall",
+            "value": 787
+          },
+          {
+            "label": "short",
+            "value": 277
+          }
+        ],
+        "show": "value",
+        "caption": "Offspring from crossing two tall pea plants."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the ratio of tall to short plants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "787 ÷ 277 = 2.84, about 3 : 1."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the observed ratio is not exactly 3 : 1.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fertilisation is random; ratios are only probabilities."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-027",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows a cross between a man with genotype IᴬIᴼ and a woman with genotype IᴮIᴼ.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "gametes",
+          "Iᴬ",
+          "Iᴼ"
+        ],
+        "rows": [
+          [
+            "Iᴮ",
+            "IᴬIᴮ",
+            "IᴮIᴼ"
+          ],
+          [
+            "Iᴼ",
+            "IᴬIᴼ",
+            "IᴼIᴼ"
+          ]
+        ],
+        "caption": "Cross between a man with genotype IᴬIᴼ and a woman with genotype IᴮIᴼ"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the blood group of each possible child.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "IᴬIᴮ: AB and IᴮIᴼ: B."
+            },
+            {
+              "code": "B1",
+              "text": "IᴬIᴼ: A and IᴼIᴼ: O."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a child with genotype IᴬIᴮ has blood group AB.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Iᴬ and Iᴮ are codominant – both are expressed."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-028",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows the results of two test crosses with black guinea pigs.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "cross",
+          "offspring with black fur",
+          "offspring with white fur"
+        ],
+        "rows": [
+          [
+            "black guinea pig 1 × white guinea pig",
+            "12",
+            "0"
+          ],
+          [
+            "black guinea pig 2 × white guinea pig",
+            "6",
+            "5"
+          ]
+        ],
+        "caption": "Results of two test crosses (B = black, b = white)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what a test cross is.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Crossing an organism showing the dominant phenotype with a homozygous recessive organism."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Deduce the genotype of each black guinea pig and explain.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Guinea pig 1: BB – all offspring black."
+            },
+            {
+              "code": "B1",
+              "text": "Guinea pig 2: Bb – about half the offspring white."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-029",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The pedigree shows red–green colour blindness, a sex-linked recessive condition.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              90,
+              120,
+              150,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              120.0,
+              120,
+              120.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              170,
+              160,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              100,
+              170,
+              100,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              170,
+              160,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              90,
+              190,
+              20,
+              20
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              100,
+              224
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              200,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "normal male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "normal female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "colour-blind male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "colour-blind female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Pedigree for red–green colour blindness, a sex-linked condition. Generation I: 1 colour-blind male and 2 female with normal vision. Their children: 3 female with normal vision and 4 male with normal vision. 3 has children with 5, a male with normal vision: 6 colour-blind male and 7 female with normal vision."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why individual 3 has normal vision but passed colour blindness to her son.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "She received Xᵇ from her colour-blind father (1)."
+            },
+            {
+              "code": "B1",
+              "text": "She is a carrier (XᴮXᵇ); her son 6 received Xᵇ from her."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why colour blindness is more common in males.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Males have only one X chromosome, so one recessive allele causes the condition."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Genetics uses special terms.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Define genotype, dominant and heterozygous.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Genotype: the genetic make-up (alleles) of an organism."
+            },
+            {
+              "code": "B1",
+              "text": "Dominant: an allele expressed if present."
+            },
+            {
+              "code": "B1",
+              "text": "Heterozygous: two different alleles of a gene."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-031",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In tomato plants, red fruit (R) is dominant to yellow fruit (r). A homozygous red plant is crossed with a yellow plant.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the genotypes of the parents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "RR and rr."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State the genotype and phenotype of all the offspring.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Rr."
+            },
+            {
+              "code": "B1",
+              "text": "Red fruit."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-032",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Pure-breeding plants always produce offspring like themselves.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain what is meant by pure-breeding.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Homozygous for the characteristic."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the offspring produced by crossing two pure-breeding short pea plants (tt).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "All short (tt)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-033",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Cystic fibrosis is caused by a recessive allele.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how two parents without cystic fibrosis can have a child with the condition.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both parents are carriers (heterozygous)."
+            },
+            {
+              "code": "B1",
+              "text": "Child inherits a recessive allele from each parent."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Define"
+      ],
+      "stem": "Inheritance passes genetic information between generations.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Define inheritance.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The transmission of genetic information from generation to generation."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-035",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A woman with blood group O has a child with blood group A.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the genotypes of the woman and child.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Woman IᴼIᴼ; child IᴬIᴼ."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the possible blood groups of the father.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A or AB."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The table shows a genetic diagram for a cross between two pea plants with genotype Tt.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "gametes",
+          "T",
+          "t"
+        ],
+        "rows": [
+          [
+            "T",
+            "TT",
+            "P"
+          ],
+          [
+            "t",
+            "Q",
+            "R"
+          ]
+        ],
+        "caption": "Genetic diagram: cross between two pea plants with genotype Tt (T = tall, t = short)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the probability that an offspring is heterozygous.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.5."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why tall offspring may have different genotypes.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "TT and Tt both give tall plants because T is dominant."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The pie chart shows offspring from crossing two tall pea plants.",
+      "diagram": {
+        "kind": "pie",
+        "slices": [
+          {
+            "label": "tall",
+            "value": 787
+          },
+          {
+            "label": "short",
+            "value": 277
+          }
+        ],
+        "show": "value",
+        "caption": "Offspring from crossing two tall pea plants."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage of short plants.",
+          "answer": 26.0,
+          "points": [
+            {
+              "code": "M1",
+              "text": "787 + 277 = 1064"
+            },
+            {
+              "code": "A1",
+              "text": "26.0 %"
+            }
+          ],
+          "working": "787 + 277 = 1064, 277 ÷ 1064 × 100 = 26.0 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-038",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows the results of a cross between two heterozygous plants.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "flower colour",
+          "purple",
+          "white"
+        ],
+        "rows": [
+          [
+            "number of plants",
+            "705",
+            "224"
+          ]
+        ],
+        "caption": "Pea flower colours"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a bar chart of the results.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled."
+            },
+            {
+              "code": "B1",
+              "text": "Bars correct heights."
+            },
+            {
+              "code": "B1",
+              "text": "Equal width bars."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the ratio of purple to white flowers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "705 ÷ 224 = 3.1 : 1 (about 3 : 1)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-039",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "Students model a monohybrid cross by picking beads from two bags. Each bag has 50 red beads (A) and 50 white beads (a).",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the model is used.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Pick one bead from each bag without looking, record the pair, return the beads."
+            },
+            {
+              "code": "B1",
+              "text": "Repeat many times."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the ratio of AA : Aa : aa.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 : 2 : 1."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In the bead model, a student recorded 22 AA, 52 Aa and 26 aa.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage of aa pairs.",
+          "answer": 26,
+          "points": [
+            {
+              "code": "A1",
+              "text": "26 %"
+            }
+          ],
+          "working": "26 ÷ 100 × 100 = 26 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the results are close to 1 : 2 : 1 but not exact.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Picking is random; a larger number of picks gives a closer ratio."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-041",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student crossed two heterozygous plants and grew only 8 seeds, getting 5 tall and 3 short.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the ratio is not 3 : 1.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Too few offspring – chance has a big effect."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest an improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Grow many more seeds."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the results of two test crosses with black guinea pigs.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "cross",
+          "offspring with black fur",
+          "offspring with white fur"
+        ],
+        "rows": [
+          [
+            "black guinea pig 1 × white guinea pig",
+            "12",
+            "0"
+          ],
+          [
+            "black guinea pig 2 × white guinea pig",
+            "6",
+            "5"
+          ]
+        ],
+        "caption": "Results of two test crosses (B = black, b = white)"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the ratio of black to white offspring for guinea pig 2.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "6 : 5, about 1 : 1."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a ratio of 1 : 1 is expected for a heterozygous parent.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bb × bb gives half Bb (black) and half bb (white)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "Fruit flies are often used to study inheritance.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State one reason why fruit flies are useful.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Short generation time / many offspring / easy to keep."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-044",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "In a survey, students tested whether they could roll their tongue.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "",
+          "can roll tongue",
+          "cannot roll tongue"
+        ],
+        "rows": [
+          [
+            "number of students",
+            "21",
+            "9"
+          ]
+        ],
+        "caption": "Tongue-rolling survey"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage who could roll their tongue.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "21 ÷ 30 × 100 = 70%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why a survey of one class may not represent the population.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Small sample / students may be related / not random."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-045",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A cross between two heterozygous plants produced 240 seedlings.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Predict how many would show the recessive phenotype.",
+          "answer": 60,
+          "points": [
+            {
+              "code": "A1",
+              "text": "60 seedlings"
+            }
+          ],
+          "working": "240 ÷ 4 = 60 seedlings",
+          "unit": "seedlings"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 1,
+          "prompt": "Predict how many would be heterozygous.",
+          "answer": 120,
+          "points": [
+            {
+              "code": "A1",
+              "text": "120 seedlings"
+            }
+          ],
+          "working": "240 ÷ 2 = 120 seedlings",
+          "unit": "seedlings"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-046",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In a breeding experiment with flowers, the anthers of one parent are removed before pollination.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "To prevent self-pollination, so the cross is controlled."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-047",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Results of crossing red-flowered and white-flowered snapdragons are shown. The offspring were all pink.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "parents",
+          "red × white"
+        ],
+        "rows": [
+          [
+            "offspring",
+            "all pink"
+          ]
+        ],
+        "caption": "Snapdragon cross"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest what the pink colour shows about the alleles.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Neither allele is dominant – both are expressed (codominance / incomplete dominance)."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Predict the colours from crossing two pink plants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Red, pink and white in the ratio 1 : 2 : 1."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-048",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A plant breeder wants to know if a tall pea plant is TT or Tt.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how she can find out.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cross it with a short plant (tt) and grow the seeds."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the results that would show the plant is Tt.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "About half the offspring are short."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-17.4-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The pedigree shows a family with an inherited condition.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 280,
+        "shapes": [
+          {
+            "t": "line",
+            "p": [
+              130,
+              40,
+              190,
+              40
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160.0,
+              40,
+              160.0,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              240,
+              90
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              80,
+              90,
+              80,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              160,
+              90,
+              160,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              240,
+              90,
+              240,
+              110
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              120,
+              310,
+              120
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              280.0,
+              120,
+              280.0,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              310,
+              170
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              250,
+              170,
+              250,
+              190
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              310,
+              170,
+              310,
+              190
+            ]
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              30,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              120,
+              64
+            ],
+            "s": "1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              200,
+              40,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              64
+            ],
+            "s": "2",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              144
+            ],
+            "s": "3",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              160,
+              120,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              160,
+              144
+            ],
+            "s": "4",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              240,
+              144
+            ],
+            "s": "5",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              320,
+              120,
+              10
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              144
+            ],
+            "s": "6",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              200,
+              10
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              250,
+              224
+            ],
+            "s": "7",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              300,
+              190,
+              20,
+              20
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              310,
+              224
+            ],
+            "s": "8",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              238,
+              12,
+              12
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              248
+            ],
+            "s": "unaffected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              244,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              248
+            ],
+            "s": "unaffected female",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "rect",
+            "p": [
+              20,
+              258,
+              12,
+              12
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              38,
+              268
+            ],
+            "s": "affected male",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              186,
+              264,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              196,
+              268
+            ],
+            "s": "affected female",
+            "anchor": "start",
+            "size": "s"
+          }
+        ],
+        "alt": "Family tree showing an inherited condition. Generation I: 1 unaffected male, 2 unaffected female; their children 3 unaffected male, 4 affected female, 5 unaffected male. 5 has children with 6, an unaffected female: 7 affected female, 8 unaffected male."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How many affected individuals are shown?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-17.4-050",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In cats, short hair (S) is dominant to long hair (s). Two short-haired cats have a long-haired kitten.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the genotypes of the parents.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Both Ss."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the probability that their next kitten has long hair.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "0.25 (1 in 4)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}

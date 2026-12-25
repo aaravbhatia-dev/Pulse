@@ -1,0 +1,4954 @@
+{
+  "subject": "0610",
+  "topicId": "0610-10",
+  "questions": [
+    {
+      "id": "0610-10-011",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows a pathogen and four antibodies.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              80,
+              90,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120.0,
+              83.0,
+              134.0,
+              90.0,
+              120.0,
+              97.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              73.0,
+              50.0,
+              80.0,
+              36.0,
+              87.0,
+              50.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              40.0,
+              97.0,
+              26.0,
+              90.0,
+              40.0,
+              83.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              87.0,
+              130.0,
+              80.0,
+              144.0,
+              73.0,
+              130.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              103.3,
+              56.8,
+              118.2,
+              51.8,
+              113.2,
+              66.7
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              46.8,
+              66.7,
+              41.8,
+              51.8,
+              56.7,
+              56.8
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              56.7,
+              123.2,
+              41.8,
+              128.2,
+              46.8,
+              113.3
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              113.2,
+              113.3,
+              118.2,
+              128.2,
+              103.3,
+              123.2
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              162
+            ],
+            "s": "pathogen",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              140,
+              200,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              184,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              216,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              177,
+              74,
+              184,
+              84,
+              191,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              209,
+              74,
+              216,
+              84,
+              223,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              162
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              140,
+              260,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              244,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              276,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              237,
+              74,
+              237,
+              84,
+              251,
+              84,
+              251,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              269,
+              74,
+              269,
+              84,
+              283,
+              84,
+              283,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              162
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              140,
+              320,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              304,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              336,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 297 76 Q 304 90 311 76"
+          },
+          {
+            "t": "path",
+            "d": "M 329 76 Q 336 90 343 76"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              162
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              140,
+              380,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              364,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              396,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              357,
+              84,
+              371,
+              84
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              389,
+              84,
+              403,
+              84
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              380,
+              162
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "A pathogen (circle) with triangular antigens on its surface, and four Y-shaped antibodies A to D. The binding sites of A are V-shaped notches, B are square notches, C are rounded cups and D are flat."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which antibody will bind to this pathogen?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-012",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows antibody concentration after two doses of a vaccine.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / weeks",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "antibody concentration / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                18
+              ],
+              [
+                3,
+                22
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                30
+              ],
+              [
+                10,
+                80
+              ],
+              [
+                11,
+                92
+              ],
+              [
+                12,
+                88
+              ],
+              [
+                14,
+                78
+              ],
+              [
+                16,
+                70
+              ]
+            ],
+            "style": "curve",
+            "label": "antibodies"
+          },
+          {
+            "points": [
+              [
+                0,
+                40
+              ],
+              [
+                16,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "level needed for protection"
+          }
+        ],
+        "caption": "First dose of vaccine at week 0; booster dose at week 8."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is the response to the booster faster and larger?",
+          "options": [
+            "Memory cells produced after the first dose respond quickly.",
+            "The booster contains more antibodies.",
+            "Phagocytes make the antibodies.",
+            "The pathogen has become weaker."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-013",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows antibody concentration after two doses of a vaccine.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / weeks",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "antibody concentration / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                18
+              ],
+              [
+                3,
+                22
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                30
+              ],
+              [
+                10,
+                80
+              ],
+              [
+                11,
+                92
+              ],
+              [
+                12,
+                88
+              ],
+              [
+                14,
+                78
+              ],
+              [
+                16,
+                70
+              ]
+            ],
+            "style": "curve",
+            "label": "antibodies"
+          },
+          {
+            "points": [
+              [
+                0,
+                40
+              ],
+              [
+                16,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "level needed for protection"
+          }
+        ],
+        "caption": "First dose of vaccine at week 0; booster dose at week 8."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "When did the antibody concentration first rise above the level needed for protection?",
+          "options": [
+            "between weeks 9 and 10",
+            "week 2",
+            "week 4",
+            "week 16"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-014",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows two populations with different vaccination rates.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              35,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              46,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              46,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              72,
+              9
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              85,
+              66,
+              97,
+              78
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              85,
+              78,
+              97,
+              66
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              150
+            ],
+            "s": "population 1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              72,
+              9
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              285,
+              66,
+              297,
+              78
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              285,
+              78,
+              297,
+              66
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              305,
+              150
+            ],
+            "s": "population 2",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              176,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              180
+            ],
+            "s": "vaccinated",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              140,
+              176,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              180
+            ],
+            "s": "not vaccinated",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              270,
+              176,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              180
+            ],
+            "s": "infected",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              266,
+              172,
+              274,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              266,
+              180,
+              274,
+              172
+            ]
+          }
+        ],
+        "alt": "Two populations of 30 people. In population 1, 10 people are vaccinated and 20 are not. In population 2, 26 people are vaccinated and 4 are not. One infected person is shown in each population."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "In which population is the disease least likely to spread?",
+          "options": [
+            "population 2, because most people are immune",
+            "population 1, because fewer people are vaccinated",
+            "both equally",
+            "neither, because one person is infected"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-015",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 3,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The diagram shows cells lining the small intestine during cholera.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              90,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              170,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              190
+            ],
+            "s": "cells lining the small intestine",
+            "size": "s"
+          },
+          {
+            "t": "path",
+            "d": "M 48 40 A 12 6 0 1 0 72 40 A 12 6 0 1 0 48 40 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 98 55 A 12 6 0 1 0 122 55 A 12 6 0 1 0 98 55 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 238 45 A 12 6 0 1 0 262 45 A 12 6 0 1 0 238 45 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 288 60 A 12 6 0 1 0 312 60 A 12 6 0 1 0 288 60 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              26
+            ],
+            "s": "lumen of small intestine",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              108,
+              130,
+              70
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              138,
+              86
+            ],
+            "s": "P",
+            "anchor": "start",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              108,
+              220,
+              70
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              228,
+              86
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              60,
+              330,
+              92
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              326,
+              96
+            ],
+            "s": "bacterium",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Cells lining the small intestine during cholera infection. Cholera bacteria in the lumen release toxin. Arrow P shows chloride ions moving out of the cells into the lumen; arrow Q shows water moving out of the cells into the lumen."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does water move in the direction of arrow Q?",
+          "options": [
+            "by osmosis, because chloride ions lower the water potential in the lumen",
+            "by active transport into the lumen",
+            "because the toxin carries water",
+            "by diffusion of glucose"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-016",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The graph shows measles cases in one country.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "number of measles cases / thousands",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                52
+              ],
+              [
+                2004,
+                40
+              ],
+              [
+                2008,
+                18
+              ],
+              [
+                2012,
+                6
+              ],
+              [
+                2016,
+                4
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line",
+            "label": "cases"
+          }
+        ],
+        "caption": "Measles cases in one country. Vaccination rate rose from 60% in 2000 to 95% in 2012, then fell to 85% by 2020."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which statement is supported by the graph?",
+          "options": [
+            "Cases fell as vaccination rate increased.",
+            "Cases rose as vaccination rate increased.",
+            "Vaccination had no effect.",
+            "Cases were highest in 2020."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-017",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The bar chart shows bacterial colonies grown after different hand treatments.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "not washed",
+          "water only",
+          "soap and water",
+          "alcohol gel"
+        ],
+        "series": [
+          {
+            "values": [
+              240,
+              160,
+              35,
+              20
+            ],
+            "label": "not washed"
+          }
+        ],
+        "xLabel": "treatment",
+        "y": {
+          "label": "bacterial colonies on agar plate",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Colonies grown from a fingerprint after each hand treatment."
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which treatment removed the most bacteria?",
+          "options": [
+            "alcohol gel",
+            "soap and water",
+            "water only",
+            "not washed"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-018",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The table shows cholera deaths and sewer connections in a city.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1850",
+          "1870",
+          "1890",
+          "1910"
+        ],
+        "rows": [
+          [
+            "deaths from cholera per 100 000 people",
+            "130",
+            "62",
+            "8",
+            "0"
+          ],
+          [
+            "homes connected to sewers / %",
+            "5",
+            "40",
+            "75",
+            "98"
+          ]
+        ],
+        "caption": "Cholera deaths in a city"
+      },
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the most likely reason for the fall in deaths?",
+          "options": [
+            "Sewage no longer contaminated drinking water.",
+            "People were vaccinated against cholera.",
+            "Antibiotics were discovered.",
+            "The bacteria became resistant."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-019",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Some diseases can be passed from one person to another.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is a transmissible disease?",
+          "options": [
+            "a disease where the pathogen can be passed from one host to another",
+            "a disease caused by a poor diet",
+            "a disease that is inherited",
+            "a disease caused by smoking"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-020",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "The stomach produces hydrochloric acid.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How does this help defend the body?",
+          "options": [
+            "It kills pathogens in food.",
+            "It makes antibodies.",
+            "It traps dust.",
+            "It digests white blood cells."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-021",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Antibodies are produced in response to antigens.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which cells produce antibodies?",
+          "options": [
+            "lymphocytes",
+            "phagocytes",
+            "red blood cells",
+            "platelets"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-022",
+      "tier": "extended",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A baby receives antibodies across the placenta.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why is this immunity short-lived?",
+          "options": [
+            "No memory cells are made by the baby.",
+            "The antibodies are digested in the stomach.",
+            "The baby makes too many antibodies.",
+            "Antibodies cannot enter the blood."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-023",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The diagram shows a pathogen and four antibodies.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              80,
+              90,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120.0,
+              83.0,
+              134.0,
+              90.0,
+              120.0,
+              97.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              73.0,
+              50.0,
+              80.0,
+              36.0,
+              87.0,
+              50.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              40.0,
+              97.0,
+              26.0,
+              90.0,
+              40.0,
+              83.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              87.0,
+              130.0,
+              80.0,
+              144.0,
+              73.0,
+              130.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              103.3,
+              56.8,
+              118.2,
+              51.8,
+              113.2,
+              66.7
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              46.8,
+              66.7,
+              41.8,
+              51.8,
+              56.7,
+              56.8
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              56.7,
+              123.2,
+              41.8,
+              128.2,
+              46.8,
+              113.3
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              113.2,
+              113.3,
+              118.2,
+              128.2,
+              103.3,
+              123.2
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              162
+            ],
+            "s": "pathogen",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              140,
+              200,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              184,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              216,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              177,
+              74,
+              184,
+              84,
+              191,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              209,
+              74,
+              216,
+              84,
+              223,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              162
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              140,
+              260,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              244,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              276,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              237,
+              74,
+              237,
+              84,
+              251,
+              84,
+              251,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              269,
+              74,
+              269,
+              84,
+              283,
+              84,
+              283,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              162
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              140,
+              320,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              304,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              336,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 297 76 Q 304 90 311 76"
+          },
+          {
+            "t": "path",
+            "d": "M 329 76 Q 336 90 343 76"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              162
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              140,
+              380,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              364,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              396,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              357,
+              84,
+              371,
+              84
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              389,
+              84,
+              403,
+              84
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              380,
+              162
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "A pathogen (circle) with triangular antigens on its surface, and four Y-shaped antibodies A to D. The binding sites of A are V-shaped notches, B are square notches, C are rounded cups and D are flat."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Identify the antibody that will bind to the pathogen and explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "A."
+            },
+            {
+              "code": "B1",
+              "text": "Its binding sites are complementary in shape to the antigens."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways antibodies help destroy pathogens.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Directly destroy pathogens / cause them to clump together."
+            },
+            {
+              "code": "B1",
+              "text": "Mark pathogens so phagocytes engulf them."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-024",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows antibody concentration after a first dose and a booster dose of vaccine.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / weeks",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "antibody concentration / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                18
+              ],
+              [
+                3,
+                22
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                30
+              ],
+              [
+                10,
+                80
+              ],
+              [
+                11,
+                92
+              ],
+              [
+                12,
+                88
+              ],
+              [
+                14,
+                78
+              ],
+              [
+                16,
+                70
+              ]
+            ],
+            "style": "curve",
+            "label": "antibodies"
+          },
+          {
+            "points": [
+              [
+                0,
+                40
+              ],
+              [
+                16,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "level needed for protection"
+          }
+        ],
+        "caption": "First dose of vaccine at week 0; booster dose at week 8."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Compare the response to the first dose with the response to the booster.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Booster response is faster."
+            },
+            {
+              "code": "B1",
+              "text": "Booster gives a much higher concentration (92 compared with 22)."
+            },
+            {
+              "code": "B1",
+              "text": "Booster concentration stays above the protective level for longer."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the booster is needed.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "After the first dose, antibody levels never reached the protective level."
+            },
+            {
+              "code": "B1",
+              "text": "Memory cells make the second response larger."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-025",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows two populations with different vaccination rates.",
+      "diagram": {
+        "kind": "figure",
+        "w": 400,
+        "h": 190,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              35,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              46,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              46,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              72,
+              9
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              85,
+              66,
+              97,
+              78
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              85,
+              78,
+              97,
+              66
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              72,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              98,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              35,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              63,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              91,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              119,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              147,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              175,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              105,
+              150
+            ],
+            "s": "population 1",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              20,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              46,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              72,
+              9
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "line",
+            "p": [
+              285,
+              66,
+              297,
+              78
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              285,
+              78,
+              297,
+              66
+            ]
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              72,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              98,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              235,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              263,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              291,
+              124,
+              9
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              319,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              347,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "circle",
+            "p": [
+              375,
+              124,
+              9
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              305,
+              150
+            ],
+            "s": "population 2",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              30,
+              176,
+              6
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "text",
+            "p": [
+              40,
+              180
+            ],
+            "s": "vaccinated",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              140,
+              176,
+              6
+            ],
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              150,
+              180
+            ],
+            "s": "not vaccinated",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "circle",
+            "p": [
+              270,
+              176,
+              6
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              280,
+              180
+            ],
+            "s": "infected",
+            "anchor": "start",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              266,
+              172,
+              274,
+              180
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              266,
+              180,
+              274,
+              172
+            ]
+          }
+        ],
+        "alt": "Two populations of 30 people. In population 1, 10 people are vaccinated and 20 are not. In population 2, 26 people are vaccinated and 4 are not. One infected person is shown in each population."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why an unvaccinated person in population 2 is unlikely to catch the disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Most people around them are immune."
+            },
+            {
+              "code": "B1",
+              "text": "The pathogen cannot pass easily from person to person (herd immunity)."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage of people vaccinated in population 2.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "26 ÷ 30 × 100 = 86.7%."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-026",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows cells lining the small intestine during a cholera infection.",
+      "diagram": {
+        "kind": "figure",
+        "w": 360,
+        "h": 200,
+        "shapes": [
+          {
+            "t": "rect",
+            "p": [
+              30,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              50,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              70,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              90,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              110,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              130,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              150,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              170,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              190,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              210,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              230,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              250,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "rect",
+            "p": [
+              270,
+              110,
+              40,
+              60
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "circle",
+            "p": [
+              290,
+              145,
+              7
+            ],
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              190
+            ],
+            "s": "cells lining the small intestine",
+            "size": "s"
+          },
+          {
+            "t": "path",
+            "d": "M 48 40 A 12 6 0 1 0 72 40 A 12 6 0 1 0 48 40 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 98 55 A 12 6 0 1 0 122 55 A 12 6 0 1 0 98 55 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 238 45 A 12 6 0 1 0 262 45 A 12 6 0 1 0 238 45 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "path",
+            "d": "M 288 60 A 12 6 0 1 0 312 60 A 12 6 0 1 0 288 60 Z",
+            "fill": "mid"
+          },
+          {
+            "t": "text",
+            "p": [
+              180,
+              26
+            ],
+            "s": "lumen of small intestine",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              130,
+              108,
+              130,
+              70
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              138,
+              86
+            ],
+            "s": "P",
+            "anchor": "start",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              220,
+              108,
+              220,
+              70
+            ],
+            "arrow": "end"
+          },
+          {
+            "t": "text",
+            "p": [
+              228,
+              86
+            ],
+            "s": "Q",
+            "anchor": "start",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              300,
+              60,
+              330,
+              92
+            ],
+            "thin": true
+          },
+          {
+            "t": "text",
+            "p": [
+              326,
+              96
+            ],
+            "s": "bacterium",
+            "anchor": "end",
+            "size": "s"
+          }
+        ],
+        "alt": "Cells lining the small intestine during cholera infection. Cholera bacteria in the lumen release toxin. Arrow P shows chloride ions moving out of the cells into the lumen; arrow Q shows water moving out of the cells into the lumen."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how the cholera toxin causes diarrhoea.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Toxin causes chloride ions to be secreted into the lumen (arrow P)."
+            },
+            {
+              "code": "B1",
+              "text": "Water potential of the lumen falls."
+            },
+            {
+              "code": "B1",
+              "text": "Water moves out of cells into the lumen by osmosis (arrow Q)."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why people with cholera can die quickly.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Severe dehydration and loss of salts (ions) from the blood."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-027",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The graph shows measles cases in one country.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "number of measles cases / thousands",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                52
+              ],
+              [
+                2004,
+                40
+              ],
+              [
+                2008,
+                18
+              ],
+              [
+                2012,
+                6
+              ],
+              [
+                2016,
+                4
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line",
+            "label": "cases"
+          }
+        ],
+        "caption": "Measles cases in one country. Vaccination rate rose from 60% in 2000 to 95% in 2012, then fell to 85% by 2020."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe the trend in cases from 2000 to 2020.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cases fell from 52 000 to a minimum of 4000 in 2016."
+            },
+            {
+              "code": "B1",
+              "text": "Cases then rose to 11 000 in 2020."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why cases rose after 2016.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vaccination rate fell, so fewer people were immune."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-028",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The table shows cholera deaths and sewer connections in a city.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1850",
+          "1870",
+          "1890",
+          "1910"
+        ],
+        "rows": [
+          [
+            "deaths from cholera per 100 000 people",
+            "130",
+            "62",
+            "8",
+            "0"
+          ],
+          [
+            "homes connected to sewers / %",
+            "5",
+            "40",
+            "75",
+            "98"
+          ]
+        ],
+        "caption": "Cholera deaths in a city"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the relationship between sewer connections and cholera deaths.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "As more homes were connected to sewers, deaths from cholera fell."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain this relationship.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Cholera bacteria are spread in water contaminated with faeces; sewers keep faeces out of drinking water."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-029",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "The body has several defences against pathogens.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how each of these defends the body: skin, hairs in the nose, mucus.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Skin: a barrier that pathogens cannot pass."
+            },
+            {
+              "code": "B1",
+              "text": "Hairs in the nose: trap particles and pathogens."
+            },
+            {
+              "code": "B1",
+              "text": "Mucus: traps pathogens, which are removed."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-10-030",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Pathogens can be transmitted directly or indirectly.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Give one example of direct transmission and one of indirect transmission.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Direct: contact with blood/body fluids."
+            },
+            {
+              "code": "B1",
+              "text": "Indirect: contaminated food/water/surfaces, animals, air."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-031",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A child is given a vaccine containing weakened measles virus.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Explain how the vaccine gives long-term immunity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Vaccine contains antigens of the pathogen."
+            },
+            {
+              "code": "B1",
+              "text": "Lymphocytes produce antibodies against these antigens."
+            },
+            {
+              "code": "B1",
+              "text": "Memory cells are produced, which respond quickly if the real pathogen enters."
+            }
+          ],
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "id": "0610-10-032",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Compare"
+      ],
+      "stem": "Immunity can be active or passive.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Compare active and passive immunity.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Active: own lymphocytes make antibodies; memory cells; long-term."
+            },
+            {
+              "code": "B1",
+              "text": "Passive: antibodies from another individual; no memory cells; short-term."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-033",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Breast-feeding is recommended for young babies.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain how breast-feeding protects a baby from disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Breast milk contains antibodies from the mother."
+            },
+            {
+              "code": "B1",
+              "text": "Gives passive immunity while the baby’s own immune system develops."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-034",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Food must be handled hygienically to prevent disease.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two ways food can be prepared hygienically.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Wash hands before handling food."
+            },
+            {
+              "code": "B1",
+              "text": "Keep raw meat separate / cook food thoroughly / store food in a fridge."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0610-10-035",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Waste disposal and sewage treatment help control disease.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain how proper waste disposal reduces the spread of disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Fewer flies/rats that carry pathogens."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why sewage must be treated before it reaches rivers.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Prevents pathogens in faeces contaminating drinking water."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-036",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Use"
+      ],
+      "stem": "The bar chart shows bacterial colonies grown after different hand treatments.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "not washed",
+          "water only",
+          "soap and water",
+          "alcohol gel"
+        ],
+        "series": [
+          {
+            "values": [
+              240,
+              160,
+              35,
+              20
+            ],
+            "label": "not washed"
+          }
+        ],
+        "xLabel": "treatment",
+        "y": {
+          "label": "bacterial colonies on agar plate",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Colonies grown from a fingerprint after each hand treatment."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage reduction in colonies after washing with soap and water compared with not washing.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "(240 − 35) ÷ 240 × 100 = 85.4%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why hand washing is important in hospitals.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduces transfer of pathogens between patients."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ]
+    },
+    {
+      "id": "0610-10-037",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plan"
+      ],
+      "stem": "A student investigates how well different hand treatments remove bacteria.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "not washed",
+          "water only",
+          "soap and water",
+          "alcohol gel"
+        ],
+        "series": [
+          {
+            "values": [
+              240,
+              160,
+              35,
+              20
+            ],
+            "label": "not washed"
+          }
+        ],
+        "xLabel": "treatment",
+        "y": {
+          "label": "bacterial colonies on agar plate",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Colonies grown from a fingerprint after each hand treatment."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Describe how she could carry out the investigation.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "After each treatment, press a fingertip onto a sterile nutrient agar plate."
+            },
+            {
+              "code": "B1",
+              "text": "Tape the lid, label and incubate at 25 °C for 2–3 days."
+            },
+            {
+              "code": "B1",
+              "text": "Count the bacterial colonies on each plate."
+            }
+          ],
+          "label": "a",
+          "lines": 4
+        },
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "State two safety precautions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Do not open the plates after incubation / tape lids."
+            },
+            {
+              "code": "B1",
+              "text": "Incubate at no more than 25 °C; dispose of plates by autoclaving."
+            }
+          ],
+          "label": "b",
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-038",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "In the hand-washing investigation, agar plates are incubated at 25 °C, not 37 °C.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Reduces the risk of growing human pathogens."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why one plate is left untouched.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Control – shows the agar was sterile."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-039",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Plot"
+      ],
+      "stem": "The table shows cholera deaths in a city.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "year",
+          "1850",
+          "1870",
+          "1890",
+          "1910"
+        ],
+        "rows": [
+          [
+            "deaths from cholera per 100 000 people",
+            "130",
+            "62",
+            "8",
+            "0"
+          ],
+          [
+            "homes connected to sewers / %",
+            "5",
+            "40",
+            "75",
+            "98"
+          ]
+        ],
+        "caption": "Cholera deaths in a city"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 3,
+          "prompt": "Draw a line graph of deaths from cholera against year.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Axes labelled with units."
+            },
+            {
+              "code": "B1",
+              "text": "Points plotted correctly."
+            },
+            {
+              "code": "B1",
+              "text": "Points joined with straight lines."
+            }
+          ],
+          "lines": 4
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-040",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "In a class of 32 students, 28 have been vaccinated against measles.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the percentage vaccinated.",
+          "answer": 87.5,
+          "points": [
+            {
+              "code": "A1",
+              "text": "87.5 %"
+            }
+          ],
+          "working": "28 ÷ 32 × 100 = 87.5 %",
+          "unit": "%"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the unvaccinated students are partly protected.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Herd immunity: few people can pass on the virus."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-041",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows measles cases in one country.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "year",
+          "min": 2000,
+          "max": 2020,
+          "step": 4
+        },
+        "y": {
+          "label": "number of measles cases / thousands",
+          "min": 0,
+          "max": 60,
+          "step": 10
+        },
+        "series": [
+          {
+            "points": [
+              [
+                2000,
+                52
+              ],
+              [
+                2004,
+                40
+              ],
+              [
+                2008,
+                18
+              ],
+              [
+                2012,
+                6
+              ],
+              [
+                2016,
+                4
+              ],
+              [
+                2020,
+                11
+              ]
+            ],
+            "style": "line",
+            "label": "cases"
+          }
+        ],
+        "caption": "Measles cases in one country. Vaccination rate rose from 60% in 2000 to 95% in 2012, then fell to 85% by 2020."
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate the percentage decrease in cases from 2000 to 2012.",
+          "answer": 88.5,
+          "points": [
+            {
+              "code": "M1",
+              "text": "52 − 6 = 46"
+            },
+            {
+              "code": "A1",
+              "text": "88.5 %"
+            }
+          ],
+          "working": "52 − 6 = 46, 46 ÷ 52 × 100 = 88.5 %",
+          "unit": "%"
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-042",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Evaluate"
+      ],
+      "stem": "A student concludes from the hand-washing results that alcohol gel kills all bacteria.",
+      "diagram": {
+        "kind": "bar",
+        "categories": [
+          "not washed",
+          "water only",
+          "soap and water",
+          "alcohol gel"
+        ],
+        "series": [
+          {
+            "values": [
+              240,
+              160,
+              35,
+              20
+            ],
+            "label": "not washed"
+          }
+        ],
+        "xLabel": "treatment",
+        "y": {
+          "label": "bacterial colonies on agar plate",
+          "min": 0,
+          "max": 250,
+          "step": 50
+        },
+        "caption": "Colonies grown from a fingerprint after each hand treatment."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why this conclusion is not valid.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Some colonies (20) still grew after alcohol gel."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest one improvement.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Repeat with several people and calculate the mean number of colonies."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-043",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Describe"
+      ],
+      "stem": "A student uses aseptic technique when pouring agar plates.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Describe two aseptic techniques.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Sterilise equipment (flame the neck of the bottle / inoculating loop)."
+            },
+            {
+              "code": "B1",
+              "text": "Lift the lid of the Petri dish only slightly and briefly."
+            }
+          ],
+          "lines": 3
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-044",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The graph shows antibody concentration after two doses of a vaccine.",
+      "diagram": {
+        "kind": "graph",
+        "x": {
+          "label": "time / weeks",
+          "min": 0,
+          "max": 16,
+          "step": 2
+        },
+        "y": {
+          "label": "antibody concentration / arbitrary units",
+          "min": 0,
+          "max": 100,
+          "step": 20
+        },
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                18
+              ],
+              [
+                3,
+                22
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                30
+              ],
+              [
+                10,
+                80
+              ],
+              [
+                11,
+                92
+              ],
+              [
+                12,
+                88
+              ],
+              [
+                14,
+                78
+              ],
+              [
+                16,
+                70
+              ]
+            ],
+            "style": "curve",
+            "label": "antibodies"
+          },
+          {
+            "points": [
+              [
+                0,
+                40
+              ],
+              [
+                16,
+                40
+              ]
+            ],
+            "style": "line",
+            "label": "level needed for protection"
+          }
+        ],
+        "caption": "First dose of vaccine at week 0; booster dose at week 8."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate how many times greater the maximum concentration is after the booster than after the first dose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "92 ÷ 22 = 4.2 times."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Use the graph to state for how long the concentration is above the protective level after the booster.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "From about week 9.5 to beyond week 16 (at least 6.5 weeks)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-045",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "In the hand-washing investigation, the student uses the same finger each time.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Name one other variable she should control.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Time of treatment / time pressed on agar / volume of soap / incubation time."
+            }
+          ],
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-046",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "The table shows the number of people with food poisoning after eating at two restaurants.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "restaurant",
+          "X",
+          "Y"
+        ],
+        "rows": [
+          [
+            "number of diners",
+            "120",
+            "150"
+          ],
+          [
+            "number with food poisoning",
+            "18",
+            "1"
+          ]
+        ],
+        "caption": "Food poisoning outbreak"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Calculate the percentage of diners affected at restaurant X.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "18 ÷ 120 × 100 = 15%."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest two reasons for the difference between the restaurants.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Restaurant X: poor hand washing / undercooked food / raw and cooked food stored together."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-047",
+      "tier": "extended",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A person with cholera loses 15 dm³ of fluid per day. Each dm³ contains 5 g of salts.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 1,
+          "prompt": "Calculate the mass of salts lost per day.",
+          "answer": 75,
+          "points": [
+            {
+              "code": "A1",
+              "text": "75 g"
+            }
+          ],
+          "working": "15 × 5 = 75 g",
+          "unit": "g"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why oral rehydration solution contains both salts and glucose.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Replaces lost ions; glucose helps absorption of salts and water / provides energy."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-048",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Interpret"
+      ],
+      "stem": "Colonies of bacteria were counted on plates touched by a mobile phone screen before and after wiping with antibacterial wipes.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "phone screen",
+          "before wiping",
+          "after wiping"
+        ],
+        "rows": [
+          [
+            "number of colonies",
+            "86",
+            "6"
+          ]
+        ],
+        "caption": "Bacteria on a phone screen"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe the result.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Colonies fell from 86 to 6 after wiping."
+            }
+          ],
+          "label": "a",
+          "lines": 2
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why phone screens could spread disease.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Bacteria from hands are transferred to the screen and back (indirect transmission)."
+            }
+          ],
+          "label": "b",
+          "lines": 2
+        }
+      ],
+      "style": "practical"
+    },
+    {
+      "id": "0610-10-049",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Houseflies can land on faeces and then on food.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "How is a pathogen transmitted in this way?",
+          "options": [
+            "indirectly, by an animal carrying it to food",
+            "directly, by blood contact",
+            "by inheritance",
+            "by vaccination"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0610-10-050",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "The diagram shows a pathogen and four antibodies.",
+      "diagram": {
+        "kind": "figure",
+        "w": 420,
+        "h": 180,
+        "shapes": [
+          {
+            "t": "circle",
+            "p": [
+              80,
+              90,
+              40
+            ],
+            "fill": "light"
+          },
+          {
+            "t": "poly",
+            "p": [
+              120.0,
+              83.0,
+              134.0,
+              90.0,
+              120.0,
+              97.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              73.0,
+              50.0,
+              80.0,
+              36.0,
+              87.0,
+              50.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              40.0,
+              97.0,
+              26.0,
+              90.0,
+              40.0,
+              83.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              87.0,
+              130.0,
+              80.0,
+              144.0,
+              73.0,
+              130.0
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              103.3,
+              56.8,
+              118.2,
+              51.8,
+              113.2,
+              66.7
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              46.8,
+              66.7,
+              41.8,
+              51.8,
+              56.7,
+              56.8
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              56.7,
+              123.2,
+              41.8,
+              128.2,
+              46.8,
+              113.3
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "poly",
+            "p": [
+              113.2,
+              113.3,
+              118.2,
+              128.2,
+              103.3,
+              123.2
+            ],
+            "closed": true,
+            "fill": "dark"
+          },
+          {
+            "t": "text",
+            "p": [
+              80,
+              162
+            ],
+            "s": "pathogen",
+            "size": "s"
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              140,
+              200,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              184,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              200,
+              108,
+              216,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              177,
+              74,
+              184,
+              84,
+              191,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              209,
+              74,
+              216,
+              84,
+              223,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              200,
+              162
+            ],
+            "s": "A",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              140,
+              260,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              244,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              260,
+              108,
+              276,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "poly",
+            "p": [
+              237,
+              74,
+              237,
+              84,
+              251,
+              84,
+              251,
+              74
+            ]
+          },
+          {
+            "t": "poly",
+            "p": [
+              269,
+              74,
+              269,
+              84,
+              283,
+              84,
+              283,
+              74
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              260,
+              162
+            ],
+            "s": "B",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              140,
+              320,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              304,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              320,
+              108,
+              336,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "path",
+            "d": "M 297 76 Q 304 90 311 76"
+          },
+          {
+            "t": "path",
+            "d": "M 329 76 Q 336 90 343 76"
+          },
+          {
+            "t": "text",
+            "p": [
+              320,
+              162
+            ],
+            "s": "C",
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              140,
+              380,
+              108
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              364,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              380,
+              108,
+              396,
+              84
+            ],
+            "bold": true
+          },
+          {
+            "t": "line",
+            "p": [
+              357,
+              84,
+              371,
+              84
+            ]
+          },
+          {
+            "t": "line",
+            "p": [
+              389,
+              84,
+              403,
+              84
+            ]
+          },
+          {
+            "t": "text",
+            "p": [
+              380,
+              162
+            ],
+            "s": "D",
+            "bold": true
+          }
+        ],
+        "alt": "A pathogen (circle) with triangular antigens on its surface, and four Y-shaped antibodies A to D. The binding sites of A are V-shaped notches, B are square notches, C are rounded cups and D are flat."
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why antibodies made against one pathogen do not protect against a different pathogen.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Antibodies are specific; each fits only antigens of a complementary shape."
+            },
+            {
+              "code": "B1",
+              "text": "A different pathogen has differently shaped antigens."
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    }
+  ]
+}

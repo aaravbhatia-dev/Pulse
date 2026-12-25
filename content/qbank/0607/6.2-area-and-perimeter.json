@@ -1,0 +1,88 @@
+{
+  "subject": "0607",
+  "topicId": "0607-6.2",
+  "questions": [
+    {
+      "id": "0607-6.2-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A parallelogram has base {{b}} cm and perpendicular height {{h}} cm.",
+      "template": {
+        "vars": [
+          {
+            "name": "b",
+            "min": 5,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "name": "h",
+            "min": 3,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "b * h"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Calculate its area.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "base × height"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{b}} × {{h}} = {{ans}} cm²",
+          "unit": "cm²"
+        }
+      ]
+    },
+    {
+      "id": "0607-6.2-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A square has an area of 81 cm².",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find its perimeter.",
+          "answer": 36,
+          "points": [
+            {
+              "code": "M1",
+              "text": "side = √81 = 9"
+            },
+            {
+              "code": "A1",
+              "text": "36"
+            }
+          ],
+          "working": "4 × 9 = 36 cm",
+          "unit": "cm"
+        }
+      ]
+    }
+  ]
+}

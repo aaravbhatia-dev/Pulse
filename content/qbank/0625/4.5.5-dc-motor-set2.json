@@ -1,0 +1,204 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.5.5",
+  "questions": [
+    {
+      "id": "0625-4.5.5-006",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A coil in a simple d.c. motor carries a current in a magnetic field.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Why does the coil keep turning in the same direction?",
+          "options": [
+            "The commutator reverses the current in the coil every half turn.",
+            "The brushes reverse the magnetic field every half turn.",
+            "The current stays in the same direction in the coil.",
+            "The magnets rotate with the coil."
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-007",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "A simple d.c. motor has a rectangular coil between two magnets.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "Explain why the two sides of the coil move in opposite directions.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The current flows in opposite directions in the two sides."
+            },
+            {
+              "code": "B1",
+              "text": "So, by Fleming’s left-hand rule, the forces on them are in opposite directions, giving a turning effect."
+            }
+          ],
+          "label": "a",
+          "lines": 3
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the turning effect is zero when the coil is vertical (perpendicular to the field).",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The forces still act but now along the same line through the axle, so they produce no moment."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "State",
+        "Explain"
+      ],
+      "stem": "A practical motor has a coil wound on a soft-iron core and uses curved pole pieces.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State why the coil has many turns.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "More turns increase the turning effect (force) for the same current."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the coil is wound on soft iron.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Soft iron concentrates (strengthens) the magnetic field through the coil, increasing the turning effect."
+            }
+          ],
+          "label": "b"
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A small d.c. motor is used to lift a load.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which energy transfer takes place in the motor?",
+          "options": [
+            "electrical to kinetic (and some thermal)",
+            "kinetic to electrical",
+            "chemical to electrical",
+            "thermal to electrical"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.5.5-010",
+      "tier": "extended",
+      "type": "data",
+      "difficulty": 3,
+      "commandWords": [
+        "Describe",
+        "Suggest"
+      ],
+      "stem": "A student measures the speed of a small motor at different supply voltages.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "supply voltage / V",
+          "0.5",
+          "1.0",
+          "2.0",
+          "3.0",
+          "4.0"
+        ],
+        "rows": [
+          [
+            "speed / revolutions per minute",
+            "0",
+            "310",
+            "720",
+            "1110",
+            "1490"
+          ]
+        ],
+        "caption": "Motor speed"
+      },
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Describe how the speed of the motor depends on the voltage.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Speed increases with voltage; it is roughly proportional above about 1 V."
+            }
+          ],
+          "label": "a"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest why the motor does not turn at 0.5 V.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "The force on the coil is too small to overcome friction (at the axle and brushes)."
+            }
+          ],
+          "label": "b"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Suggest how the speed could be measured.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "Stick a marker on the shaft and count turns with a stroboscope / light gate / phone video, and divide by the time."
+            }
+          ],
+          "label": "c"
+        }
+      ],
+      "style": "practical"
+    }
+  ]
+}

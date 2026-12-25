@@ -1,0 +1,72 @@
+{
+  "subject": "0580",
+  "topicId": "0580-4.7",
+  "questions": [
+    {
+      "id": "0580-4.7-001",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "State"
+      ],
+      "stem": "AB is a diameter of a circle and C is a point on the circumference.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the size of angle ACB?",
+          "options": [
+            "90°",
+            "180°",
+            "45°",
+            "60°"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-4.7-002",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The angle at the centre of a circle subtended by an arc is {{c}}°.",
+      "template": {
+        "vars": [
+          {
+            "name": "c",
+            "min": 40,
+            "max": 160,
+            "step": 2
+          }
+        ],
+        "derived": [
+          {
+            "name": "ans",
+            "expr": "c / 2"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the angle at the circumference subtended by the same arc.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{c}} ÷ 2 = {{ans}}° (angle at centre is twice the angle at the circumference)",
+          "unit": "°"
+        }
+      ]
+    }
+  ]
+}

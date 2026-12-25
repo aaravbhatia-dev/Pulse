@@ -1,0 +1,132 @@
+{
+  "subject": "0580",
+  "topicId": "0580-1.3",
+  "questions": [
+    {
+      "id": "0580-1.3-001",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Work out"
+      ],
+      "stem": "Without using a calculator, find the value of {{a}} squared plus the square root of {{b}}.",
+      "template": {
+        "vars": [
+          {
+            "name": "a",
+            "min": 11,
+            "max": 19,
+            "step": 1
+          },
+          {
+            "name": "c",
+            "min": 4,
+            "max": 12,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "b",
+            "expr": "c * c"
+          },
+          {
+            "name": "ans",
+            "expr": "a * a + c"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Show your working.",
+          "answer": "ans",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{a}}² and √{{b}} = {{c}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{ans}}"
+            }
+          ],
+          "working": "{{a}}² + {{c}} = {{ans}}",
+          "sf": 4
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-002",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "Powers are repeated multiplication.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the value of 2⁵?",
+          "options": [
+            "32",
+            "10",
+            "25",
+            "64"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-1.3-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Calculate"
+      ],
+      "stem": "A square field has an area of {{A}} m².",
+      "template": {
+        "vars": [
+          {
+            "name": "s",
+            "min": 14,
+            "max": 40,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "A",
+            "expr": "s * s"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the length of one side.",
+          "answer": "s",
+          "points": [
+            {
+              "code": "M1",
+              "text": "√{{A}}"
+            },
+            {
+              "code": "A1",
+              "text": "{{s}}"
+            }
+          ],
+          "working": "√{{A}} = {{s}} m",
+          "unit": "m"
+        }
+      ]
+    }
+  ]
+}

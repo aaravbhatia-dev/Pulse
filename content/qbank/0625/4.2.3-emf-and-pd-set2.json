@@ -1,0 +1,113 @@
+{
+  "subject": "0625",
+  "topicId": "0625-4.2.3",
+  "questions": [
+    {
+      "id": "0625-4.2.3-102",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Three identical cells, each of e.m.f. 1.5 V, are connected in series the same way round.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the total e.m.f.?",
+          "options": [
+            "4.5 V",
+            "1.5 V",
+            "0.5 V",
+            "3.0 V"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0625-4.2.3-103",
+      "tier": "extended",
+      "type": "structured",
+      "difficulty": 3,
+      "commandWords": [
+        "Calculate",
+        "State"
+      ],
+      "stem": "A 12 V battery is connected to two resistors in series. The p.d. across the first resistor is {{V1}} V.",
+      "template": {
+        "vars": [
+          {
+            "name": "V1",
+            "min": 2,
+            "max": 10,
+            "step": 0.5
+          }
+        ],
+        "derived": [
+          {
+            "name": "V2",
+            "expr": "12 - V1"
+          },
+          {
+            "name": "W1",
+            "expr": "30 * V1"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "label": "a",
+          "marks": 2,
+          "prompt": "Calculate the p.d. across the second resistor.",
+          "answer": "V2",
+          "points": [
+            {
+              "code": "M1",
+              "text": "sum of p.d.s = e.m.f."
+            },
+            {
+              "code": "A1",
+              "text": "{{V2}} V"
+            }
+          ],
+          "working": "12 − {{V1}} = {{V2}} V",
+          "unit": "V"
+        },
+        {
+          "kind": "numeric",
+          "label": "b",
+          "marks": 2,
+          "prompt": "Calculate the energy transferred in the first resistor when 30 C of charge passes through it.",
+          "answer": "W1",
+          "points": [
+            {
+              "code": "M1",
+              "text": "W = QV"
+            },
+            {
+              "code": "A1",
+              "text": "{{W1}} J"
+            }
+          ],
+          "working": "30 × {{V1}} = {{W1}} J",
+          "unit": "J"
+        },
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "State the meaning of a p.d. of 1 V.",
+          "points": [
+            {
+              "code": "B1",
+              "text": "1 joule of energy is transferred per coulomb of charge passing between the two points."
+            }
+          ],
+          "label": "c"
+        }
+      ]
+    }
+  ]
+}

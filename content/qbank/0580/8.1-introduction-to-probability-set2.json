@@ -1,0 +1,254 @@
+{
+  "subject": "0580",
+  "topicId": "0580-8.1",
+  "questions": [
+    {
+      "id": "0580-8.1-003",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 1,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A box contains {{g}} green, {{y}} yellow and 5 white balls. One ball is picked at random.",
+      "template": {
+        "vars": [
+          {
+            "name": "g",
+            "min": 3,
+            "max": 9,
+            "step": 1
+          },
+          {
+            "name": "y",
+            "min": 2,
+            "max": 8,
+            "step": 1
+          }
+        ],
+        "derived": [
+          {
+            "name": "p",
+            "expr": "(g) / (g + y + 5)"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find the probability that it is green, as a decimal.",
+          "answer": "p",
+          "points": [
+            {
+              "code": "M1",
+              "text": "{{g}} out of total"
+            },
+            {
+              "code": "A1",
+              "text": "{{p}}"
+            }
+          ],
+          "working": "{{g}} ÷ ({{g}} + {{y}} + 5)"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-004",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "A fair dice is rolled.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of getting a prime number?",
+          "options": [
+            "1/2",
+            "1/3",
+            "2/3",
+            "1/6"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-005",
+      "tier": "core",
+      "type": "calc",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "The probability that a train is late is 0.15.",
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 1,
+          "prompt": "Find the probability that the train is not late.",
+          "answer": 0.85,
+          "points": [
+            {
+              "code": "A1",
+              "text": "0.85"
+            }
+          ],
+          "working": "1 − 0.15"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-006",
+      "tier": "core",
+      "type": "data",
+      "difficulty": 2,
+      "commandWords": [
+        "Find"
+      ],
+      "stem": "A biased spinner has four sections. The table shows some probabilities.",
+      "diagram": {
+        "kind": "table",
+        "headers": [
+          "outcome",
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "rows": [
+          [
+            "probability",
+            "0.3",
+            "0.25",
+            "x",
+            "2x"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "kind": "numeric",
+          "marks": 2,
+          "prompt": "Find x.",
+          "answer": 0.15,
+          "points": [
+            {
+              "code": "M1",
+              "text": "0.55 + 3x = 1"
+            },
+            {
+              "code": "A1",
+              "text": "0.15"
+            }
+          ],
+          "working": "3x = 0.45"
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-007",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 1,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Probabilities lie on a scale from 0 to 1.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "Which of these cannot be a probability?",
+          "options": [
+            "1.2",
+            "0.99",
+            "0",
+            "3/7"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-008",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "List"
+      ],
+      "stem": "A coin is thrown and a fair four-sided spinner (1–4) is spun.",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 2,
+          "prompt": "List all the possible outcomes.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "H1, H2, H3, H4, T1, T2, T3, T4"
+            },
+            {
+              "code": "A1",
+              "text": "8 outcomes"
+            }
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-009",
+      "tier": "core",
+      "type": "mcq",
+      "difficulty": 2,
+      "commandWords": [
+        "Identify"
+      ],
+      "stem": "Two dice are rolled and the scores added.",
+      "parts": [
+        {
+          "kind": "mcq",
+          "marks": 1,
+          "prompt": "What is the probability of a total of 10?",
+          "options": [
+            "1/12",
+            "1/6",
+            "1/10",
+            "1/9"
+          ],
+          "key": 0
+        }
+      ]
+    },
+    {
+      "id": "0580-8.1-010",
+      "tier": "core",
+      "type": "structured",
+      "difficulty": 2,
+      "commandWords": [
+        "Explain"
+      ],
+      "stem": "Raj says: \"There are two outcomes, win or lose, so the probability of winning is ½.\"",
+      "parts": [
+        {
+          "kind": "self",
+          "marks": 1,
+          "prompt": "Explain why the statement is wrong.",
+          "points": [
+            {
+              "code": "A1",
+              "text": "The two outcomes are not necessarily equally likely."
+            }
+          ],
+          "lines": 2
+        }
+      ]
+    }
+  ]
+}
